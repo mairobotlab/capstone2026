@@ -1,0 +1,807 @@
+/* Seeker pages (and the public job pages), in the app design system (DESIGN.md): white cards on the gray panel,
+   one mint accent and the dark gradient for match scores. Amber still means a skill the CV
+   lacks, and nothing else. Job cards and the match panel have their own modules (jobCard, match). */
+
+/* ── Job detail ── */
+
+.jd {
+  margin-top: var(--ds-space-6);
+  max-width: 46em;
+}
+
+/* The JD's own section heads (Responsibilities, Requirements …) under the job description heading */
+.jd h2,
+.jd h3 {
+  margin: var(--ds-space-6) 0 var(--ds-space-2);
+  font-size: var(--ds-text-heading);
+  font-weight: var(--ds-weight-bold);
+  letter-spacing: -0.02em;
+  color: var(--ds-ink);
+}
+
+.jd p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--ds-ink-2);
+}
+
+.jd ul {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--ds-ink-2);
+}
+
+.companyBlock {
+  margin-top: var(--ds-space-7);
+  padding-top: var(--ds-space-6);
+  border-top: 1px solid var(--ds-line);
+  display: grid;
+  gap: var(--ds-space-4);
+}
+
+/* About the company is a sibling of the JD's section heads (h2), so it takes their size; Who we look for and projects stay h3 */
+.companyHead {
+  margin: 0 0 var(--ds-space-2);
+  font-size: var(--ds-text-heading);
+  font-weight: var(--ds-weight-bold);
+  letter-spacing: -0.02em;
+  color: var(--ds-ink);
+}
+
+.projectList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ds-space-3);
+}
+
+.project {
+  padding: var(--ds-space-4);
+  display: grid;
+  gap: 6px;
+  border-radius: var(--ds-radius-card);
+  background: var(--ds-sunken);
+}
+
+.projectName {
+  font-size: var(--ds-text-body);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+/* Company: its section headings at the standard 18/700 (ui.panelTitle), with the gap About the company has on job detail */
+.publicSectionTitle {
+  margin-bottom: var(--ds-space-2);
+}
+
+.publicProject {
+  padding: var(--ds-space-3) 0;
+  display: grid;
+  gap: 6px;
+}
+
+.publicProject + .publicProject {
+  border-top: 1px solid var(--ds-line);
+}
+
+.tagRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* A panel title with a label at the other end of its row (Criteria for this job · AI analysis) */
+.asideHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ds-space-3);
+}
+
+.asideHead .asideTitle {
+  margin: 0;
+}
+
+.asideTitle {
+  margin: 0 0 var(--ds-space-1);
+  font-size: var(--ds-text-heading);
+  font-weight: var(--ds-weight-bold);
+  letter-spacing: -0.02em;
+  color: var(--ds-ink);
+}
+
+.asideBlock {
+  display: grid;
+  gap: var(--ds-space-4);
+}
+
+/* The required criteria gate (D50) inside the match box: a hairline keeps it apart from the score above */
+.gateBlock {
+  padding-top: var(--ds-space-4);
+  border-top: 1px solid var(--ds-line);
+}
+
+/* ── Recommendations ── */
+
+/* The AI notice and the score note above a list of scored jobs */
+.resultHead {
+  margin-bottom: var(--ds-space-4);
+  display: grid;
+  gap: var(--ds-space-1);
+}
+
+/* ── CV ── */
+
+/* The CV page uses the same content width as every other page */
+.cvColumn {
+  display: grid;
+  gap: var(--ds-space-4);
+  align-content: start;
+}
+
+/* Bottom bar while editing: the save action stays in reach on a long form */
+.saveBar {
+  position: sticky;
+  bottom: var(--ds-space-4);
+  z-index: 10;
+  padding: 10px 10px 10px 24px;
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-2);
+  border-radius: var(--ds-radius-pill);
+  background: var(--ds-surface);
+  box-shadow:
+    var(--ds-shadow-pop),
+    0 0 0 1px var(--ds-line);
+}
+
+.saveBarText {
+  min-width: 0;
+  flex: 1;
+  font-size: var(--ds-text-caption);
+  color: var(--ds-muted);
+}
+
+.dropzone {
+  padding: 64px 32px;
+  display: grid;
+  justify-items: center;
+  gap: var(--ds-space-3);
+  border: 1.5px dashed var(--ds-line-strong);
+  border-radius: calc(var(--ds-radius-card) + 4px);
+  background: var(--ds-surface);
+  text-align: center;
+  transition:
+    border-color 160ms var(--ease-out),
+    background-color 160ms var(--ease-out);
+}
+
+/* A file is over the area: it will take the drop */
+.dropzone[data-over] {
+  border-style: solid;
+  border-color: var(--ds-focus);
+  background: var(--ds-accent-wash);
+}
+
+.dropzone[data-over] > * {
+  pointer-events: none;
+}
+
+/* The icon circle is accent-wash too: lift it to white so it stays visible on the washed area */
+.dropzone[data-over] .dropIcon {
+  background: var(--ds-surface);
+}
+
+.dropHint {
+  margin: 0;
+  font-size: var(--ds-text-caption);
+  color: var(--ds-muted);
+}
+
+.dropIcon {
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--ds-accent-wash);
+  color: var(--ds-accent-text);
+}
+
+.section + .section {
+  margin-top: var(--ds-space-6);
+  padding-top: var(--ds-space-6);
+  border-top: 1px solid var(--ds-line);
+}
+
+.sectionHead {
+  margin: 0 0 var(--ds-space-3);
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-2);
+  font-size: var(--ds-text-heading);
+  font-weight: var(--ds-weight-bold);
+  letter-spacing: -0.02em;
+  color: var(--ds-ink);
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  gap: var(--ds-space-4);
+}
+
+.entrySingle {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.entry + .entry {
+  margin-top: var(--ds-space-4);
+}
+
+.entryPeriod {
+  font-size: var(--ds-text-caption);
+  color: var(--ds-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.entryBody {
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.entryTitle {
+  font-size: var(--ds-text-body);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+.sourceLine {
+  display: flex;
+  align-items: baseline;
+  gap: var(--ds-space-2);
+  font-size: 12.5px;
+  color: var(--ds-muted);
+}
+
+/* The word Original leading the evidence line: text, not a chip */
+.sourceLabel {
+  flex: none;
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-muted);
+}
+
+.editGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ds-space-3);
+}
+
+/* A skill on the CV: the gray chip of the reference's filters */
+.skillChip {
+  height: 36px;
+  padding: 0 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: var(--ds-radius-chip);
+  background: var(--ds-chip);
+  color: var(--ds-ink);
+  font-size: var(--ds-text-meta);
+  font-weight: var(--ds-weight-medium);
+}
+
+.skillChip button {
+  width: 30px;
+  height: 30px;
+  margin-right: -6px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ds-ink-2);
+  cursor: pointer;
+}
+
+@media (pointer: coarse), (max-width: 720px) {
+  .skillChip button {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+.skillChip button:hover {
+  background: var(--ds-chip-hover);
+  color: var(--ds-ink);
+}
+
+/* How the CV is read: the dark gradient card */
+.ruleCard {
+  padding: var(--ds-space-5) var(--ds-space-6);
+  display: grid;
+  gap: var(--ds-space-2);
+  border-radius: calc(var(--ds-radius-card) + 4px);
+  background: var(--ds-forest-gradient, linear-gradient(160deg, var(--ds-match-from) 0%, var(--ds-match-to) 100%));
+  color: var(--ds-on-match);
+}
+
+.ruleCard h2 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-2);
+  font-size: var(--ds-text-body);
+  font-weight: var(--ds-weight-bold);
+}
+
+.ruleCard h2 svg {
+  color: var(--ds-accent);
+}
+
+.ruleCard p {
+  margin: 0;
+  font-size: var(--ds-text-caption);
+  line-height: 1.65;
+  color: var(--ds-on-match-muted);
+}
+
+/* ── Job prep ── */
+
+.prepGrid {
+  display: grid;
+  grid-template-columns: 360px minmax(0, 1fr);
+  align-items: start;
+  gap: var(--ds-space-6);
+}
+
+.steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--ds-space-3);
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: var(--ds-space-4);
+  padding: var(--ds-space-5) var(--ds-space-6);
+  border-radius: calc(var(--ds-radius-card) + 4px);
+  background: var(--ds-surface);
+  box-shadow: var(--ds-shadow-card);
+}
+
+/* Neutral: amber is kept for the missing items themselves (Amber Is Absence) */
+.stepIndex {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--ds-ink);
+  color: var(--ds-bg);
+  font-size: var(--ds-text-body);
+  font-weight: var(--ds-weight-bold);
+}
+
+.stepBody {
+  min-width: 0;
+  display: grid;
+  gap: var(--ds-space-3);
+}
+
+.stepHead {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-2);
+  font-size: var(--ds-text-heading);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+.stepCols {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: var(--ds-space-5);
+}
+
+.plainList {
+  margin: 0;
+  padding-left: 18px;
+  font-size: var(--ds-text-meta);
+  line-height: 1.7;
+  color: var(--ds-ink-2);
+}
+
+.resource {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--ds-text-meta);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--ds-accent-text) 30%, transparent);
+}
+
+/* Interview questions: one list in one card, rows split by hairlines */
+.questions {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.question {
+  padding: var(--ds-space-5) 0;
+  display: grid;
+  gap: var(--ds-space-3);
+}
+
+.question + .question {
+  border-top: 1px solid var(--ds-line);
+}
+
+.question:last-child {
+  padding-bottom: 4px;
+}
+
+.questionText {
+  margin: 0;
+  display: flex;
+  gap: var(--ds-space-3);
+  font-size: 17px;
+  font-weight: var(--ds-weight-bold);
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+  color: var(--ds-ink);
+}
+
+.questionIndex {
+  flex: none;
+  width: 24px;
+  color: var(--ds-accent-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.questionBody {
+  max-width: 52em;
+  padding-left: 36px;
+  display: grid;
+  gap: 10px;
+}
+
+.inlineLabel {
+  margin-right: var(--ds-space-2);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+/* Answer tips on demand */
+.tips summary {
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--ds-accent-text);
+  font-size: var(--ds-text-meta);
+  font-weight: var(--ds-weight-bold);
+  list-style: none;
+  cursor: pointer;
+}
+
+.tips summary::-webkit-details-marker {
+  display: none;
+}
+
+.tips summary svg {
+  transition: transform 200ms var(--ease-out);
+}
+
+.tips[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.tips ul {
+  margin-top: var(--ds-space-2);
+}
+
+.reviewCols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: var(--ds-space-7);
+}
+
+/* The second column is set off by a hairline, not a box */
+.reviewCol + .reviewCol {
+  padding-left: var(--ds-space-7);
+  border-left: 1px solid var(--ds-line);
+}
+
+.reviewColTitle {
+  margin: 0 0 var(--ds-space-4);
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-2);
+  font-size: var(--ds-text-heading);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+.reviewItem {
+  display: grid;
+  gap: var(--ds-space-2);
+}
+
+.reviewItem + .reviewItem {
+  margin-top: var(--ds-space-4);
+  padding-top: var(--ds-space-4);
+  border-top: 1px solid var(--ds-line);
+}
+
+.reviewTitle {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-2);
+  font-size: var(--ds-text-body);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+/* ── Preferences and account ── */
+
+.twoCol {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 400px;
+  align-items: start;
+  gap: var(--ds-space-6);
+}
+
+.toggleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--ds-space-4);
+}
+
+/* Turning the opt-in on: the confirm carries the shown/hidden lists, so they are read at the moment of choice */
+.publicConfirm {
+  margin-top: var(--ds-space-4);
+}
+
+.publicResult {
+  min-height: 20px;
+  margin-top: var(--ds-space-3);
+}
+
+.publicResult:empty {
+  min-height: 0;
+  margin-top: 0;
+}
+
+/* ── Motion (DESIGN.md Motion) ── */
+
+@keyframes open {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Answer tips opening under a question (closing is immediate) */
+  .tips[open] > ul {
+    animation: open 200ms var(--ease-out) backwards;
+  }
+}
+
+/* A link at the end of a caption moves to the next line whole instead of breaking inside */
+.inlineAction {
+  white-space: nowrap;
+}
+
+@media (max-width: 880px) {
+  .prepGrid,
+  .stepCols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.companyOverview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--ds-space-5);
+}
+
+.companyProjects {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 940px) {
+  .twoCol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 660px) {
+  .companyOverview,
+  .projectList,
+  .entry,
+  .editGrid,
+  .reviewCols {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .saveBar,
+  .toggleRow {
+    flex-wrap: wrap;
+  }
+}
+
+/* ── Original CV drawer & edit split-view ── */
+
+.originalBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgb(15 23 42 / 0.36);
+  backdrop-filter: blur(2px);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.originalDrawer {
+  width: min(580px, 100vw);
+  height: 100%;
+  background: var(--ds-surface);
+  box-shadow: -12px 0 36px rgb(15 23 42 / 0.14);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.originalHead {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--ds-line);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.originalTitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ds-ink);
+  letter-spacing: -0.015em;
+}
+
+.originalMeta {
+  margin: 3px 0 0;
+  font-size: 12.5px;
+  color: var(--ds-muted);
+  word-break: break-word;
+}
+
+.originalActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.originalClose {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--ds-line);
+  border-radius: 999px;
+  background: var(--ds-surface);
+  color: var(--ds-ink-2);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition:
+    background-color 140ms var(--ease-out),
+    color 140ms var(--ease-out);
+}
+
+.originalClose:hover {
+  background: var(--ds-sunken);
+  color: var(--ds-ink);
+}
+
+.originalNotice {
+  margin: 14px 20px 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--ds-sunken);
+  border: 1px solid var(--ds-line);
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ds-ink-2);
+}
+
+.originalNotice svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--ds-emerald-text);
+}
+
+.originalBody {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 16px 20px 24px;
+}
+
+.originalPre {
+  margin: 0;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: var(--ds-bg);
+  border: 1px solid var(--ds-line);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--ds-ink);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.editSplit {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.9fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.originalStickyPane {
+  position: sticky;
+  top: 16px;
+  max-height: calc(100vh - 32px);
+  border-radius: 18px;
+  background: var(--ds-surface);
+  border: 1px solid var(--ds-line);
+  box-shadow: var(--ds-shadow-card);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.originalStickyPane .originalHead {
+  padding: 14px 16px;
+}
+
+.originalStickyPane .originalNotice {
+  margin: 12px 16px 0;
+}
+
+.originalStickyPane .originalBody {
+  padding: 12px 16px 16px;
+}
+
+@media (max-width: 1040px) {
+  .editSplit {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .originalStickyPane {
+    position: static;
+    max-height: 460px;
+  }
+}

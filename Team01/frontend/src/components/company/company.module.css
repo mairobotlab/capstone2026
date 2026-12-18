@@ -1,0 +1,917 @@
+/* Company pages: layout only, in the app design system (DESIGN.md). Colours, rows, notices and motion come from the
+   shared layer (ui.module.css); selected states are black, the accent is mint, as on the seeker side. */
+
+/* Job header: back link, the job title as the page's one H1, its status, meta and the job's tabs */
+.jobHeader {
+  margin-bottom: 24px;
+}
+
+.jobTitle {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-size: clamp(20px, 2.2vw, 24px);
+  font-weight: var(--ds-weight-bold);
+  letter-spacing: -0.03em;
+  overflow-wrap: break-word;
+}
+
+.jobMeta {
+  margin-top: 6px;
+}
+
+.jobTabs {
+  margin: 18px 0 0;
+}
+
+.tabDisabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+/* Job editor: the form on the left, the two-way preview on the right */
+.editor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 360px);
+  align-items: start;
+  gap: 20px;
+}
+
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.span2 {
+  grid-column: span 2;
+}
+
+.sectionHead {
+  margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px 16px;
+}
+
+.lockBanner {
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--ds-line);
+  background: var(--ds-sunken);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ds-ink-2);
+}
+
+.lockBanner svg {
+  flex-shrink: 0;
+  color: var(--ds-muted);
+}
+
+.critHeader {
+  padding: 0 0 8px;
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) 136px 196px 36px;
+  align-items: center;
+  gap: 10px;
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ds-muted);
+  border-bottom: 1px solid var(--ds-line);
+}
+
+.critHeader > span {
+  white-space: nowrap;
+}
+
+.critHeader[data-locked='true'] {
+  grid-template-columns: 36px minmax(0, 1fr) 136px 196px;
+}
+
+.critHeaderWeight {
+  text-align: right;
+}
+
+.critList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.crit {
+  padding: 13px 0;
+  display: grid;
+  grid-template-columns: 36px minmax(180px, 1fr) 136px 196px 36px;
+  align-items: center;
+  gap: 10px;
+}
+
+.crit[data-locked='true'] {
+  grid-template-columns: 36px minmax(180px, 1fr) 136px 196px;
+}
+
+.crit input[readonly],
+.crit select:disabled {
+  background-image: none;
+  padding-right: 12px;
+}
+
+.crit + .crit {
+  border-top: 1px solid var(--ds-line-soft);
+}
+
+.critIdxCol {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.critDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.critIndex {
+  font-size: 13px;
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.critReadOnlyName {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ds-ink);
+  overflow-wrap: break-word;
+  line-height: 1.4;
+}
+
+.critReadOnlyBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.critReadOnlyTrack {
+  flex: 1;
+  height: 8px;
+  border-radius: var(--ds-radius-pill);
+  background: var(--ds-chip);
+  overflow: hidden;
+}
+
+.critReadOnlyFill {
+  height: 100%;
+  border-radius: var(--ds-radius-pill);
+  transform-origin: left center;
+  animation: appBarGrow 460ms var(--motion-ease, var(--ease-out)) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .critReadOnlyFill {
+    animation: none;
+  }
+}
+
+.critReadOnlyPct {
+  min-width: 40px;
+  text-align: right;
+  font-size: 13.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--ds-ink);
+}
+
+.critWide {
+  grid-column: 2 / -1;
+}
+
+.weight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.weightInputWrap {
+  position: relative;
+  width: 78px;
+  flex-shrink: 0;
+}
+
+.weightInputWrap input[type='number'] {
+  width: 100%;
+  padding-right: 26px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  background-image: none;
+}
+
+.weightInputWrap > span[aria-hidden='true'] {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  font-size: 13px;
+  color: var(--ds-muted);
+  pointer-events: none;
+}
+
+.critFoot {
+  margin-top: 12px;
+  padding-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid var(--ds-line);
+}
+
+.total {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--ds-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.totalValue {
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+.totalValue[data-off] {
+  color: var(--color-danger);
+}
+
+/* AI drafting and suggestions sit inside their panel, set off by a rule (no box inside the box) */
+.aiSection {
+  margin-top: 16px;
+  padding-top: 16px;
+  display: grid;
+  gap: 14px;
+  border-top: 1px solid var(--ds-line);
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+
+.checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.draftOut {
+  display: grid;
+  gap: 12px;
+}
+
+.draftOut h4 {
+  margin: 0 0 4px;
+  font-size: 13px;
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink-2);
+}
+
+.draftOut ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--ds-ink-2);
+}
+
+.suggestRow {
+  min-height: 44px;
+  padding: 6px 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 56px auto;
+  align-items: center;
+  gap: 12px;
+  font-size: 13.5px;
+}
+
+.suggestRow + .suggestRow {
+  border-top: 1px solid var(--ds-line);
+}
+
+.suggestName {
+  min-width: 0;
+  font-weight: var(--ds-weight-bold);
+}
+
+.weightText {
+  font-size: 13px;
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink-2);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Two-way preview: one criteria set, read by seekers (no weights) and by the ranking (weights) */
+.preview {
+  position: sticky;
+  /* Below whatever the shell keeps at the top of the viewport (--shell-top) */
+  top: calc(var(--shell-top, 0px) + 24px);
+}
+
+.previewSide + .previewSide {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--ds-line);
+}
+
+.previewHead {
+  margin: 0 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: var(--ds-weight-bold);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ds-accent);
+}
+
+.score {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.statusFoot {
+  display: grid;
+  gap: 10px;
+  padding: 14px 20px 16px;
+  border-top: 1px solid var(--ds-line);
+  border-radius: 0 0 calc(var(--ds-radius-card) + 4px) calc(var(--ds-radius-card) + 4px);
+  background: var(--ds-surface);
+}
+
+.statusHead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.statusTitle {
+  margin: 0;
+  font-size: var(--ds-text-meta);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+.statusGroups {
+  display: grid;
+  gap: 6px;
+}
+
+/* A row label, then three options: Progress (where the application is) and Decision (the outcome) */
+.statusRow {
+  display: grid;
+  grid-template-columns: minmax(72px, max-content) repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: 8px;
+}
+
+.statusRowLabel {
+  font-size: var(--ds-text-tiny);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-muted);
+  padding-right: 4px;
+}
+
+@media (max-width: 560px) {
+  .statusRow {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .statusRowLabel {
+    grid-column: 1 / -1;
+  }
+}
+
+.statusResult {
+  margin: 0;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--ds-text-meta);
+  color: var(--ds-ink-2);
+}
+
+.statusResult:not(:empty) {
+  min-height: 28px;
+  padding-top: 4px;
+}
+
+.statusResult[hidden] {
+  display: none;
+}
+
+.statusResult:focus {
+  outline: none;
+}
+
+.statusResult:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.statusOption {
+  min-width: 0;
+  min-height: 36px;
+  padding: 4px 10px;
+  border: 1px solid var(--ds-line-strong);
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-surface);
+  color: var(--ds-ink-2);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: var(--ds-weight-bold);
+  line-height: 1.25;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 150ms var(--ease-out);
+}
+
+@media (pointer: coarse), (max-width: 720px) {
+  .statusOption {
+    min-height: 44px;
+  }
+}
+
+.statusOption:hover {
+  border-color: var(--ds-muted);
+}
+
+.statusOption:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.statusOption[aria-pressed='true'] {
+  border-color: var(--ds-ink);
+  background: var(--ds-ink);
+  color: var(--ds-bg);
+}
+
+/* Talent: standalone M6 cards with 2-col facts and centered score/offer panel */
+.talentList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+
+.talentRow {
+  padding: 18px 20px;
+  background: var(--ds-surface);
+  border: 1px solid var(--ds-line);
+  border-radius: 20px;
+  box-shadow: var(--ds-shadow-card);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 216px;
+  gap: 16px 20px;
+  align-items: stretch;
+}
+
+.factsGrid {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 18px;
+}
+
+.factsSpan {
+  grid-column: 1 / -1;
+}
+
+.factCell {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  align-content: start;
+}
+
+.factLabel {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ds-muted);
+}
+
+.factVal {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ds-ink);
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 960px) {
+  .factsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 820px) {
+  .talentRow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .factsGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.anonId {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: var(--ds-weight-bold);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Evidence under the anonymous ID: quieter than the ID and the Fit, louder than the facts below */
+.critScores {
+  margin: 10px 0 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--ds-ink-2);
+}
+
+.critScores .score {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--ds-sunken);
+  border: 1px solid var(--ds-line);
+  font-size: inherit;
+}
+
+.talentSide {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: center;
+}
+
+.talentSideActions {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+  justify-items: center;
+}
+
+.composer {
+  grid-column: 1 / -1;
+}
+
+.counter {
+  justify-self: end;
+  font-size: 12px;
+  color: var(--ds-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.projectRow {
+  padding: 14px 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 12px;
+}
+
+.projectRow + .projectRow {
+  border-top: 1px solid var(--ds-line);
+}
+
+.projectName {
+  font-size: 14.5px;
+  font-weight: var(--ds-weight-bold);
+}
+
+.projectWide {
+  grid-column: 1 / -1;
+}
+
+/* The action bar while it asks to confirm Close or Delete */
+.confirmBar {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.confirmBar:focus {
+  outline: none;
+}
+
+.confirmBar:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 4px;
+}
+
+/* The action bar while it asks to confirm Publish or changed weights: a card instead of the pill, room for lines */
+.actionBarConfirm {
+  padding: var(--ds-space-5) var(--ds-space-6);
+  align-items: stretch;
+  border-radius: var(--ds-radius-card);
+}
+
+.confirmBlock {
+  min-width: 0;
+  flex: 1;
+  display: grid;
+  gap: var(--ds-space-2);
+}
+
+.confirmBlock:focus {
+  outline: none;
+}
+
+.confirmBlock:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 6px;
+  border-radius: 6px;
+}
+
+.confirmTitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+.confirmText {
+  max-width: 72ch;
+  margin: 0;
+  font-size: var(--ds-text-meta);
+  line-height: 1.6;
+  color: var(--ds-ink-2);
+}
+
+.confirmText strong {
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+/* Locked / editable after publish: a label column and the form's own field names */
+.confirmFields {
+  margin: var(--ds-space-1) 0;
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px var(--ds-space-4);
+  font-size: var(--ds-text-meta);
+  line-height: 1.6;
+}
+
+.confirmFields dt {
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+.confirmFields dd {
+  margin: 0;
+  color: var(--ds-ink-2);
+}
+
+.inlineList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.inlineList li + li::before {
+  content: '·';
+  padding: 0 8px;
+  color: var(--ds-muted);
+}
+
+.confirmActions {
+  margin-top: var(--ds-space-2);
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--ds-space-2);
+}
+
+/* Changed weights on a published job (re-ranking warning), under the criteria lead */
+.reweighNote:not(:empty) {
+  margin-top: var(--ds-space-3);
+  max-width: 72ch;
+}
+
+.jobTitle {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1360px) {
+  .critHeader {
+    grid-template-columns: 24px minmax(0, 1fr) auto auto 36px;
+  }
+  .critHeader[data-locked='true'] {
+    grid-template-columns: 24px minmax(0, 1fr) auto auto;
+  }
+  .crit {
+    grid-template-columns: 24px minmax(0, 1fr) 150px 168px 36px;
+  }
+  .crit > :nth-child(2) {
+    grid-column: 2 / -2;
+  }
+  .crit > :nth-child(5) {
+    grid-column: 5;
+    grid-row: 1;
+  }
+  .crit > :nth-child(3) {
+    grid-column: 2 / 4;
+  }
+  .crit > :nth-child(4) {
+    grid-column: 4 / 6;
+  }
+}
+
+@media (max-width: 1240px) {
+  .editor {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .preview {
+    position: static;
+  }
+}
+
+@media (max-width: 740px) {
+  .grid3,
+  .grid2,
+  .talentRow,
+  .projectRow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .span2 {
+    grid-column: auto;
+  }
+  .sectionHead,
+  .critFoot,
+  .confirmActions,
+  .confirmBar {
+    flex-wrap: wrap;
+  }
+  .crit {
+    grid-template-columns: 22px minmax(0, 1fr) minmax(64px, 0.5fr);
+  }
+  .crit > :nth-child(2) {
+    grid-column: 2 / -1;
+  }
+  .crit > :nth-child(3) {
+    grid-column: 2;
+  }
+  .crit > :nth-child(5) {
+    grid-column: 3;
+    justify-self: end;
+  }
+  .suggestRow {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .talentSide {
+    justify-items: start;
+    text-align: left;
+  }
+}
+
+.weightHeading {
+  margin: 0 0 10px;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.weightTotal,
+.weightGroup {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.weightTotal {
+  padding: 8px 12px;
+  border-radius: var(--ds-radius-sm);
+  background: var(--ds-accent-wash);
+  color: var(--ds-accent-text);
+}
+
+.weightTotal strong {
+  font-size: 22px;
+}
+.weightTotal[data-off] {
+  color: var(--color-danger);
+  background: var(--color-danger-soft);
+}
+
+.weightGroups,
+.weightCriteria {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.weightGroups {
+  gap: 12px;
+}
+
+.weightGroup {
+  margin-bottom: 6px;
+  color: var(--ds-muted);
+  font-size: 13px;
+}
+
+.weightCriterion,
+.weightScale {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) 42px;
+  align-items: center;
+  gap: 8px;
+}
+
+.weightCriterion {
+  font-size: 14px;
+  line-height: 1.35;
+}
+.weightCriterion > span:first-child {
+  overflow-wrap: anywhere;
+}
+.weightCriterion > strong {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.weightScale {
+  margin: 12px 0 8px;
+  color: var(--ds-muted);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.weightScale > div {
+  grid-column: 2;
+  display: flex;
+  justify-content: space-between;
+}
+
+.weightTrack {
+  height: 9px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--ds-chip);
+}
+
+.weightTrack span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--ds-ring);
+}
+
+@media (max-width: 1080px) {
+  .preview {
+    position: static;
+  }
+}

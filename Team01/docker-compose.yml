@@ -1,0 +1,150 @@
+name: careersync
+x-backend: &backend
+  build:
+    context: .
+    dockerfile: backend/Dockerfile
+  environment:
+    CAREERSYNC_DOTENV: "0"
+    DB_HOST: db
+    DB_PORT: "5432"
+    DB_USER: ${DB_USER:-postgres}
+    DB_PASSWORD: ${DB_PASSWORD:-postgres}
+    DB_NAME: ${DB_NAME:-careersync_db}
+    JWT_SECRET_KEY: ${JWT_SECRET_KEY:-}
+    TALENT_ID_SECRET: ${TALENT_ID_SECRET:-}
+    # D126: production refuses to start while a secret above is missing or a dev/placeholder value; empty only warns
+    APP_ENV: ${APP_ENV:-}
+    # D109: cookie writes must come from the frontend's origin, which follows its host port
+    APP_ORIGINS: ${APP_ORIGINS:-http://localhost:${COMPOSE_FRONTEND_PORT:-3000},http://127.0.0.1:${COMPOSE_FRONTEND_PORT:-3000}}
+    CORS_ALLOW_ORIGINS: ${CORS_ALLOW_ORIGINS:-}
+    COOKIE_SECURE: ${COOKIE_SECURE:-true}
+    # D107: empty turns Sign in with Google off
+    GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+    AI_MODE: ${AI_MODE:-llm}
+    LLM_PROVIDER: ${LLM_PROVIDER:-groq}
+    LLM_API_KEY: ${LLM_API_KEY:-${GROQ_API_KEY:-}}
+    LLM_MODEL: ${LLM_MODEL:-}
+    # 3.4 telemetry: USD per million tokens for the cost estimate in the ai_call log line; empty = no estimate
+    LLM_INPUT_USD_PER_MTOK: ${LLM_INPUT_USD_PER_MTOK:-}
+    LLM_OUTPUT_USD_PER_MTOK: ${LLM_OUTPUT_USD_PER_MTOK:-}
+    # docs/DECISIONS.md D26: the demo uses e5 (about 1 GB, downloaded once into the hf-cache volume)
+    EMBEDDING_MODEL: ${EMBEDDING_MODEL:-intfloat/multilingual-e5-base}
+    EVALUATION_QUEUE_MODE: ${EVALUATION_QUEUE_MODE:-worker}
+    EVALUATION_WORKER_POLL_SECONDS: ${EVALUATION_WORKER_POLL_SECONDS:-1.0}
+    EVALUATION_WORKER_CONCURRENCY: ${EVALUATION_WORKER_CONCURRENCY:-4}
+    RATE_LIMIT_ENABLED: ${RATE_LIMIT_ENABLED:-true}
+    # M5 voice interview: the backend signs the seeker's join token with these; the `agent` service gets the same values.
+    # Empty counts as unset: the join route then answers 503 and the rest of the app is unaffected
+    INTERVIEW_AGENT_SECRET: ${INTERVIEW_AGENT_SECRET:-}
+    LIVEKIT_URL: ${LIVEKIT_URL:-}
+    LIVEKIT_API_KEY: ${LIVEKIT_API_KEY:-}
+    LIVEKIT_API_SECRET: ${LIVEKIT_API_SECRET:-}
+  volumes:
+    - hf-cache:/home/app/.cache/huggingface  # the image's non-root user
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
+      POSTGRES_DB: ${DB_NAME:-careersync_db}
+    ports:
+      - "127.0.0.1:${COMPOSE_DB_PORT:-5434}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  init:
+    <<: *backend
+    command: ["python", "/app/scripts/docker_init.py"]
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: "no"
+
+  backend:
+    <<: *backend
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "127.0.0.1:${COMPOSE_BACKEND_PORT:-8000}:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      init:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    restart: unless-stopped
+
+  worker:
+    <<: *backend
+    command: ["python", "-m", "app.worker"]
+    depends_on:
+      db:
+        condition: service_healthy
+      init:
+        condition: service_completed_successfully
+    restart: unless-stopped
+
+  # Interview retention (docs/DECISIONS.md D53): settles stale sessions and deletes expired ones every hour; logs counts only.
+  retention:
+    <<: *backend
+    command: ["sh", "-c", "while true; do python /app/scripts/purge_interviews.py; sleep 3600; done"]
+    depends_on:
+      db:
+        condition: service_healthy
+      init:
+        condition: service_completed_successfully
+    restart: unless-stopped
+
+  # The voice interviewer (M5 S5; docs/DECISIONS.md D56, D80, D86). Only with `--profile voice`, so a plain `docker compose up` needs no LiveKit keys.
+  # It reads no .env file: Compose passes these variables. It reaches the backend over the Compose network (not the published port).
+  agent:
+    profiles: ["voice"]
+    build:
+      context: .
+      dockerfile: interview_agent/Dockerfile
+    environment:
+      INTERVIEW_AGENT_BACKEND_URL: http://backend:8000
+      INTERVIEW_AGENT_SECRET: ${INTERVIEW_AGENT_SECRET:-}
+      LIVEKIT_URL: ${LIVEKIT_URL:-}
+      LIVEKIT_API_KEY: ${LIVEKIT_API_KEY:-}
+      LIVEKIT_API_SECRET: ${LIVEKIT_API_SECRET:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      # The agent's mode is its own: INTERVIEW_AGENT_AI_MODE when set, else the backend's AI_MODE.
+      AI_MODE: ${INTERVIEW_AGENT_AI_MODE:-${AI_MODE:-llm}}
+      # Empty means the agent's default (3 s)
+      INTERVIEW_AGENT_LLM_TIMEOUT_SECONDS: ${INTERVIEW_AGENT_LLM_TIMEOUT_SECONDS:-}
+      # Optional Simli avatar (D90, D120): auto enables when SIMLI_API_KEY + SIMLI_FACE_ID are set, else audio-only fallback.
+      INTERVIEW_AGENT_AVATAR: ${INTERVIEW_AGENT_AVATAR:-auto}
+      SIMLI_API_KEY: ${SIMLI_API_KEY:-}
+      SIMLI_FACE_ID: ${SIMLI_FACE_ID:-}
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "127.0.0.1:${COMPOSE_FRONTEND_PORT:-3000}:8080"  # Nginx serves the build and forwards /api to backend:8000
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  hf-cache:

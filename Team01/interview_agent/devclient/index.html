@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mock Interview Voice & Avatar Test (Dev Only)</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- livekit-client 2.24.1, pinned and checked with a Subresource Integrity hash (the hash of the PoC page, same file) -->
+  <script src="https://cdn.jsdelivr.net/npm/livekit-client@2.24.1/dist/livekit-client.umd.js"
+          integrity="sha384-GpoGEkJlx2sLomFuCCD/fOOaQojhrcwfW03ncXAYsWGWrC3G72awbt2c21WDrOvH"
+          crossorigin="anonymous"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Mock Interview Voice &amp; Avatar Test <span class="tag">Dev Only</span></h1>
+    <p class="note" role="note">Developer page for testing voice and avatar mock interviews. Not a production screen. Use synthetic accounts and synthetic answers only. Only your microphone audio is sent to LiveKit (the interviewer); the local camera preview stays in your browser and is never transmitted.</p>
+    <p class="ai-banner" role="note"><strong>AI Disclosure</strong> The on-screen avatar and interviewer are AI (D90: automatically falls back to audio-only if Simli is unconfigured or unavailable).</p>
+  </header>
+  <main>
+    <section id="login-box" aria-label="Log in">
+      <h2>1. Log In (Synthetic Seeker Account)</h2>
+      <label>Email <input id="email" type="email" autocomplete="off"></label>
+      <label>Password <input id="password" type="password" autocomplete="off"></label>
+      <button id="login" type="button">Log in</button>
+    </section>
+    <section id="start-box" aria-label="Start interview" hidden>
+      <h2>2. Consent &amp; Start</h2>
+      <h3 id="consent-title"></h3>
+      <ul id="consent-items"></ul>
+      <label class="check"><input id="agree" type="checkbox"> I have reviewed and agree to the transcript consent above for this mock interview.</label>
+      <label>Job ID <input id="job-id" type="number" min="1" value="1"></label>
+      <label>Question depth
+        <select id="depth">
+          <option value="1">1 Introductory</option>
+          <option value="2" selected>2 Applied</option>
+          <option value="3">3 Advanced</option>
+        </select>
+      </label>
+      <label>Existing session ID <span class="hint">(Leave blank to create a new session. Fill only to rejoin an already created session.)</span>
+        <input id="session-id" type="number" min="1"></label>
+      <div class="buttons">
+        <button id="start" type="button" disabled>Start Interview</button>
+        <button id="end" type="button" disabled>End</button>
+        <button id="feedback" type="button" disabled>View Feedback</button>
+      </div>
+    </section>
+    <section class="stage" aria-label="Avatar and camera preview">
+      <div class="avatar-box">
+        <video id="avatar-video" autoplay playsinline aria-label="AI interviewer avatar"></video>
+        <p id="avatar-placeholder" class="placeholder">The AI interviewer avatar (or audio-only mode) will connect once you start the interview.</p>
+      </div>
+      <div class="preview-box">
+        <video id="preview-video" autoplay muted playsinline aria-label="My camera preview"></video>
+        <p class="note">Your camera preview stays inside this browser and is never transmitted anywhere.</p>
+      </div>
+    </section>
+    <p id="status" class="status" role="status" aria-live="polite">Idle</p>
+    <p id="error" class="error" role="alert" hidden></p>
+    <section aria-label="Transcript">
+      <h2>Transcript <span class="hint">(Stored server-side with personal data masked)</span></h2>
+      <ol id="transcript"></ol>
+    </section>
+    <section aria-label="Measurements">
+      <h2>Browser Measurements</h2>
+      <pre id="metrics">None yet</pre>
+      <p class="hint">End-to-end turn latencies from the end of speech to interviewer audio are recorded by the agent under <code>interview_agent/.runs/</code>.</p>
+    </section>
+    <section aria-label="Feedback" id="feedback-box" hidden>
+      <h2>Feedback (Rules or Model)</h2>
+      <pre id="feedback-text"></pre>
+    </section>
+  </main>
+  <div id="remote-audio" hidden></div>
+</body>
+</html>
