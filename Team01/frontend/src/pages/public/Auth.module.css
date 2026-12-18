@@ -1,0 +1,282 @@
+/* Card and controls shared by the login, register and consent pages (inside AuthFrame), in the app design system. */
+
+.card {
+  width: min(480px, 100%);
+  padding: 32px 32px 28px;
+  border-radius: 22px;
+  border: 1px solid var(--ds-line);
+  background: var(--ds-surface);
+  box-shadow: var(--ds-shadow-card);
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: var(--ds-weight-bold);
+  letter-spacing: -0.02em;
+}
+
+.lead {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ds-muted);
+}
+
+.form {
+  margin-top: 24px;
+  display: grid;
+  gap: 18px;
+}
+
+.switchLine {
+  margin: 20px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--ds-line);
+  font-size: 13.5px;
+  color: var(--ds-muted);
+  text-align: center;
+}
+
+.switchLine a,
+.headerLink {
+  margin-left: 6px;
+  color: var(--ds-accent-text);
+  font-weight: var(--ds-weight-bold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--ds-accent-text) 35%, transparent);
+}
+
+.headerLink {
+  margin: 0;
+  height: 40px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--ds-radius-pill);
+  background: var(--ds-ink);
+  color: var(--ds-bg);
+  text-decoration: none;
+  font-size: 14px;
+  transition:
+    transform 150ms var(--ease-out),
+    background-color 150ms var(--ease-out);
+}
+
+.headerLink:hover {
+  background: var(--ds-ink-2);
+}
+
+.headerLink:active {
+  transform: scale(0.95);
+}
+
+.headerButton {
+  composes: headerLink;
+  border: 0;
+  font: inherit;
+  font-size: 14px;
+  font-weight: var(--ds-weight-bold);
+  cursor: pointer;
+}
+
+.headerQuiet {
+  color: var(--ds-ink-2);
+  font-size: 14px;
+  font-weight: var(--ds-weight-bold);
+  text-decoration: none;
+}
+
+.headerQuiet:hover {
+  color: var(--ds-ink);
+}
+
+/* Role switch: two options; the chosen one has an ink edge on the mint wash (one palette for both roles) */
+
+.roles {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.rolesLegend {
+  margin-bottom: 8px;
+  padding: 0;
+  font-size: 13px;
+  font-weight: var(--ds-weight-bold);
+}
+
+.roleOptions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.role {
+  --role: var(--ds-ink);
+  --role-soft: var(--ds-accent-wash);
+  position: relative;
+  display: grid;
+  gap: 2px;
+  padding: 14px 16px 14px 42px;
+  border: 1px solid var(--ds-line-strong);
+  border-radius: var(--ds-radius-card);
+  background: var(--ds-surface);
+  cursor: pointer;
+  transition:
+    border-color 200ms var(--ease-out),
+    background-color 200ms var(--ease-out),
+    box-shadow 200ms var(--ease-out);
+}
+
+.role input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* The radio mark: an empty ring, mint with an ink dot when chosen */
+.role::before {
+  content: '';
+  position: absolute;
+  top: 17px;
+  left: 16px;
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid var(--ds-muted);
+  border-radius: 50%;
+  background: var(--ds-surface);
+  transition:
+    border-color 200ms var(--ease-out),
+    box-shadow 200ms var(--ease-out);
+}
+
+.role:hover {
+  border-color: var(--ds-muted);
+}
+
+.role:has(input:checked) {
+  border-color: var(--role);
+  background: var(--role-soft);
+  box-shadow: inset 0 0 0 1px var(--role);
+}
+
+.role:has(input:checked)::before {
+  border-color: var(--ds-accent);
+  background: radial-gradient(circle, var(--ds-on-accent) 0 3.5px, var(--ds-accent) 4px);
+}
+
+.role:has(input:focus-visible) {
+  border-color: var(--ds-focus);
+  box-shadow:
+    inset 0 0 0 1px var(--ds-focus),
+    var(--ds-halo);
+}
+
+.roleName {
+  font-size: 15px;
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+.role:has(input:checked) .roleName {
+  color: var(--ds-ink);
+}
+
+.roleDesc {
+  font-size: 12.5px;
+  color: var(--ds-muted);
+}
+
+.version {
+  margin: 14px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--ds-muted);
+}
+
+.versionValue {
+  padding: 2px 8px;
+  border: 1px solid var(--ds-line-strong);
+  border-radius: var(--ds-radius-pill);
+  background: var(--ds-panel);
+  font-variant-numeric: tabular-nums;
+  color: var(--ds-ink-2);
+}
+
+.card {
+  border: 1px solid var(--ds-line);
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 20px 16px;
+  }
+  .roleOptions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .headerLink,
+  .headerButton {
+    padding-inline: 12px;
+    white-space: nowrap;
+  }
+}
+
+/* Sign in with Google (D107): Google draws the button inside the slot */
+.google {
+  margin-top: 24px;
+  display: grid;
+  gap: 18px;
+}
+
+.google[aria-disabled='true'] {
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+.googleSlot {
+  min-height: 44px;
+  display: flex;
+  justify-content: center;
+}
+
+.divider {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12.5px;
+  color: var(--ds-muted);
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-top: 1px solid var(--ds-line);
+}
+
+.googleEmail {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--ds-line);
+  background: var(--ds-bg);
+  font-size: 14px;
+}
+
+.textButton {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--ds-accent-text);
+  font-weight: var(--ds-weight-bold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}

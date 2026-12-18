@@ -1,0 +1,223 @@
+/* Auth shell (login, register, consent) styled in the landing sky-stage + Deep Forest + Emerald palette. */
+
+.page {
+  --auth-header: 72px;
+  --tone: var(--ds-ink);
+  --tone-accent: var(--ds-emerald);
+  --tone-dot: var(--ds-emerald);
+  --tone-soft: var(--ds-emerald-highlight);
+  --tone-badge: var(--ds-ink);
+  --focus-color: var(--ds-focus);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(ellipse 60% 40% at 18% 8%, rgb(255 255 255 / 0.8), transparent 70%),
+    radial-gradient(ellipse 50% 36% at 85% 18%, rgb(255 255 255 / 0.65), transparent 70%),
+    radial-gradient(ellipse 70% 40% at 50% 100%, rgb(25 195 141 / 0.12), transparent 70%),
+    linear-gradient(180deg, var(--mkt-sky-top) 0%, var(--mkt-sky-mid) 46%, var(--mkt-sky-low) 100%);
+  color: var(--ds-ink);
+}
+
+.page ::selection {
+  background: rgb(25 195 141 / 0.28);
+  color: var(--ds-ink);
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: var(--auth-header);
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--ds-glass);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--ds-glass-border);
+  box-shadow: 0 1px 0 var(--ds-line);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ds-ink);
+  text-decoration: none;
+}
+
+.headerEnd {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 13.5px;
+}
+
+.tagline {
+  color: var(--ds-muted);
+}
+
+.body {
+  flex: 1;
+  width: min(100%, 1240px);
+  margin-inline: auto;
+  padding: 24px 28px 36px;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.field {
+  --focus-color: var(--ds-emerald);
+  position: sticky;
+  top: calc(var(--auth-header) + 20px);
+  min-height: 440px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 22px;
+  background: var(--ds-forest-gradient, linear-gradient(165deg, var(--ds-match-from) 0%, var(--ds-match-to) 100%));
+  color: var(--ds-on-match);
+  box-shadow: var(--ds-shadow-pop);
+  animation: appAuthIn 380ms var(--motion-ease, var(--ease-out)) both;
+}
+
+.fieldInner {
+  max-width: 440px;
+}
+
+.fieldTitle {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+  white-space: pre-line;
+}
+
+.points,
+.hubRows {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+
+.point {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  border-radius: 16px;
+  background: rgb(255 255 255 / 0.06);
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgb(255 255 255 / 0.92);
+  animation: appStaggerItem 300ms var(--motion-ease, var(--ease-out)) both;
+}
+
+.point:nth-child(1),
+.hubRow:nth-child(1) {
+  animation-delay: 110ms;
+}
+
+.point:nth-child(2),
+.hubRow:nth-child(2) {
+  animation-delay: 160ms;
+}
+
+.point:nth-child(3) {
+  animation-delay: 210ms;
+}
+
+.pointIndex {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--ds-emerald);
+  color: var(--ds-on-accent);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hubRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  border-radius: 16px;
+  background: rgb(255 255 255 / 0.06);
+  font-size: 14px;
+  color: rgb(255 255 255 / 0.92);
+  animation: appStaggerItem 300ms var(--motion-ease, var(--ease-out)) both;
+}
+
+.dotSeeker,
+.dotCompany {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ds-emerald);
+}
+
+.dotCompany {
+  background: var(--ds-on-match);
+}
+
+.hubNote {
+  margin-top: 8px;
+  font-size: 12.5px;
+  color: rgb(255 255 255 / 0.68);
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 0;
+  animation: appAuthIn 380ms var(--motion-ease, var(--ease-out)) 70ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .field,
+  .main,
+  .point,
+  .hubRow {
+    animation: none;
+  }
+}
+
+@media (max-width: 820px) {
+  .header {
+    padding-inline: 16px;
+  }
+
+  .tagline {
+    display: none;
+  }
+
+  .body {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 16px;
+  }
+
+  .field {
+    position: static;
+    min-height: 0;
+    padding: 24px;
+  }
+
+  .fieldTitle {
+    font-size: 22px;
+  }
+}

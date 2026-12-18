@@ -1,0 +1,68 @@
+# Learning resources for the skill roadmap (docs/DECISIONS.md D21). Official documentation only.
+# Keys are the canonical names in data/skills.yaml. Every URL below returned HTTP 200 on 2026-10-13,
+# except entries marked `verified: false`, whose URL is never shown to users until someone checks it.
+# The LLM never adds URLs: resources come only from this file.
+version: "2026-10-13"
+skills:
+  Java: {title: "Learn Java (dev.java)", url: "https://dev.java/learn/"}
+  Kotlin: {title: "Kotlin Official Docs", url: "https://kotlinlang.org/docs/home.html"}
+  Python: {title: "Python Official Tutorial", url: "https://docs.python.org/3/tutorial/"}
+  JavaScript: {title: "MDN JavaScript Guide", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"}
+  TypeScript: {title: "TypeScript Official Docs", url: "https://www.typescriptlang.org/docs/"}
+  Go: {title: "Go Official Documentation", url: "https://go.dev/doc/"}
+  Rust: {title: "The Rust Programming Language", url: "https://doc.rust-lang.org/book/"}
+  SQL: {title: "PostgreSQL SQL Tutorial", url: "https://www.postgresql.org/docs/current/tutorial-sql.html"}
+  Spring: {title: "Spring Official Guides", url: "https://spring.io/guides"}
+  JPA: {title: "Spring Data JPA Guide", url: "https://spring.io/guides/gs/accessing-data-jpa"}
+  Django: {title: "Django Official Tutorial", url: "https://docs.djangoproject.com/en/stable/intro/"}
+  Flask: {title: "Flask Official Tutorial", url: "https://flask.palletsprojects.com/en/stable/tutorial/"}
+  FastAPI: {title: "FastAPI Official Tutorial", url: "https://fastapi.tiangolo.com/tutorial/"}
+  Node.js: {title: "Node.js Learn", url: "https://nodejs.org/en/learn"}
+  NestJS: {title: "NestJS Official Docs", url: "https://docs.nestjs.com/"}
+  React: {title: "React Learn", url: "https://react.dev/learn"}
+  Vue.js: {title: "Vue.js Official Guide", url: "https://vuejs.org/guide/introduction.html"}
+  Next.js: {title: "Next.js Learn", url: "https://nextjs.org/learn"}
+  HTML/CSS: {title: "MDN Learn Web Development", url: "https://developer.mozilla.org/en-US/docs/Learn_web_development"}
+  Android: {title: "Android Training Courses", url: "https://developer.android.com/courses"}
+  Flutter: {title: "Flutter Codelabs", url: "https://docs.flutter.dev/get-started/codelab"}
+  MySQL: {title: "MySQL Official Tutorial", url: "https://dev.mysql.com/doc/refman/8.4/en/tutorial.html", verified: false}  # 403 to automated checks
+  PostgreSQL: {title: "PostgreSQL Official Tutorial", url: "https://www.postgresql.org/docs/current/tutorial.html"}
+  MongoDB: {title: "MongoDB Getting Started", url: "https://www.mongodb.com/docs/manual/tutorial/getting-started/"}
+  Redis: {title: "Redis Get Started", url: "https://redis.io/docs/latest/get-started/"}
+  Elasticsearch: {title: "Elasticsearch Getting Started", url: "https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html"}
+  Kafka: {title: "Apache Kafka Quickstart", url: "https://kafka.apache.org/quickstart"}
+  RabbitMQ: {title: "RabbitMQ Tutorials", url: "https://www.rabbitmq.com/tutorials"}
+  AWS: {title: "AWS Official Documentation", url: "https://docs.aws.amazon.com/"}
+  GCP: {title: "Google Cloud Get Started", url: "https://cloud.google.com/docs/get-started"}
+  Azure: {title: "Microsoft Azure Documentation", url: "https://learn.microsoft.com/en-us/azure/"}
+  Docker: {title: "Docker Get Started", url: "https://docs.docker.com/get-started/"}
+  Kubernetes: {title: "Kubernetes Basics Tutorial", url: "https://kubernetes.io/docs/tutorials/kubernetes-basics/"}
+  Linux: {title: "Ubuntu Command Line for Beginners", url: "https://ubuntu.com/tutorials/command-line-for-beginners"}
+  Git: {title: "Pro Git (Official)", url: "https://git-scm.com/book/en/v2"}
+  CI/CD: {title: "GitHub Actions Quickstart", url: "https://docs.github.com/en/actions/get-started/quickstart"}
+  Terraform: {title: "Terraform Official Tutorials", url: "https://developer.hashicorp.com/terraform/tutorials"}
+  GraphQL: {title: "GraphQL Learn", url: "https://graphql.org/learn/"}
+  gRPC: {title: "Introduction to gRPC", url: "https://grpc.io/docs/what-is-grpc/introduction/"}
+  TensorFlow: {title: "TensorFlow Tutorials", url: "https://www.tensorflow.org/tutorials"}
+  PyTorch: {title: "PyTorch Tutorials", url: "https://docs.pytorch.org/tutorials/"}
+  Pandas: {title: "pandas Getting Started", url: "https://pandas.pydata.org/docs/getting_started/index.html"}
+  Spark: {title: "Apache Spark Quick Start", url: "https://spark.apache.org/docs/latest/quick-start.html"}
+  Airflow: {title: "Apache Airflow Tutorial", url: "https://airflow.apache.org/docs/apache-airflow/stable/tutorial/index.html"}
+  Figma: {title: "Figma Help Center", url: "https://help.figma.com/hc/en-us"}
+  Unity: {title: "Unity Learn", url: "https://learn.unity.com/"}
+  JUnit: {title: "JUnit User Guide", url: "https://docs.junit.org/current/user-guide/"}
+certificates:
+  정보처리기사: {title: "Q-Net (HRDK Certification Portal)", url: "https://www.q-net.or.kr/"}
+  정보처리산업기사: {title: "Q-Net (HRDK Certification Portal)", url: "https://www.q-net.or.kr/"}
+  정보보안기사: {title: "KISA Security Certification", url: "https://www.kisq.or.kr/", verified: false}  # no connection from the check
+  SQLD: {title: "Kdata Data Certification Portal", url: "https://www.dataq.or.kr/"}
+  SQLP: {title: "Kdata Data Certification Portal", url: "https://www.dataq.or.kr/"}
+  ADsP: {title: "Kdata Data Certification Portal", url: "https://www.dataq.or.kr/"}
+  ADP: {title: "Kdata Data Certification Portal", url: "https://www.dataq.or.kr/"}
+  빅데이터분석기사: {title: "Kdata Data Certification Portal", url: "https://www.dataq.or.kr/"}
+  리눅스마스터: {title: "KAIT Certification Portal", url: "https://www.ihd.or.kr/"}
+  네트워크관리사: {title: "ICQA Certification Portal", url: "https://www.icqa.or.kr/"}
+  AWS 자격증: {title: "AWS Certification", url: "https://aws.amazon.com/certification/"}
+  CKA: {title: "CKA (Linux Foundation)", url: "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/"}
+  TOEIC: {title: "TOEIC Official Site", url: "https://exam.toeic.co.kr/"}
+  OPIc: {title: "OPIc Official Site", url: "https://www.opic.or.kr/"}

@@ -1,0 +1,330 @@
+/* Form controls (DESIGN.md Inputs): 48px white fields, 12px corners, the focus green and a mint halo, red for errors. */
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+.control {
+  display: flex;
+  align-items: center;
+  height: 44px;
+  border: 1px solid var(--ds-line-strong);
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-surface);
+  transition:
+    border-color 160ms var(--ease-out),
+    box-shadow 160ms var(--ease-out),
+    background-color 160ms var(--ease-out);
+}
+
+.control:hover {
+  border-color: var(--ds-muted);
+}
+
+.control:focus-within {
+  border-color: var(--ds-focus);
+  box-shadow: var(--ds-halo);
+}
+
+.control[data-invalid] {
+  border-color: var(--color-danger-line);
+  background: var(--ds-surface);
+}
+
+.control[data-invalid]:focus-within {
+  box-shadow: 0 0 0 3px var(--color-danger-soft);
+}
+
+/* The field inside the bordered .control. It follows the control's inner radius: a square input would paint its
+   corners (e.g. the autofill fill) over the control's rounded border. */
+.input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0 14px;
+  border: 0;
+  border-radius: calc(var(--ds-radius-md) - 1px);
+  background: transparent;
+  color: var(--ds-ink);
+  font: inherit;
+  font-size: var(--ds-text-body);
+  caret-color: var(--ds-ink);
+}
+
+.input:focus {
+  outline: none;
+}
+
+.reveal {
+  flex: none;
+  width: 40px;
+  height: 36px;
+  margin-right: 4px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: var(--ds-radius-sm);
+  background: transparent;
+  color: var(--ds-muted);
+  cursor: pointer;
+}
+
+.reveal:hover {
+  color: var(--ds-ink);
+  background: var(--ds-line);
+}
+
+.hint {
+  margin: 0;
+  font-size: 12px;
+  color: var(--ds-muted);
+}
+
+.error {
+  margin: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--color-danger);
+}
+
+.error svg {
+  flex: none;
+  margin-top: 1px;
+}
+
+.error a {
+  color: inherit;
+  font-weight: var(--ds-weight-bold);
+}
+
+/* Consent group */
+
+.consent {
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--ds-line-strong);
+  border-radius: var(--ds-radius-card);
+  background: var(--ds-surface);
+  min-width: 0;
+}
+
+.consent[data-invalid] {
+  border-color: var(--color-danger-line);
+}
+
+.consent > .error {
+  padding: 0 16px 14px;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.check input {
+  flex: none;
+}
+
+.checkAll {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--ds-line);
+  font-weight: var(--ds-weight-bold);
+}
+
+.consentList {
+  margin: 0;
+  padding: 6px 0;
+  list-style: none;
+}
+
+.consentItem {
+  padding: 8px 16px;
+}
+
+.consentRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.requiredTag {
+  margin-left: 4px;
+  font-size: 12px;
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-accent-text);
+}
+
+.disclose {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 6px;
+  border: 0;
+  border-radius: var(--ds-radius-sm);
+  background: transparent;
+  color: var(--ds-muted);
+  font-size: 12.5px;
+  cursor: pointer;
+}
+
+.disclose:hover {
+  color: var(--ds-ink);
+  background: var(--ds-line);
+}
+
+.disclose svg {
+  transition: transform 200ms var(--ease-out);
+}
+
+.disclose[aria-expanded='true'] svg {
+  transform: rotate(180deg);
+}
+
+.consentBody {
+  margin: 10px 0 4px 28px;
+  padding: 12px 14px;
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-sunken);
+  border: 1px solid var(--ds-line);
+}
+
+.consentText {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--ds-ink-2);
+  white-space: pre-line;
+}
+
+/* Whole-form messages */
+
+.alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--ds-radius-md);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.alert svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+.alert[data-tone='error'] {
+  border: 1px solid var(--color-danger-line);
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+}
+
+.alert[data-tone='notice'] {
+  border: 1px solid var(--ds-line-strong);
+  background: var(--ds-sunken);
+  color: var(--ds-ink-2);
+}
+
+.alert ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+
+/* Submit */
+
+.submit {
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 0;
+  border-radius: var(--ds-radius-pill);
+  background: var(--ds-emerald-gradient, var(--ds-accent));
+  color: var(--ds-on-accent);
+  box-shadow: var(--ds-emerald-shadow, none);
+  font: inherit;
+  font-size: 16px;
+  font-weight: var(--ds-weight-bold);
+  cursor: pointer;
+  transition:
+    transform 150ms var(--ease-out),
+    box-shadow 150ms var(--ease-out),
+    filter 150ms var(--ease-out);
+}
+
+.submit:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--ds-emerald-shadow-hover, none);
+  filter: brightness(0.98);
+}
+
+.submit:active {
+  transform: scale(0.97);
+}
+
+.submit:disabled {
+  background: var(--ds-disabled);
+  color: var(--ds-on-disabled);
+  box-shadow: none;
+  cursor: progress;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgb(0 0 0 / 0.15);
+  border-top-color: currentColor;
+  border-radius: 50%;
+  animation: spin 800ms linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation-duration: 2400ms;
+  }
+}
+
+/* A consent text opening under its checkbox: it fades and settles in (collapse is immediate) */
+@keyframes open {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .consentBody:not([hidden]) {
+    animation: open 200ms var(--ease-out) backwards;
+  }
+}

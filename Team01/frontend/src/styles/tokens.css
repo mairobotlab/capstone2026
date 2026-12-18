@@ -1,0 +1,218 @@
+/* CareerSync M6 Design Tokens — derived from ui-design/ mockups (Deep Forest, Emerald, Jet Black on Cool Gray Canvas). */
+@font-face {
+  font-family: 'Pretendard Variable';
+  src: url('../assets/fonts/PretendardVariable.woff2') format('woff2-variations');
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Core Neutrals */
+  --color-ink: #111315;
+  --color-ink-soft: #374151;
+  --color-ink-muted: #666d76;
+  --color-paper: #ffffff;
+  --color-canvas: #f1f3f5;
+  --color-sunken: #f5f7f9;
+  --color-line: #e5e8ec;
+  --color-line-soft: #eff2f5;
+  --color-axis: #cfd6de;
+  --color-hub: #111315;
+  --color-hub-text: #d1d5db;
+
+  /* Marketing dark surface */
+  --mkt-bg: #0e1110;
+  --mkt-bg-deep: #070908;
+  --mkt-bg-cta: #090c0b;
+  --mkt-bg-nav: #101413;
+  --mkt-surface: #151918;
+  --mkt-surface-2: #1c2220;
+  --mkt-line: rgb(255 255 255 / 0.1);
+  --mkt-ink: #f9fafb;
+  --mkt-ink-soft: #d1d5db;
+  --mkt-ink-mid: #b4bcc4;
+  --mkt-muted: #9ca3af;
+  --mkt-browser-bar: #ebeff3;
+  --mkt-browser-line: #dfe5ec;
+  --mkt-emerald-bright: #24d69e;
+  --mkt-ink-body: #4b5563;
+
+  /* Marketing light surface (landing): sky stage gradient stops and soft card shadow */
+  --mkt-sky-top: #cfe6f5;
+  --mkt-sky-mid: #e6f2fa;
+  --mkt-sky-low: #f4f9fc;
+  --mkt-light-card: #f3f6f8;
+  --mkt-light-shadow: 0 24px 60px rgb(16 24 40 / 0.1);
+
+  /* Seeker / Employer aliases */
+  --color-seeker: #093126;
+  --color-seeker-badge: #0f4c3a;
+  --color-seeker-accent: #6ee7b7;
+  --color-seeker-dot: #19c38d;
+  --color-seeker-soft: #e6f9f1;
+  --color-seeker-lit: #effcf6;
+  --color-seeker-lit-line: #19c38d;
+
+  --color-employer: #093126;
+  --color-employer-badge: #0f4c3a;
+  --color-employer-accent: #6ee7b7;
+  --color-employer-dot: #19c38d;
+  --color-employer-soft: #e6f9f1;
+  --color-employer-tag-line: #b7ebd6;
+
+  /* Gap / Verification Warning (Warm Amber) */
+  --color-gap: #b45309;
+  --color-gap-strong: #92400e;
+  --color-gap-line: #f3dba4;
+  --color-gap-soft: #fff9ec;
+  --color-gap-badge: #fef2d6;
+
+  /* Danger / Error (Red, never amber) */
+  --color-danger: #b42318;
+  --color-danger-soft: #fef3f2;
+  --color-danger-line: #f04438;
+
+  /* Brand Emerald & Forest */
+  --color-logo-blue: #ffffff;
+  --color-logo-green: #19c38d;
+
+  --font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-chip: 12px;
+  --radius-hub: 14px;
+  --radius-lg: 18px;
+  --radius-card: 20px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 3px rgb(16 24 40 / 0.04), 0 1px 2px rgb(16 24 40 / 0.02);
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --focus-color: var(--ds-focus);
+
+  /* ── Shared M6 App Theme ── */
+
+  /* Surfaces */
+  --ds-bg: #f1f3f5;
+  --ds-panel: #f1f3f5;
+  --ds-surface: #ffffff;
+  --ds-sunken: #f5f7f9;
+  --ds-chip: #ebeff3;
+  --ds-chip-hover: #e1e6ec;
+  --ds-tag: #eef2f5;
+  --ds-dark-card: #141819;
+  --ds-dark-card-soft: #1e2426;
+
+  /* Text & Hairlines */
+  --ds-ink: #111315;
+  --ds-ink-2: #343a40;
+  --ds-muted: #666d76;
+  --ds-line: #e5e8ec;
+  --ds-line-strong: #cfd6de;
+
+  /* Primary Actions: Jet Black + Emerald */
+  --ds-ink-btn: #111315;
+  --ds-ink-btn-hover: #252a2e;
+  --ds-emerald: #19c38d;
+  --ds-emerald-hover: #14aa7a;
+  --ds-emerald-on: #06251c;
+  --ds-emerald-ring: #20d39a;
+  --ds-emerald-highlight: #d8f6ea;
+  --ds-emerald-soft: #e6f9f1;
+  --ds-emerald-text: #0b6e4f;
+
+  --ds-accent: #19c38d;
+  --ds-accent-hover: #14aa7a;
+  --ds-on-accent: #06251c;
+  --ds-accent-soft: #d8f6ea;
+  --ds-accent-wash: #e6f9f1;
+  --ds-ring: #19c38d;
+  --ds-accent-text: #0b6e4f;
+  --ds-focus: #0f766e;
+  --ds-halo: 0 0 0 3px rgb(25 195 141 / 0.28);
+
+  /* Disabled */
+  --ds-disabled: #e7eaee;
+  --ds-on-disabled: #8b929b;
+
+  /* Deep Forest Green Score Panel */
+  --ds-match-from: #093126;
+  --ds-match-to: #0d3e30;
+  --ds-on-match: #ffffff;
+  --ds-on-match-muted: rgb(255 255 255 / 0.78);
+
+  /* Info / Blue Score Ring (90+ / Info status) */
+  --ds-blue: #2563eb;
+  --ds-blue-soft: #eff6ff;
+  --ds-blue-text: #1d4ed8;
+
+  /* Type Scale */
+  --ds-weight-regular: 400;
+  --ds-weight-medium: 500;
+  --ds-weight-semibold: 600;
+  --ds-weight-bold: 700;
+  --ds-text-section: 22px;
+  --ds-text-title: clamp(24px, 2.6vw, 32px);
+  --ds-text-card-title: 17px;
+  --ds-text-heading: 17px;
+  --ds-text-body: 14.5px;
+  --ds-text-meta: 13.5px;
+  --ds-text-caption: 12.5px;
+  --ds-text-tiny: 11.5px;
+
+  /* Radii */
+  --ds-radius-sm: 8px;
+  --ds-radius-chip: 10px;
+  --ds-radius-md: 12px;
+  --ds-radius-card: 18px;
+  --ds-radius-match: 20px;
+  --ds-radius-panel: 24px;
+  --ds-radius-pill: 999px;
+
+  /* Shadows */
+  --ds-shadow-card: 0 1px 2px rgb(16 24 40 / 0.04);
+  --ds-shadow-float: 0 4px 14px rgb(16 24 40 / 0.08);
+  --ds-shadow-pop: 0 12px 28px rgb(16 24 40 / 0.12);
+
+  /* Spacing */
+  --ds-space-1: 4px;
+  --ds-space-2: 8px;
+  --ds-space-3: 12px;
+  --ds-space-4: 14px;
+  --ds-space-5: 16px;
+  --ds-space-6: 20px;
+  --ds-space-7: 24px;
+  --ds-space-8: 32px;
+
+  /* Shell geometry */
+  --ds-rail-width: 72px;
+  --ds-header-height: 76px;
+
+  /* AI Markers (used for AI notices / explicit AI tags) */
+  --ds-ai: #0b6e4f;
+  --ds-ai-text: #0b6e4f;
+  --ds-ai-soft: #e6f9f1;
+  --ds-ai-line: #b7ebd6;
+  --ds-ai-on-dark: #a7f3d0;
+  --ds-ai-gradient: linear-gradient(135deg, #19c38d, #0d8a64);
+
+  /* Avatar & status accent tokens */
+  --ds-amber-dot: #d97706;
+  --ds-neutral-dot: #9ca3af;
+  --ds-avatar-mint-bg: #dff3ea;
+  --ds-avatar-mint-fg: #0d4a38;
+  --ds-avatar-slate-bg: #e7ecf2;
+  --ds-avatar-slate-fg: #2c3e50;
+  --ds-avatar-sand-bg: #f3ece0;
+  --ds-avatar-sand-fg: #5b4827;
+  --ds-avatar-lavender-bg: #ebe7f7;
+  --ds-avatar-lavender-fg: #3f316d;
+  --ds-avatar-rose-bg: #f7e6ea;
+  --ds-avatar-rose-fg: #6b2638;
+  --ds-monogram-bg: #f0f3f6;
+  --ds-monogram-fg: #222930;
+  --ds-monogram-dark-bg: #252b2d;
+}

@@ -1,0 +1,266 @@
+/* Match scores (DESIGN.md ScoreRing): rings, the breakdown row, the score note and guide. */
+
+/* ── Ring ── */
+
+.ring {
+  position: relative;
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+}
+
+.ring svg {
+  position: absolute;
+  inset: 0;
+  transform: rotate(-90deg);
+}
+
+.ringTrack,
+.ringArc {
+  fill: none;
+}
+
+.ringTrack {
+  stroke: var(--ds-line);
+}
+
+.ringArc {
+  stroke: var(--ds-ring);
+  stroke-linecap: round;
+  animation: appRingDraw 560ms var(--motion-ease, var(--ease-out)) both;
+  transition: stroke-dashoffset 420ms var(--motion-ease, var(--ease-out));
+}
+
+.ring[data-tone='dark'] .ringTrack {
+  stroke: rgb(255 255 255 / 0.14);
+}
+
+.ringValue {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  font-weight: var(--ds-weight-bold);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  color: var(--ds-ink);
+}
+
+.ringValue[data-size='xs'] {
+  font-size: 12px;
+}
+
+.ringValue[data-size='sm'] {
+  font-size: 13px;
+}
+
+.ringValue[data-size='lg'] {
+  font-size: 30px;
+  font-weight: var(--ds-weight-medium);
+}
+
+.ring[data-tone='dark'] .ringValue {
+  color: var(--ds-on-match);
+}
+
+.ringUnit {
+  margin-left: 1px;
+  font-size: 0.5em;
+  font-weight: var(--ds-weight-bold);
+}
+
+/* ── Breakdown row ── */
+
+.breakdown {
+  display: grid;
+  gap: var(--ds-space-2);
+}
+
+.breakdownTitle {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--ds-text-meta);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+/* Four compact horizontal tiles on desktop, wrapping neatly on narrow viewports */
+.breakdownList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(132px, 1fr));
+  gap: 10px;
+}
+
+.breakdownItem {
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--ds-sunken);
+  border: 1px solid var(--ds-line-soft);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Not set / Unavailable in the ring's place: at least as wide as a ring, centred in it */
+.breakdownItem .prefState {
+  flex: none;
+  min-width: 44px;
+  justify-content: center;
+}
+
+.breakdownLabel {
+  min-width: 0;
+  font-size: 12.5px;
+  font-weight: var(--ds-weight-medium);
+  line-height: 1.3;
+  color: var(--ds-ink-2);
+}
+
+.note {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ds-muted);
+}
+
+/* On a list: the AI pill, then the notice and the disclaimer as one caption (ink-2, like the AI notice) */
+.noticeLine {
+  margin: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--ds-space-2);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ds-ink-2);
+}
+
+.noticeLine > :first-child {
+  margin-top: 1px;
+}
+
+/* Preferences not set: what that does to the match score, under the breakdown (D46) */
+.prefNote {
+  max-width: 72ch;
+  margin: var(--ds-space-3) 0 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ds-ink-2);
+}
+
+.prefNoteLink {
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+.prefNoteLink:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* The score note and the guide side-by-side as a page footnote */
+.noteBlock {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--ds-line);
+}
+
+/* "How to read the scores": a native disclosure in the link tone, closed by default */
+.guide {
+  max-width: 72ch;
+  font-size: var(--ds-text-caption);
+  line-height: 1.6;
+  color: var(--ds-ink-2);
+}
+
+.guideToggle {
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12.5px;
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-accent-text);
+  cursor: pointer;
+  list-style: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.guideToggle::-webkit-details-marker {
+  display: none;
+}
+
+.guideToggle svg {
+  transition: transform 160ms var(--ease-out);
+}
+
+.guide[open] .guideToggle svg {
+  transform: rotate(180deg);
+}
+
+.guideToggle:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.guideList {
+  margin: 6px 0 2px;
+  padding-left: 18px;
+  display: grid;
+  gap: 4px;
+}
+
+.guideList li::marker {
+  color: var(--ds-line-strong);
+}
+
+/* The preference score when it is not a number: Not set (none set, D46) or Unavailable (the request failed) */
+.prefState {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: var(--ds-radius-pill);
+  background: var(--ds-chip);
+  font-size: var(--ds-text-tiny);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-muted);
+  white-space: nowrap;
+}
+
+/* While the preferences load: the shapes of a meter and a ring */
+.meterSkeleton {
+  display: inline-block;
+  width: 64px;
+  height: 12px;
+  border-radius: var(--ds-radius-pill);
+}
+
+.ringSkeleton {
+  display: inline-block;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ringArc {
+    animation: none;
+    transition: none;
+  }
+}

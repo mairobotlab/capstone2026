@@ -1,0 +1,1342 @@
+/* Shared building blocks of the app screens (DESIGN.md): white cards on the gray content panel, nearly flat,
+   Pretendard at 400/500/700, one mint accent for the primary action, black for selected states. The shell sets
+   --tone (ink) and --focus-color; everything here reads the --ds-* tokens. */
+
+.page {
+  /* Flush with AppShell .main padding so M5 and M6 pages share identical outer margins */
+  padding: 0 0 32px;
+  min-width: 0;
+}
+
+.head {
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--ds-space-4) var(--ds-space-6);
+}
+
+.head > :first-child {
+  min-width: 0;
+  flex: 1 1 260px;
+}
+
+.back {
+  margin-bottom: var(--ds-space-3);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--ds-text-caption);
+  font-weight: var(--ds-weight-medium);
+  color: var(--ds-muted);
+  text-decoration: none;
+}
+
+.back:hover {
+  color: var(--ds-ink);
+}
+
+.title {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ds-space-3);
+  font-size: var(--ds-text-title);
+  font-weight: var(--ds-weight-bold);
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+  color: var(--ds-ink);
+  overflow-wrap: break-word;
+}
+
+.lead {
+  margin: var(--ds-space-2) 0 0;
+  max-width: 46em;
+  font-size: var(--ds-text-meta);
+  line-height: 1.6;
+  color: var(--ds-muted);
+}
+
+.actions {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-2);
+}
+
+.stack {
+  display: grid;
+  gap: var(--ds-space-3);
+  align-content: start;
+  min-width: 0;
+}
+
+/* A white card on the gray panel; crisp M6 border & hairline shadow */
+.panel {
+  min-width: 0;
+  padding: var(--ds-space-6);
+  border-radius: var(--ds-radius-card);
+  border: 1px solid var(--ds-line);
+  background: var(--ds-surface);
+  box-shadow: var(--ds-shadow-card);
+}
+
+.panelHead {
+  margin-bottom: var(--ds-space-4);
+  padding-bottom: var(--ds-space-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ds-space-3);
+  border-bottom: 1px solid var(--ds-line);
+}
+
+.panelTitle {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-2);
+  font-size: var(--ds-text-heading);
+  font-weight: var(--ds-weight-bold);
+  letter-spacing: -0.02em;
+  color: var(--ds-ink);
+}
+
+.sectionTitle {
+  margin: 0 0 10px;
+  font-size: var(--ds-text-meta);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+.muted {
+  color: var(--ds-muted);
+}
+
+.caption {
+  margin: 0;
+  font-size: var(--ds-text-caption);
+  line-height: 1.5;
+  color: var(--ds-muted);
+}
+
+.body {
+  margin: 0;
+  font-size: var(--ds-text-body);
+  line-height: 1.65;
+  color: var(--ds-ink-2);
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  font-size: var(--ds-text-meta);
+  color: var(--ds-muted);
+}
+
+/* The company leads the meta line in ink, then "/" and the rest in gray (the reference's "Google / ...") */
+.meta strong {
+  font-weight: var(--ds-weight-medium);
+  color: var(--ds-ink);
+}
+
+.sep {
+  color: var(--ds-line-strong);
+}
+
+/* ── Buttons: pills. Primary is mint with ink text; secondary is outlined ink; quiet has no fill ── */
+
+.btn {
+  height: 40px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ds-space-2);
+  border: 1.5px solid transparent;
+  border-radius: var(--ds-radius-pill);
+  font: inherit;
+  font-size: var(--ds-text-body);
+  font-weight: var(--ds-weight-bold);
+  line-height: 1;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    transform 150ms var(--motion-ease, var(--ease-out)),
+    background-color 150ms var(--motion-ease, var(--ease-out)),
+    border-color 150ms var(--motion-ease, var(--ease-out)),
+    box-shadow 150ms var(--motion-ease, var(--ease-out)),
+    color 150ms var(--motion-ease, var(--ease-out)),
+    filter 150ms var(--motion-ease, var(--ease-out));
+}
+
+.btn svg {
+  transition: transform 160ms var(--motion-ease, var(--ease-out));
+}
+
+.btn:not(.iconOnly):hover:not(:disabled) svg:last-child:not(:first-child) {
+  transform: translateX(2px);
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.primary {
+  background: var(--ds-emerald-gradient, var(--ds-accent));
+  color: var(--ds-on-accent);
+  box-shadow: var(--ds-emerald-shadow, none);
+}
+
+.primary:hover:not(:disabled) {
+  background: var(--ds-emerald-gradient, var(--ds-accent-hover));
+  box-shadow: var(--ds-emerald-shadow-hover, none);
+  transform: translateY(-1px);
+  filter: brightness(0.98);
+}
+
+.secondary {
+  border-color: var(--ds-ink);
+  background: var(--ds-surface);
+  color: var(--ds-ink);
+}
+
+/* Disabled, every variant: a gray fill and muted text, never a faded copy of the enabled colour */
+.btn:disabled,
+.btn[aria-disabled='true'] {
+  border-color: transparent;
+  background: var(--ds-disabled);
+  color: var(--ds-on-disabled);
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.quiet:disabled {
+  background: transparent;
+}
+
+.secondary:hover:not(:disabled) {
+  background: var(--ds-sunken);
+}
+
+.quiet {
+  padding: 0 14px;
+  background: transparent;
+  color: var(--ds-ink);
+}
+
+.quiet:hover:not(:disabled) {
+  background: var(--ds-chip);
+}
+
+.small {
+  height: 32px;
+  padding: 0 16px;
+  font-size: var(--ds-text-meta);
+}
+
+.iconOnly {
+  width: 36px;
+  min-height: 36px;
+  padding: 0;
+}
+
+@media (pointer: coarse), (max-width: 720px) {
+  .iconOnly {
+    width: 44px;
+    min-height: 44px;
+  }
+}
+
+.linkTone {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ds-accent-text);
+  font: inherit;
+  font-size: var(--ds-text-meta);
+  font-weight: var(--ds-weight-bold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--ds-accent-text) 35%, transparent);
+  cursor: pointer;
+}
+
+.linkTone:hover {
+  text-decoration-color: currentColor;
+}
+
+.withIcon {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ── Tags and pills ── */
+
+.tag {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 10px;
+  border-radius: var(--ds-radius-sm);
+  background: var(--ds-chip);
+  color: var(--ds-ink-2);
+  font-size: var(--ds-text-tiny);
+  font-weight: var(--ds-weight-medium);
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+.tagTone {
+  background: var(--ds-accent-soft);
+  color: var(--ds-accent-text);
+}
+
+/* The count next to a title: a black pill, like the header tabs' counts */
+.count {
+  min-width: 26px;
+  height: 26px;
+  padding: 0 8px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: var(--ds-radius-pill);
+  background: var(--ds-ink);
+  color: var(--ds-bg);
+  font-size: var(--ds-text-caption);
+  font-weight: var(--ds-weight-bold);
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── AI (DESIGN.md AI markers): blue marks AI only, never decoration ── */
+
+/* AI notice (AI rule 6): a caption line right by the AI result it belongs to, led by the blue AI pill. Never hidden:
+   12.5px ink-2 (11:1 on white, 10:1 on ai-soft); the method in muted gray. */
+.aiNotice {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-2);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ds-ink-2);
+}
+
+.aiMethod {
+  margin-left: auto;
+  flex: none;
+  color: var(--ds-muted);
+  white-space: nowrap;
+}
+
+/* The AI marker: one small blue pill with "AI" (or an AI label such as "AI analysis"), white on AI blue (5.2:1),
+   placed right before an AI feature's name; the same on white, on the black selected tab and on the dark panel */
+.aiPill {
+  flex: none;
+  height: 18px;
+  padding: 0 6px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--ds-radius-pill);
+  background: var(--ds-ai);
+  color: var(--ds-on-match);
+  font-size: 11px;
+  font-weight: var(--ds-weight-bold);
+  line-height: 1;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.aiPill[data-size='sm'] {
+  height: 15px;
+  padding: 0 4px;
+  font-size: 9.5px;
+}
+
+/* AI-made content: a blue-soft box with its label (AI analysis / AI generated), apart from what people typed */
+.aiBox {
+  min-width: 0;
+  padding: var(--ds-space-5);
+  display: grid;
+  gap: var(--ds-space-3);
+  border: 1px solid var(--ds-ai-line);
+  border-radius: var(--ds-radius-card);
+  background: var(--ds-ai-soft);
+}
+
+/* An AI box that is itself the page's card */
+.aiBoxCard {
+  padding: var(--ds-space-6);
+  border-radius: calc(var(--ds-radius-card) + 4px);
+}
+
+.aiLabel {
+  margin: 0;
+  display: flex;
+  justify-self: start;
+}
+
+/* AI at work: the blue spark pulses and turns, the text breathes (solid blue; still under reduced motion) */
+.aiBusy {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ds-space-2);
+  color: var(--ds-ai-text);
+  font-size: var(--ds-text-meta);
+  font-weight: var(--ds-weight-medium);
+}
+
+.aiBusyIcon {
+  flex: none;
+  color: var(--ds-ai);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .aiBusyIcon {
+    animation: aiPulse 1.4s var(--ease-out) infinite;
+  }
+
+  .aiBusyText {
+    animation: aiBreathe 1.8s var(--ease-out) infinite;
+  }
+}
+
+@keyframes aiPulse {
+  50% {
+    opacity: 0.45;
+    transform: scale(0.82) rotate(12deg);
+  }
+}
+
+@keyframes aiBreathe {
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* A status or guidance line that is not AI output (kept apart from the AI notice) */
+.notice {
+  margin: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--ds-space-2);
+  font-size: var(--ds-text-meta);
+  line-height: 1.55;
+  color: var(--ds-ink-2);
+}
+
+.notice svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--ds-accent-text);
+}
+
+/* ── Form controls (DESIGN.md Inputs) ── */
+
+.field {
+  min-width: 0;
+  display: grid;
+  gap: var(--ds-space-2);
+  align-content: start;
+}
+
+.label {
+  font-size: var(--ds-text-meta);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+}
+
+.hint {
+  margin: 0;
+  font-size: var(--ds-text-tiny);
+  line-height: 1.5;
+  color: var(--ds-muted);
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--ds-line-strong);
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-surface);
+  color: var(--ds-ink);
+  font: inherit;
+  font-size: var(--ds-text-body);
+  caret-color: var(--ds-ink);
+  transition:
+    border-color 160ms var(--ease-out),
+    box-shadow 160ms var(--ease-out);
+}
+
+.select {
+  padding-right: 38px;
+  -webkit-appearance: none;
+  appearance: none;
+  line-height: normal;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111111' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px;
+  font-weight: var(--ds-weight-medium);
+  cursor: pointer;
+}
+
+.textarea {
+  height: auto;
+  padding: 12px 14px;
+  line-height: 1.65;
+  resize: vertical;
+}
+
+/* Grows with its text, so an edited description is read in full instead of scrolled (CV edit); a plain
+   resizable textarea where field-sizing is not supported */
+.autoGrow {
+  field-sizing: content;
+  min-height: 76px;
+  max-height: 480px;
+}
+
+.input:hover,
+.select:hover,
+.textarea:hover {
+  border-color: var(--ds-muted);
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  outline: none;
+  border-color: var(--ds-focus);
+  box-shadow: var(--ds-halo);
+}
+
+/* Read-only (a published or closed job, a CV field taken from the PDF): sunken and quiet, no hover, no caret and
+   no picker or spinner, so it no longer looks like it takes input; still focusable and readable by keyboard */
+.input[readonly],
+.textarea[readonly],
+.select:disabled {
+  padding-right: 38px;
+  border-color: var(--ds-line);
+  background-color: var(--ds-sunken);
+  /* The lock sits where a select's chevron would be (the icon set's padlock, muted) */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23646b78' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='10.5' width='14' height='10' rx='2.5'/%3E%3Cpath d='M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 15px;
+  color: var(--ds-ink-2);
+  caret-color: transparent;
+  cursor: default;
+}
+
+.textarea[readonly] {
+  background-position: right 12px top 13px;
+}
+
+.input[readonly]:hover,
+.textarea[readonly]:hover,
+.select:disabled:hover {
+  border-color: var(--ds-line);
+}
+
+.input[readonly]:focus,
+.textarea[readonly]:focus {
+  border-color: var(--ds-line);
+  box-shadow: none;
+}
+
+.input[readonly]:focus-visible,
+.textarea[readonly]:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 2px;
+}
+
+.textarea[readonly] {
+  resize: none;
+}
+
+.select:disabled {
+  opacity: 1;
+}
+
+.input[readonly]::-webkit-calendar-picker-indicator {
+  display: none;
+}
+
+.input[readonly]::-webkit-inner-spin-button,
+.input[readonly]::-webkit-outer-spin-button {
+  margin: 0;
+  appearance: none;
+}
+
+.input[aria-invalid='true'],
+.textarea[aria-invalid='true'] {
+  border-color: var(--color-danger-line);
+}
+
+.input[aria-invalid='true']:focus,
+.textarea[aria-invalid='true']:focus {
+  box-shadow: 0 0 0 4px var(--color-danger-soft);
+}
+
+/* Autofill keeps the white field and ink text (the browser's blue would otherwise cover it); with focus, the halo too */
+.input:-webkit-autofill,
+.input:autofill {
+  -webkit-text-fill-color: var(--ds-ink);
+  box-shadow: inset 0 0 0 1000px var(--ds-surface);
+}
+
+.input:-webkit-autofill:focus,
+.input:autofill:focus {
+  box-shadow:
+    inset 0 0 0 1000px var(--ds-surface),
+    var(--ds-halo);
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--ds-muted);
+}
+
+.error {
+  margin: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--color-danger);
+}
+
+.error svg {
+  flex: none;
+  margin-top: 1px;
+}
+
+/* A link inside an error keeps the error's red (DESIGN.md Inputs) */
+.error a {
+  color: inherit;
+  font-weight: var(--ds-weight-bold);
+}
+
+/* A failed request in place of a page's data: the red is on the icon above it */
+.errorLead {
+  max-width: 32em;
+  font-size: var(--ds-text-body);
+  color: var(--ds-ink-2);
+}
+
+.checkLine {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--ds-text-body);
+  cursor: pointer;
+}
+
+.checkLine input {
+  flex: none;
+}
+
+.switch {
+  position: relative;
+  flex: none;
+  width: 44px;
+  height: 26px;
+  margin: 0;
+  border-radius: var(--ds-radius-pill);
+  background: var(--ds-line-strong);
+  appearance: none;
+  cursor: pointer;
+  transition: background-color 200ms var(--ease-out);
+}
+
+.switch::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--ds-surface);
+  box-shadow: 0 1px 2px rgb(16 24 40 / 0.2);
+  transition: transform 200ms var(--ease-out);
+}
+
+.switch:checked {
+  background: var(--ds-focus);
+}
+
+.switch:checked::after {
+  transform: translateX(18px);
+}
+
+/* Waiting for a confirm (disabled) or for its own save (aria-disabled, kept focusable) */
+.switch:disabled {
+  cursor: default;
+}
+
+.switch[aria-disabled='true'] {
+  cursor: progress;
+}
+
+/* ── Chips (preferences, keywords, techs): the reference's gray filter chips ── */
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-space-2);
+}
+
+.chip {
+  height: 38px;
+  padding: 0 6px 0 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  border-radius: var(--ds-radius-chip);
+  background: var(--ds-chip);
+  color: var(--ds-ink);
+  font-size: var(--ds-text-body);
+  font-weight: var(--ds-weight-medium);
+}
+
+.chip button {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ds-ink-2);
+  cursor: pointer;
+}
+
+@media (pointer: coarse), (max-width: 720px) {
+  .chip button {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+.chip button:hover {
+  background: var(--ds-chip-hover);
+  color: var(--ds-ink);
+}
+
+.chipInput {
+  display: flex;
+  gap: var(--ds-space-2);
+}
+
+/* ── Tabs inside a page: segmented pills like the shell header; the selected one is black ── */
+
+.tabs {
+  margin-bottom: var(--ds-space-6);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-space-1);
+}
+
+.tab {
+  position: relative;
+  height: 36px;
+  padding: 0 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ds-space-2);
+  border: 0;
+  border-radius: var(--ds-radius-pill);
+  background: transparent;
+  color: var(--ds-ink);
+  font: inherit;
+  font-size: var(--ds-text-body);
+  font-weight: var(--ds-weight-bold);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 160ms var(--ease-out),
+    color 160ms var(--ease-out);
+}
+
+.tab:hover {
+  background: var(--ds-chip);
+}
+
+.tab[aria-selected='true'],
+.tab[aria-current='page'] {
+  background: var(--ds-ink);
+  color: var(--ds-bg);
+}
+
+.tab:has(.tabPillBg) {
+  background: transparent;
+}
+
+.tab > *:not(.tabPillBg) {
+  position: relative;
+  z-index: 1;
+}
+
+.tabPillBg {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--ds-ink-btn, var(--ds-ink));
+  box-shadow: var(--ds-ink-shadow, none);
+  z-index: 0;
+}
+
+.tab[aria-selected='true'] .count,
+.tab[aria-current='page'] .count {
+  background: var(--ds-bg);
+  color: var(--ds-ink);
+}
+
+/* ── Rows: neutral criterion rows, and the amber row for a skill the CV lacks (the only amber) ── */
+
+.rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--ds-space-2);
+}
+
+/* Read-only list: rows split by hairlines, no box per row (rows that look like buttons should be buttons) */
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.listRow {
+  min-height: 42px;
+  padding: 10px 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--ds-space-3);
+  font-size: var(--ds-text-meta);
+}
+
+.listRow + .listRow {
+  border-top: 1px solid var(--ds-line);
+}
+
+.listName {
+  min-width: 0;
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+  overflow-wrap: break-word;
+  line-height: 1.4;
+}
+
+.listEnd {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-3);
+}
+
+/* A category named next to another label: text, not a chip */
+.categoryText {
+  font-size: var(--ds-text-tiny);
+  color: var(--ds-muted);
+  white-space: nowrap;
+}
+
+/* Deadline: D-n carries weight, Open until filled does not */
+.deadline {
+  font-size: inherit;
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.deadline[data-open] {
+  font-weight: var(--ds-weight-regular);
+  color: var(--ds-muted);
+}
+
+/* Criterion importance (D30): plain text, so it never reads as a band */
+.importance {
+  min-width: 2.5em;
+  font-size: var(--ds-text-tiny);
+  font-weight: var(--ds-weight-bold);
+  text-align: right;
+  color: var(--ds-muted);
+}
+
+.importance[data-level='core'] {
+  color: var(--ds-accent-text);
+}
+
+.importance[data-level='important'] {
+  color: var(--ds-ink-2);
+}
+
+.gapRow {
+  min-height: 42px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px dashed var(--color-gap-line);
+  border-radius: var(--ds-radius-md);
+  background: var(--color-gap-soft);
+  font-size: var(--ds-text-meta);
+}
+
+.gapName {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-2);
+  font-weight: var(--ds-weight-bold);
+  color: var(--color-gap-strong);
+}
+
+.gapName svg {
+  flex: none;
+  color: var(--color-gap);
+}
+
+.gapBadge {
+  flex: none;
+  padding: 2px 10px;
+  border-radius: var(--ds-radius-pill);
+  background: var(--color-gap-badge);
+  color: var(--color-gap);
+  font-size: var(--ds-text-tiny);
+  font-weight: var(--ds-weight-bold);
+  white-space: nowrap;
+}
+
+/* A line quoted from the PII-masked CV */
+.quote {
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-sunken);
+  font-size: var(--ds-text-caption);
+  line-height: 1.55;
+  color: var(--ds-ink-2);
+}
+
+.quote::before {
+  content: '“';
+}
+
+.quote::after {
+  content: '”';
+}
+
+/* ── Misc ── */
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--ds-text-caption);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-ink-2);
+  white-space: nowrap;
+}
+
+.status::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--status-dot, var(--ds-line-strong));
+}
+
+/* Empty, blocked and failed states: centered in their card */
+.empty {
+  padding: 36px 24px;
+  display: grid;
+  justify-items: center;
+  gap: var(--ds-space-3);
+  text-align: center;
+}
+
+.emptyTitle {
+  margin: 0;
+  font-size: var(--ds-text-heading);
+  font-weight: var(--ds-weight-bold);
+  letter-spacing: -0.02em;
+  color: var(--ds-ink);
+}
+
+.emptyBody {
+  margin: 0;
+  max-width: 30em;
+  font-size: var(--ds-text-meta);
+  line-height: 1.6;
+  color: var(--ds-muted);
+}
+
+/* The icon above an empty state: a mint-wash circle */
+.emptyIcon {
+  width: 56px;
+  height: 56px;
+  margin-bottom: var(--ds-space-1);
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--ds-accent-wash);
+  color: var(--ds-accent-text);
+}
+
+.emptyIcon[data-tone='error'] {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+}
+
+/* A page outside every shell (not found): the gray ground with one card in the middle */
+.standalone {
+  min-height: 100vh;
+  padding: var(--ds-space-7);
+  display: grid;
+  place-items: center;
+  background: var(--ds-panel);
+  color: var(--ds-ink);
+}
+
+.standaloneCard {
+  width: min(480px, 100%);
+}
+
+/* A confirm or result that replaces its trigger inside a card: separated by a hairline, never a box inside the
+   box. It takes focus when it opens (useConfirmFocus). */
+.inlineConfirm {
+  padding-top: var(--ds-space-4);
+  display: grid;
+  gap: var(--ds-space-3);
+  border-top: 1px solid var(--ds-line);
+  font-size: var(--ds-text-meta);
+  line-height: 1.55;
+}
+
+.inlineConfirm:focus {
+  outline: none;
+}
+
+.inlineConfirm:focus-visible {
+  outline: 2px solid var(--focus-color);
+  outline-offset: 4px;
+}
+
+.done {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-2);
+  font-size: var(--ds-text-meta);
+  font-weight: var(--ds-weight-bold);
+  color: var(--ds-accent-text);
+}
+
+.skeleton {
+  position: relative;
+  height: 14px;
+  overflow: hidden;
+  border-radius: var(--ds-radius-sm);
+  background: var(--ds-chip);
+}
+
+/* Shimmer: a light band moved with transform across the bar; only while something is loading */
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent 0%, rgb(255 255 255 / 0.75) 50%, transparent 100%);
+    transform: translateX(-100%);
+    animation: shimmer 1.4s var(--ease-out) infinite;
+  }
+}
+
+@keyframes shimmer {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Application and offer status: solid = in progress or decided, hollow = not started or paused; the label always
+   says which, so the dot never carries the meaning alone. The same tags serve Applications and Applicant ranking. */
+.status[data-status='pending'],
+.status[data-status='reviewing'],
+.status[data-status='interview'] {
+  --status-dot: var(--ds-ring);
+}
+
+.status[data-status='accepted'],
+.status[data-status='passed'] {
+  --status-dot: var(--ds-accent-text);
+}
+
+.status[data-status='rejected'] {
+  --status-dot: var(--ds-muted);
+}
+
+/* Not reviewed (not started) and On hold (paused): an empty ring instead of a filled dot */
+.status[data-status='submitted']::before,
+.status[data-status='on_hold']::before {
+  box-sizing: border-box;
+  border: 1.5px solid var(--status-ring);
+  background: transparent;
+}
+
+/* The disabled-text gray (3.3:1 on white): a line-strong ring would all but vanish */
+.status[data-status='submitted'] {
+  --status-ring: var(--ds-on-disabled);
+}
+
+.status[data-status='on_hold'] {
+  --status-ring: var(--ds-muted);
+}
+
+/* Job status: published in mint, draft gray outline, closed neutral */
+.status[data-status='published'] {
+  --status-dot: var(--ds-accent);
+}
+
+.status[data-status='draft'] {
+  --status-dot: var(--ds-line-strong);
+}
+
+/* Required criteria gate (D50): met in mint, not met in amber (needs attention, never the rejected gray or a red
+   error: it is a recommendation filter, not a decision), to be checked as an empty ring like Not reviewed */
+.status[data-gate='PASS'] {
+  --status-dot: var(--ds-accent-text);
+}
+
+.status[data-gate='FAIL'] {
+  --status-dot: var(--color-gap-line);
+}
+
+.status[data-gate='REVIEW']::before {
+  box-sizing: border-box;
+  border: 1.5px solid var(--ds-muted);
+  background: transparent;
+}
+
+/* ── Score indicator squares (company side; seekers see rings, D42) ──
+   met ≥ 75 (the strong level), partial 25–74, missing below 25 (amber ring: nothing found in the CV) */
+.square {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--ds-accent-text);
+}
+
+.square[data-level='partial'] {
+  background: var(--ds-accent-soft);
+  box-shadow: inset 0 0 0 1.5px var(--ds-accent-text);
+}
+
+/* Under 25: an empty square, not amber (amber marks only a skill or certificate the CV lacks, DESIGN.md) */
+.square[data-level='missing'] {
+  background: var(--ds-surface);
+  box-shadow: inset 0 0 0 1.5px var(--ds-on-disabled);
+}
+
+/* ── A labelled facts list (term beside its value) ── */
+.facts {
+  margin: 0;
+  display: grid;
+  grid-template-columns: minmax(140px, max-content) minmax(0, 1fr);
+  gap: 10px 16px;
+  align-items: baseline;
+  font-size: var(--ds-text-meta);
+}
+
+.facts dt {
+  color: var(--ds-muted);
+}
+
+.facts dd {
+  margin: 0;
+  min-width: 0;
+  color: var(--ds-ink);
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 560px) {
+  .facts {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+}
+
+/* ── Action bar: the page's save / publish actions, kept in view at the bottom of a long form ── */
+.actionBar {
+  position: sticky;
+  bottom: var(--ds-space-4);
+  z-index: 10;
+  padding: 10px 12px 10px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ds-space-2);
+  border-radius: 22px;
+  background: var(--ds-surface);
+  box-shadow:
+    var(--ds-shadow-pop),
+    0 0 0 1px var(--ds-line);
+}
+
+.actionBarText {
+  min-width: 0;
+  flex: 1;
+  font-size: var(--ds-text-caption);
+  color: var(--ds-muted);
+}
+
+/* A criterion the legal guardrail blocks: input that cannot be saved, so Form Error Red */
+.blocked {
+  padding: 12px 14px;
+  display: grid;
+  gap: 4px;
+  border: 1px solid var(--color-danger-line);
+  border-radius: var(--ds-radius-md);
+  background: var(--color-danger-soft);
+  font-size: var(--ds-text-caption);
+  line-height: 1.55;
+  color: var(--color-danger);
+}
+
+.blocked strong {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: var(--ds-weight-bold);
+}
+
+.blockedLaw {
+  color: var(--ds-ink-2);
+}
+
+/* ── Motion (DESIGN.md Motion) ──
+   State feedback and continuity only: transform and opacity, the system ease, 150–300ms, entrances under 400ms.
+   Fill mode is `backwards`, so nothing stays transformed after it arrives, and content is never held back longer
+   than a short capped stagger. All of it is off under prefers-reduced-motion (the shell also stops transitions). */
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes drop {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* A list appearing as a list: siblings rise in turn, capped at the fifth (100ms) */
+  .stagger > * {
+    animation: enter 220ms var(--ease-out) backwards;
+  }
+
+  .stagger > :nth-child(2) {
+    animation-delay: 25ms;
+  }
+
+  .stagger > :nth-child(3) {
+    animation-delay: 50ms;
+  }
+
+  .stagger > :nth-child(4) {
+    animation-delay: 75ms;
+  }
+
+  .stagger > :nth-child(n + 5) {
+    animation-delay: 100ms;
+  }
+
+  /* A result that arrives after an action (Check, a tab's content) */
+  .reveal {
+    animation: enter 240ms var(--ease-out) backwards;
+  }
+
+  .tabPanel:not([hidden]) {
+    animation: fadeIn 200ms var(--ease-out) backwards;
+  }
+
+  /* Messages appear rather than pop: status lines, errors, failed requests, confirms, done lines */
+  .notice,
+  .error,
+  .done,
+  .empty[role='alert'] {
+    animation: fadeIn 180ms var(--ease-out) backwards;
+  }
+
+  .inlineConfirm {
+    animation: enter 200ms var(--ease-out) backwards;
+  }
+
+  /* A <details> disclosure: its content drops into place when it opens (closing is immediate) */
+  .disclosure[open] > :not(summary) {
+    animation: drop 200ms var(--ease-out) backwards;
+  }
+}
+
+@media (max-width: 700px) {
+  .page {
+    --ds-space-6: 16px;
+    --ds-space-7: 20px;
+    padding-bottom: 28px;
+  }
+
+  .head,
+  .panelHead {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+  }
+
+  .facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
