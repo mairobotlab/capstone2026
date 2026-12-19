@@ -1,0 +1,369 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "revision": "R36J",
+  "nominal_printed_cap_pass": true,
+  "physical_test": false,
+  "bundled_bracket_measured": false,
+  "manufacturing_release": false,
+  "scope": "Printed-cap CAD bore axes and nominal M3 shank passages; asset hashes only for STL/3MF. Does not qualify the supplied white bracket, actual prints, clamping or motion.",
+  "mounts": [
+    {
+      "module": "HEAD",
+      "side": "L",
+      "cap": "HEAD_motor_cap_1",
+      "lower": "HEAD_lower_L",
+      "hole_pitch_mm": 24.0,
+      "holes": [
+        {
+          "x_local_mm": 63.0,
+          "y_mm": 90.5,
+          "cap_diameter_mm": 3.3,
+          "lower_diameters_mm": [
+            3.3
+          ],
+          "axis_error_mm": 0.0,
+          "M3_shank_overlap_mm3": {
+            "HEAD_motor_cap_1": 0.0,
+            "HEAD_lower_L": 0.0
+          },
+          "nominal_pass": true
+        },
+        {
+          "x_local_mm": 87.0,
+          "y_mm": 90.5,
+          "cap_diameter_mm": 3.3,
+          "lower_diameters_mm": [
+            3.3
+          ],
+          "axis_error_mm": 0.0,
+          "M3_shank_overlap_mm3": {
+            "HEAD_motor_cap_1": 0.0,
+            "HEAD_lower_L": 0.0
+          },
+          "nominal_pass": true
+        }
+      ],
+      "nominal_pass": true
+    },
+    {
+      "module": "HEAD",
+      "side": "R",
+      "cap": "HEAD_motor_cap_-1",
+      "lower": "HEAD_lower_R",
+      "hole_pitch_mm": 24.0,
+      "holes": [
+        {
+          "x_local_mm": 63.0,
+          "y_mm": -90.5,
+          "cap_diameter_mm": 3.3,
+          "lower_diameters_mm": [
+            3.3
+          ],
+          "axis_error_mm": 0.0,
+          "M3_shank_overlap_mm3": {
+            "HEAD_motor_cap_-1": 0.0,
+            "HEAD_lower_R": 0.0
+          },
+          "nominal_pass": true
+        },
+        {
+          "x_local_mm": 87.0,
+          "y_mm": -90.5,
+          "cap_diameter_mm": 3.3,
+          "lower_diameters_mm": [
+            3.3
+          ],
+          "axis_error_mm": 0.0,
+          "M3_shank_overlap_mm3": {
+            "HEAD_motor_cap_-1": 0.0,
+            "HEAD_lower_R": 0.0
+          },
+          "nominal_pass": true
+        }
+      ],
+      "nominal_pass": true
+    },
+    {
+      "module": "CHEST",
+      "side": "L",
+      "cap": "CHEST_motor_cap_1",
+      "lower": "CHEST_lower_L",
+      "hole_pitch_mm": 24.0,
+      "holes": [
+        {
+          "x_local_mm": 63.0,
+          "y_mm": 90.5,
+          "cap_diameter_mm": 3.3,
+          "lower_diameters_mm": [
+            3.3
+          ],
+          "axis_error_mm": 0.0,
+          "M3_shank_overlap_mm3": {
+            "CHEST_motor_cap_1": 0.0,
+            "CHEST_lower_L": 0.0
+          },
+          "nominal_pass": true
+        },
+        {
+          "x_local_mm": 87.0,
+          "y_mm": 90.5,
+          "cap_diameter_mm": 3.3,
+          "lower_diameters_mm": [
+            3.3
+          ],
+          "axis_error_mm": 0.0,
+          "M3_shank_overlap_mm3": {
+            "CHEST_motor_cap_1": 0.0,
+            "CHEST_lower_L": 0.0
+          },
+          "nominal_pass": true
+        }
+      ],
+      "nominal_pass": true
+    },
+    {
+      "module": "CHEST",
+      "side": "R",
+      "cap": "CHEST_motor_cap_-1",
+      "lower": "CHEST_lower_R",
+      "hole_pitch_mm": 24.0,
+      "holes": [
+        {
+          "x_local_mm": 63.0,
+          "y_mm": -90.5,
+          "cap_diameter_mm": 3.3,
+          "lower_diameters_mm": [
+            3.3
+          ],
+          "axis_error_mm": 0.0,
+          "M3_shank_overlap_mm3": {
+            "CHEST_motor_cap_-1": 0.0,
+            "CHEST_lower_R": 0.0
+          },
+          "nominal_pass": true
+        },
+        {
+          "x_local_mm": 87.0,
+          "y_mm": -90.5,
+          "cap_diameter_mm": 3.3,
+          "lower_diameters_mm": [
+            3.3
+          ],
+          "axis_error_mm": 0.0,
+          "M3_shank_overlap_mm3": {
+            "CHEST_motor_cap_-1": 0.0,
+            "CHEST_lower_R": 0.0
+          },
+          "nominal_pass": true
+        }
+      ],
+      "nominal_pass": true
+    },
+    {
+      "module": "ABDOMEN",
+      "side": "L",
+      "cap": "ABDOMEN_motor_cap_1",
+      "lower": "ABDOMEN_lower_L",
+      "hole_pitch_mm": 24.0,
+      "holes": [
+        {
+          "x_local_mm": 63.0,
+          "y_mm": 90.5,
+          "cap_diameter_mm": 3.3,
+          "lower_diameters_mm": [
+            3.3
+          ],
+          "axis_error_mm": 0.0,
+          "M3_shank_overlap_mm3": {
+            "ABDOMEN_motor_cap_1": 0.0,
+            "ABDOMEN_lower_L": 0.0
+          },
+          "nominal_pass": true
+        },
+        {
+          "x_local_mm": 87.0,
+          "y_mm": 90.5,
+          "cap_diameter_mm": 3.3,
+          "lower_diameters_mm": [
+            3.3
+          ],
+          "axis_error_mm": 0.0,
+          "M3_shank_overlap_mm3": {
+            "ABDOMEN_motor_cap_1": 0.0,
+            "ABDOMEN_lower_L": 0.0
+          },
+          "nominal_pass": true
+        }
+      ],
+      "nominal_pass": true
+    },
+    {
+      "module": "ABDOMEN",
+      "side": "R",
+      "cap": "ABDOMEN_motor_cap_-1",
+      "lower": "ABDOMEN_lower_R",
+      "hole_pitch_mm": 24.0,
+      "holes": [
+        {
+          "x_local_mm": 63.0,
+          "y_mm": -90.5,
+          "cap_diameter_mm": 3.3,
+          "lower_diameters_mm": [
+            3.3
+          ],
+          "axis_error_mm": 0.0,
+          "M3_shank_overlap_mm3": {
+            "ABDOMEN_motor_cap_-1": 0.0,
+            "ABDOMEN_lower_R": 0.0
+          },
+          "nominal_pass": true
+        },
+        {
+          "x_local_mm": 87.0,
+          "y_mm": -90.5,
+          "cap_diameter_mm": 3.3,
+          "lower_diameters_mm": [
+            3.3
+          ],
+          "axis_error_mm": 0.0,
+          "M3_shank_overlap_mm3": {
+            "ABDOMEN_motor_cap_-1": 0.0,
+            "ABDOMEN_lower_R": 0.0
+          },
+          "nominal_pass": true
+        }
+      ],
+      "nominal_pass": true
+    }
+  ],
+  "stl_hash_checks": [
+    {
+      "name": "HEAD_motor_cap_1",
+      "matches_manifest": true
+    },
+    {
+      "name": "HEAD_motor_cap_-1",
+      "matches_manifest": true
+    },
+    {
+      "name": "CHEST_motor_cap_1",
+      "matches_manifest": true
+    },
+    {
+      "name": "CHEST_motor_cap_-1",
+      "matches_manifest": true
+    },
+    {
+      "name": "ABDOMEN_motor_cap_1",
+      "matches_manifest": true
+    },
+    {
+      "name": "ABDOMEN_motor_cap_-1",
+      "matches_manifest": true
+    },
+    {
+      "name": "HEAD_direct_hook",
+      "matches_manifest": true
+    },
+    {
+      "name": "CHEST_direct_hook",
+      "matches_manifest": true
+    },
+    {
+      "name": "HEAD_lidar_top_plate",
+      "matches_manifest": true
+    },
+    {
+      "name": "CHEST_lidar_top_plate",
+      "matches_manifest": true
+    },
+    {
+      "name": "ABDOMEN_lidar_top_plate",
+      "matches_manifest": true
+    },
+    {
+      "name": "HEAD_lower_L",
+      "matches_manifest": true
+    },
+    {
+      "name": "HEAD_lower_R",
+      "matches_manifest": true
+    },
+    {
+      "name": "HEAD_upper_base",
+      "matches_manifest": true
+    },
+    {
+      "name": "CHEST_lower_L",
+      "matches_manifest": true
+    },
+    {
+      "name": "CHEST_lower_R",
+      "matches_manifest": true
+    },
+    {
+      "name": "CHEST_upper_base",
+      "matches_manifest": true
+    },
+    {
+      "name": "ABDOMEN_lower_L",
+      "matches_manifest": true
+    },
+    {
+      "name": "ABDOMEN_lower_R",
+      "matches_manifest": true
+    },
+    {
+      "name": "ABDOMEN_upper_base",
+      "matches_manifest": true
+    },
+    {
+      "name": "HEAD_gate_flap",
+      "matches_manifest": true
+    },
+    {
+      "name": "HEAD_gate_hinge",
+      "matches_manifest": true
+    },
+    {
+      "name": "ABDOMEN_gate_flap",
+      "matches_manifest": true
+    },
+    {
+      "name": "ABDOMEN_gate_hinge",
+      "matches_manifest": true
+    }
+  ],
+  "plate_hash_checks": [
+    {
+      "file": "MASCOT_HEAD_1_220mm.3mf",
+      "matches_layout_record": true,
+      "source_stls_match": true
+    },
+    {
+      "file": "MASCOT_HEAD_2_220mm.3mf",
+      "matches_layout_record": true,
+      "source_stls_match": true
+    },
+    {
+      "file": "MASCOT_CHEST_1_220mm.3mf",
+      "matches_layout_record": true,
+      "source_stls_match": true
+    },
+    {
+      "file": "MASCOT_CHEST_2_220mm.3mf",
+      "matches_layout_record": true,
+      "source_stls_match": true
+    },
+    {
+      "file": "MASCOT_ABDOMEN_1_220mm.3mf",
+      "matches_layout_record": true,
+      "source_stls_match": true
+    },
+    {
+      "file": "MASCOT_ABDOMEN_2_220mm.3mf",
+      "matches_layout_record": true,
+      "source_stls_match": true
+    }
+  ]
+}

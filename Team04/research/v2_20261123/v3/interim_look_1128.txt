@@ -1,0 +1,21 @@
+38400 rows; complete conditions [(1, 1.0), (1, 2.0), (1, 3.0), (1, inf), (2, 1.0)] (384 missions per arm)
+  1 set 1 m: learned 1669 s, selected rule P0 1648 s (+1.3 %), base 1648 s (+1.3 %); failures {'L0': 4, 'L1': 2, 'L2': 3, 'P0': 4}; carry limit acted in 5/1095
+  1 set 2 m: learned 1653 s, selected rule P0 1645 s (+0.5 %), base 1645 s (+0.5 %); failures {'L0': 3, 'L1': 1, 'L2': 3, 'P0': 4}; carry limit acted in 5/1092
+  1 set 3 m: learned 1597 s, selected rule S1 1622 s (-1.6 %), base 1651 s (-3.3 %); failures {'L0': 3, 'L1': 8, 'L2': 3, 'S1': 4}; carry limit acted in 2/1113
+  1 set inf m: learned 1561 s, selected rule H1apart 1588 s (-1.7 %), base 1650 s (-5.4 %); failures {'L0': 1, 'L1': 5, 'L2': 2, 'H1apart': 4}; carry limit acted in 1/1110
+  2 set 1 m: learned 1840 s, selected rule FIXsplit 1763 s (+4.3 %), base 1900 s (-3.2 %); failures {'L0': 2, 'L1': 0, 'L2': 2, 'FIXsplit': 0}; carry limit acted in 8/1152
+
+## MAIN 1-3 m (goal not reachable left out, paired; boot 2000)
+  H2/H3 1 set(s) [1.0, 2.0, 3.0]: max excess learned 192 s, selected rule 193 s, difference -1 s [-20; 95 % -121, +39], p(one-sided) 0.3240 (L0 +26, L1 -17, L2 +92; G -14)
+  H2/H3 2 set(s) [1.0]: max excess learned 125 s, selected rule 35 s, difference +90 s [+100; 95 % +25, +177], p(one-sided) 0.9965 (L0 +167, L1 +75, L2 +105; G +216)
+  H2 Holm (sets 1, 2): 1 set(s) fail, 2 set(s) fail
+  H1 1 set(s) split - none: +63 s [95 % +25, +103], p 0.9990 -> fail (Holm of 4)
+  H1 1 set(s) split - apart: -2 s [95 % -31, +27], p 0.4285 -> fail (Holm of 4)
+  H1 2 set(s) split - none: -38 s [95 % -75, -1], p 0.0225 -> fail (Holm of 4)
+  H1 2 set(s) split - apart: -36 s [95 % -72, -1], p 0.0240 -> fail (Holm of 4)
+
+## unlimited (goal not reachable left out, paired; boot 2000)
+  H2/H3 1 set(s) [inf]: max excess learned 84 s, selected rule 105 s, difference -21 s [-19; 95 % -157, +77], p(one-sided) 0.4040 (L0 +161, L1 -97, L2 -46; G -18)
+  H2 Holm (sets 1): 1 set(s) fail
+  H1 1 set(s) split - none: -41 s [95 % -80, -1], p 0.0215 -> PASS (Holm of 2)
+  H1 1 set(s) split - apart: +23 s [95 % -18, +62], p 0.8680 -> fail (Holm of 2)

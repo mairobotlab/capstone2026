@@ -1,0 +1,121 @@
+# Research in git (user 2026-11-30): only the current (v3) pipeline. Everything else stays on disk only.
+#   v3 decision level: the frozen code and models of fastsim_v2/results/v3/{,sbot_}freeze.sha256 (sha256sum -c there),
+#     the selections, the test results (gzipped: the raw files pass GitHub's 100 MB limit), the training scripts.
+#   v3 MuJoCo stage: v2_20261123/v3/mj (tools, the exported models, each trial's result.jsonl, the analysis inputs).
+#   The pre-registrations, the design and the research log (v2_20261123/V2_LOG_KO.md).
+# Old versions (v1 fastsim_20261021 / sbot_20261119, the v2 runs, archives, diagnostics, investigations): local only;
+# v1 stays in git history. Physical clean-up of the folders waits until the MuJoCo measurement has ended (12-03).
+
+/fastsim_20261021/
+/sbot_20261119/
+/capability_framework_20261018/
+/v2_radio1_20261127/
+
+# fastsim_v2: the v3 decision-level simulator and learner
+/fastsim_v2/*
+!/fastsim_v2/*.py
+!/fastsim_v2/systems/
+!/fastsim_v2/diag/
+/fastsim_v2/diag/*
+!/fastsim_v2/diag/k1k2.py
+!/fastsim_v2/diag/k2v2.py
+!/fastsim_v2/diag/mj_frame.py
+!/fastsim_v2/layouts/
+/fastsim_v2/layouts/*
+!/fastsim_v2/layouts/v3_*.json
+!/fastsim_v2/runs/
+/fastsim_v2/runs/*
+!/fastsim_v2/runs/v3_*/
+/fastsim_v2/runs/v3_*/*
+!/fastsim_v2/runs/v3_comp_s*/head_60.pt
+!/fastsim_v2/runs/v3_explore_r*_f*/explore.pt
+!/fastsim_v2/runs/v3_alloc_r*_f*/alloc.pt
+!/fastsim_v2/runs/v3_*/log.jsonl
+!/fastsim_v2/results/
+/fastsim_v2/results/*
+!/fastsim_v2/results/v3/
+/fastsim_v2/results/v3/*.jsonl
+!/fastsim_v2/results/v3/dev_map_*.jsonl
+!/fastsim_v2/scripts/
+/fastsim_v2/scripts/*
+!/fastsim_v2/scripts/v3_*
+!/fastsim_v2/p9/
+/fastsim_v2/p9/*
+!/fastsim_v2/p9/*.py
+!/fastsim_v2/p9/*.sh
+!/fastsim_v2/p9/worlds/
+
+# sbot_v2: the second robot system (s-bot) on the same learner
+/sbot_v2/*
+!/sbot_v2/*.py
+!/sbot_v2/systems/
+!/sbot_v2/runs/
+/sbot_v2/runs/*
+!/sbot_v2/runs/v3_*/
+/sbot_v2/runs/v3_*/*
+!/sbot_v2/runs/v3_comp_s*/head_60.pt
+!/sbot_v2/runs/v3_explore_r*_f*/explore.pt
+!/sbot_v2/runs/v3_alloc_r*_f*/alloc.pt
+!/sbot_v2/runs/v3_*/log.jsonl
+!/sbot_v2/results/
+/sbot_v2/results/*
+!/sbot_v2/results/v3/
+!/sbot_v2/scripts/
+/sbot_v2/scripts/*
+!/sbot_v2/scripts/v3_*
+
+# v2_20261123: the research log, the design, v3 (test, pre-registrations, MuJoCo stage)
+/v2_20261123/*
+!/v2_20261123/V2_LOG_KO.md
+!/v2_20261123/V2_DESIGN_KO.md
+!/v2_20261123/checks/
+/v2_20261123/checks/*
+!/v2_20261123/checks/test_v2.py
+!/v2_20261123/checks/dev_map.py
+!/v2_20261123/v3/
+/v2_20261123/v3/logs/
+/v2_20261123/v3/snapshots/
+/v2_20261123/v3/mj/out/
+/v2_20261123/v3/mj/*.out
+/v2_20261123/v3/mj/.py1.lock
+/v2_20261123/v3/mj/mascot/logs/
+/v2_20261123/v3/mj/mascot/snapshots/
+/v2_20261123/v3/mj/mascot/gate_c/
+/v2_20261123/v3/mj/mascot/runs/*
+!/v2_20261123/v3/mj/mascot/runs/[123]set_*/
+/v2_20261123/v3/mj/mascot/runs/[123]set_*/*
+!/v2_20261123/v3/mj/mascot/runs/[123]set_*/result.jsonl
+/v2_20261123/v3/mj/mascot/runs/*_1129/
+/v2_20261123/v3/mj/sbot/runs/**
+!/v2_20261123/v3/mj/sbot/runs/**/
+!/v2_20261123/v3/mj/sbot/runs/**/rows.jsonl
+!/v2_20261123/v3/mj/sbot/runs/**/video_pick.json
+/v2_20261123/v3/mj/sbot/runs/*.py
+
+# Round 2 (research/round2/ROUND2_PLAN.md): the inputs a teammate needs to train (the v2 train/dev layouts v3 trained
+# and was selected on, the dev monitor's rule runs) and the round-2 checkpoints (final ones only).
+!/fastsim_v2/layouts/v2_train_*.json
+!/fastsim_v2/layouts/v2_dev_*.json
+!/fastsim_v2/runs/v3_rules2_*.json
+!/sbot_v2/runs/v3_rules2_*.json
+!/fastsim_v2/runs/r2_*/
+/fastsim_v2/runs/r2_*/*
+!/fastsim_v2/runs/r2_*/head_60.pt
+!/fastsim_v2/runs/r2_*/log.jsonl
+!/sbot_v2/runs/r2_*/
+/sbot_v2/runs/r2_*/*
+!/sbot_v2/runs/r2_*/head_60.pt
+!/sbot_v2/runs/r2_*/log.jsonl
+# Round 2 test and MuJoCo outputs: the test worlds, the families and freeze list, the MuJoCo predictions and the reports
+# are tracked; the raw test rows only gzipped (as v3); MuJoCo: each trial's result.jsonl, the exported plug-ins, the
+# s-bot rows; state logs, trial folders and videos stay local.
+!/fastsim_v2/layouts/r2_test_*.json
+!/fastsim_v2/results/r2/
+/fastsim_v2/results/r2/test_map_*.jsonl
+/fastsim_v2/results/r2/dev_check_*.jsonl
+/round2/mj/.domains/
+/round2/mj/runs/*/*
+!/round2/mj/runs/*/result.jsonl
+/round2/mj/npz/check_*
+/round2/mj/sbot/*
+!/round2/mj/sbot/rows.jsonl

@@ -1,0 +1,876 @@
+<title>MASCOT R4 조립</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+  /* Layout: one-screen workbench. The 3D bench fills the left (top on phones); the step card and the step rail sit
+     on the right (below on phones). Colours follow the MASCOT CAD viewer (cad/viewer): cool grey ground, burnt-orange
+     accent, module colours red / amber / teal. */
+  :root {
+    --ground:#EEF1F4; --panel:#FFFFFF; --sunk:#E6EBF0; --line:#CFD7E0; --line-2:#E3E8EE;
+    --ink:#141A21; --ink-2:#4B5765; --ink-3:#7A8796;
+    --accent:#C8551F; --accent-ink:#FFFFFF; --accent-soft:#F6E2D6; --focus:#1F6FD6;
+    --ok:#2E7D5B; --ok-soft:#DDEFE6; --warn:#A86A12; --warn-soft:#F5E8D2; --stop:#B23B2E; --stop-soft:#F6DEDA;
+    --bench-top:#E6EBF0; --bench-bot:#C9D2DB; --dim:#D3D9E0; --edge:rgba(20,26,33,.38);
+    --head:#D24436; --chest:#C79425; --abdomen:#2F91A1;
+    --font-ui:"IBM Plex Sans KR","IBM Plex Sans",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    --font-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground:#12161B; --panel:#1A1F26; --sunk:#151A20; --line:#2D353F; --line-2:#252C34;
+      --ink:#E7ECF2; --ink-2:#A6B1BE; --ink-3:#74808D;
+      --accent:#E8802F; --accent-ink:#12161B; --accent-soft:#3A2A1E; --focus:#6FA8FF;
+      --ok:#4FB98A; --ok-soft:#1B3128; --warn:#D9A040; --warn-soft:#352A17; --stop:#E06655; --stop-soft:#3A1F1B;
+      --bench-top:#1E252D; --bench-bot:#10151A; --dim:#3A434D; --edge:rgba(0,0,0,.55);
+      --head:#E05544; --chest:#DCA934; --abdomen:#3FA8B9;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground:#12161B; --panel:#1A1F26; --sunk:#151A20; --line:#2D353F; --line-2:#252C34;
+    --ink:#E7ECF2; --ink-2:#A6B1BE; --ink-3:#74808D;
+    --accent:#E8802F; --accent-ink:#12161B; --accent-soft:#3A2A1E; --focus:#6FA8FF;
+    --ok:#4FB98A; --ok-soft:#1B3128; --warn:#D9A040; --warn-soft:#352A17; --stop:#E06655; --stop-soft:#3A1F1B;
+    --bench-top:#1E252D; --bench-bot:#10151A; --dim:#3A434D; --edge:rgba(0,0,0,.55);
+    --head:#E05544; --chest:#DCA934; --abdomen:#3FA8B9;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html, body { height: 100%; }
+  body {
+    margin: 0; background: var(--ground); color: var(--ink);
+    font: 14px/1.55 var(--font-ui);
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 10px 12px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  h1, h2, h3 { margin: 0; text-wrap: balance; }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+  header.top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
+  .brand { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+  .brand h1 { font-size: 18px; font-weight: 600; letter-spacing: .01em; }
+  .brand .rev { font: 600 11.5px/1 var(--font-mono); color: var(--accent); letter-spacing: .08em; }
+  .tabs { display: flex; gap: 0; border: 1px solid var(--line); border-radius: 6px; overflow-x: auto; max-width: 100%; background: var(--panel); }
+  .tabs button { border: 0; background: transparent; padding: 6px 12px; cursor: pointer; color: var(--ink-2); display: flex; align-items: center; gap: 6px; white-space: nowrap; flex: 0 0 auto; }
+  .tabs button + button { border-left: 1px solid var(--line); }
+  .tabs button[aria-pressed="true"] { background: var(--sunk); color: var(--ink); font-weight: 600; }
+  .tabs .sw { width: 9px; height: 9px; border-radius: 2px; display: inline-block; }
+  .spacer { flex: 1 1 auto; }
+  .ghost { border: 1px solid var(--line); background: var(--panel); color: var(--ink-2); padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 12.5px; }
+  .ghost:hover { color: var(--ink); border-color: var(--ink-3); }
+  .ghost[aria-pressed="true"] { color: var(--ink); background: var(--sunk); }
+  .badge { font: 600 11px/1 var(--font-mono); padding: 4px 7px; border-radius: 4px; letter-spacing: .04em; }
+  .badge.stop { background: var(--stop-soft); color: var(--stop); }
+  .badge.warn { background: var(--warn-soft); color: var(--warn); }
+  .badge.ok { background: var(--ok-soft); color: var(--ok); }
+
+  .app { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 390px; gap: 12px; }
+  .bench { position: relative; min-height: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden;
+           background: linear-gradient(180deg, var(--bench-top), var(--bench-bot)); }
+  .bench canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+  .bench .overlay { position: absolute; inset: 0; pointer-events: none; }
+  .callout { position: absolute; transform: translate(-50%, -100%); white-space: nowrap; pointer-events: none;
+             font: 500 12px/1.2 var(--font-ui); color: var(--ink); background: var(--panel); border: 1px solid var(--line);
+             border-left: 3px solid var(--accent); padding: 4px 7px 4px 6px; border-radius: 4px; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+  .callout b { font-family: var(--font-mono); font-weight: 600; color: var(--accent); margin-left: 4px; }
+  .callout::after { content: ""; position: absolute; left: 50%; bottom: -7px; width: 1px; height: 6px; background: var(--accent); }
+  .callout.dot::before { content: ""; position: absolute; left: calc(50% - 3px); bottom: -11px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+  .hud { position: absolute; left: 10px; top: 10px; display: flex; gap: 6px; flex-wrap: wrap; pointer-events: auto; }
+  .hud .ghost { background: color-mix(in srgb, var(--panel) 88%, transparent); }
+  .hint { position: absolute; right: 10px; bottom: 8px; font-size: 11.5px; color: var(--ink-3); pointer-events: none; text-align: right; }
+  .loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--ink-2); font-size: 13px; pointer-events: none; }
+  .axle-tag { position: absolute; transform: translate(-50%, -100%); font: 600 11.5px/1.2 var(--font-ui); color: var(--ok); white-space: nowrap; pointer-events: none;
+              background: var(--panel); border: 1px solid var(--ok); padding: 3px 6px; border-radius: 4px; }
+
+  aside.card { min-height: 0; display: flex; flex-direction: column; gap: 10px; }
+  .stepcard { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px 0; display: flex; flex-direction: column; gap: 10px; min-width: 0; min-height: 0; flex: 0 1 auto; overflow: auto; }
+  .stepno { display: flex; align-items: center; gap: 8px; font: 600 12px/1 var(--font-mono); color: var(--ink-3); letter-spacing: .06em; }
+  .stepno .num { color: var(--accent); font-size: 13px; }
+  .stepcard h2 { font-size: 19px; font-weight: 600; line-height: 1.3; }
+  .stepcard ol, .stepcard ul { margin: 0; padding-left: 18px; }
+  .stepcard li { margin: 2px 0; }
+  .lbl { font: 600 10.5px/1 var(--font-ui); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 4px; }
+  .parts { display: flex; flex-wrap: wrap; gap: 5px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 8px 3px 6px; border: 1px solid var(--line-2); border-radius: 4px; background: var(--sunk); font-size: 12.5px; }
+  .chip i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; border: 1px solid rgba(0,0,0,.18); }
+  .chip b { font-family: var(--font-mono); font-weight: 600; }
+  .checks { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; }
+  .check { display: grid; grid-template-columns: 16px minmax(0,1fr); gap: 6px; align-items: start; }
+  .check .ic { font: 700 12px/1.45 var(--font-mono); }
+  .check.ok .ic { color: var(--ok); } .check.warn .ic { color: var(--warn); } .check.stop .ic { color: var(--stop); }
+  .check.stop { color: var(--ink); }
+  .finding { border: 1px solid var(--line-2); border-left: 3px solid var(--warn); border-radius: 4px; padding: 7px 9px; background: var(--sunk); font-size: 12.5px; }
+  .finding.blocker, .finding.major { border-left-color: var(--stop); }
+  .finding.fixed { border-left-color: var(--ok); }
+  .finding .st { font: 600 10.5px/1 var(--font-mono); letter-spacing: .06em; margin-right: 6px; }
+  .finding.fixed .st { color: var(--ok); } .finding.open .st { color: var(--warn); }
+  .finding .ft { font-weight: 600; }
+  .finding .fx { color: var(--ink-2); margin-top: 3px; }
+  .nav { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center; position: sticky; bottom: 0; background: var(--panel); padding: 8px 0 12px; }
+  .btn { border: 1px solid var(--line); background: var(--panel); padding: 8px 12px; border-radius: 6px; cursor: pointer; font-weight: 500; }
+  .btn:hover:not(:disabled) { border-color: var(--ink-3); }
+  .btn:disabled { opacity: .45; cursor: default; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .btn.primary:hover:not(:disabled) { filter: brightness(1.06); }
+  .progress { font: 500 12px/1 var(--font-mono); color: var(--ink-2); text-align: center; min-width: 64px; }
+  .rail { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px; overflow: auto; min-height: 140px; flex: 1 1 140px; }
+  .rail .grp { font: 600 10.5px/1 var(--font-ui); letter-spacing: .1em; color: var(--ink-3); padding: 9px 8px 4px; text-transform: uppercase; }
+  .rail button { display: grid; grid-template-columns: 34px minmax(0,1fr) auto; gap: 6px; align-items: center; width: 100%; text-align: left; border: 0; background: transparent; padding: 5px 8px; border-radius: 4px; cursor: pointer; color: var(--ink-2); }
+  .rail button:hover { background: var(--sunk); color: var(--ink); }
+  .rail button[aria-current="step"] { background: var(--accent-soft); color: var(--ink); font-weight: 600; }
+  .rail .sid { font: 600 11.5px/1 var(--font-mono); color: var(--ink-3); }
+  .rail button[aria-current="step"] .sid { color: var(--accent); }
+  .rail .flag { width: 8px; height: 8px; border-radius: 50%; }
+  .rail .flag.stop { background: var(--stop); } .rail .flag.warn { background: var(--warn); }
+  dialog { border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--ink); padding: 0; width: min(760px, calc(100vw - 32px)); max-height: min(82vh, 900px); }
+  dialog::backdrop { background: rgba(10,14,18,.45); }
+  .dlg { display: flex; flex-direction: column; max-height: min(82vh, 900px); }
+  .dlg header { display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+  .dlg header h2 { font-size: 16px; }
+  .dlg .body { overflow: auto; padding: 12px 16px 16px; display: flex; flex-direction: column; gap: 8px; }
+  .dlg .body p { margin: 0; color: var(--ink-2); max-width: 68ch; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 12px; color: var(--ink-2); }
+  .legend span { display: inline-flex; align-items: center; gap: 5px; }
+  .legend i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+
+  @media (max-width: 900px) {
+    body { height: auto; min-height: 100%; }
+    .app { grid-template-columns: minmax(0, 1fr); }
+    .bench { height: 56vh; min-height: 320px; }
+    .rail { max-height: 46vh; }
+    .stepcard { overflow: visible; flex: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+
+<header class="top">
+  <div class="brand"><h1>MASCOT R4 조립</h1><span class="rev">R4 · CAD 형상 · 실물 맞춤 시험 전</span></div>
+  <div class="tabs" role="group" aria-label="모듈">
+    <button type="button" id="tab-HEAD" data-mod="HEAD" aria-pressed="true"><i class="sw" style="background:var(--head)"></i>H 머리</button>
+    <button type="button" id="tab-CHEST" data-mod="CHEST" aria-pressed="false"><i class="sw" style="background:var(--chest)"></i>C 가슴</button>
+    <button type="button" id="tab-ABDOMEN" data-mod="ABDOMEN" aria-pressed="false"><i class="sw" style="background:var(--abdomen)"></i>A 배</button>
+    <button type="button" id="tab-TRAIN" data-mod="TRAIN" aria-pressed="false">H+C+A 완성</button>
+    <button type="button" id="tab-PLATES" data-mod="PLATES" aria-pressed="false">출력판</button>
+  </div>
+  <div class="spacer"></div>
+  <span id="auditBadge"></span>
+  <button type="button" class="ghost" id="btnAudit">검토 결과</button>
+  <button type="button" class="ghost" id="btnLegend">색 범례</button>
+</header>
+
+<div class="app">
+  <section class="bench" id="bench" aria-label="3D 조립 화면">
+    <div class="loading" id="loading">형상을 불러오는 중…</div>
+    <div class="overlay" id="overlay"></div>
+    <div class="hud">
+      <button type="button" class="ghost" id="btnView">시점 되돌리기</button>
+      <button type="button" class="ghost" id="btnDim" aria-pressed="true">이전 부품 흐리게</button>
+      <button type="button" class="ghost" id="btnLabels" aria-pressed="true">이름표</button>
+    </div>
+    <div class="hint" id="hint">끌어서 돌리기 · 확대·축소 · 두 손가락이나 오른쪽 끌기로 이동 · ← → 단계</div>
+  </section>
+  <aside class="card">
+    <div class="stepcard" id="stepcard">
+      <div class="stepno"><span class="num" id="stepNum">—</span><span id="stepMod"></span></div>
+      <h2 id="stepTitle">—</h2>
+      <ol id="stepText"></ol>
+      <div><div class="lbl">이 단계에 들어가는 것</div><div class="parts" id="stepParts"></div></div>
+      <div><div class="lbl">CAD로 확인한 것</div><div class="checks" id="stepChecks"></div></div>
+      <div id="stepFindings"></div>
+      <div class="nav">
+        <button type="button" class="btn" id="btnPrev">← 이전</button>
+        <div style="display:flex;gap:6px;align-items:center"><button type="button" class="ghost" id="btnReplay" title="이 단계를 다시 재생">다시</button><span class="progress" id="progress">0 / 0</span></div>
+        <button type="button" class="btn primary" id="btnNext">다음 →</button>
+      </div>
+    </div>
+    <nav class="rail" id="rail" aria-label="단계 목록"></nav>
+  </aside>
+</div>
+
+<dialog id="dlgAudit"><div class="dlg">
+  <header><h2>조립 검토 결과</h2><div class="spacer"></div><button type="button" class="ghost" data-close>닫기</button></header>
+  <div class="body" id="auditBody"></div>
+</div></dialog>
+<dialog id="dlgLegend"><div class="dlg">
+  <header><h2>색 범례</h2><div class="spacer"></div><button type="button" class="ghost" data-close>닫기</button></header>
+  <div class="body"><div class="legend" id="legendBody"></div>
+    <p>이 단계에 새로 들어가거나 움직이는 부품은 제 색으로, 앞 단계까지의 부품은 흐리게 그립니다. 출력품은 R4 CAD 그대로입니다. 모터·바퀴·C1·MDD3A는 제조사 형상, 서보·Pi(Pi 4 외형)·배터리·카메라는 외형 상자, UBEC·IMU는 크기 추정 상자입니다. 초록 반투명 상자는 CAD 모델이 없는 부품을 붙이는 자리와 받침 블록입니다. 볼트·너트는 갖고 있는 종류(소켓머리 M3, 십자 둥근머리 M2.5×12, 십자 접시머리 M3×8)로 그렸습니다.</p></div>
+</div></dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var MODS = ['HEAD', 'CHEST', 'ABDOMEN'];
+  var KO = { HEAD: 'H 머리', CHEST: 'C 가슴', ABDOMEN: 'A 배' };
+  var GROUPS = { '0': '0 준비', '1': '1 지붕', '2': '2 하판 두 개', '3': '3 게이트 묶음', '4': '4 지붕 얹기', '5': '5 후크 묶음', '6': '6 전자부품', '7': '7 첫 전원 확인' };
+  var DUR = 2600, CAM_DUR = 900;
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!window.THREE || !THREE.OrbitControls) { $('loading').textContent = '3D 라이브러리를 불러오지 못했습니다. 네트워크를 확인한 뒤 새로 고치세요.'; return; }
+  THREE.Object3D.DefaultUp.set(0, 0, 1);
+
+  /* ---------- colours ---------- */
+  function css(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
+  var MODCOL = { HEAD: '#D24436', CHEST: '#C79425', ABDOMEN: '#2F91A1' };
+  var CAT = {
+    print:     { name: '출력품', metal: 0, rough: .62 },
+    hookprint: { name: '후크(출력품)', col: '#EE7B20', metal: 0, rough: .6 },
+    small:     { name: '작은 출력품(시험팩)', metal: 0, rough: .62 },
+    steel:     { name: '볼트 · 너트', col: '#AEB7C0', metal: .75, rough: .32 },
+    brass:     { name: '기둥 FIT0064', col: '#C9A65F', metal: .75, rough: .34 },
+    black:     { name: '서보 · 서보 휠 · LEGO 핀', col: '#33373C', metal: .1, rough: .7 },
+    wheel:     { name: '주행 바퀴', col: '#2B2E32', metal: 0, rough: .85 },
+    motor:     { name: 'N20 모터', col: '#BAC2CA', metal: .8, rough: .3 },
+    board:     { name: 'Pi · 카메라 기판', col: '#2F7D52', metal: .1, rough: .55 },
+    mdd3a:     { name: 'MDD3A', col: '#8F3A31', metal: .1, rough: .55 },
+    lidar:     { name: 'C1 라이다', col: '#3C4148', metal: .2, rough: .5 },
+    imu:       { name: 'IMU', col: '#25292E', metal: .1, rough: .55 },
+    ubec:      { name: 'UBEC', col: '#4A5D8C', metal: .1, rough: .6 },
+    battery:   { name: '배터리', col: '#DDB03C', metal: .05, rough: .55 },
+    tag:       { name: 'AprilTag', col: '#F4F4F2', metal: 0, rough: .9 },
+    spot:      { name: '테이프로 붙이는 자리 (CAD 모델 없음)', col: '#2E9D68', metal: 0, rough: 1 },
+    trial:     { name: '출력판: 맞춤 시험 조각', col: '#9AA7B5', metal: 0, rough: .62 },
+    trialreal: { name: '출력판: 시험팩에서 로봇·조립에 쓰는 조각', col: '#E07A2E', metal: 0, rough: .6 },
+    prop:      { name: '출력판: 화물·랜드마크 (판의 필라멘트 색)', col: '#CC1414', metal: 0, rough: .55 }
+  };
+  function catHex(cat, mod) {
+    var c = CAT[cat] || CAT.steel;
+    if (cat === 'print') return new THREE.Color(MODCOL[mod]);
+    if (cat === 'small') return new THREE.Color(MODCOL[mod]).lerp(new THREE.Color('#ffffff'), .38);
+    return new THREE.Color(c.col);
+  }
+  function catColor(cat, mod) { return catHex(cat, mod).convertSRGBToLinear(); }   /* materials work in linear light */
+
+  /* ---------- renderer ---------- */
+  var bench = $('bench');
+  var renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: false });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setClearColor(0x000000, 0);
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  bench.insertBefore(renderer.domElement, bench.firstChild);
+  var scene = new THREE.Scene();
+  var camera = new THREE.PerspectiveCamera(32, 1, 1, 6000);
+  camera.position.set(-300, -360, 260);
+  var controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true; controls.dampingFactor = .12; controls.screenSpacePanning = true;
+  controls.target.set(75, 0, 50);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x8a96a3, .75));
+  var key = new THREE.DirectionalLight(0xffffff, .95); key.position.set(-.45, -.75, 1); scene.add(key);
+  var fill = new THREE.DirectionalLight(0xffffff, .35); fill.position.set(.8, .55, .25); scene.add(fill);
+  var grid = new THREE.GridHelper(600, 30, 0x8592a0, 0x8592a0);
+  grid.rotation.x = Math.PI / 2; grid.material.transparent = true; grid.material.opacity = .18; grid.position.set(75, 0, -.2);
+  scene.add(grid);
+
+  function resize() {
+    var r = bench.getBoundingClientRect();
+    renderer.setSize(Math.max(1, r.width), Math.max(1, r.height), false);
+    camera.aspect = Math.max(1, r.width) / Math.max(1, r.height);
+    camera.updateProjectionMatrix();
+  }
+  window.addEventListener('resize', resize);
+  if (window.ResizeObserver) new ResizeObserver(resize).observe(bench);
+
+  /* ---------- data ---------- */
+  var DATA = {}, BUILT = {}, cur = { mod: 'HEAD', k: 0, t0: 0, playing: false, userCam: false };
+  function loadScript(m) {
+    return new Promise(function (res, rej) {
+      if (window.MASCOT_R4 && window.MASCOT_R4[m]) return res(window.MASCOT_R4[m]);
+      var s = document.createElement('script');
+      s.src = m === 'PLATES' ? 'plates.js' : 'parts-' + m + '.js';
+      s.onload = function () { (window.MASCOT_R4 && window.MASCOT_R4[m]) ? res(window.MASCOT_R4[m]) : rej(new Error('no data')); };
+      s.onerror = function () { rej(new Error('load failed')); };
+      document.head.appendChild(s);
+    });
+  }
+  function inflate(b64) {
+    var s = atob(b64), u = new Uint8Array(s.length);
+    for (var i = 0; i < s.length; i++) u[i] = s.charCodeAt(i);
+    if (!window.DecompressionStream) return Promise.reject(new Error('DecompressionStream'));
+    var ds = new DecompressionStream('gzip');
+    return new Response(new Blob([u]).stream().pipeThrough(ds)).arrayBuffer();
+  }
+
+  function build(d, buf) {
+    var root = new THREE.Group(); root.name = d.module;
+    var rigs = {};
+    Object.keys(d.rigs).forEach(function (n) { var g = new THREE.Group(); g.matrixAutoUpdate = false; g.name = n; rigs[n] = g; });
+    Object.keys(d.rigs).forEach(function (n) { var p = d.rigs[n].parent; (p ? rigs[p] : root).add(rigs[n]); });
+    var steps = d.steps.map(function (s) { return s.id; });
+    var K = {}; steps.forEach(function (s, i) { K[s] = i; });
+    var rigKeys = {};
+    Object.keys(d.rigs).forEach(function (n) {
+      rigKeys[n] = Object.keys(d.rigs[n].keys).filter(function (s) { return s in K; })
+        .map(function (s) { return [K[s], d.rigs[n].keys[s]]; }).sort(function (a, b) { return a[0] - b[0]; });
+    });
+    var parts = d.parts.map(function (p) {
+      var pos = new Uint16Array(buf, p.vo, p.vc * 3), f = new Float32Array(p.vc * 3);
+      for (var i = 0; i < p.vc; i++) for (var j = 0; j < 3; j++) f[3 * i + j] = p.lo[j] + pos[3 * i + j] * p.sc[j] - p.ctr[j];
+      var g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.BufferAttribute(f, 3));
+      g.setIndex(new THREE.BufferAttribute(p.w ? new Uint32Array(buf, p.io, p.ic) : new Uint16Array(buf, p.io, p.ic), 1));
+      g.computeVertexNormals(); g.computeBoundingBox();
+      var base = catColor(p.cat, d.module);
+      var mat = new THREE.MeshStandardMaterial({ color: base.clone(), metalness: (CAT[p.cat] || CAT.steel).metal, roughness: (CAT[p.cat] || CAT.steel).rough,
+        polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
+      if (p.cat === 'spot') { mat.transparent = true; mat.opacity = .3; mat.depthWrite = false; }
+      var mesh = new THREE.Mesh(g, mat);
+      mesh.position.set(p.ctr[0], p.ctr[1], p.ctr[2]);
+      mesh.userData = { p: p, base: base, ka: K[p.step], ku: p.until ? K[p.until] : null };
+      var edges = new THREE.LineSegments(new THREE.EdgesGeometry(g, p.vc > 40000 ? 40 : 30),
+        new THREE.LineBasicMaterial({ color: base.clone().multiplyScalar(.42), transparent: true, opacity: .6 }));
+      mesh.add(edges); mesh.userData.edges = edges;
+      if (p.cat === 'tag' && d.tag) mesh.add(tagPlane(d.tag, p));
+      rigs[p.rig].add(mesh);
+      return mesh;
+    });
+    var axle = axleLine(d);
+    root.add(axle);
+    scene.add(root); root.visible = false;
+    return { d: d, root: root, rigs: rigs, rigKeys: rigKeys, parts: parts, steps: steps, K: K, axle: axle };
+  }
+
+  function tagPlane(tag, p) {
+    var c = document.createElement('canvas'); c.width = c.height = 160;
+    var x = c.getContext('2d'); x.fillStyle = '#ffffff'; x.fillRect(0, 0, 160, 160); x.fillStyle = '#000000';
+    tag.cells.forEach(function (row, r) { for (var q = 0; q < 10; q++) if (row[q] === '1') x.fillRect(q * 16, r * 16, 16, 16); });
+    var tex = new THREE.CanvasTexture(c); tex.magFilter = THREE.NearestFilter; tex.minFilter = THREE.NearestFilter; tex.encoding = THREE.sRGBEncoding;
+    var pl = new THREE.Mesh(new THREE.PlaneGeometry(tag.size, tag.size), new THREE.MeshBasicMaterial({ map: tex }));
+    pl.rotation.set(Math.PI / 2, Math.PI / 2, 0);              /* face +x, image upright (+z up), +y to the viewer's left */
+    pl.position.set(tag.center[0] - p.ctr[0], tag.center[1] - p.ctr[1], tag.center[2] - p.ctr[2]);
+    return pl;
+  }
+
+  function axleLine(d) {
+    var g = new THREE.Group();
+    var geo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(d.axle_x, -112, 99), new THREE.Vector3(d.axle_x, 112, 99)]);
+    var line = new THREE.Line(geo, new THREE.LineDashedMaterial({ color: 0x2E9D68, dashSize: 4, gapSize: 3, linewidth: 1 }));
+    line.computeLineDistances(); g.add(line);
+    var zone = new THREE.Mesh(new THREE.PlaneGeometry(d.axle_x, 206), new THREE.MeshBasicMaterial({ color: 0x2E9D68, transparent: true, opacity: .10, depthWrite: false, side: THREE.DoubleSide }));
+    zone.position.set(d.axle_x / 2, 0, 98.8); g.add(zone);
+    g.visible = false;
+    return g;
+  }
+
+  /* ---------- poses (same rules as walkthrough_r4.py) ---------- */
+  function win(t, w) { w = w || [0, 1]; if (w[1] <= w[0]) return t >= w[0] ? 1 : 0; return Math.min(1, Math.max(0, (t - w[0]) / (w[1] - w[0]))); }
+  function ease(s) { return s < .5 ? 2 * s * s : 1 - Math.pow(-2 * s + 2, 2) / 2; }
+  function field(B, rig, f, k, t) {
+    var prev = f === 'off' ? [0, 0, 0] : 0, ks = B.rigKeys[rig];
+    for (var i = 0; i < ks.length; i++) {
+      var ki = ks[i][0], v = ks[i][1];
+      if (!(f in v)) continue;
+      if (ki < k) prev = v[f];
+      else if (ki === k) {
+        var s = ease(win(t, v['t_' + f] || v.t));
+        if (f === 'off') return [prev[0] + (v.off[0] - prev[0]) * s, prev[1] + (v.off[1] - prev[1]) * s, prev[2] + (v.off[2] - prev[2]) * s];
+        return prev + (v[f] - prev) * s;
+      }
+    }
+    return prev;
+  }
+  function rigVisible(B, rig, k, t) {
+    var vis = true, ks = B.rigKeys[rig];
+    for (var i = 0; i < ks.length; i++) {
+      if (!('vis' in ks[i][1]) || ks[i][0] > k) continue;
+      if (ks[i][0] === k && ks[i][1].vis === false) return t < (ks[i][1].t || [0, 1])[1];
+      vis = ks[i][1].vis;
+    }
+    return vis;
+  }
+  var _m = new THREE.Matrix4(), _r = new THREE.Matrix4(), _a = new THREE.Vector3();
+  function rigMatrix(B, n, k, t, clock) {
+    var r = B.d.rigs[n], off = field(B, n, 'off', k, t), deg = field(B, n, 'deg', k, t);
+    var an = r.keys[B.steps[k]];
+    if (an && an.anim && clock != null) deg += an.anim * (.5 - .5 * Math.cos(clock * 1.6));
+    var m = new THREE.Matrix4().makeTranslation(off[0] + r.pivot[0], off[1] + r.pivot[1], off[2] + r.pivot[2]);
+    _a.set(r.axis[0], r.axis[1], r.axis[2]).normalize();
+    m.multiply(_r.makeRotationAxis(_a, deg * Math.PI / 180));
+    m.multiply(_m.makeTranslation(-r.pivot[0], -r.pivot[1], -r.pivot[2]));
+    return m;
+  }
+  function chainVisible(B, n, k, t) { while (n) { if (!rigVisible(B, n, k, t)) return false; n = B.d.rigs[n].parent; } return true; }
+
+  function apply(B, k, t, clock) {
+    Object.keys(B.rigs).forEach(function (n) { B.rigs[n].matrix.copy(rigMatrix(B, n, k, t, clock)); B.rigs[n].matrixWorldNeedsUpdate = true; });
+    var spinAll = B.steps[k] === '2e' || B.steps[k] === '7a';
+    B.parts.forEach(function (mesh) {
+      var u = mesh.userData, p = u.p, vis = true, off = [0, 0, 0], spin = 0;
+      if (k < u.ka || (u.ku != null && k > u.ku)) vis = false;
+      else if (!chainVisible(B, p.rig, k, t)) vis = false;
+      else {
+        if (k === u.ka) {
+          var hasFrm = p.frm[0] || p.frm[1] || p.frm[2];
+          if (hasFrm && t < p.t[0]) vis = false;
+          var s = ease(win(t, p.t));
+          off = [p.frm[0] * (1 - s), p.frm[1] * (1 - s), p.frm[2] * (1 - s)];
+          if (p.spin) spin = (1 - s) * Math.PI * 4;
+        }
+        if (u.ku != null && k === u.ku) {
+          var so = ease(win(t, p.tout));
+          if (t >= p.tout[1]) vis = false;
+          off = [p.to[0] * so, p.to[1] * so, p.to[2] * so];
+        }
+      }
+      mesh.visible = vis;
+      mesh.position.set(p.ctr[0] + off[0], p.ctr[1] + off[1], p.ctr[2] + off[2]);
+      mesh.rotation.set(0, 0, 0);
+      if (spinAll && (p.cat === 'wheel') && clock != null) spin = clock * 5;
+      if (spin && (p.spin || p.cat === 'wheel')) mesh.rotation[(p.spin || 'y')] = spin;
+    });
+    B.axle.visible = B.steps[k] === B.d.axle_step;
+  }
+
+  /* ---------- highlight ---------- */
+  function movingRigs(B, k) {
+    var out = {};
+    Object.keys(B.d.rigs).forEach(function (n) { var v = B.d.rigs[n].keys[B.steps[k]]; if (v && v.vis !== false && (('off' in v) || ('deg' in v) || v.anim) && !(v.t && v.t[1] <= v.t[0])) out[n] = true; });
+    return out;
+  }
+  function inChain(B, n, set) { while (n) { if (set[n]) return true; n = B.d.rigs[n].parent; } return false; }
+  function paint(B, k) {
+    var dimC = new THREE.Color(css('--dim') || '#D3D9E0').convertSRGBToLinear(), mv = movingRigs(B, k), dim = $('btnDim').getAttribute('aria-pressed') === 'true';
+    delete mv.module;
+    B.parts.forEach(function (mesh) {
+      var u = mesh.userData, focus = u.ka === k || (u.ku === k) || inChain(B, u.p.rig, mv);
+      u.focus = focus;
+      var c = u.base.clone();
+      if (!focus && dim) c.lerp(dimC, .72);
+      mesh.material.color.copy(c);
+      if (u.p.cat === 'spot') mesh.material.opacity = focus ? .38 : .12;
+      mesh.material.emissive.setRGB(0, 0, 0);
+      u.edges.material.opacity = focus || !dim ? .62 : .22;
+    });
+  }
+
+  /* ---------- camera ---------- */
+  var camAnim = null;
+  function frame(B, k, instant) {
+    apply(B, k, 1, null); B.root.updateMatrixWorld(true);
+    var box = new THREE.Box3(), s = B.d.steps[k], any = false;
+    B.parts.forEach(function (mesh) {
+      if (!mesh.visible) return;
+      if (s.fit !== 'all' && !mesh.userData.focus) return;
+      var b = mesh.geometry.boundingBox.clone().applyMatrix4(mesh.matrixWorld); box.union(b); any = true;
+    });
+    if (!any) B.parts.forEach(function (mesh) { if (mesh.visible) { box.union(mesh.geometry.boundingBox.clone().applyMatrix4(mesh.matrixWorld)); any = true; } });
+    var c = box.getCenter(new THREE.Vector3()), r = Math.max(box.getSize(new THREE.Vector3()).length() / 2, s.fit === 'all' ? 60 : 42);
+    var dir = new THREE.Vector3(s.view[0], s.view[1], s.view[2]).normalize();
+    var aspect = Math.max(.6, Math.min(1.8, camera.aspect));
+    var dist = r / Math.sin(THREE.MathUtils.degToRad(camera.fov / 2)) * (aspect < 1 ? 1.3 / aspect : 1.25) * (s.fit === 'all' ? 1 : 1.12);
+    var to = { p: c.clone().add(dir.multiplyScalar(dist)), t: c };
+    cur.camTo = to;
+    if (instant || reduced) { camera.position.copy(to.p); controls.target.copy(to.t); controls.update(); camAnim = null; return; }
+    camAnim = { p0: camera.position.clone(), t0: controls.target.clone(), to: to, start: performance.now() };
+  }
+
+  /* ---------- callouts ---------- */
+  var overlay = $('overlay'), callouts = [];
+  function clusterCallouts(B, k) {
+    apply(B, k, 1, null); B.root.updateMatrixWorld(true);
+    var groups = {};
+    B.parts.forEach(function (mesh) {
+      var u = mesh.userData;
+      if (u.ka !== k || !mesh.visible) return;
+      var w = new THREE.Vector3(); mesh.getWorldPosition(w);
+      (groups[u.p.label] = groups[u.p.label] || []).push(w);
+    });
+    var out = [];
+    Object.keys(groups).forEach(function (label) {
+      var pts = groups[label], used = pts.map(function () { return false; });
+      for (var i = 0; i < pts.length; i++) {
+        if (used[i]) continue;
+        var cl = [pts[i]]; used[i] = true;
+        for (var grow = true; grow;) {
+          grow = false;
+          for (var j = 0; j < pts.length; j++) if (!used[j] && cl.some(function (q) { return q.distanceTo(pts[j]) < 45; })) { cl.push(pts[j]); used[j] = true; grow = true; }
+        }
+        var c = new THREE.Vector3(); cl.forEach(function (q) { c.add(q); }); c.multiplyScalar(1 / cl.length);
+        out.push({ label: label, n: cl.length, at: c });
+      }
+    });
+    return out;
+  }
+  function showCallouts(list) {
+    overlay.innerHTML = ''; callouts = [];
+    if ($('btnLabels').getAttribute('aria-pressed') !== 'true') return;
+    list.forEach(function (c) {
+      var el = document.createElement('div'); el.className = 'callout dot';
+      el.textContent = c.label; if (c.n > 1) { var b = document.createElement('b'); b.textContent = '×' + c.n; el.appendChild(b); }
+      overlay.appendChild(el); callouts.push({ el: el, at: c.at });
+    });
+  }
+  var axleTag = null;
+  function placeOverlay() {
+    var r = bench.getBoundingClientRect(), placed = [];
+    callouts.forEach(function (c) {
+      var v = c.at.clone().project(camera);
+      var x = (v.x * .5 + .5) * r.width, y = (-v.y * .5 + .5) * r.height - 12;
+      for (var tries = 0; tries < 8; tries++) {
+        var hit = placed.some(function (q) { return Math.abs(q[0] - x) < 120 && Math.abs(q[1] - y) < 24; });
+        if (!hit) break; y -= 26;
+      }
+      placed.push([x, y]);
+      var half = c.el.offsetWidth / 2 + 6;
+      x = Math.max(half, Math.min(r.width - half, x));          /* keep the label inside the bench */
+      c.el.style.left = x + 'px'; c.el.style.top = Math.max(c.el.offsetHeight + 4, y) + 'px';
+      c.el.style.display = v.z < 1 ? '' : 'none';
+    });
+    var B = cur.mod === 'TRAIN' ? null : BUILT[cur.mod];
+    if (B && B.axle.visible) {
+      if (!axleTag) { axleTag = document.createElement('div'); axleTag.className = 'axle-tag'; axleTag.textContent = '바퀴 축 x 75 · 이 앞(머리 쪽)에 새 부품'; }
+      if (!axleTag.parentNode) overlay.appendChild(axleTag);
+      var a = new THREE.Vector3(B.d.axle_x, 112, 99).applyMatrix4(B.root.matrixWorld).project(camera);
+      axleTag.style.left = ((a.x * .5 + .5) * r.width) + 'px'; axleTag.style.top = ((-a.y * .5 + .5) * r.height - 8) + 'px';
+    } else if (axleTag && axleTag.parentNode) axleTag.parentNode.removeChild(axleTag);
+  }
+
+  /* ---------- panel ---------- */
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var SEV = { blocker: '막힘', major: '큼', minor: '작음', note: '참고' };
+  function findingHtml(f) {
+    var st = f.status === 'fixed' ? '고침' : '남음';
+    return '<div class="finding ' + esc(f.status === 'fixed' ? 'fixed' : 'open ' + f.severity) + '"><div class="ft"><span class="st">' + st + ' · ' + esc(SEV[f.severity] || f.severity) +
+      '</span>' + esc(f.title) + '</div>' + (f.detail ? '<div>' + esc(f.detail) + '</div>' : '') + (f.fix ? '<div class="fx">' + esc(f.fix) + '</div>' : '') + '</div>';
+  }
+  function stepFlags(B, sid) {
+    var w = (B.d.walk && B.d.walk.steps && B.d.walk.steps[sid]) || [];
+    if (w.some(function (c) { return c[0] === 'stop'; })) return 'stop';
+    var f = (B.d.findings || []).filter(function (x) { return x.step === sid && x.status !== 'fixed'; });
+    if (f.some(function (x) { return x.severity === 'blocker'; })) return 'stop';
+    if (f.length || w.some(function (c) { return c[0] === 'warn'; })) return 'warn';
+    return '';
+  }
+  function rail(B) {
+    var html = '', last = null;
+    B.d.steps.forEach(function (s, i) {
+      var g = s.id.charAt(0);
+      if (g !== last) { html += '<div class="grp">' + esc(GROUPS[g] || g) + '</div>'; last = g; }
+      var fl = stepFlags(B, s.id);
+      html += '<button type="button" data-k="' + i + '"' + (i === cur.k ? ' aria-current="step"' : '') + '><span class="sid">' + esc(s.id) + '</span><span>' + esc(s.title) +
+        '</span>' + (fl ? '<i class="flag ' + fl + '" title="검토 의견"></i>' : '<i></i>') + '</button>';
+    });
+    $('rail').innerHTML = html;
+    var rl = $('rail'), on = rl.querySelector('[aria-current="step"]');
+    if (on) {                                   /* scroll the list only, never the page */
+      var top = on.offsetTop - rl.offsetTop, bottom = top + on.offsetHeight;
+      if (top < rl.scrollTop + 8) rl.scrollTop = Math.max(0, top - 40);
+      else if (bottom > rl.scrollTop + rl.clientHeight - 8) rl.scrollTop = bottom - rl.clientHeight + 40;
+    }
+  }
+  function panel(B, k) {
+    var s = B.d.steps[k];
+    $('stepNum').textContent = '단계 ' + s.id;
+    $('stepMod').textContent = '· ' + KO[B.d.module];
+    $('stepTitle').textContent = s.title;
+    $('stepText').innerHTML = s.text.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+    var cnt = {}, order = [];
+    B.parts.forEach(function (mesh) {
+      var u = mesh.userData; if (u.ka !== k) return;
+      if (!cnt[u.p.label]) { cnt[u.p.label] = { n: 0, c: u.base }; order.push(u.p.label); }
+      cnt[u.p.label].n++;
+    });
+    var mv = movingRigs(B, k); delete mv.module;
+    var movingNames = { motorL: '모터+바퀴 L', motorR: '모터+바퀴 R', capL: '캡 L', capR: '캡 R', gate: '게이트 묶음', gateBody: '게이트(판+힌지)', gateWheel: '서보 휠+키퍼',
+      hook: '서보+후크', hookBundle: '후크+휠+키퍼', c1: 'C1+라이다 판', roof: '지붕(+기둥)' };
+    var chips = order.map(function (l) { return '<span class="chip"><i style="background:#' + cnt[l].c.clone().convertLinearToSRGB().getHexString() + '"></i>' + esc(l) + (cnt[l].n > 1 ? ' <b>×' + cnt[l].n + '</b>' : '') + '</span>'; });
+    Object.keys(mv).forEach(function (n) { if (movingNames[n] && !(B.d.rigs[n].keys[s.id] || {}).anim) chips.push('<span class="chip"><i style="background:var(--ink-3)"></i>움직임: ' + esc(movingNames[n]) + '</span>'); });
+    Object.keys(B.d.rigs).forEach(function (n) { var v = B.d.rigs[n].keys[s.id]; if (v && v.vis === false && movingNames[n]) chips.push('<span class="chip"><i style="background:var(--ink-3)"></i>따로 둠: ' + esc(movingNames[n]) + '</span>'); });
+    var gone = {}; B.parts.forEach(function (mesh) { var u = mesh.userData; if (u.ku === k) gone[u.p.label] = (gone[u.p.label] || 0) + 1; });
+    Object.keys(gone).forEach(function (l) { chips.push('<span class="chip"><i style="background:var(--ink-3)"></i>빼기: ' + esc(l) + (gone[l] > 1 ? ' <b>×' + gone[l] + '</b>' : '') + '</span>'); });
+    $('stepParts').innerHTML = chips.join('') || '<span class="chip">새 부품 없음</span>';
+    var checks = (B.d.walk && B.d.walk.steps && B.d.walk.steps[s.id]) || null;
+    $('stepChecks').innerHTML = checks && checks.length ? checks.map(function (c) {
+      return '<div class="check ' + c[0] + '"><span class="ic">' + (c[0] === 'ok' ? '✓' : c[0] === 'warn' ? '!' : '✕') + '</span><span>' + esc(c[1]) + '</span></div>';
+    }).join('') : '<div class="check"><span class="ic">·</span><span>검사 결과 없음</span></div>';
+    var fs = (B.d.findings || []).filter(function (x) { return x.step === s.id; });
+    $('stepFindings').innerHTML = fs.length ? '<div class="lbl">조립 검토에서 나온 것</div>' + fs.map(findingHtml).join('') : '';
+    $('progress').textContent = (k + 1) + ' / ' + B.d.steps.length;
+    $('btnPrev').disabled = k === 0; $('btnNext').disabled = k === B.d.steps.length - 1;
+    rail(B);
+  }
+
+  /* ---------- run a step ---------- */
+  function go(k, opts) {
+    var B = BUILT[cur.mod]; if (!B || cur.mod === 'TRAIN') return;
+    k = Math.max(0, Math.min(B.d.steps.length - 1, k));
+    cur.k = k;
+    paint(B, k);
+    panel(B, k);
+    frame(B, k, opts && opts.instantCam);
+    var list = clusterCallouts(B, k);
+    overlay.innerHTML = ''; callouts = [];
+    cur.pending = list;
+    cur.t0 = performance.now(); cur.playing = !reduced;
+    apply(B, k, reduced ? 1 : 0, 0);
+    if (reduced) showCallouts(list);
+    var name = B.d.letter.toLowerCase() + '-' + B.d.steps[k].id;
+    if (location.hash !== '#' + name) { cur.ownHash = name; history.replaceState(null, '', '#' + name); }
+  }
+
+  function tick(now) {
+    requestAnimationFrame(tick);
+    var B = cur.mod === 'TRAIN' ? null : BUILT[cur.mod];
+    if (camAnim) {
+      var s = ease(Math.min(1, (now - camAnim.start) / CAM_DUR));
+      camera.position.lerpVectors(camAnim.p0, camAnim.to.p, s); controls.target.lerpVectors(camAnim.t0, camAnim.to.t, s);
+      if (s >= 1) camAnim = null;
+    }
+    if (B && B.root.visible) {
+      var clock = (now - cur.t0) / 1000;
+      if (cur.playing) {
+        var t = Math.min(1, (now - cur.t0) / DUR);
+        apply(B, cur.k, t, clock);
+        var pulse = .5 + .5 * Math.sin(clock * 6);
+        B.parts.forEach(function (mesh) { if (mesh.userData.focus && mesh.userData.ka === cur.k) mesh.material.emissive.setRGB(.30 * pulse * (1 - t * .7), .12 * pulse * (1 - t * .7), .03 * pulse); });
+        if (t >= 1) { cur.playing = false; showCallouts(cur.pending || []); B.parts.forEach(function (m) { m.material.emissive.setRGB(0, 0, 0); }); }
+      } else {
+        var st = B.d.steps[cur.k].id;
+        if (st === '2e' || st === '7a' || st === '7b' || st === '7c') apply(B, cur.k, 1, clock);
+      }
+    }
+    controls.update();
+    renderer.render(scene, camera);
+    placeOverlay();
+  }
+
+  /* ---------- the docked train ---------- */
+  function ensure(mod) {
+    if (BUILT[mod]) return Promise.resolve(BUILT[mod]);
+    return loadScript(mod).then(function (d) { DATA[mod] = d; return inflate(d.bin).then(function (buf) { BUILT[mod] = build(d, buf); return BUILT[mod]; }); });
+  }
+  function showTrain() {
+    cur.mod = 'TRAIN'; cur.playing = false; overlay.innerHTML = ''; callouts = [];
+    setTabs('TRAIN'); if (PL) PL.root.visible = false; grid.visible = true;
+    $('loading').hidden = false; $('loading').textContent = '세 모듈을 불러오는 중…';
+    return MODS.reduce(function (pr, m) { return pr.then(function () { return ensure(m); }); }, Promise.resolve()).then(function () {
+      $('loading').hidden = true;
+      var box = new THREE.Box3();
+      MODS.forEach(function (m) {
+        var B = BUILT[m], last = B.d.steps.length - 1;
+        B.root.position.set(B.d.dx, 0, 0); B.root.visible = true;
+        apply(B, last, 1, null); B.axle.visible = false;
+        B.parts.forEach(function (mesh) { mesh.material.color.copy(mesh.userData.base); mesh.material.emissive.setRGB(0, 0, 0); mesh.userData.edges.material.opacity = .62; });
+        B.root.updateMatrixWorld(true);
+        B.parts.forEach(function (mesh) { if (mesh.visible) box.union(mesh.geometry.boundingBox.clone().applyMatrix4(mesh.matrixWorld)); });
+      });
+      var c = box.getCenter(new THREE.Vector3()), r = box.getSize(new THREE.Vector3()).length() / 2;
+      var dir = new THREE.Vector3(-.75, -1, .62).normalize();
+      camAnim = { p0: camera.position.clone(), t0: controls.target.clone(), to: { p: c.clone().add(dir.multiplyScalar(r / Math.sin(THREE.MathUtils.degToRad(camera.fov / 2)) * 1.05)), t: c }, start: performance.now() };
+      grid.position.set(225, 0, -.2);
+      $('stepNum').textContent = '완성'; $('stepMod').textContent = '· H + C + A';
+      $('stepTitle').textContent = '세 모듈 연결';
+      $('stepText').innerHTML = ['머리(H)의 후크가 가슴(C) 앞의 캐치 바에, 가슴의 후크가 배(A) 앞의 캐치 바에 걸립니다.',
+        'H와 C 뒤쪽 태그 판의 AprilTag(ID 10, 20)는 뒤 모듈의 앞 카메라가 봅니다.',
+        '모듈마다 바퀴 두 개와 스키드로 섭니다. 무게중심이 바퀴 축보다 앞에 오도록 UBEC을 앞쪽에 두었습니다(실제 무게로 확인 필요).'].map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+      var cnt = {};
+      MODS.forEach(function (m) { BUILT[m].parts.forEach(function (mesh) { var u = mesh.userData; if (u.ku != null) return; var c2 = CAT[u.p.cat] ? CAT[u.p.cat].name : u.p.cat; cnt[c2] = (cnt[c2] || 0) + 1; }); });
+      $('stepParts').innerHTML = Object.keys(cnt).map(function (k2) { return '<span class="chip">' + esc(k2) + ' <b>×' + cnt[k2] + '</b></span>'; }).join('');
+      var hard = allFindings().filter(function (x) { return x.status !== 'fixed' && (x.severity === 'blocker' || x.severity === 'major'); }).length;
+      $('stepChecks').innerHTML = '<div class="check ' + (hard ? 'warn' : 'ok') + '"><span class="ic">' + (hard ? '!' : '✓') + '</span><span>' +
+        (hard ? '남은 확인 ' + hard + '건(실측·소프트웨어 설정): 위 "검토 결과"' : '검토 결과는 위 "검토 결과"에') + '</span></div>';
+      $('stepFindings').innerHTML = '';
+      $('progress').textContent = '—'; $('btnPrev').disabled = true; $('btnNext').disabled = true; $('rail').innerHTML = ''; $('rail').hidden = true;
+      if (location.hash !== '#train') { cur.ownHash = 'train'; history.replaceState(null, '', '#train'); }
+      auditBadge();
+    }).catch(function (e) { $('loading').hidden = false; $('loading').textContent = '형상을 불러오지 못했습니다 (' + e.message + ').'; });
+  }
+
+  /* ---------- module switch ---------- */
+  function show(mod, k, instant) {
+    if (mod === 'TRAIN') return showTrain();
+    if (mod === 'PLATES') return showPlates(k || 0, instant);
+    cur.mod = mod;
+    $('rail').hidden = false;
+    if (PL) PL.root.visible = false;
+    grid.visible = true; grid.position.set(75, 0, -.2);
+    setTabs(mod);
+    MODS.forEach(function (m) { if (BUILT[m]) { BUILT[m].root.visible = m === mod; BUILT[m].root.position.set(0, 0, 0); } });
+    if (BUILT[mod]) { BUILT[mod].root.visible = true; go(k || 0, { instantCam: instant }); return Promise.resolve(); }
+    $('loading').hidden = false; $('loading').textContent = KO[mod] + ' 형상을 불러오는 중…';
+    return loadScript(mod).then(function (d) { DATA[mod] = d; return inflate(d.bin).then(function (buf) { BUILT[mod] = build(d, buf); }); })
+      .then(function () { $('loading').hidden = true; if (cur.mod === mod) { BUILT[mod].root.visible = true; go(k || 0, { instantCam: true }); } auditBadge(); })
+      .catch(function (e) { $('loading').hidden = false; $('loading').textContent = '형상을 불러오지 못했습니다 (' + e.message + '). 최신 Chrome·Safari·Firefox에서 열어 주세요.'; });
+  }
+  function fromHash() {
+    var h = (location.hash || '').replace('#', '');
+    var m = /^([hca])-([0-9][a-z]?)$/.exec(h);
+    if (!m) return null;
+    var mod = { h: 'HEAD', c: 'CHEST', a: 'ABDOMEN' }[m[1]];
+    return { mod: mod, sid: m[2] };
+  }
+  function openHash() {
+    if ((location.hash || '') === '#train') return showTrain();
+    if ((location.hash || '').indexOf('#plate-') === 0) return showPlates(location.hash.slice(7), true);
+    var h = fromHash();
+    if (!h) return show('HEAD', 0, true);
+    return show(h.mod, 0, true).then(function () {
+      var B = BUILT[h.mod]; if (!B) return;
+      var k = B.K[h.sid]; if (k != null && k !== cur.k) go(k, { instantCam: true });
+    });
+  }
+  window.addEventListener('hashchange', function () {
+    var h = (location.hash || '').replace('#', '');
+    if (h === cur.ownHash) return;
+    openHash();
+  });
+
+  /* ---------- print plates (the 3MF files as placed: what the printer gets) ---------- */
+  var PL = null;
+  function setTabs(mod) { MODS.concat(['TRAIN', 'PLATES']).forEach(function (m) { $('tab-' + m).setAttribute('aria-pressed', String(m === mod)); }); }
+  function buildPlates(d, buf) {
+    var root = new THREE.Group(); root.visible = false; scene.add(root);
+    var S = d.bed;
+    var groups = d.plates.map(function (pl) {
+      var g = new THREE.Group(); g.visible = false; root.add(g);
+      var bed = new THREE.Mesh(new THREE.BoxGeometry(S, S, 1.5), new THREE.MeshStandardMaterial({ color: new THREE.Color('#3B434C').convertSRGBToLinear(), metalness: .15, roughness: .85 }));
+      bed.position.set(S / 2, S / 2, -.76); g.add(bed);
+      var gr = new THREE.GridHelper(S, 11, 0x8592a0, 0x8592a0); gr.rotation.x = Math.PI / 2; gr.position.set(S / 2, S / 2, .03);
+      gr.material.transparent = true; gr.material.opacity = .35; g.add(gr);
+      var e = 5, pts = [[e, e], [S - e, e], [S - e, S - e], [e, S - e], [e, e]].map(function (q) { return new THREE.Vector3(q[0], q[1], .06); });
+      var ln = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineDashedMaterial({ color: 0xC8551F, dashSize: 4, gapSize: 3 }));
+      ln.computeLineDistances(); g.add(ln);
+      var meshes = pl.parts.map(function (p) {
+        var pos = new Uint16Array(buf, p.vo, p.vc * 3), f = new Float32Array(p.vc * 3);
+        for (var i = 0; i < p.vc; i++) for (var j = 0; j < 3; j++) f[3 * i + j] = p.lo[j] + pos[3 * i + j] * p.sc[j] - p.ctr[j];
+        var geo = new THREE.BufferGeometry();
+        geo.setAttribute('position', new THREE.BufferAttribute(f, 3));
+        geo.setIndex(new THREE.BufferAttribute(p.w ? new Uint32Array(buf, p.io, p.ic) : new Uint16Array(buf, p.io, p.ic), 1));
+        geo.computeVertexNormals(); geo.computeBoundingBox();
+        var base = p.cat === 'prop' ? new THREE.Color(pl.col).convertSRGBToLinear() : catColor(p.cat, p.mod || 'HEAD');
+        var c = CAT[p.cat] || CAT.print;
+        var mesh = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: base, metalness: c.metal, roughness: c.rough, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 }));
+        mesh.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo, 30), new THREE.LineBasicMaterial({ color: base.clone().multiplyScalar(.42), transparent: true, opacity: .6 })));
+        mesh.position.set(p.ctr[0], p.ctr[1], p.ctr[2]);
+        mesh.userData = { p: p, base: base };
+        g.add(mesh);
+        return mesh;
+      });
+      return { g: g, pl: pl, meshes: meshes };
+    });
+    return { d: d, root: root, groups: groups, i: 0 };
+  }
+  function ensurePlates() {
+    if (PL) return Promise.resolve(PL);
+    return loadScript('PLATES').then(function (d) { return inflate(d.bin).then(function (buf) { PL = PL || buildPlates(d, buf); return PL; }); });
+  }
+  function showPlates(want, instant) {
+    cur.mod = 'PLATES'; cur.playing = false; overlay.innerHTML = ''; callouts = []; cur.pending = [];
+    setTabs('PLATES');
+    MODS.forEach(function (m) { if (BUILT[m]) BUILT[m].root.visible = false; });
+    grid.visible = false; $('rail').hidden = false;
+    $('loading').hidden = false; $('loading').textContent = '출력판을 불러오는 중…';
+    return ensurePlates().then(function (P) {
+      $('loading').hidden = true;
+      if (cur.mod !== 'PLATES') return;
+      P.root.visible = true;
+      var j = typeof want === 'string' ? P.groups.map(function (q) { return q.pl.id; }).indexOf(want) : want;
+      plateGo(j >= 0 ? j : 0, instant);
+    }).catch(function (e) { $('loading').hidden = false; $('loading').textContent = '출력판을 불러오지 못했습니다 (' + e.message + ').'; });
+  }
+  function plateRail(P) {
+    var html = '', last = null;
+    P.groups.forEach(function (q, j) {
+      if (q.pl.group !== last) { html += '<div class="grp">' + esc(q.pl.group) + '</div>'; last = q.pl.group; }
+      html += '<button type="button" data-p="' + j + '"' + (j === P.i ? ' aria-current="step"' : '') + '><span class="sid">' + (j + 1) + '</span><span>' + esc(q.pl.title) + '</span>' +
+        (q.pl.col ? '<i class="flag" style="background:' + esc(q.pl.col) + '"></i>' : '<i></i>') + '</button>';
+    });
+    $('rail').innerHTML = html;
+  }
+  function plateGo(i, instant) {
+    var P = PL; if (!P || cur.mod !== 'PLATES') return;
+    i = Math.max(0, Math.min(P.groups.length - 1, i)); P.i = i;
+    P.groups.forEach(function (q, j) { q.g.visible = j === i; });
+    var G = P.groups[i], pl = G.pl, S = P.d.bed;
+    $('stepNum').textContent = '출력판 ' + (i + 1); $('stepMod').textContent = '· ' + pl.group;
+    $('stepTitle').textContent = pl.title;
+    $('stepText').innerHTML = pl.notes.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+    var cnt = {}, order = [];
+    G.meshes.forEach(function (m) { var l = m.userData.p.label; if (!cnt[l]) { cnt[l] = { n: 0, c: m.userData.base }; order.push(l); } cnt[l].n++; });
+    $('stepParts').innerHTML = order.map(function (l) { return '<span class="chip"><i style="background:#' + cnt[l].c.clone().convertLinearToSRGB().getHexString() + '"></i>' + esc(l) + (cnt[l].n > 1 ? ' <b>×' + cnt[l].n + '</b>' : '') + '</span>'; }).join('');
+    var lines = [S + ' × ' + S + ' mm 판, 배율 100% · 조각 ' + pl.parts.length + '개 · 가장 높은 것 ' + pl.tallest + ' mm',
+                 '판 끝까지 ' + pl.edge + ' mm 이상' + (pl.gap != null ? ' · 조각 사이 ' + pl.gap + ' mm 이상' : '') + ' (규칙: 5 mm · 8 mm)',
+                 '파일: ' + pl.file];
+    $('stepChecks').innerHTML = lines.map(function (x) { return '<div class="check ok"><span class="ic">✓</span><span>' + esc(x) + '</span></div>'; }).join('');
+    $('stepFindings').innerHTML = '';
+    $('progress').textContent = (i + 1) + ' / ' + P.groups.length;
+    $('btnPrev').disabled = i === 0; $('btnNext').disabled = i === P.groups.length - 1;
+    plateRail(P);
+    var c = new THREE.Vector3(S / 2, S / 2, Math.max(10, pl.tallest) / 2), r = Math.sqrt(2 * S * S + pl.tallest * pl.tallest) / 2;
+    var aspect = Math.max(.6, Math.min(1.8, camera.aspect));
+    var dist = r / Math.sin(THREE.MathUtils.degToRad(camera.fov / 2)) * (aspect < 1 ? 1.1 / aspect : 1.02);
+    var to = { p: c.clone().add(new THREE.Vector3(-.3, -1, 1.25).normalize().multiplyScalar(dist)), t: c };
+    if (instant || reduced) { camera.position.copy(to.p); controls.target.copy(to.t); controls.update(); camAnim = null; }
+    else camAnim = { p0: camera.position.clone(), t0: controls.target.clone(), to: to, start: performance.now() };
+    var list = G.meshes.map(function (m) { var p = m.userData.p; return { label: p.label, n: 1, at: new THREE.Vector3(p.ctr[0], p.ctr[1], p.ctr[2] + p.size[2] / 2) }; });
+    cur.pending = list; showCallouts(list);
+    var name = 'plate-' + pl.id;
+    if (location.hash !== '#' + name) { cur.ownHash = name; history.replaceState(null, '', '#' + name); }
+  }
+
+  /* ---------- audit dialog ---------- */
+  function allFindings() {
+    var out = [], seen = {};
+    MODS.forEach(function (m) { if (DATA[m] && DATA[m].findings) DATA[m].findings.forEach(function (f) { if (seen[f.id]) return; seen[f.id] = true; out.push(Object.assign({ mod: m }, f)); }); });
+    return out;
+  }
+  function auditBadge() {
+    var f = allFindings(), open = f.filter(function (x) { return x.status !== 'fixed'; }).length, fixed = f.length - open;
+    var any = DATA[cur.mod] && DATA[cur.mod].audit_summary;
+    $('auditBadge').innerHTML = !any ? '' : '<span class="badge ok">고침 ' + fixed + '</span> ' + (open ? '<span class="badge warn">남은 확인 ' + open + '</span>' : '');
+  }
+  $('btnAudit').addEventListener('click', function () {
+    var one = MODS.indexOf(cur.mod) >= 0, d = DATA[cur.mod] || DATA.HEAD || DATA.CHEST || DATA.ABDOMEN, body = '';
+    if (d && d.audit_summary) body += d.audit_summary.map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
+    var f = one ? ((d && d.findings) || []) : allFindings();
+    var open = f.filter(function (x) { return x.status !== 'fixed'; }), fixed = f.filter(function (x) { return x.status === 'fixed'; });
+    body += open.length ? '<h3 style="font-size:14px;margin-top:6px">남은 확인 ' + open.length + '</h3>' + open.map(function (x) { return findingHtml(Object.assign({}, x, { title: '단계 ' + x.step + ' · ' + x.title })); }).join('') : '';
+    body += fixed.length ? '<h3 style="font-size:14px;margin-top:10px">고친 것 ' + fixed.length + '</h3>' + fixed.map(function (x) { return findingHtml(Object.assign({}, x, { title: '단계 ' + x.step + ' · ' + x.title })); }).join('') : '';
+    if (!f.length) body += '<p>이 모듈의 검토 의견이 아직 없습니다.</p>';
+    $('auditBody').innerHTML = body;
+    $('dlgAudit').showModal();
+  });
+  $('btnLegend').addEventListener('click', function () {
+    var mod = MODS.indexOf(cur.mod) >= 0 ? cur.mod : 'HEAD';
+    $('legendBody').innerHTML = Object.keys(CAT).map(function (c) { return '<span><i style="background:#' + catHex(c, mod).getHexString() + '"></i>' + esc(CAT[c].name) + '</span>'; }).join('');
+    $('dlgLegend').showModal();
+  });
+  document.querySelectorAll('dialog [data-close]').forEach(function (b) { b.addEventListener('click', function () { b.closest('dialog').close(); }); });
+
+  /* ---------- controls ---------- */
+  MODS.concat(['TRAIN', 'PLATES']).forEach(function (m) { $('tab-' + m).addEventListener('click', function () { if (m !== cur.mod) show(m, 0); }); });
+  function step(dk) { if (cur.mod === 'PLATES') { if (PL) plateGo(PL.i + dk); } else go(cur.k + dk); }
+  $('btnPrev').addEventListener('click', function () { step(-1); });
+  $('btnNext').addEventListener('click', function () { step(1); });
+  $('btnReplay').addEventListener('click', function () { step(0); });
+  $('btnView').addEventListener('click', function () { if (cur.mod === 'TRAIN') return showTrain(); if (cur.mod === 'PLATES') return step(0); var B = BUILT[cur.mod]; if (B) frame(B, cur.k, false); });
+  $('rail').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-k], button[data-p]'); if (!b) return;
+    if (b.hasAttribute('data-p')) plateGo(+b.getAttribute('data-p')); else go(+b.getAttribute('data-k'));
+  });
+  function toggle(id, after) { $(id).addEventListener('click', function () { var on = $(id).getAttribute('aria-pressed') !== 'true'; $(id).setAttribute('aria-pressed', String(on)); after(on); }); }
+  toggle('btnDim', function () { var B = cur.mod === 'TRAIN' ? null : BUILT[cur.mod]; if (B) paint(B, cur.k); });
+  toggle('btnLabels', function () { if (cur.playing) return; showCallouts(cur.pending || []); });
+  window.addEventListener('keydown', function (e) {
+    if (e.target.closest && e.target.closest('input, textarea, dialog')) return;
+    if (e.key === 'ArrowRight') { step(1); e.preventDefault(); }
+    if (e.key === 'ArrowLeft') { step(-1); e.preventDefault(); }
+  });
+  function retheme() { var B = cur.mod === 'TRAIN' ? null : BUILT[cur.mod]; if (B) paint(B, cur.k); }
+  if (window.matchMedia) { var mq = window.matchMedia('(prefers-color-scheme: dark)'); if (mq.addEventListener) mq.addEventListener('change', retheme); }
+  new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+  resize();
+  requestAnimationFrame(tick);
+  openHash();
+})();
+</script>

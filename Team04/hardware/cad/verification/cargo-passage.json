@@ -1,0 +1,908 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "checks": 72,
+  "failures": 23,
+  "rows": [
+    {
+      "configuration": "three",
+      "length": 110,
+      "yaw_deg": 0,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 110,
+      "yaw_deg": 0,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 110,
+      "yaw_deg": 0,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 110,
+      "yaw_deg": 3,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 110,
+      "yaw_deg": 3,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 110,
+      "yaw_deg": 3,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 110,
+      "yaw_deg": 5,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 110,
+      "yaw_deg": 5,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 110,
+      "yaw_deg": 5,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 110,
+      "yaw_deg": 10,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 110,
+      "yaw_deg": 10,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 110,
+      "yaw_deg": 10,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 220,
+      "yaw_deg": 0,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 220,
+      "yaw_deg": 0,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 220,
+      "yaw_deg": 0,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 220,
+      "yaw_deg": 3,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 220,
+      "yaw_deg": 3,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 220,
+      "yaw_deg": 3,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 220,
+      "yaw_deg": 5,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 220,
+      "yaw_deg": 5,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 220,
+      "yaw_deg": 5,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 220,
+      "yaw_deg": 10,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 2626.521224210455
+        },
+        {
+          "part": "CHEST_lower_R",
+          "volume_mm3": 1482.773655358008
+        },
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 65.44575143057797
+        }
+      ]
+    },
+    {
+      "configuration": "three",
+      "length": 220,
+      "yaw_deg": 10,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 1650.51789866651
+        },
+        {
+          "part": "CHEST_lower_R",
+          "volume_mm3": 31.18259703996597
+        },
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 1681.7004957060788
+        }
+      ]
+    },
+    {
+      "configuration": "three",
+      "length": 220,
+      "yaw_deg": 10,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 65.44575143058067
+        },
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 4096.713064250396
+        }
+      ]
+    },
+    {
+      "configuration": "three",
+      "length": 330,
+      "yaw_deg": 0,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 330,
+      "yaw_deg": 0,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 330,
+      "yaw_deg": 0,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 330,
+      "yaw_deg": 3,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 330,
+      "yaw_deg": 3,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 330,
+      "yaw_deg": 3,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 330,
+      "yaw_deg": 5,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 1293.5564369670442
+        }
+      ]
+    },
+    {
+      "configuration": "three",
+      "length": 330,
+      "yaw_deg": 5,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "three",
+      "length": 330,
+      "yaw_deg": 5,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": [
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 1293.5564369670278
+        }
+      ]
+    },
+    {
+      "configuration": "three",
+      "length": 330,
+      "yaw_deg": 10,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": [
+        {
+          "part": "HEAD_structure_FF_M3_L50_92_-53",
+          "volume_mm3": 319.5504173739312
+        },
+        {
+          "part": "HEAD_lower_M3x8_92_-53",
+          "volume_mm3": 86.06279450085343
+        },
+        {
+          "part": "HEAD_structure_FF_M3_L50_112_-53",
+          "volume_mm3": 0.5932476364168017
+        },
+        {
+          "part": "HEAD_lower_M3x8_112_-53",
+          "volume_mm3": 0.25012309987410186
+        },
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 11655.997169943766
+        },
+        {
+          "part": "CHEST_lower_R",
+          "volume_mm3": 1482.7736553580055
+        },
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 7220.22031517619
+        }
+      ]
+    },
+    {
+      "configuration": "three",
+      "length": 330,
+      "yaw_deg": 10,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": [
+        {
+          "part": "HEAD_structure_FF_M3_L50_92_-53",
+          "volume_mm3": 26.385023738972976
+        },
+        {
+          "part": "HEAD_lower_M3x8_92_-53",
+          "volume_mm3": 4.362136035081471
+        },
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 10052.226242540808
+        },
+        {
+          "part": "CHEST_lower_R",
+          "volume_mm3": 31.18259703996621
+        },
+        {
+          "part": "ABDOMEN_structure_FF_M3_L50_92_53",
+          "volume_mm3": 228.2734040968331
+        },
+        {
+          "part": "ABDOMEN_lower_M3x8_92_53",
+          "volume_mm3": 54.80960395566536
+        },
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 10067.531910610076
+        }
+      ]
+    },
+    {
+      "configuration": "three",
+      "length": 330,
+      "yaw_deg": 10,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 7220.220315178492
+        },
+        {
+          "part": "ABDOMEN_structure_FF_M3_L50_92_53",
+          "volume_mm3": 516.3297933641857
+        },
+        {
+          "part": "ABDOMEN_lower_M3x8_92_53",
+          "volume_mm3": 119.39176595820744
+        },
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 13118.491787472665
+        }
+      ]
+    },
+    {
+      "configuration": "two",
+      "length": 110,
+      "yaw_deg": 0,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 110,
+      "yaw_deg": 0,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 110,
+      "yaw_deg": 0,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 110,
+      "yaw_deg": 3,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 110,
+      "yaw_deg": 3,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 110,
+      "yaw_deg": 3,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 110,
+      "yaw_deg": 5,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 110,
+      "yaw_deg": 5,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 110,
+      "yaw_deg": 5,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 110,
+      "yaw_deg": 10,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 110,
+      "yaw_deg": 10,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 110,
+      "yaw_deg": 10,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 17.02,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 220,
+      "yaw_deg": 0,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 220,
+      "yaw_deg": 0,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 220,
+      "yaw_deg": 0,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 220,
+      "yaw_deg": 3,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 220,
+      "yaw_deg": 3,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 220,
+      "yaw_deg": 3,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 220,
+      "yaw_deg": 5,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 220,
+      "yaw_deg": 5,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 220,
+      "yaw_deg": 5,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 220,
+      "yaw_deg": 10,
+      "y_offset": -3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 4096.713064251641
+        },
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 65.44575143057698
+        }
+      ]
+    },
+    {
+      "configuration": "two",
+      "length": 220,
+      "yaw_deg": 10,
+      "y_offset": 0,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 1681.700495706441
+        },
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 1681.7004957060672
+        }
+      ]
+    },
+    {
+      "configuration": "two",
+      "length": 220,
+      "yaw_deg": 10,
+      "y_offset": 3,
+      "nominal_length_fit": true,
+      "within_closed_gate_faces": true,
+      "sidewall_yaw_limit_deg": 7.97,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 65.44575143058017
+        },
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 4096.713064250401
+        }
+      ]
+    },
+    {
+      "configuration": "two",
+      "length": 330,
+      "yaw_deg": 0,
+      "y_offset": -3,
+      "nominal_length_fit": false,
+      "within_closed_gate_faces": false,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 330,
+      "yaw_deg": 0,
+      "y_offset": 0,
+      "nominal_length_fit": false,
+      "within_closed_gate_faces": false,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 330,
+      "yaw_deg": 0,
+      "y_offset": 3,
+      "nominal_length_fit": false,
+      "within_closed_gate_faces": false,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 330,
+      "yaw_deg": 3,
+      "y_offset": -3,
+      "nominal_length_fit": false,
+      "within_closed_gate_faces": false,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 330,
+      "yaw_deg": 3,
+      "y_offset": 0,
+      "nominal_length_fit": false,
+      "within_closed_gate_faces": false,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 330,
+      "yaw_deg": 3,
+      "y_offset": 3,
+      "nominal_length_fit": false,
+      "within_closed_gate_faces": false,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 330,
+      "yaw_deg": 5,
+      "y_offset": -3,
+      "nominal_length_fit": false,
+      "within_closed_gate_faces": false,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 330,
+      "yaw_deg": 5,
+      "y_offset": 0,
+      "nominal_length_fit": false,
+      "within_closed_gate_faces": false,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": []
+    },
+    {
+      "configuration": "two",
+      "length": 330,
+      "yaw_deg": 5,
+      "y_offset": 3,
+      "nominal_length_fit": false,
+      "within_closed_gate_faces": false,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": [
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 19.032207576457186
+        }
+      ]
+    },
+    {
+      "configuration": "two",
+      "length": 330,
+      "yaw_deg": 10,
+      "y_offset": -3,
+      "nominal_length_fit": false,
+      "within_closed_gate_faces": false,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 11631.886111579464
+        },
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 4122.861190013176
+        }
+      ]
+    },
+    {
+      "configuration": "two",
+      "length": 330,
+      "yaw_deg": 10,
+      "y_offset": 0,
+      "nominal_length_fit": false,
+      "within_closed_gate_faces": false,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 7871.47123204657
+        },
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 6714.042120159992
+        }
+      ]
+    },
+    {
+      "configuration": "two",
+      "length": 330,
+      "yaw_deg": 10,
+      "y_offset": 3,
+      "nominal_length_fit": false,
+      "within_closed_gate_faces": false,
+      "sidewall_yaw_limit_deg": 5.26,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 3962.6668213744056
+        },
+        {
+          "part": "ABDOMEN_lower_L",
+          "volume_mm3": 9468.80266315618
+        }
+      ]
+    }
+  ],
+  "includes_expected_failures": true,
+  "scope": "Aligned and adverse single-object cases; unloaded3U cannot fit2modules. No dynamic capture guarantee."
+}

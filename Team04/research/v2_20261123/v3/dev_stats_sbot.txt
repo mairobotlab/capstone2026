@@ -1,0 +1,25 @@
+sbot v3 dev: 19968 rule rows; selected {'1,inf': 'H1apart', '2,1': 'H1apart', '2,2': 'H1apart', '2,3': 'H1apart', '2,inf': 'H1apart', '1,1': 'H1apart', '1,2': 'H1apart', '1,3': 'K2'}
+
+## MAIN 1-3 m
+  1 set(s): selected rules ['H1apart', 'H1apart', 'K2']; their largest excess 131 s (radio 1, stratum 3, H1apart)
+  2 set(s): selected rules ['H1apart', 'H1apart', 'H1apart']; their largest excess 199 s (radio 3, stratum 0, H1apart)
+  H1 1 set(s) split - none: -362 s [95 % -432, -293], p 0.0000 -> PASS (Holm of 4)
+  H1 1 set(s) split - apart: +245 s [95 % +190, +301], p 1.0000 -> fail (Holm of 4)
+  H1 2 set(s) split - none: -368 s [95 % -422, -311], p 0.0000 -> PASS (Holm of 4)
+  H1 2 set(s) split - apart: +514 s [95 % +454, +574], p 1.0000 -> fail (Holm of 4)
+  H1 condition 1 set(s) radio 1: all apart significantly faster (split - apart +203 s, p 0.0000) -> H1 fails there
+  H1 condition 1 set(s) radio 2: all apart significantly faster (split - apart +289 s, p 0.0000) -> H1 fails there
+  H1 condition 1 set(s) radio 3: all apart significantly faster (split - apart +244 s, p 0.0000) -> H1 fails there
+  H1 condition 2 set(s) radio 1: all apart significantly faster (split - apart +455 s, p 0.0000) -> H1 fails there
+  H1 condition 2 set(s) radio 2: all apart significantly faster (split - apart +530 s, p 0.0000) -> H1 fails there
+  H1 condition 2 set(s) radio 3: all apart significantly faster (split - apart +556 s, p 0.0000) -> H1 fails there
+
+## unlimited
+  1 set(s): selected rules ['H1apart']; their largest excess 104 s (radio inf, stratum 3, H1apart)
+  2 set(s): selected rules ['H1apart']; their largest excess 40 s (radio inf, stratum 0, H1apart)
+  H1 1 set(s) split - none: -401 s [95 % -480, -325], p 0.0000 -> PASS (Holm of 4)
+  H1 1 set(s) split - apart: +320 s [95 % +251, +386], p 1.0000 -> fail (Holm of 4)
+  H1 2 set(s) split - none: -387 s [95 % -464, -309], p 0.0000 -> PASS (Holm of 4)
+  H1 2 set(s) split - apart: +642 s [95 % +562, +731], p 1.0000 -> fail (Holm of 4)
+  H1 condition 1 set(s) radio inf: all apart significantly faster (split - apart +320 s, p 0.0000) -> H1 fails there
+  H1 condition 2 set(s) radio inf: all apart significantly faster (split - apart +642 s, p 0.0000) -> H1 fails there

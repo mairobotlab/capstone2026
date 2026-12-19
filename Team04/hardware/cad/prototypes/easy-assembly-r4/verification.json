@@ -1,0 +1,2095 @@
+{
+ "generator_sha256": "7a1dfa4cccbb29099107bbd0f0297af3a04a837e41f54b8efc98dde913ef429a",
+ "r3_verification_sha256": "ab1cb05ea41574debadff1ac3809c21340fea3fed58883f7e5f6f5f1cd34a7b1",
+ "squeeze_mm": 0.4,
+ "manufacturing_release": false,
+ "motor": {
+  "HEAD_L": {
+   "valid_single_solids": true,
+   "cap_to_rail_gap_mm": 0.3999999999999986,
+   "cap_to_can_gap_mm": 0.0,
+   "rail_to_can_gap_mm": 0.0,
+   "bolt_nut_in_rail_mm3": 0.0,
+   "heads_bear_on_floor_gap_mm": 0.0,
+   "bolt_nut_in_clamped_cap_mm3": 0.0,
+   "bolt_tip_above_nut_mm": 1.3999999999999986,
+   "nut_drops_in_from_above_mm3": 0.0,
+   "cap_bolts_nuts_vs_master_hardware": {},
+   "cap_bolts_nuts_vs_other_prints": {},
+   "pass": true
+  },
+  "HEAD_R": {
+   "valid_single_solids": true,
+   "cap_to_rail_gap_mm": 0.3999999999999986,
+   "cap_to_can_gap_mm": 0.0,
+   "rail_to_can_gap_mm": 0.0,
+   "bolt_nut_in_rail_mm3": 0.0,
+   "heads_bear_on_floor_gap_mm": 0.0,
+   "bolt_nut_in_clamped_cap_mm3": 0.0,
+   "bolt_tip_above_nut_mm": 1.3999999999999986,
+   "nut_drops_in_from_above_mm3": 0.0,
+   "cap_bolts_nuts_vs_master_hardware": {},
+   "cap_bolts_nuts_vs_other_prints": {},
+   "pass": true
+  },
+  "CHEST_L": {
+   "valid_single_solids": true,
+   "cap_to_rail_gap_mm": 0.3999999999999986,
+   "cap_to_can_gap_mm": 0.0,
+   "rail_to_can_gap_mm": 0.0,
+   "bolt_nut_in_rail_mm3": 0.0,
+   "heads_bear_on_floor_gap_mm": 0.0,
+   "bolt_nut_in_clamped_cap_mm3": 0.0,
+   "bolt_tip_above_nut_mm": 1.3999999999999986,
+   "nut_drops_in_from_above_mm3": 0.0,
+   "cap_bolts_nuts_vs_master_hardware": {},
+   "cap_bolts_nuts_vs_other_prints": {},
+   "pass": true
+  },
+  "CHEST_R": {
+   "valid_single_solids": true,
+   "cap_to_rail_gap_mm": 0.3999999999999986,
+   "cap_to_can_gap_mm": 0.0,
+   "rail_to_can_gap_mm": 0.0,
+   "bolt_nut_in_rail_mm3": 0.0,
+   "heads_bear_on_floor_gap_mm": 0.0,
+   "bolt_nut_in_clamped_cap_mm3": 0.0,
+   "bolt_tip_above_nut_mm": 1.3999999999999986,
+   "nut_drops_in_from_above_mm3": 0.0,
+   "cap_bolts_nuts_vs_master_hardware": {},
+   "cap_bolts_nuts_vs_other_prints": {},
+   "pass": true
+  },
+  "ABDOMEN_L": {
+   "valid_single_solids": true,
+   "cap_to_rail_gap_mm": 0.3999999999999986,
+   "cap_to_can_gap_mm": 0.0,
+   "rail_to_can_gap_mm": 0.0,
+   "bolt_nut_in_rail_mm3": 0.0,
+   "heads_bear_on_floor_gap_mm": 0.0,
+   "bolt_nut_in_clamped_cap_mm3": 0.0,
+   "bolt_tip_above_nut_mm": 1.3999999999999986,
+   "nut_drops_in_from_above_mm3": 0.0,
+   "cap_bolts_nuts_vs_master_hardware": {},
+   "cap_bolts_nuts_vs_other_prints": {},
+   "pass": true
+  },
+  "ABDOMEN_R": {
+   "valid_single_solids": true,
+   "cap_to_rail_gap_mm": 0.3999999999999986,
+   "cap_to_can_gap_mm": 0.0,
+   "rail_to_can_gap_mm": 0.0,
+   "bolt_nut_in_rail_mm3": 0.0,
+   "heads_bear_on_floor_gap_mm": 0.0,
+   "bolt_nut_in_clamped_cap_mm3": 0.0,
+   "bolt_tip_above_nut_mm": 1.3999999999999986,
+   "nut_drops_in_from_above_mm3": 0.0,
+   "cap_bolts_nuts_vs_master_hardware": {},
+   "cap_bolts_nuts_vs_other_prints": {},
+   "pass": true
+  }
+ },
+ "servo_seats": {
+  "HEAD_upper_base": {
+   "valid_single_solid": true,
+   "seat_top_z": 79.52,
+   "shaft_z": 88.0,
+   "pegs_in_part_mm3": 0.0,
+   "servo_on_seat_in_part_mm3": 0.0,
+   "servo_vs_other_prints": {},
+   "servo_vs_master_hardware": {},
+   "pass": true
+  },
+  "CHEST_upper_base": {
+   "valid_single_solid": true,
+   "seat_top_z": 79.52,
+   "shaft_z": 88.0,
+   "pegs_in_part_mm3": 0.0,
+   "servo_on_seat_in_part_mm3": 0.0,
+   "servo_vs_other_prints": {},
+   "servo_vs_master_hardware": {},
+   "pass": true
+  },
+  "HEAD_lower_L": {
+   "valid_single_solid": true,
+   "seat_top_z": 51.519999999999996,
+   "shaft_z": 60.0,
+   "pegs_in_part_mm3": 0.0,
+   "servo_on_seat_in_part_mm3": 0.0,
+   "servo_vs_other_prints": {},
+   "servo_vs_master_hardware": {},
+   "pass": true
+  },
+  "ABDOMEN_lower_L": {
+   "valid_single_solid": true,
+   "seat_top_z": 51.519999999999996,
+   "shaft_z": 60.0,
+   "pegs_in_part_mm3": 0.0,
+   "servo_on_seat_in_part_mm3": 0.0,
+   "servo_vs_other_prints": {},
+   "servo_vs_master_hardware": {},
+   "pass": true
+  }
+ },
+ "columns": {
+  "HEAD": {
+   "joints": [
+    {
+     "lower_axis": [
+      5,
+      74
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      92,
+      53
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      112,
+      53
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      5,
+      -74
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      92,
+      -53
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      112,
+      -52.5
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "roof_axis": [
+      5,
+      74
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 141.00789451816345
+    },
+    {
+     "roof_axis": [
+      92,
+      53
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 123.29783651970895
+    },
+    {
+     "roof_axis": [
+      112,
+      53
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 129.32239869380166
+    },
+    {
+     "roof_axis": [
+      5,
+      -74
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 0.0
+    },
+    {
+     "roof_axis": [
+      92,
+      -53
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 30.942256395016667
+    },
+    {
+     "roof_axis": [
+      112,
+      -52.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 49.57102896946566
+    }
+   ],
+   "pass": true
+  },
+  "CHEST": {
+   "joints": [
+    {
+     "lower_axis": [
+      155,
+      74
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      242,
+      53
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      262,
+      53
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      155,
+      -74
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      242,
+      -53
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      262,
+      -52.5
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "roof_axis": [
+      155,
+      74
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 141.00789451816345
+    },
+    {
+     "roof_axis": [
+      242,
+      53
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 123.29783651970897
+    },
+    {
+     "roof_axis": [
+      262,
+      53
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 129.32239869380166
+    },
+    {
+     "roof_axis": [
+      155,
+      -74
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 0.0
+    },
+    {
+     "roof_axis": [
+      242,
+      -53
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 30.942256395016678
+    },
+    {
+     "roof_axis": [
+      262,
+      -52.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 49.57102896946564
+    }
+   ],
+   "pass": true
+  },
+  "ABDOMEN": {
+   "joints": [
+    {
+     "lower_axis": [
+      305,
+      74
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      392,
+      53
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      412,
+      53
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      305,
+      -74
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      392,
+      -53
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "lower_axis": [
+      412,
+      -53
+     ],
+     "bolt_in_plate_mm3": 0.0,
+     "head_bears_on_floor_gap_mm": 0.0,
+     "head_vs_other_prints_mm3": 0.0
+    },
+    {
+     "roof_axis": [
+      305,
+      74
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 141.00789451816345
+    },
+    {
+     "roof_axis": [
+      392,
+      53
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 123.29783651970895
+    },
+    {
+     "roof_axis": [
+      412,
+      53
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 129.32239869380166
+    },
+    {
+     "roof_axis": [
+      305,
+      -74
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 0.0
+    },
+    {
+     "roof_axis": [
+      392,
+      -53
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 30.942256395016678
+    },
+    {
+     "roof_axis": [
+      412,
+      -53
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "nut_drop_in_path_mm3": 0.0,
+     "stud6_in_roof_mm3": 0.0,
+     "stud6_tip_to_battery_mm": 49.41659847240385
+    }
+   ],
+   "pass": true
+  }
+ },
+ "roofs": {
+  "HEAD_upper_base": {
+   "valid_single_solid": true,
+   "slot_shift_0p1_vs_lower_R_mm3": {
+    "x1": 0.0,
+    "x-1": 0.0,
+    "y1": 0.0,
+    "y-1": 0.0
+   },
+   "camera_pcb_gap_mm": 0.3200000000000003,
+   "battery_in_roof_mm3": 0.0,
+   "battery_lift_to_clear_rims_mm": 12.0,
+   "column_bolt_5_-74_driver_path_mm3": 0.0,
+   "rims_vs_master": {},
+   "rim_slots_void_mm3": 0.0,
+   "bed_layer_bulge_0p3_vs_lower_mm3": 0.0,
+   "hook_axle_nut_in_roof_mm3": 0.0,
+   "hook_axle_nut_path_from_outside_mm3": 0.0,
+   "hook_axle_nut_to_servo_centre_screw_mm": 0.54999999999999,
+   "pass": true
+  },
+  "CHEST_upper_base": {
+   "valid_single_solid": true,
+   "camera_pcb_gap_mm": 0.3200000000000003,
+   "battery_in_roof_mm3": 0.0,
+   "battery_lift_to_clear_rims_mm": 12.0,
+   "column_bolt_5_-74_driver_path_mm3": 0.0,
+   "rims_vs_master": {},
+   "rim_slots_void_mm3": 0.0,
+   "bed_layer_bulge_0p3_vs_lower_mm3": 0.0,
+   "hook_axle_nut_in_roof_mm3": 0.0,
+   "hook_axle_nut_path_from_outside_mm3": 0.0,
+   "hook_axle_nut_to_servo_centre_screw_mm": 0.54999999999999,
+   "pass": true
+  },
+  "ABDOMEN_upper_base": {
+   "valid_single_solid": true,
+   "slot_shift_0p1_vs_lower_R_mm3": {
+    "x1": 0.0,
+    "x-1": 0.0,
+    "y1": 0.0,
+    "y-1": 0.0
+   },
+   "camera_pcb_gap_mm": 0.3200000000000003,
+   "battery_in_roof_mm3": 0.0,
+   "battery_lift_to_clear_rims_mm": 12.0,
+   "column_bolt_5_-74_driver_path_mm3": 0.0,
+   "rims_vs_master": {},
+   "rim_slots_void_mm3": 0.0,
+   "bed_layer_bulge_0p3_vs_lower_mm3": 0.0,
+   "pass": true
+  }
+ },
+ "hooks": {
+  "HEAD_direct_hook": {
+   "valid_single_solid": true,
+   "opening_sign": -1,
+   "r2_hook_roof_overlap_by_sign": {
+    "1": 354.1053622187981,
+    "-1": 0.0
+   },
+   "collar_to_wheel_face_gap_mm": 0.0,
+   "collisions_new_vs_r2_hook": {},
+   "any_overlap_r4_mm3": {},
+   "pass": true
+  },
+  "CHEST_direct_hook": {
+   "valid_single_solid": true,
+   "opening_sign": -1,
+   "r2_hook_roof_overlap_by_sign": {
+    "1": 354.1053622188085,
+    "-1": 0.0
+   },
+   "collar_to_wheel_face_gap_mm": 0.0,
+   "collisions_new_vs_r2_hook": {},
+   "any_overlap_r4_mm3": {},
+   "pass": true
+  }
+ },
+ "confinement": {
+  "ABDOMEN_lidar_top_plate": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "ABDOMEN_lower_L": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "ABDOMEN_lower_R": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "ABDOMEN_upper_base": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "CHEST_direct_hook": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "CHEST_lidar_top_plate": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "CHEST_lower_L": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "CHEST_lower_R": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "CHEST_upper_base": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "HEAD_direct_hook": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "HEAD_gate_hinge": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "HEAD_lidar_top_plate": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "HEAD_lower_L": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "HEAD_lower_R": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  },
+  "HEAD_upper_base": {
+   "change_outside_intended_regions_mm3": 0.0,
+   "pass": true
+  }
+ },
+ "additions": {
+  "ABDOMEN_lidar_top_plate": {
+   "added_mm3": 49.37962689922346,
+   "overlaps": {},
+   "pass": true
+  },
+  "ABDOMEN_lower_L": {
+   "added_mm3": 576.3310342209181,
+   "overlaps": {},
+   "pass": true
+  },
+  "ABDOMEN_lower_R": {
+   "added_mm3": 253.87446831486682,
+   "overlaps": {},
+   "pass": true
+  },
+  "ABDOMEN_upper_base": {
+   "added_mm3": 4442.747018536091,
+   "overlaps": {},
+   "pass": true
+  },
+  "CHEST_direct_hook": {
+   "added_mm3": 291.4279879126394,
+   "overlaps": {},
+   "pass": true
+  },
+  "CHEST_lidar_top_plate": {
+   "added_mm3": 49.379626899213676,
+   "overlaps": {},
+   "pass": true
+  },
+  "CHEST_lower_L": {
+   "added_mm3": 266.3434495569488,
+   "overlaps": {},
+   "pass": true
+  },
+  "CHEST_lower_R": {
+   "added_mm3": 253.87446831486824,
+   "overlaps": {},
+   "pass": true
+  },
+  "CHEST_upper_base": {
+   "added_mm3": 4439.137447534313,
+   "overlaps": {},
+   "pass": true
+  },
+  "HEAD_direct_hook": {
+   "added_mm3": 291.4279879125747,
+   "overlaps": {},
+   "pass": true
+  },
+  "HEAD_lidar_top_plate": {
+   "added_mm3": 49.379626899253836,
+   "overlaps": {},
+   "pass": true
+  },
+  "HEAD_lower_L": {
+   "added_mm3": 563.86205297876,
+   "overlaps": {},
+   "pass": true
+  },
+  "HEAD_lower_R": {
+   "added_mm3": 253.87446831487205,
+   "overlaps": {},
+   "pass": true
+  },
+  "HEAD_upper_base": {
+   "added_mm3": 5357.576277253938,
+   "overlaps": {},
+   "pass": true
+  }
+ },
+ "gates": {
+  "HEAD": {
+   "valid_single_solids": true,
+   "arm_removed_mm3": 126.43648262973511,
+   "regular_joint_nuts_in_hinge_mm3": 0.0,
+   "regular_joint_nuts_in_flap_mm3": 0.0,
+   "opening_sign": 1,
+   "collisions_new_vs_r36j_gate": {},
+   "overlaps_by_angle_mm3": {
+    "HEAD_upper_base": [
+     [
+      -2,
+      0.664
+     ]
+    ]
+   },
+   "gate_lifted_0p6_hits_roof_mm3": 77.25053765114384,
+   "roof_lowered_onto_gate_mm3": 0.0,
+   "pass": true
+  },
+  "ABDOMEN": {
+   "valid_single_solids": true,
+   "regular_joint_nuts_in_hinge_mm3": 0.0,
+   "regular_joint_nuts_in_flap_mm3": 0.0,
+   "opening_sign": -1,
+   "collisions_new_vs_r36j_gate": {},
+   "overlaps_by_angle_mm3": {
+    "ABDOMEN_upper_base": [
+     [
+      -2,
+      0.664
+     ]
+    ]
+   },
+   "gate_lifted_0p6_hits_roof_mm3": 77.25053765114426,
+   "roof_lowered_onto_gate_mm3": 0.0,
+   "pass": true
+  }
+ },
+ "m25_nuts": {
+  "HEAD": {
+   "nuts": [
+    {
+     "axis": [
+      58.5,
+      43.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      58.5,
+      92.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      116.5,
+      43.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      116.5,
+      92.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      55.0,
+      8.0
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      55.0,
+      -8.0
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      117.0,
+      8.0
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      117.0,
+      -8.0
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      16.212,
+      -60.59
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      16.212,
+      -17.41
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      52.788,
+      -60.59
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      52.788,
+      -17.41
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    }
+   ],
+   "pass": true
+  },
+  "CHEST": {
+   "nuts": [
+    {
+     "axis": [
+      208.5,
+      43.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      208.5,
+      92.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      266.5,
+      43.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      266.5,
+      92.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      205.0,
+      8.0
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      205.0,
+      -8.0
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      267.0,
+      8.0
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      267.0,
+      -8.0
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      166.212,
+      -60.59
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      166.212,
+      -17.41
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      202.788,
+      -60.59
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      202.788,
+      -17.41
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    }
+   ],
+   "pass": true
+  },
+  "ABDOMEN": {
+   "nuts": [
+    {
+     "axis": [
+      358.5,
+      43.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      358.5,
+      92.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      416.5,
+      43.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      416.5,
+      92.5
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      355.0,
+      8.0
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      355.0,
+      -8.0
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      417.0,
+      8.0
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      417.0,
+      -8.0
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      316.212,
+      -60.59
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      316.212,
+      -17.41
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      352.788,
+      -60.59
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    },
+    {
+     "axis": [
+      352.788,
+      -17.41
+     ],
+     "nut_in_roof_mm3": 0.0,
+     "press_in_from_below_mm3": 0.0,
+     "screw_path_mm3": 0.0
+    }
+   ],
+   "pass": true
+  }
+ },
+ "lidar": {
+  "HEAD": {
+   "valid_single_solid": true,
+   "plate_in_roof_mm3": 0.0,
+   "plate_to_roof_gap_mm": 0.0,
+   "mouth_room_55,8_mm": 0.5999999999999929,
+   "mouth_room_55,-8_mm": 0.599999999998999,
+   "mouth_room_117,8_mm": 0.5999999999999865,
+   "locating_play_117,8_mm": 0.29999999999999094,
+   "rear_wall_117,8_mm": 1.7000000000000028,
+   "mouth_room_117,-8_mm": 0.599999999998999,
+   "locating_play_117,-8_mm": 0.29999999999900295,
+   "rear_wall_117,-8_mm": 1.7000000000000028,
+   "pass": true
+  },
+  "CHEST": {
+   "valid_single_solid": true,
+   "plate_in_roof_mm3": 0.0,
+   "plate_to_roof_gap_mm": 0.0,
+   "mouth_room_55,8_mm": 0.5999999999999732,
+   "mouth_room_55,-8_mm": 0.5999999999989989,
+   "mouth_room_117,8_mm": 0.5999999999999448,
+   "locating_play_117,8_mm": 0.29999999999997334,
+   "rear_wall_117,8_mm": 1.6999999999999886,
+   "mouth_room_117,-8_mm": 0.5999999999989978,
+   "locating_play_117,-8_mm": 0.29999999999899996,
+   "rear_wall_117,-8_mm": 1.6999999999999886,
+   "pass": true
+  },
+  "ABDOMEN": {
+   "valid_single_solid": true,
+   "plate_in_roof_mm3": 0.0,
+   "plate_to_roof_gap_mm": 0.0,
+   "mouth_room_55,8_mm": 0.5999999999999448,
+   "mouth_room_55,-8_mm": 0.5999999999989978,
+   "mouth_room_117,8_mm": 0.5999999999999448,
+   "locating_play_117,8_mm": 0.29999999999997334,
+   "rear_wall_117,8_mm": 1.6999999999999886,
+   "mouth_room_117,-8_mm": 0.5999999999989978,
+   "locating_play_117,-8_mm": 0.29999999999899996,
+   "rear_wall_117,-8_mm": 1.6999999999999886,
+   "pass": true
+  }
+ },
+ "files": [
+  {
+   "name": "ABDOMEN_gate_flap",
+   "changed_from_r3": false,
+   "stl": "stl/ABDOMEN_gate_flap.stl",
+   "brep": "brep/ABDOMEN_gate_flap.brep",
+   "source": "cache/ABDOMEN_gate_flap.brep",
+   "mesh": {
+    "triangles": 3092,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 11454.572787276786,
+    "stl_volume_mm3": 11455.392955670019,
+    "stl_bounds_mm": [
+     [
+      1.4921397450962104e-13,
+      0.0,
+      0.0
+     ],
+     [
+      49.291900634765625,
+      79.0,
+      3.0
+     ]
+    ],
+    "mesh_relative_volume_error": 7.160183172819566e-05,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "60678995f450f77986bee24f359a5b6ecc87714042a9c427cb5a942d4b141ef1",
+   "brep_sha256": "3238025edfc277098a5f0291f5a6caf98e6e811cf87ce347106cebee3c970790"
+  },
+  {
+   "name": "ABDOMEN_gate_hinge",
+   "changed_from_r3": false,
+   "stl": "stl/ABDOMEN_gate_hinge.stl",
+   "brep": "brep/ABDOMEN_gate_hinge.brep",
+   "source": "cache/ABDOMEN_gate_hinge.brep",
+   "mesh": {
+    "triangles": 5860,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 12094.7959908119,
+    "stl_volume_mm3": 12093.081967328586,
+    "stl_bounds_mm": [
+     [
+      0.0012308800360187888,
+      0.0,
+      0.0
+     ],
+     [
+      21.998769760131836,
+      101.25,
+      31.0
+     ]
+    ],
+    "mesh_relative_volume_error": 0.00014171578293799346,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "8d5265805b6b06a165e52eaf62b37f6a3fa53a70b26d0e6ccab9595786ca2b86",
+   "brep_sha256": "7ae0b011d21ef93d436c7506299a66cb82b7e86dab714216019d39b2d1a25902"
+  },
+  {
+   "name": "ABDOMEN_lidar_top_plate",
+   "changed_from_r3": true,
+   "stl": "stl/ABDOMEN_lidar_top_plate.stl",
+   "brep": "brep/ABDOMEN_lidar_top_plate.brep",
+   "source": "prototypes/easy-assembly-r2/brep/ABDOMEN_lidar_top_plate.brep",
+   "mesh": {
+    "triangles": 7408,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 8543.236297239151,
+    "stl_volume_mm3": 8543.37929989563,
+    "stl_bounds_mm": [
+     [
+      0.0,
+      1.7053025658242404e-13,
+      -2.842170943040401e-14
+     ],
+     [
+      55.0,
+      71.2498779296875,
+      4.502703666687012
+     ]
+    ],
+    "mesh_relative_volume_error": 1.6738698486620568e-05,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "c44cafdc736923e09a4f66becea59518ea34b82289d7a638baf0606ab510c871",
+   "brep_sha256": "5472b98f99d24a860f05952fb836f3737458c96cbb2ab49878e6252de89810d5"
+  },
+  {
+   "name": "ABDOMEN_lower_L",
+   "changed_from_r3": true,
+   "stl": "stl/ABDOMEN_lower_L.stl",
+   "brep": "brep/ABDOMEN_lower_L.brep",
+   "source": "prototypes/easy-assembly-r3/brep/ABDOMEN_lower_L.brep",
+   "mesh": {
+    "triangles": 11800,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 88144.76164265558,
+    "stl_volume_mm3": 88144.57316112115,
+    "stl_bounds_mm": [
+     [
+      0.00183875672519207,
+      1.0000007932831068e-07,
+      1.0000000116860974e-07
+     ],
+     [
+      65.5,
+      150.1199951171875,
+      63.0
+     ]
+    ],
+    "mesh_relative_volume_error": 2.138318045352352e-06,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "90bc0eac5e6b1168128d575b5c1848ddccd3fa9bf467dca393c08d774b35b96f",
+   "brep_sha256": "663d28f0cd4cec0da39b6c82a90d981b77026198636828ad5c7b82e548f5ed8f"
+  },
+  {
+   "name": "ABDOMEN_lower_R",
+   "changed_from_r3": true,
+   "stl": "stl/ABDOMEN_lower_R.stl",
+   "brep": "brep/ABDOMEN_lower_R.brep",
+   "source": "prototypes/easy-assembly-r3/brep/ABDOMEN_lower_R.brep",
+   "mesh": {
+    "triangles": 10824,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 82949.94703548985,
+    "stl_volume_mm3": 82949.48223049079,
+    "stl_bounds_mm": [
+     [
+      1.3216094885137863e-12,
+      1.000004772322427e-07,
+      1.0000000116860974e-07
+     ],
+     [
+      67.49816131591797,
+      150.0,
+      63.0
+     ]
+    ],
+    "mesh_relative_volume_error": 5.603439371284817e-06,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "233160b6b1b2b7ba7465fbb38f0919883aacee6cd73f73048eb0da51e3a77525",
+   "brep_sha256": "31c8447f377f11e36437c2d1be0a8b4417b5026e6799719603daeffef678e667"
+  },
+  {
+   "name": "ABDOMEN_motor_cap_-1",
+   "changed_from_r3": true,
+   "stl": "stl/ABDOMEN_motor_cap_-1.stl",
+   "brep": "brep/ABDOMEN_motor_cap_-1.brep",
+   "source": "prototypes/easy-assembly-r3/brep/ABDOMEN_motor_cap_-1.brep",
+   "mesh": {
+    "triangles": 1600,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 1906.1123648475395,
+    "stl_volume_mm3": 1906.435948945501,
+    "stl_bounds_mm": [
+     [
+      -7.347881115511007e-17,
+      0.0,
+      0.0
+     ],
+     [
+      10.5,
+      33.0,
+      8.600000381469727
+     ]
+    ],
+    "mesh_relative_volume_error": 0.00016976129210898404,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "c53c5a1f99ca7954b017ce8ac661648df64dc96965704a3ebf116919a3258c92",
+   "brep_sha256": "c8a4920178ef1f7e12339aa33c9a3608f35fdcddfc00e9f42e79ed03eec93b76"
+  },
+  {
+   "name": "ABDOMEN_motor_cap_1",
+   "changed_from_r3": true,
+   "stl": "stl/ABDOMEN_motor_cap_1.stl",
+   "brep": "brep/ABDOMEN_motor_cap_1.brep",
+   "source": "prototypes/easy-assembly-r3/brep/ABDOMEN_motor_cap_1.brep",
+   "mesh": {
+    "triangles": 1600,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 1906.1123648475411,
+    "stl_volume_mm3": 1906.4359492161466,
+    "stl_bounds_mm": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      33.0,
+      10.5,
+      8.600000381469727
+     ]
+    ],
+    "mesh_relative_volume_error": 0.00016976143409642793,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "9f1012d009978ed56ac41c5c05b6150e8e8b92ea88bd62843f0b84e59c464ed6",
+   "brep_sha256": "2e1f93d8044182913fd9ee0d6ac72a5301ffe11777ac24d9568a764b4d78187d"
+  },
+  {
+   "name": "ABDOMEN_upper_base",
+   "changed_from_r3": true,
+   "stl": "stl/ABDOMEN_upper_base.stl",
+   "brep": "brep/ABDOMEN_upper_base.brep",
+   "source": "prototypes/easy-assembly-r2/brep/ABDOMEN_upper_base.brep",
+   "mesh": {
+    "triangles": 34958,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 122063.05229759062,
+    "stl_volume_mm3": 122064.5679838232,
+    "stl_bounds_mm": [
+     [
+      0.0,
+      0.0,
+      7.105427357601002e-15
+     ],
+     [
+      150.0,
+      206.08999633789062,
+      32.924129486083984
+     ]
+    ],
+    "mesh_relative_volume_error": 1.2417240139848622e-05,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "73dc9e9f7b1c836c828434107a40263c18033517bec116fc0d73114e5151e31a",
+   "brep_sha256": "57bb1aade2586764130bf0e6ced09659e6fc99a564cc9516749e8169b0867a47"
+  },
+  {
+   "name": "CHEST_direct_hook",
+   "changed_from_r3": true,
+   "stl": "stl/CHEST_direct_hook.stl",
+   "brep": "brep/CHEST_direct_hook.brep",
+   "source": "prototypes/easy-assembly-r2/brep/CHEST_direct_hook.brep",
+   "mesh": {
+    "triangles": 5124,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 1684.051429982347,
+    "stl_volume_mm3": 1683.2779307375456,
+    "stl_bounds_mm": [
+     [
+      0.0036273044534027576,
+      4.092726157978177e-12,
+      3.552713678800501e-15
+     ],
+     [
+      37.99979782104492,
+      21.3885440826416,
+      11.800000190734863
+     ]
+    ],
+    "mesh_relative_volume_error": 0.0004593085644714679,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "d7ab50a64e4f70304fd1cd138ba03b1110d284b18220a312ee2a46f71cc2fa56",
+   "brep_sha256": "476fec3b0cca077c0f5cf79279b71e6025b16a2291f8e69b780f186b133a92fb"
+  },
+  {
+   "name": "CHEST_lidar_top_plate",
+   "changed_from_r3": true,
+   "stl": "stl/CHEST_lidar_top_plate.stl",
+   "brep": "brep/CHEST_lidar_top_plate.brep",
+   "source": "prototypes/easy-assembly-r2/brep/CHEST_lidar_top_plate.brep",
+   "mesh": {
+    "triangles": 7408,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 8543.236297238782,
+    "stl_volume_mm3": 8543.379299895661,
+    "stl_bounds_mm": [
+     [
+      0.0,
+      1.4210854715202004e-13,
+      -2.842170943040401e-14
+     ],
+     [
+      55.0,
+      71.2498779296875,
+      4.502703666687012
+     ]
+    ],
+    "mesh_relative_volume_error": 1.6738698533462754e-05,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "e02824700c8877ad9204e8dbfcce3d4a9f0bbed7263835b063de600b33a6f14d",
+   "brep_sha256": "b55628841d0d4d5716dc4c6a39f28e92e2bf7f68a80825a21bf50b4c6649f30e"
+  },
+  {
+   "name": "CHEST_lower_L",
+   "changed_from_r3": true,
+   "stl": "stl/CHEST_lower_L.stl",
+   "brep": "brep/CHEST_lower_L.brep",
+   "source": "prototypes/easy-assembly-r3/brep/CHEST_lower_L.brep",
+   "mesh": {
+    "triangles": 11208,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 93101.53218495815,
+    "stl_volume_mm3": 93099.44029621262,
+    "stl_bounds_mm": [
+     [
+      0.00183875672519207,
+      1.0000002248489182e-07,
+      1.0000000116860974e-07
+     ],
+     [
+      65.5,
+      170.0,
+      63.0
+     ]
+    ],
+    "mesh_relative_volume_error": 2.2468897089446885e-05,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "e0122992f76a736df9171559675a8d96bac7fe5a7a6b40ce1c982b435df4adfc",
+   "brep_sha256": "a8b075b83339ee8b2977fbea57815217cf50de6f4835b0a3642c8755f3e3b795"
+  },
+  {
+   "name": "CHEST_lower_R",
+   "changed_from_r3": true,
+   "stl": "stl/CHEST_lower_R.stl",
+   "brep": "brep/CHEST_lower_R.brep",
+   "source": "prototypes/easy-assembly-r3/brep/CHEST_lower_R.brep",
+   "mesh": {
+    "triangles": 10798,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 88616.3371899386,
+    "stl_volume_mm3": 88613.83114304494,
+    "stl_bounds_mm": [
+     [
+      0.0,
+      1.0000044881053327e-07,
+      1.0000000116860974e-07
+     ],
+     [
+      65.49816131591797,
+      170.0,
+      63.0
+     ]
+    ],
+    "mesh_relative_volume_error": 2.8279739076619375e-05,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "c0446d6ee02623998d0ed7cfc984da0dcfa09dba058b3ed33ac13625085cf675",
+   "brep_sha256": "b5e8ef1fbb19a10b1e6313942d30f30e7cd9125ee27bd38a56753444c45e6127"
+  },
+  {
+   "name": "CHEST_motor_cap_-1",
+   "changed_from_r3": true,
+   "stl": "stl/CHEST_motor_cap_-1.stl",
+   "brep": "brep/CHEST_motor_cap_-1.brep",
+   "source": "prototypes/easy-assembly-r3/brep/CHEST_motor_cap_-1.brep",
+   "mesh": {
+    "triangles": 1600,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 1906.1123648475393,
+    "stl_volume_mm3": 1906.435948945501,
+    "stl_bounds_mm": [
+     [
+      -7.347881115511007e-17,
+      0.0,
+      0.0
+     ],
+     [
+      10.5,
+      33.0,
+      8.600000381469727
+     ]
+    ],
+    "mesh_relative_volume_error": 0.00016976129210910333,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "913ff1a87a252e89609936ae4d4830f8e40479889a2d35d8110847e9e92f7b62",
+   "brep_sha256": "37684ae03f2652c40e47f1004d98677f0883a3bd35140df8fb72a128ce105177"
+  },
+  {
+   "name": "CHEST_motor_cap_1",
+   "changed_from_r3": true,
+   "stl": "stl/CHEST_motor_cap_1.stl",
+   "brep": "brep/CHEST_motor_cap_1.brep",
+   "source": "prototypes/easy-assembly-r3/brep/CHEST_motor_cap_1.brep",
+   "mesh": {
+    "triangles": 1600,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 1906.1123648475393,
+    "stl_volume_mm3": 1906.4359492161466,
+    "stl_bounds_mm": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      33.0,
+      10.5,
+      8.600000381469727
+     ]
+    ],
+    "mesh_relative_volume_error": 0.00016976143409738238,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "755643b1f4c2113132984db6e9dc2198b7d57a0826083f81a2efc5c1d41e58d9",
+   "brep_sha256": "313011e09e07a4a68fb05e72ce2cd5cfdae5221b8f86f967b2a3d15bef37c724"
+  },
+  {
+   "name": "CHEST_upper_base",
+   "changed_from_r3": true,
+   "stl": "stl/CHEST_upper_base.stl",
+   "brep": "brep/CHEST_upper_base.brep",
+   "source": "prototypes/easy-assembly-r2/brep/CHEST_upper_base.brep",
+   "mesh": {
+    "triangles": 37986,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 134218.85234721005,
+    "stl_volume_mm3": 134220.49563773102,
+    "stl_bounds_mm": [
+     [
+      0.0,
+      0.0,
+      7.105427357601002e-15
+     ],
+     [
+      150.0,
+      206.08999633789062,
+      32.924129486083984
+     ]
+    ],
+    "mesh_relative_volume_error": 1.2243365907456879e-05,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "05c6670e35a74584556bbf21636d8a5bff630938d259618b5ca194cf665e4674",
+   "brep_sha256": "1b4f130edc7721a846f914287913a2efcca1d8355a00654cc324da135456c877"
+  },
+  {
+   "name": "HEAD_direct_hook",
+   "changed_from_r3": true,
+   "stl": "stl/HEAD_direct_hook.stl",
+   "brep": "brep/HEAD_direct_hook.brep",
+   "source": "prototypes/easy-assembly-r2/brep/HEAD_direct_hook.brep",
+   "mesh": {
+    "triangles": 5124,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 1684.0514299823415,
+    "stl_volume_mm3": 1683.277885242248,
+    "stl_bounds_mm": [
+     [
+      0.0,
+      0.0036273044534027576,
+      3.552713678800501e-15
+     ],
+     [
+      21.3885440826416,
+      37.99979782104492,
+      11.800000190734863
+     ]
+    ],
+    "mesh_relative_volume_error": 0.0004593355798531614,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "36c9bee9d927d5a58d20d61d0f0e8357431bb1d5227476a0246406f60188f6ba",
+   "brep_sha256": "decf6c7ac356612bbc796fab05962d45fdaf10faeb6e7d7395136dd8aac4b400"
+  },
+  {
+   "name": "HEAD_gate_flap",
+   "changed_from_r3": false,
+   "stl": "stl/HEAD_gate_flap.stl",
+   "brep": "brep/HEAD_gate_flap.brep",
+   "source": "cache/HEAD_gate_flap.brep",
+   "mesh": {
+    "triangles": 3164,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 6228.747637226844,
+    "stl_volume_mm3": 6229.257461556196,
+    "stl_bounds_mm": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      49.291900634765625,
+      79.0,
+      3.0000009536743164
+     ]
+    ],
+    "mesh_relative_volume_error": 8.185021436818469e-05,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "58375cc5d7e17b44e3afe8a4de1e5909acc4507e54baf4b1c5d55429c36f109e",
+   "brep_sha256": "a0bbfbb5535848b797742dca3faa61b4dec4e7c7c912acee488de0369de5e068"
+  },
+  {
+   "name": "HEAD_gate_hinge",
+   "changed_from_r3": false,
+   "stl": "stl/HEAD_gate_hinge.stl",
+   "brep": "brep/HEAD_gate_hinge.brep",
+   "source": "cache/HEAD_gate_hinge.brep",
+   "mesh": {
+    "triangles": 5896,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 12094.824385555132,
+    "stl_volume_mm3": 12092.687521120626,
+    "stl_bounds_mm": [
+     [
+      0.0012308800360187888,
+      0.0,
+      0.0
+     ],
+     [
+      21.998769760131836,
+      101.25,
+      31.0
+     ]
+    ],
+    "mesh_relative_volume_error": 0.00017667593727592747,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "f15692ba6a311efe9fab146ba4a3f39babe994d860e0ea9a3e4fa492de2c5232",
+   "brep_sha256": "6dbd3fb57881fc47d93e2c5632f8eb85aa9d0375d73b952a204ad96abeb98e8a"
+  },
+  {
+   "name": "HEAD_lidar_top_plate",
+   "changed_from_r3": true,
+   "stl": "stl/HEAD_lidar_top_plate.stl",
+   "brep": "brep/HEAD_lidar_top_plate.brep",
+   "source": "prototypes/easy-assembly-r2/brep/HEAD_lidar_top_plate.brep",
+   "mesh": {
+    "triangles": 7408,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 8543.236297238995,
+    "stl_volume_mm3": 8543.37929989563,
+    "stl_bounds_mm": [
+     [
+      0.0,
+      1.7053025658242404e-13,
+      -2.842170943040401e-14
+     ],
+     [
+      55.0,
+      71.2498779296875,
+      4.502703666687012
+     ]
+    ],
+    "mesh_relative_volume_error": 1.6738698504931628e-05,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "172bbf541b4282bb24837ee02962618cc8fbf1de491158392cc4b0195fa91695",
+   "brep_sha256": "6b3d2a6560149abb382624dc89292d1bd736687b81edd0c4533d71c88b5b2b7e"
+  },
+  {
+   "name": "HEAD_lower_L",
+   "changed_from_r3": true,
+   "stl": "stl/HEAD_lower_L.stl",
+   "brep": "brep/HEAD_lower_L.brep",
+   "source": "prototypes/easy-assembly-r3/brep/HEAD_lower_L.brep",
+   "mesh": {
+    "triangles": 12192,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 90210.442355378,
+    "stl_volume_mm3": 90208.83539781075,
+    "stl_bounds_mm": [
+     [
+      0.00183875672519207,
+      7.716494110354688e-12,
+      2.0669688183261314e-11
+     ],
+     [
+      65.5,
+      205.0,
+      63.0
+     ]
+    ],
+    "mesh_relative_volume_error": 1.7813431852252594e-05,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "8e9e5d4304e8cce2f4a6861dab79b2c6a2d41832e4a09efbb8430ddc92f72b6b",
+   "brep_sha256": "54d2497bba7b1c6b6cdb9167c307a04c7016f8e9509e2a185b94e53b1eb9d602"
+  },
+  {
+   "name": "HEAD_lower_R",
+   "changed_from_r3": true,
+   "stl": "stl/HEAD_lower_R.stl",
+   "brep": "brep/HEAD_lower_R.brep",
+   "source": "prototypes/easy-assembly-r3/brep/HEAD_lower_R.brep",
+   "mesh": {
+    "triangles": 10786,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 82302.87157883549,
+    "stl_volume_mm3": 82300.61458088155,
+    "stl_bounds_mm": [
+     [
+      2.9132252166164108e-12,
+      9.663381206337363e-13,
+      2.815170319081517e-11
+     ],
+     [
+      67.49816131591797,
+      205.0,
+      63.0
+     ]
+    ],
+    "mesh_relative_volume_error": 2.7423076627142804e-05,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "bbb9b87311c71ddd09f618b8ae4a6321b130349c8a30b9fc4b6064c6001c1324",
+   "brep_sha256": "75ae59b9ebdfb3ba025c83b735ff348603115fa1aa4aae52c65bd5a1f3fd25aa"
+  },
+  {
+   "name": "HEAD_motor_cap_-1",
+   "changed_from_r3": true,
+   "stl": "stl/HEAD_motor_cap_-1.stl",
+   "brep": "brep/HEAD_motor_cap_-1.brep",
+   "source": "prototypes/easy-assembly-r3/brep/HEAD_motor_cap_-1.brep",
+   "mesh": {
+    "triangles": 1600,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 1906.1123648475407,
+    "stl_volume_mm3": 1906.435948945501,
+    "stl_bounds_mm": [
+     [
+      -7.347881115511007e-17,
+      0.0,
+      0.0
+     ],
+     [
+      10.5,
+      33.0,
+      8.600000381469727
+     ]
+    ],
+    "mesh_relative_volume_error": 0.0001697612921083875,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "5c8fc473be568ca63738e1ab14360dc0abdaa956786b5df47814595587b33276",
+   "brep_sha256": "e56f26f74e4c568a644ccfd6df3665d2580fcedf8538da698861c2c5fb8e9d0b"
+  },
+  {
+   "name": "HEAD_motor_cap_1",
+   "changed_from_r3": true,
+   "stl": "stl/HEAD_motor_cap_1.stl",
+   "brep": "brep/HEAD_motor_cap_1.brep",
+   "source": "prototypes/easy-assembly-r3/brep/HEAD_motor_cap_1.brep",
+   "mesh": {
+    "triangles": 1600,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 1906.1123648475393,
+    "stl_volume_mm3": 1906.4359492161466,
+    "stl_bounds_mm": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      33.0,
+      10.5,
+      8.600000381469727
+     ]
+    ],
+    "mesh_relative_volume_error": 0.00016976143409738238,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "e9630a9c015eb4bc54ea958445457a27df1334efd4d78d74afff6d5b5b5abfbf",
+   "brep_sha256": "bdecc217313a8cc5859d250014dc3543609bf5ddb338e3e84c6e79dbe4480b11"
+  },
+  {
+   "name": "HEAD_upper_base",
+   "changed_from_r3": true,
+   "stl": "stl/HEAD_upper_base.stl",
+   "brep": "brep/HEAD_upper_base.brep",
+   "source": "prototypes/easy-assembly-r2/brep/HEAD_upper_base.brep",
+   "mesh": {
+    "triangles": 37532,
+    "watertight": true,
+    "consistent_winding": true,
+    "material_solids": 1,
+    "mesh_boundary_shells": 1,
+    "enclosed_void_boundaries": 0,
+    "brep_shells": 1,
+    "brep_volume_mm3": 125641.95952356196,
+    "stl_volume_mm3": 125643.41194470483,
+    "stl_bounds_mm": [
+     [
+      0.0,
+      0.0,
+      2.842170943040401e-14
+     ],
+     [
+      150.0,
+      206.08999633789062,
+      32.924129486083984
+     ]
+    ],
+    "mesh_relative_volume_error": 1.1560000722472247e-05,
+    "mesh_linear_deflection_mm": 0.01,
+    "mesh_angular_deflection_rad": 0.15
+   },
+   "sha256": "a5c88d540879f12d22bffe15942635515154c343467c105ca6cc9ea2d94155ae",
+   "brep_sha256": "868b9e47f186bad6b90673fda2fdec4ca48d89aafaa8b9dcb80ca664225309b6"
+  }
+ ],
+ "print_bed": {
+  "ABDOMEN_gate_flap": {
+   "bed_contact_mm2": 3861.9,
+   "r3_bed_contact_mm2": null,
+   "pass": true
+  },
+  "ABDOMEN_gate_hinge": {
+   "bed_contact_mm2": 395.0,
+   "r3_bed_contact_mm2": null,
+   "pass": true
+  },
+  "ABDOMEN_lidar_top_plate": {
+   "bed_contact_mm2": 2719.1,
+   "r3_bed_contact_mm2": 2744.3,
+   "pass": true
+  },
+  "ABDOMEN_lower_L": {
+   "bed_contact_mm2": 8244.3,
+   "r3_bed_contact_mm2": 8278.8,
+   "pass": true
+  },
+  "ABDOMEN_lower_R": {
+   "bed_contact_mm2": 8272.8,
+   "r3_bed_contact_mm2": 8329.2,
+   "pass": true
+  },
+  "ABDOMEN_motor_cap_-1": {
+   "bed_contact_mm2": 233.6,
+   "r3_bed_contact_mm2": 254.7,
+   "pass": true
+  },
+  "ABDOMEN_motor_cap_1": {
+   "bed_contact_mm2": 233.6,
+   "r3_bed_contact_mm2": 254.7,
+   "pass": true
+  },
+  "ABDOMEN_upper_base": {
+   "bed_contact_mm2": 25563.5,
+   "r3_bed_contact_mm2": 25237.5,
+   "pass": true
+  },
+  "CHEST_direct_hook": {
+   "bed_contact_mm2": 277.8,
+   "r3_bed_contact_mm2": 151.1,
+   "pass": true
+  },
+  "CHEST_lidar_top_plate": {
+   "bed_contact_mm2": 2719.1,
+   "r3_bed_contact_mm2": 2744.3,
+   "pass": true
+  },
+  "CHEST_lower_L": {
+   "bed_contact_mm2": 8517.6,
+   "r3_bed_contact_mm2": 8517.6,
+   "pass": true
+  },
+  "CHEST_lower_R": {
+   "bed_contact_mm2": 8548.0,
+   "r3_bed_contact_mm2": 8548.0,
+   "pass": true
+  },
+  "CHEST_motor_cap_-1": {
+   "bed_contact_mm2": 233.6,
+   "r3_bed_contact_mm2": 254.7,
+   "pass": true
+  },
+  "CHEST_motor_cap_1": {
+   "bed_contact_mm2": 233.6,
+   "r3_bed_contact_mm2": 254.7,
+   "pass": true
+  },
+  "CHEST_upper_base": {
+   "bed_contact_mm2": 27140.4,
+   "r3_bed_contact_mm2": 27053.7,
+   "pass": true
+  },
+  "HEAD_direct_hook": {
+   "bed_contact_mm2": 277.8,
+   "r3_bed_contact_mm2": 151.1,
+   "pass": true
+  },
+  "HEAD_gate_flap": {
+   "bed_contact_mm2": 2107.8,
+   "r3_bed_contact_mm2": null,
+   "pass": true
+  },
+  "HEAD_gate_hinge": {
+   "bed_contact_mm2": 395.0,
+   "r3_bed_contact_mm2": null,
+   "pass": true
+  },
+  "HEAD_lidar_top_plate": {
+   "bed_contact_mm2": 2719.1,
+   "r3_bed_contact_mm2": 2744.3,
+   "pass": true
+  },
+  "HEAD_lower_L": {
+   "bed_contact_mm2": 6587.1,
+   "r3_bed_contact_mm2": 6629.4,
+   "pass": true
+  },
+  "HEAD_lower_R": {
+   "bed_contact_mm2": 6633.1,
+   "r3_bed_contact_mm2": 6698.4,
+   "pass": true
+  },
+  "HEAD_motor_cap_-1": {
+   "bed_contact_mm2": 233.6,
+   "r3_bed_contact_mm2": 254.7,
+   "pass": true
+  },
+  "HEAD_motor_cap_1": {
+   "bed_contact_mm2": 233.6,
+   "r3_bed_contact_mm2": 254.7,
+   "pass": true
+  },
+  "HEAD_upper_base": {
+   "bed_contact_mm2": 25633.8,
+   "r3_bed_contact_mm2": 25309.4,
+   "pass": true
+  }
+ },
+ "all_pass": true
+}

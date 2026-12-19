@@ -1,0 +1,190 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "physical_test": false,
+  "checks": 36,
+  "failures": 0,
+  "rows": [
+    {
+      "module": "HEAD",
+      "delta_z_mm": 0,
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "delta_z_mm": 0.1,
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "delta_z_mm": 0.2,
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "delta_z_mm": 0.5,
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "delta_z_mm": 1,
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "delta_z_mm": 2,
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "delta_z_mm": 3,
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "delta_z_mm": 5,
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "delta_z_mm": 10,
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "delta_z_mm": 25,
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "delta_z_mm": 50,
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "delta_z_mm": 70,
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "delta_z_mm": 0,
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "delta_z_mm": 0.1,
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "delta_z_mm": 0.2,
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "delta_z_mm": 0.5,
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "delta_z_mm": 1,
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "delta_z_mm": 2,
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "delta_z_mm": 3,
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "delta_z_mm": 5,
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "delta_z_mm": 10,
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "delta_z_mm": 25,
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "delta_z_mm": 50,
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "delta_z_mm": 70,
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "delta_z_mm": 0,
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "delta_z_mm": 0.1,
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "delta_z_mm": 0.2,
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "delta_z_mm": 0.5,
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "delta_z_mm": 1,
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "delta_z_mm": 2,
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "delta_z_mm": 3,
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "delta_z_mm": 5,
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "delta_z_mm": 10,
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "delta_z_mm": 25,
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "delta_z_mm": 50,
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "delta_z_mm": 70,
+      "hits": []
+    }
+  ],
+  "procedure": "Undock, power off, disconnect motor/encoder/gate leads, support upper deck, remove 6 lower bolts. Lift roof/electronics/columns as one unit. Gate mechanisms and drive remain lower.",
+  "scope": "Nominal vertical sample positions; actual cable disconnect and hand ergonomics unqualified."
+}

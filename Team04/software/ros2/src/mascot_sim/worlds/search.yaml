@@ -1,0 +1,17 @@
+# MASCOT simulation world: three robots apart in a 4 x 4 m arena, boxes standing and lying.
+# Robot pose = base_link (middle of the drive axle, on the floor) in metres;
+# heading_deg = the direction the robot drives forward (0 = world +x, CCW positive).
+robots:
+  head:    {x: 0.0,  y: 0.0,  heading_deg: 0}
+  chest:   {x: -0.8, y: 0.6,  heading_deg: -30}
+  abdomen: {x: -0.8, y: -0.6, heading_deg: 30}
+# tier 1/2/3 = 50 x 50 x 110/215/320 mm. upright: standing on its end (the lidar sees it);
+# lying: on its side (ready to be loaded). mass in kg.
+boxes:
+  - {tier: 1, x: 1.0,  y: 0.0,  heading_deg: 0,  upright: true, mass: 0.1}
+  - {tier: 2, x: 0.8,  y: 1.2,  heading_deg: 0,  upright: true, mass: 0.1}
+  - {tier: 1, x: -0.2, y: -1.3, heading_deg: 90, upright: false, mass: 0.1}
+# Overrides of mascot_sim.DEFAULT: mu_wheel, mu_skid, mu_box_floor, mu_robot_box, timestep
+physics:
+  mu_box_floor: 0.6
+arena: {half_size: 2.0, wall_height: 0.3}

@@ -1,0 +1,44 @@
+{
+  "markers": [
+    {
+      "module": "HEAD",
+      "id": 10,
+      "family": "AprilTag36h11",
+      "paper_square_mm": 11.25,
+      "black_square_mm": 9,
+      "face_normal": [
+        1,
+        0,
+        0
+      ],
+      "local_center_mm": [
+        66.05,
+        34,
+        74.5
+      ],
+      "source_pattern_sha256": "8882ff827e0a4da922b5250707265f5db7d5deb3aef5ff11e8e0fea9af459e24",
+      "real_camera_detection_verified": false
+    },
+    {
+      "module": "CHEST",
+      "id": 20,
+      "family": "AprilTag36h11",
+      "paper_square_mm": 11.25,
+      "black_square_mm": 9,
+      "face_normal": [
+        1,
+        0,
+        0
+      ],
+      "local_center_mm": [
+        66.05,
+        34,
+        74.5
+      ],
+      "source_pattern_sha256": "02d5a47e780c0987e7db6b0aa232aa2eba099cee509fc53e3236c4b14f1641c4",
+      "real_camera_detection_verified": false
+    }
+  ],
+  "print_scale_percent": 100,
+  "applied_to_robot_not_room": true
+}

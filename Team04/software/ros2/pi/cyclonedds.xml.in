@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Discovery by unicast to the four machines (phone hotspots often drop multicast between clients). Written by
+     setup_pi.sh / laptop.sh from fleet.env. -->
+<CycloneDDS xmlns="https://cdds.io/config">
+  <Domain id="any">
+    <General>
+      <Interfaces><NetworkInterface autodetermine="true" multicast="false"/></Interfaces>
+      <AllowMulticast>false</AllowMulticast>
+    </General>
+    <Discovery>
+      <ParticipantIndex>auto</ParticipantIndex>
+      <MaxAutoParticipantIndex>40</MaxAutoParticipantIndex>
+      <Peers>
+        <Peer address="@LAPTOP_IP@"/>
+        <Peer address="@HEAD_IP@"/>
+        <Peer address="@CHEST_IP@"/>
+        <Peer address="@ABDOMEN_IP@"/>
+      </Peers>
+    </Discovery>
+  </Domain>
+</CycloneDDS>

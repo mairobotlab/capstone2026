@@ -1,0 +1,421 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "vertex_match_precision_mm": 1e-05,
+  "collinear_tolerance_mm": 5e-05,
+  "checks": 24,
+  "pass_": true,
+  "rows": [
+    {
+      "part": "ABDOMEN_gate_flap",
+      "triangles": 1392,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        11457.419326773539
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "8e9ce2b97a0caaf402ea03125f655fb16ba77386d4d227781f570e9b7df3bb91"
+    },
+    {
+      "part": "ABDOMEN_gate_hinge",
+      "triangles": 2984,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        12086.660702391442
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "21f297112e284cb27a7c3cb75dbc79a59e21380b4c43520c50f5196b776c2cbd"
+    },
+    {
+      "part": "ABDOMEN_lidar_top_plate",
+      "triangles": 1404,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        5769.777884959273
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "38105680c4ea912d00c55d0699d05ea0b95bf70268a396914c3067f2dc5740da"
+    },
+    {
+      "part": "ABDOMEN_lower_L",
+      "triangles": 4272,
+      "connected_surface_components": 2,
+      "component_signed_volumes_mm3": [
+        87280.6801310602,
+        -12.422517209574485
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 1,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "ba3dad2fcf34544b4118506da4a6018b21f8e82fdb401dfbc81ed747bc324da4"
+    },
+    {
+      "part": "ABDOMEN_lower_R",
+      "triangles": 3856,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        82388.94325059518
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "4573dd60ef56c165183dcd77802ce6c48f1d119b910799050b8fd37bf185164f"
+    },
+    {
+      "part": "ABDOMEN_motor_cap_-1",
+      "triangles": 456,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        1913.2073718994927
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "192c0b332c96cccf5842ee6d61e3e7221875ecf8ed8293e0e1001c64058f7b69"
+    },
+    {
+      "part": "ABDOMEN_motor_cap_1",
+      "triangles": 456,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        1913.2073544288314
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "092c6a95310fc4cc402dfed3c069a4a1fa81cf16dc2ea6532dc581186ec7ad4c"
+    },
+    {
+      "part": "ABDOMEN_upper_base",
+      "triangles": 16208,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        117950.05126593745
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "94420d8563c844bc045b1949fbf357dd43b3efe8c23e107efdf70fb29f7b9d44"
+    },
+    {
+      "part": "CHEST_direct_hook",
+      "triangles": 1462,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        1393.5227707768177
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "d0d5e97ac98c88ccedfb98bb71a917535d4569f1d0eac7973e2d2304f54e6eba"
+    },
+    {
+      "part": "CHEST_lidar_top_plate",
+      "triangles": 1404,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        5769.777884959273
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "06ccedf5ff7ba0f50a4f682f80a972ec6e1ec4dadda649900581ae8995f8f30e"
+    },
+    {
+      "part": "CHEST_lower_L",
+      "triangles": 3518,
+      "connected_surface_components": 2,
+      "component_signed_volumes_mm3": [
+        92372.61605181803,
+        -12.422517209574485
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 1,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "8951c03a66bfb74cb0492e7d9fa32fe9ba374eb8d9153d137f34907fa3a21dfe"
+    },
+    {
+      "part": "CHEST_lower_R",
+      "triangles": 3112,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        87884.67670790636
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "67b179a6772520af6dd63fd7ad7292c54399e8c005a24682df911c5f1e0b642b"
+    },
+    {
+      "part": "CHEST_motor_cap_-1",
+      "triangles": 456,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        1913.2073718994927
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "a14e9a5a4d707f1a3d22ff88b53d3dc0a2ab393554e3e438ebed8c1017309c3c"
+    },
+    {
+      "part": "CHEST_motor_cap_1",
+      "triangles": 456,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        1913.2073544288314
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "e99a459c3e024440bac92650df79c016e005f2c441d3127a8ab4e5f26677de78"
+    },
+    {
+      "part": "CHEST_upper_base",
+      "triangles": 18108,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        130160.17871300993
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "f31d5d3b51d659fffac45fdf171911d94c5a7ee5ecba7820eb32b9a0c02e894f"
+    },
+    {
+      "part": "HEAD_direct_hook",
+      "triangles": 1462,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        1393.5227707768177
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "fa0297b8ea890dad1f9853101a1b46838a499bfc3b109f837e662fbe7e5f2dd3"
+    },
+    {
+      "part": "HEAD_gate_flap",
+      "triangles": 1436,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        6230.551430514011
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "e30b640336910e6fa455e28c3940f43bc976b2af77e7fc2268a1839ae076eab1"
+    },
+    {
+      "part": "HEAD_gate_hinge",
+      "triangles": 3006,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        12212.427218345618
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "aec9f43a0c0507c002df7c50b79091ed73d0fb09ddcbedac40283585b144ef19"
+    },
+    {
+      "part": "HEAD_lidar_top_plate",
+      "triangles": 1404,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        5769.77788495927
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "f748ef22441b1cdd590e7b83b668edddbf6e46943dfe807236f6505fffb3af72"
+    },
+    {
+      "part": "HEAD_lower_L",
+      "triangles": 5000,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        89344.84219262947
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "14f9b780e36ca2dd70254e710091e818e22f647ec9c098619ca935fe02164f1c"
+    },
+    {
+      "part": "HEAD_lower_R",
+      "triangles": 4432,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        81705.09611120715
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "81e58be79d2dd40fde7d5c1919e3caf23e50ffcc34808894a4e8a346fb535ddf"
+    },
+    {
+      "part": "HEAD_motor_cap_-1",
+      "triangles": 456,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        1913.2073718995466
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "b2fb2a48320a12361600ce17e9e40f844127ffddf822f0aa6cda44a6e9e13dfd"
+    },
+    {
+      "part": "HEAD_motor_cap_1",
+      "triangles": 456,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        1913.2073544288862
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "3eee7ed9f17549311f5a60364d6e3d9b3585954328b00c6f403bb1bdd0daee4a"
+    },
+    {
+      "part": "HEAD_upper_base",
+      "triangles": 17486,
+      "connected_surface_components": 1,
+      "component_signed_volumes_mm3": [
+        120707.3105859989
+      ],
+      "positive_outer_components": 1,
+      "negative_internal_cavity_components": 0,
+      "nonmanifold_or_boundary_edges": 0,
+      "orientation_errors": 0,
+      "degenerate_triangles": 0,
+      "passed": true,
+      "removed_zero_area_triangles": 0,
+      "repair": null,
+      "sha256": "4705d352819a4e9f5ecf1af038719e0c5a61426bf2c87a7e5608e4d00dd27c0f"
+    }
+  ],
+  "manufacturing_release": false,
+  "scope": "Closed oriented manifold meshes with one positive outer component. Closed negative internal void surfaces are permitted: the separate STEP audit establishes one connected valid solid per PRINT. Does not qualify printer, supports, tolerance or strength."
+}

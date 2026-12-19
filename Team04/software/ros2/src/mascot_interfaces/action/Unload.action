@@ -1,0 +1,23 @@
+# Leave every box in the passage on the floor behind the train. Served on the docked train's rear module (ABDOMEN, its
+# gate at the back): /<members[-1]>/unload. Before: the mission layer's navigation has brought the train's rear to the
+# tower. Both gates open and the train drives forward the passage's length + the longest box + 0.10 m (0.806 m three
+# robots, 0.550 m two): the boxes stay where they lay and are left behind, wherever they were in the passage (trusted:
+# nothing sees inside it). After the train has backed towards the tower they lie at the front gate, after it drove
+# forward at the rear gate.
+string[] members                          # the docked train, head first
+uint32 tower_id                           # the tower in /<members[-1]>/objects (0: unknown)
+geometry_msgs/PointStamped tower          # the rear lidar measures what stands straight behind (within 0.15 m of the
+                                          # train's axis, up to 1.2 m): bring the rear onto the tower's line. This point
+                                          # (any frame with a transform; v3 MJ) only sets how near a return may be:
+                                          # no nearer than 0.25 m short of it (a chair between is not the tower)
+uint8 count                               # the boxes the caller believes it carries (the passage is emptied anyway)
+float32 gap_m                             # first set the rear gate this far from the tower's face, with the rear lidar
+                                          # (0: where it stands): the boxes then lie gap_m to gap_m + the passage out
+                                          # (at the front gate: from gap_m + the passage - their lengths)
+---
+bool unloaded
+uint8 code                                # SkillCode
+string outcome                            # unloaded, or why not
+uint8 ejected                             # = count: trusted, not counted
+---
+string phase                              # position | open | eject | close

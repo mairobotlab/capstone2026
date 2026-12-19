@@ -1,0 +1,1132 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "plate_mm": [
+    220,
+    220
+  ],
+  "scale": 1,
+  "minimum_part_gap_mm": 8,
+  "minimum_edge_margin_mm": 5,
+  "sliced": false,
+  "manufacturing_release": false,
+  "printer_profile": null,
+  "maximum_model_height_mm": 150,
+  "modules": [
+    {
+      "module": "HEAD",
+      "plate": 1,
+      "file": "MASCOT_HEAD_1_220mm.3mf",
+      "sha256": "08f663df510be98ba35c6a560c0144122f1022a34d6875c9b90a7f172511ea01",
+      "parts": 6,
+      "passed": true,
+      "rows": [
+        {
+          "name": "HEAD_upper_base",
+          "source_stl_sha256": "4705d352819a4e9f5ecf1af038719e0c5a61426bf2c87a7e5608e4d00dd27c0f",
+          "rotation_matrix": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "translation_mm": [
+            5.0,
+            4.989970215596259,
+            0.0
+          ],
+          "orientation": "roof underside down (flat)",
+          "triangles": 17486,
+          "bounds_mm": [
+            [
+              5.0,
+              5.0,
+              0.0
+            ],
+            [
+              155.0,
+              211.07996655348688,
+              32.924129486083984
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 120707.31058599905,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "HEAD_gate_flap",
+          "source_stl_sha256": "e30b640336910e6fa455e28c3940f43bc976b2af77e7fc2268a1839ae076eab1",
+          "rotation_matrix": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "translation_mm": [
+            163.0,
+            5.0,
+            3.0000009536743164
+          ],
+          "orientation": "flap flat",
+          "triangles": 1436,
+          "bounds_mm": [
+            [
+              163.0,
+              5.0,
+              0.0
+            ],
+            [
+              212.29190063476562,
+              84.0,
+              3.0000009536743164
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 6230.551430513989,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "HEAD_gate_hinge",
+          "source_stl_sha256": "aec9f43a0c0507c002df7c50b79091ed73d0fb09ddcbedac40283585b144ef19",
+          "rotation_matrix": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "translation_mm": [
+            162.96924176812172,
+            92.0,
+            0.0
+          ],
+          "orientation": "spine bottom face down",
+          "triangles": 3006,
+          "bounds_mm": [
+            [
+              163.0,
+              92.0,
+              0.0
+            ],
+            [
+              184.93848386406898,
+              196.5,
+              31.0
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 12212.427218345454,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "HEAD_direct_hook",
+          "source_stl_sha256": "fa0297b8ea890dad1f9853101a1b46838a499bfc3b109f837e662fbe7e5f2dd3",
+          "rotation_matrix": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ]
+          ],
+          "translation_mm": [
+            213.28854370117188,
+            91.99579405738041,
+            11.800000190734863
+          ],
+          "orientation": "hook broad side down",
+          "triangles": 1462,
+          "bounds_mm": [
+            [
+              193.0,
+              92.0,
+              0.0
+            ],
+            [
+              213.288543701169,
+              129.97966551734135,
+              11.800000190734863
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 1393.5227707770161,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "HEAD_motor_cap_1",
+          "source_stl_sha256": "3eee7ed9f17549311f5a60364d6e3d9b3585954328b00c6f403bb1bdd0daee4a",
+          "rotation_matrix": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "translation_mm": [
+            163.0,
+            214.39999961853027,
+            8.800000190734863
+          ],
+          "orientation": "larger extremal flat face down",
+          "triangles": 456,
+          "bounds_mm": [
+            [
+              163.0,
+              204.5,
+              0.0
+            ],
+            [
+              193.0,
+              214.39999961853027,
+              8.80000019073481
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 1913.2073544289753,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "HEAD_motor_cap_-1",
+          "source_stl_sha256": "b2fb2a48320a12361600ce17e9e40f844127ffddf822f0aa6cda44a6e9e13dfd",
+          "rotation_matrix": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "translation_mm": [
+            201.0,
+            138.0,
+            8.800000190734863
+          ],
+          "orientation": "larger extremal flat face down",
+          "triangles": 456,
+          "bounds_mm": [
+            [
+              201.0,
+              138.0,
+              0.0
+            ],
+            [
+              210.89999961853027,
+              168.0,
+              8.80000019073481
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 1913.2073718994507,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        }
+      ]
+    },
+    {
+      "module": "HEAD",
+      "plate": 2,
+      "file": "MASCOT_HEAD_2_220mm.3mf",
+      "sha256": "10b70bed0a4b920ad7d0b11963f107c4f7d1adc070fb241d2fe718220b547737",
+      "parts": 3,
+      "passed": true,
+      "rows": [
+        {
+          "name": "HEAD_lower_L",
+          "source_stl_sha256": "14f9b780e36ca2dd70254e710091e818e22f647ec9c098619ca935fe02164f1c",
+          "rotation_matrix": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "translation_mm": [
+            4.9855736354365945,
+            4.9999999999922835,
+            -2.0669688183261314e-11
+          ],
+          "orientation": "inner passage wall down",
+          "triangles": 5000,
+          "bounds_mm": [
+            [
+              5.0,
+              5.0,
+              0.0
+            ],
+            [
+              72.4855736354366,
+              209.99999999999227,
+              62.99999999997933
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 89344.84219262953,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "HEAD_lower_R",
+          "source_stl_sha256": "81e58be79d2dd40fde7d5c1919e3caf23e50ffcc34808894a4e8a346fb535ddf",
+          "rotation_matrix": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ]
+          ],
+          "translation_mm": [
+            148.0000001,
+            4.999999999999034,
+            63.0
+          ],
+          "orientation": "inner passage wall down",
+          "triangles": 4432,
+          "bounds_mm": [
+            [
+              80.5000001,
+              5.0,
+              0.0
+            ],
+            [
+              147.9855737354366,
+              209.99999999999903,
+              63.0
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 81705.0961112076,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "HEAD_lidar_top_plate",
+          "source_stl_sha256": "f748ef22441b1cdd590e7b83b668edddbf6e46943dfe807236f6505fffb3af72",
+          "rotation_matrix": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "translation_mm": [
+            211.0000002,
+            4.999999999999872,
+            0.0
+          ],
+          "orientation": "original vertical axis",
+          "triangles": 1404,
+          "bounds_mm": [
+            [
+              156.0000002,
+              5.0,
+              0.0
+            ],
+            [
+              211.0000002,
+              74.99999999999987,
+              3.0
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 5769.777884959264,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        }
+      ]
+    },
+    {
+      "module": "CHEST",
+      "plate": 1,
+      "file": "MASCOT_CHEST_1_220mm.3mf",
+      "sha256": "f2ec024c151ff16133911c6e1f29b1c8475be85667e2bbab58c4cc9e4ba985ca",
+      "parts": 4,
+      "passed": true,
+      "rows": [
+        {
+          "name": "CHEST_upper_base",
+          "source_stl_sha256": "f31d5d3b51d659fffac45fdf171911d94c5a7ee5ecba7820eb32b9a0c02e894f",
+          "rotation_matrix": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "translation_mm": [
+            5.0,
+            4.989970215596259,
+            0.0
+          ],
+          "orientation": "roof underside down (flat)",
+          "triangles": 18108,
+          "bounds_mm": [
+            [
+              5.0,
+              5.0,
+              0.0
+            ],
+            [
+              155.0,
+              211.07996655348688,
+              32.924129486083984
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 130160.17871300985,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "CHEST_direct_hook",
+          "source_stl_sha256": "d0d5e97ac98c88ccedfb98bb71a917535d4569f1d0eac7973e2d2304f54e6eba",
+          "rotation_matrix": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              -1,
+              0
+            ]
+          ],
+          "translation_mm": [
+            162.9957940573804,
+            4.999999999997129,
+            11.800000190734863
+          ],
+          "orientation": "hook broad side down",
+          "triangles": 1462,
+          "bounds_mm": [
+            [
+              163.0,
+              5.0,
+              0.0
+            ],
+            [
+              200.97966551734135,
+              25.288543701169004,
+              11.800000190734863
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 1393.5227707767815,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "CHEST_motor_cap_1",
+          "source_stl_sha256": "e99a459c3e024440bac92650df79c016e005f2c441d3127a8ab4e5f26677de78",
+          "rotation_matrix": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "translation_mm": [
+            163.0,
+            43.188543438531156,
+            8.800000190734863
+          ],
+          "orientation": "larger extremal flat face down",
+          "triangles": 456,
+          "bounds_mm": [
+            [
+              163.0,
+              33.28854382000088,
+              0.0
+            ],
+            [
+              193.0,
+              43.188543438531156,
+              8.800000190734494
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 1913.207354428815,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "CHEST_motor_cap_-1",
+          "source_stl_sha256": "a14e9a5a4d707f1a3d22ff88b53d3dc0a2ab393554e3e438ebed8c1017309c3c",
+          "rotation_matrix": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "translation_mm": [
+            201.0,
+            33.28854382000088,
+            8.800000190734863
+          ],
+          "orientation": "larger extremal flat face down",
+          "triangles": 456,
+          "bounds_mm": [
+            [
+              201.0,
+              33.28854382000088,
+              0.0
+            ],
+            [
+              210.89999961853027,
+              63.28854382000088,
+              8.800000190734494
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 1913.2073718995332,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        }
+      ]
+    },
+    {
+      "module": "CHEST",
+      "plate": 2,
+      "file": "MASCOT_CHEST_2_220mm.3mf",
+      "sha256": "5db603c9b89fc94c3c279cdf4a2b65f60be2be3a809c11c4c8d70714b1429f8e",
+      "parts": 3,
+      "passed": true,
+      "rows": [
+        {
+          "name": "CHEST_lower_R",
+          "source_stl_sha256": "67b179a6772520af6dd63fd7ad7292c54399e8c005a24682df911c5f1e0b642b",
+          "rotation_matrix": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ]
+          ],
+          "translation_mm": [
+            70.5,
+            4.999999899999551,
+            63.0
+          ],
+          "orientation": "inner passage wall down",
+          "triangles": 3112,
+          "bounds_mm": [
+            [
+              5.0,
+              5.0,
+              0.0
+            ],
+            [
+              70.4855736354366,
+              174.99999989999955,
+              62.999999900000006
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 87884.6767079062,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "CHEST_lower_L",
+          "source_stl_sha256": "8951c03a66bfb74cb0492e7d9fa32fe9ba374eb8d9153d137f34907fa3a21dfe",
+          "rotation_matrix": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "translation_mm": [
+            78.4855736354366,
+            4.9999998999999775,
+            -1.0000000116860974e-07
+          ],
+          "orientation": "inner passage wall down",
+          "triangles": 3518,
+          "bounds_mm": [
+            [
+              78.5,
+              5.0,
+              0.0
+            ],
+            [
+              143.9855736354366,
+              174.99999989999998,
+              62.9999999
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 92360.19353460862,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "CHEST_lidar_top_plate",
+          "source_stl_sha256": "06ccedf5ff7ba0f50a4f682f80a972ec6e1ec4dadda649900581ae8995f8f30e",
+          "rotation_matrix": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "translation_mm": [
+            207.0,
+            4.999999999999886,
+            0.0
+          ],
+          "orientation": "original vertical axis",
+          "triangles": 1404,
+          "bounds_mm": [
+            [
+              152.0,
+              5.0,
+              0.0
+            ],
+            [
+              207.0,
+              74.99999999999989,
+              3.0
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 5769.777884959269,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        }
+      ]
+    },
+    {
+      "module": "ABDOMEN",
+      "plate": 1,
+      "file": "MASCOT_ABDOMEN_1_220mm.3mf",
+      "sha256": "d52410646890b8361417a54132a2243b0ec9cfadde2a63e12e45b11f09ff7c05",
+      "parts": 5,
+      "passed": true,
+      "rows": [
+        {
+          "name": "ABDOMEN_upper_base",
+          "source_stl_sha256": "94420d8563c844bc045b1949fbf357dd43b3efe8c23e107efdf70fb29f7b9d44",
+          "rotation_matrix": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "translation_mm": [
+            5.0,
+            4.989970215596259,
+            0.0
+          ],
+          "orientation": "roof underside down (flat)",
+          "triangles": 16208,
+          "bounds_mm": [
+            [
+              5.0,
+              5.0,
+              0.0
+            ],
+            [
+              155.0,
+              211.07996655348688,
+              32.924129486083984
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 117950.05126593738,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "ABDOMEN_gate_flap",
+          "source_stl_sha256": "8e9ce2b97a0caaf402ea03125f655fb16ba77386d4d227781f570e9b7df3bb91",
+          "rotation_matrix": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "translation_mm": [
+            212.29190063476562,
+            5.0,
+            0.0
+          ],
+          "orientation": "flap flat",
+          "triangles": 1392,
+          "bounds_mm": [
+            [
+              163.0,
+              5.0,
+              0.0
+            ],
+            [
+              212.29190063476562,
+              84.0,
+              3.0
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 11457.419326773546,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "ABDOMEN_gate_hinge",
+          "source_stl_sha256": "21f297112e284cb27a7c3cb75dbc79a59e21380b4c43520c50f5196b776c2cbd",
+          "rotation_matrix": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "translation_mm": [
+            162.96924176812172,
+            92.0,
+            0.0
+          ],
+          "orientation": "spine bottom face down",
+          "triangles": 2984,
+          "bounds_mm": [
+            [
+              163.0,
+              92.0,
+              0.0
+            ],
+            [
+              184.93848386406898,
+              193.25,
+              31.0
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 12086.660702391187,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "ABDOMEN_motor_cap_1",
+          "source_stl_sha256": "092c6a95310fc4cc402dfed3c069a4a1fa81cf16dc2ea6532dc581186ec7ad4c",
+          "rotation_matrix": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "translation_mm": [
+            163.0,
+            211.14999961853027,
+            8.800000190734863
+          ],
+          "orientation": "larger extremal flat face down",
+          "triangles": 456,
+          "bounds_mm": [
+            [
+              163.0,
+              201.25,
+              0.0
+            ],
+            [
+              193.0,
+              211.14999961853027,
+              8.800000190734494
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 1913.207354428905,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "ABDOMEN_motor_cap_-1",
+          "source_stl_sha256": "192c0b332c96cccf5842ee6d61e3e7221875ecf8ed8293e0e1001c64058f7b69",
+          "rotation_matrix": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "translation_mm": [
+            201.0,
+            92.0,
+            8.800000190734863
+          ],
+          "orientation": "larger extremal flat face down",
+          "triangles": 456,
+          "bounds_mm": [
+            [
+              201.0,
+              92.0,
+              0.0
+            ],
+            [
+              210.89999961853027,
+              122.0,
+              8.800000190734494
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 1913.2073718995314,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        }
+      ]
+    },
+    {
+      "module": "ABDOMEN",
+      "plate": 2,
+      "file": "MASCOT_ABDOMEN_2_220mm.3mf",
+      "sha256": "737cc9c69eb746289b2536dbb62bc28af0c3bd7de1a2830181c644db94b3a51b",
+      "parts": 3,
+      "passed": true,
+      "rows": [
+        {
+          "name": "ABDOMEN_lower_L",
+          "source_stl_sha256": "ba3dad2fcf34544b4118506da4a6018b21f8e82fdb401dfbc81ed747bc324da4",
+          "rotation_matrix": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "translation_mm": [
+            4.9855736354365945,
+            4.999999899999921,
+            -1.0000000116860974e-07
+          ],
+          "orientation": "inner passage wall down",
+          "triangles": 4272,
+          "bounds_mm": [
+            [
+              5.0,
+              5.0,
+              0.0
+            ],
+            [
+              72.4855736354366,
+              155.11999501718742,
+              62.9999999
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 87268.25761385077,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "ABDOMEN_lower_R",
+          "source_stl_sha256": "4573dd60ef56c165183dcd77802ce6c48f1d119b910799050b8fd37bf185164f",
+          "rotation_matrix": [
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              -1,
+              0
+            ]
+          ],
+          "translation_mm": [
+            148.00000000000043,
+            4.999999899999523,
+            63.0
+          ],
+          "orientation": "inner passage wall down",
+          "triangles": 3856,
+          "bounds_mm": [
+            [
+              80.50000000000043,
+              5.0,
+              0.0
+            ],
+            [
+              147.98557363543702,
+              154.99999989999952,
+              62.999999900000006
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 82388.94325059553,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        },
+        {
+          "name": "ABDOMEN_lidar_top_plate",
+          "source_stl_sha256": "38105680c4ea912d00c55d0699d05ea0b95bf70268a396914c3067f2dc5740da",
+          "rotation_matrix": [
+            [
+              0,
+              -1,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "translation_mm": [
+            211.00000000000176,
+            4.999999999999886,
+            0.0
+          ],
+          "orientation": "original vertical axis",
+          "triangles": 1404,
+          "bounds_mm": [
+            [
+              156.00000000000176,
+              5.0,
+              0.0
+            ],
+            [
+              211.00000000000176,
+              74.99999999999989,
+              3.0
+            ]
+          ],
+          "readback_exact": true,
+          "signed_volume_mm3": 5769.777884959284,
+          "boundary_or_nonmanifold_edges": 0,
+          "inconsistent_edges": 0
+        }
+      ]
+    }
+  ]
+}

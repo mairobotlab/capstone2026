@@ -1,0 +1,167 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "physical_test": false,
+  "contacts": [
+    {
+      "module": "HEAD",
+      "side": "L",
+      "contact_area_mm2": 294.1465018118554,
+      "area_method": "virtual penetration volume / dz, convergence .01/.001mm",
+      "area_estimates_mm2": [
+        294.15166710888474,
+        294.1465018118554
+      ],
+      "overlap_volume_mm3": 0.0,
+      "pass_": true
+    },
+    {
+      "module": "HEAD",
+      "side": "R",
+      "contact_area_mm2": 346.40379606551573,
+      "area_method": "virtual penetration volume / dz, convergence .01/.001mm",
+      "area_estimates_mm2": [
+        346.4037960662542,
+        346.40379606551573
+      ],
+      "overlap_volume_mm3": 0.0,
+      "pass_": true
+    },
+    {
+      "module": "CHEST",
+      "side": "L",
+      "contact_area_mm2": 411.6799999990408,
+      "area_method": "virtual penetration volume / dz, convergence .01/.001mm",
+      "area_estimates_mm2": [
+        411.67999999991844,
+        411.6799999990408
+      ],
+      "overlap_volume_mm3": 0.0,
+      "pass_": true
+    },
+    {
+      "module": "CHEST",
+      "side": "R",
+      "contact_area_mm2": 443.54041688447046,
+      "area_method": "virtual penetration volume / dz, convergence .01/.001mm",
+      "area_estimates_mm2": [
+        443.5404168854158,
+        443.54041688447046
+      ],
+      "overlap_volume_mm3": 0.0,
+      "pass_": true
+    },
+    {
+      "module": "ABDOMEN",
+      "side": "L",
+      "contact_area_mm2": 325.1600992808388,
+      "area_method": "virtual penetration volume / dz, convergence .01/.001mm",
+      "area_estimates_mm2": [
+        325.16314425465424,
+        325.1600992808388
+      ],
+      "overlap_volume_mm3": 0.0,
+      "pass_": true
+    },
+    {
+      "module": "ABDOMEN",
+      "side": "R",
+      "contact_area_mm2": 345.39287348315196,
+      "area_method": "virtual penetration volume / dz, convergence .01/.001mm",
+      "area_estimates_mm2": [
+        345.39409147293446,
+        345.39287348315196
+      ],
+      "overlap_volume_mm3": 0.0,
+      "pass_": true
+    }
+  ],
+  "location_key_checks": [
+    {
+      "module": "HEAD",
+      "side": "L",
+      "roof_y_offset_mm": -0.5,
+      "volume_mm3": 8.399999999999881,
+      "restraint_seen": true
+    },
+    {
+      "module": "HEAD",
+      "side": "L",
+      "roof_y_offset_mm": 0.5,
+      "volume_mm3": 8.40000000000006,
+      "restraint_seen": true
+    },
+    {
+      "module": "HEAD",
+      "side": "R",
+      "roof_y_offset_mm": -0.5,
+      "volume_mm3": 8.400000000000079,
+      "restraint_seen": true
+    },
+    {
+      "module": "HEAD",
+      "side": "R",
+      "roof_y_offset_mm": 0.5,
+      "volume_mm3": 72.79999999999988,
+      "restraint_seen": true
+    },
+    {
+      "module": "CHEST",
+      "side": "L",
+      "roof_y_offset_mm": -0.5,
+      "volume_mm3": 8.399999999999881,
+      "restraint_seen": true
+    },
+    {
+      "module": "CHEST",
+      "side": "L",
+      "roof_y_offset_mm": 0.5,
+      "volume_mm3": 8.40000000000006,
+      "restraint_seen": true
+    },
+    {
+      "module": "CHEST",
+      "side": "R",
+      "roof_y_offset_mm": -0.5,
+      "volume_mm3": 8.40000000000008,
+      "restraint_seen": true
+    },
+    {
+      "module": "CHEST",
+      "side": "R",
+      "roof_y_offset_mm": 0.5,
+      "volume_mm3": 8.399999999999919,
+      "restraint_seen": true
+    },
+    {
+      "module": "ABDOMEN",
+      "side": "L",
+      "roof_y_offset_mm": -0.5,
+      "volume_mm3": 8.399999999999881,
+      "restraint_seen": true
+    },
+    {
+      "module": "ABDOMEN",
+      "side": "L",
+      "roof_y_offset_mm": 0.5,
+      "volume_mm3": 8.40000000000006,
+      "restraint_seen": true
+    },
+    {
+      "module": "ABDOMEN",
+      "side": "R",
+      "roof_y_offset_mm": -0.5,
+      "volume_mm3": 8.40000000000008,
+      "restraint_seen": true
+    },
+    {
+      "module": "ABDOMEN",
+      "side": "R",
+      "roof_y_offset_mm": 0.5,
+      "volume_mm3": 61.572508967012084,
+      "restraint_seen": true
+    }
+  ],
+  "contact_pass": true,
+  "key_restraint_pass": true,
+  "note": "Face contact supports a load path. No preload distribution, FDM tolerance, impact rating or material strength certification."
+}

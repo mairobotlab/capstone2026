@@ -1,0 +1,1122 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "revision": "R36J",
+  "method": "Read-only cached BREP cylindrical-face extraction; source STEP hash and cached part bounds/volume checked against model-index. No CAD or print mutation.",
+  "physical_test": false,
+  "columns": 18,
+  "cached_parts_checked": 63,
+  "cache_sha256": {
+    "HEAD_structure_FF_M3_L50_5_74": "bdf5002ccc348b7f6b717a4fc5e941138cedba7c11272c2b2fd78afcc7768674",
+    "HEAD_lower_M3x8_5_74": "19e248be18e789c6e6a83ac4534b0fdb60d05eebbd5c3c2baf4582104e62d947",
+    "HEAD_upper_M3x8_5_74": "cd582c7fb069d9a54735be197438ebd9910986b82b6cd4e2913747078baeaccc",
+    "HEAD_lower_L": "df78719047645460023b782700e5efce7dde48c8ffa586c07df1c80f0cdce1fb",
+    "HEAD_upper_base": "142b4b25646c9fe0d56b9c64e738feca9a008f55ed996e8aed7f1e16a2e206a3",
+    "HEAD_structure_FF_M3_L50_92_53": "d03d62b0b03b8d6d42e57fe3d80c4b1a7bcca3bb394e77f5ebdedd70c0818180",
+    "HEAD_lower_M3x8_92_53": "de8c88065d1a967706beaa71b4b2082e6893d3cc6ea7a19a0173f882f8a792c9",
+    "HEAD_upper_M3x8_92_53": "d2e49abc2afc784dd6054e997b688af16656f22b9af221d21acd0004b77df623",
+    "HEAD_structure_FF_M3_L50_112_53": "ecad9961518289f2cfc695eae04f185358709772efe4f97a73dfe270f1f2b258",
+    "HEAD_lower_M3x8_112_53": "e1a2f075ce3e6e3b359fdb9b998a6fd15cb34b874adf3b06e7a9183997b14068",
+    "HEAD_upper_M3x8_112_53": "cae936b1bd44242f4f3d2675022442119a35d8ddc888cfe2862d4a6956d2c665",
+    "HEAD_structure_FF_M3_L50_5_-74": "0ad728edc6fdd17a671bc858796b4b3efa408bd38dc1c6ba611649c6f61e7f0c",
+    "HEAD_lower_M3x8_5_-74": "fbe54fa3d445b8524196e8aae5bc2c030ddcebb40107415e4ba9dc877dd075e5",
+    "HEAD_upper_M3x8_5_-74": "be7c41b3efd4e3d4d3cdf4bff23167e403f63df3eea689f8ac0978695c99a21f",
+    "HEAD_lower_R": "4f2f7a0cd40902a6983a3a08a7f01db6684e98014226d2d7d6678c27d76490d7",
+    "HEAD_structure_FF_M3_L50_92_-53": "c2b953f751131d76eec1b0f180dcf89a0149518d32e0b6f290fcefd6ba6ba995",
+    "HEAD_lower_M3x8_92_-53": "35a1ac23d50a6455339028f935d389aa6203b8c0de96bbad5c17d2f058c22712",
+    "HEAD_upper_M3x8_92_-53": "692f17e46f4412000f6e748bd23adda855b8c6b7c43709c0fff4c91ec50a4920",
+    "HEAD_structure_FF_M3_L50_112_-53": "5a252f54f4aa7cec488f08057a71b70ff796a755f306cb61053a0387f29d0035",
+    "HEAD_lower_M3x8_112_-53": "6f2092ad433b829dbf369de39d5f854ec5a45b5a88705958878bd283ee0923f7",
+    "HEAD_upper_M3x8_112_-53": "a2d3fe6a7646adcf5a0e7c1922fb981a0f675a4d41dabde4fe0f188aaef121f1",
+    "CHEST_structure_FF_M3_L50_5_74": "a0bb5e40f25d7d5eefbda89f31bc1d12c212fcd5cff53fea926f13c473c5b22b",
+    "CHEST_lower_M3x8_5_74": "4ab0dabaa39c435b7aa2dd70f380fd356e068b6c4c6996a50a6e03432cf1919d",
+    "CHEST_upper_M3x8_5_74": "0f1617cb62441086684ef11e0d3d82df0703f3140f578bdc227faafaf8640299",
+    "CHEST_lower_L": "60cd15c692e5842066d29a80cc83d2f831b30bc8617a5988b9b4a8909737a130",
+    "CHEST_upper_base": "3996539fc12c6a3da95d824cecc6d2ebaf5666e20368ed2f968476565fa6b6df",
+    "CHEST_structure_FF_M3_L50_92_53": "8d5a9889930f09e66232a3483d294e6afc0154b4a8898332fe28cb6de2be3a33",
+    "CHEST_lower_M3x8_92_53": "2faf4f8d4223d21ba53aeb186dbf6aa3d20eff0732842c522ae7ae81957b15e3",
+    "CHEST_upper_M3x8_92_53": "1070132fb490939bd317d9204e1091307e6438089e87b85be7505130a60911c1",
+    "CHEST_structure_FF_M3_L50_112_53": "787341c5046891f99778ab40e22f8cc8907fa2f6b4465004cbb8a1ef8d1cbe80",
+    "CHEST_lower_M3x8_112_53": "c94f0d843444fb1dfceac62e121325273df2f85efe2f04fb8910b1b81dea1beb",
+    "CHEST_upper_M3x8_112_53": "9503b369736bc9ba4bd130330d58f561c4452201dcff9ef31b7de758b389153e",
+    "CHEST_structure_FF_M3_L50_5_-74": "7850941840df6749228580517b093a76cd03b263a8f3b17ba03d319deef2cf46",
+    "CHEST_lower_M3x8_5_-74": "7cec8bb67bd33403124ecfa2d95dedf71cdf17ae68215e69c7502a08a26a4471",
+    "CHEST_upper_M3x8_5_-74": "923c7fda26568531d40dc8f2be128dc704fb98b3d1f9335f3855ed1ea84ecaaa",
+    "CHEST_lower_R": "ab3bcb6ca833943621a0ab53c3628e288689f4142f805f8e1bd63ea5d7027864",
+    "CHEST_structure_FF_M3_L50_92_-53": "50c3ac319099d0fec12b95fd7a2e3b469624f8a2b958bf36b43eb6874b513d95",
+    "CHEST_lower_M3x8_92_-53": "a3b1b7437ff001b0b207b150eda059cbec06a92b3cdcb2b3f22d242e7b61792c",
+    "CHEST_upper_M3x8_92_-53": "b913ae8f2d14cf39c612c0ceafa1db1cbd845e41011de3a639390e1befc70a3f",
+    "CHEST_structure_FF_M3_L50_112_-53": "c73b79f1be14e3f48635aa4fc4c04b50c5940dcfddd760e63955044a328d87ca",
+    "CHEST_lower_M3x8_112_-53": "30612df7c7f65d5a98489a8a6b55a6225cb7a5337e8d442ad6500330c4ca9a1d",
+    "CHEST_upper_M3x8_112_-53": "f16c6ba6368fddd7e6870e4c436cb04b18d0bba51b62768c060da2d3c6f01d60",
+    "ABDOMEN_structure_FF_M3_L50_5_74": "9c4b8e0e4888ce2d26020fcf7bba4e03c6795655090ee5d33a04eb943e4448a7",
+    "ABDOMEN_lower_M3x8_5_74": "776576b1f4afec7881020d5af8b4bacd8ac190ae302fabc849d5b7ca1b1993fb",
+    "ABDOMEN_upper_M3x8_5_74": "565f98c18acf7ef835d2a2bf04da2ad24a569b84e3384158759ff0301521b10b",
+    "ABDOMEN_lower_L": "75b115225357bc5a39414fa7a4a7c4fc1b99a93335945d8dda36df7d05928764",
+    "ABDOMEN_upper_base": "8fa5cec2535bb03b405af9dc4031c44d436b2f8671d876c3228a524ad715b106",
+    "ABDOMEN_structure_FF_M3_L50_92_53": "03640226373d94dc956a734ac93df9ce968b80cdbf475f9b7bc21afabb63c49a",
+    "ABDOMEN_lower_M3x8_92_53": "b657f8882f884c9ac3909138a1715fde6262e92ed716d9d6724727fac73e5b22",
+    "ABDOMEN_upper_M3x8_92_53": "6903b66d567ac4a98495fb3cb695f13d398add5bf3fd33197567a8db12ac461a",
+    "ABDOMEN_structure_FF_M3_L50_112_53": "7d81e8ab10de708c55624dee3456000a5b8c7a12bd760e6e467da4a172696904",
+    "ABDOMEN_lower_M3x8_112_53": "0b2e4489b6c15bef4287c9555cda1bb51657731bcc4a849c9d56ce99db6621d0",
+    "ABDOMEN_upper_M3x8_112_53": "c88bd3a8323a3a4fb84f3e2e5c3e89cb340885730778927b8f209151dae70dc3",
+    "ABDOMEN_structure_FF_M3_L50_5_-74": "293486b44a2a4f0e097a78ac34b07b55a22c1ce2fd341db0164da43aef200d90",
+    "ABDOMEN_lower_M3x8_5_-74": "024d55e77286af840757b7266429386960955986aed1287df33923e90b49b34c",
+    "ABDOMEN_upper_M3x8_5_-74": "5c47c78c71fc55958f4d4293ce654da746b003274fa8a011e5de7d1c4ef789d4",
+    "ABDOMEN_lower_R": "0694aec7e5463baadc89e6783f63cf21b42e6791c561ea9cc05fe868de27f49b",
+    "ABDOMEN_structure_FF_M3_L50_92_-53": "1846f3c4ac09cd5f2abc95c6b3b6ad02ce52b3e55403be15ec8c316573c5498d",
+    "ABDOMEN_lower_M3x8_92_-53": "4c936d28d6dec1c6096232312ed691dd37b0d0bbb1aec1bbd690a5a7e0762675",
+    "ABDOMEN_upper_M3x8_92_-53": "5021747c2fef0d699b0c1e2438f19112bfce19ead632635d7705da623c29ef83",
+    "ABDOMEN_structure_FF_M3_L50_112_-53": "6ca87b312c2430a56ff79381945aa6bf3ab82a19eaaa49d5d5ddc65efd624bff",
+    "ABDOMEN_lower_M3x8_112_-53": "7bb8c6d3ea94ec7b0a84adfe7f4977c36b8dc49a7335aec464f0360a7d9a50e2",
+    "ABDOMEN_upper_M3x8_112_-53": "c62ff9ee28769d357f4e88c9959bf62b35d2f87e7a043a6ae6422e89b683f7e4"
+  },
+  "rows": [
+    {
+      "module": "HEAD",
+      "xy_local_mm": [
+        5,
+        74
+      ],
+      "xy_world_mm": [
+        5,
+        74
+      ],
+      "column": "HEAD_structure_FF_M3_L50_5_74",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "HEAD_lower_L",
+      "upper_part": "HEAD_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            68.0
+          ]
+        }
+      ],
+      "lower_bolt": "HEAD_lower_M3x8_5_74",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "HEAD_upper_M3x8_5_74",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "HEAD",
+      "xy_local_mm": [
+        92,
+        53
+      ],
+      "xy_world_mm": [
+        92,
+        53
+      ],
+      "column": "HEAD_structure_FF_M3_L50_92_53",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "HEAD_lower_L",
+      "upper_part": "HEAD_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            68.0
+          ]
+        }
+      ],
+      "lower_bolt": "HEAD_lower_M3x8_92_53",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "HEAD_upper_M3x8_92_53",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "HEAD",
+      "xy_local_mm": [
+        112,
+        53
+      ],
+      "xy_world_mm": [
+        112,
+        53
+      ],
+      "column": "HEAD_structure_FF_M3_L50_112_53",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "HEAD_lower_L",
+      "upper_part": "HEAD_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            68.0
+          ]
+        }
+      ],
+      "lower_bolt": "HEAD_lower_M3x8_112_53",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "HEAD_upper_M3x8_112_53",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "HEAD",
+      "xy_local_mm": [
+        5,
+        -74
+      ],
+      "xy_world_mm": [
+        5,
+        -74
+      ],
+      "column": "HEAD_structure_FF_M3_L50_5_-74",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "HEAD_lower_R",
+      "upper_part": "HEAD_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            74.0
+          ]
+        }
+      ],
+      "lower_bolt": "HEAD_lower_M3x8_5_-74",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "HEAD_upper_M3x8_5_-74",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "HEAD",
+      "xy_local_mm": [
+        92,
+        -53
+      ],
+      "xy_world_mm": [
+        92,
+        -53
+      ],
+      "column": "HEAD_structure_FF_M3_L50_92_-53",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "HEAD_lower_R",
+      "upper_part": "HEAD_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            68.0
+          ]
+        },
+        {
+          "radius_mm": 5.0,
+          "z_mm": [
+            64.0,
+            68.0
+          ]
+        }
+      ],
+      "lower_bolt": "HEAD_lower_M3x8_92_-53",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "HEAD_upper_M3x8_92_-53",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "HEAD",
+      "xy_local_mm": [
+        112,
+        -53
+      ],
+      "xy_world_mm": [
+        112,
+        -53
+      ],
+      "column": "HEAD_structure_FF_M3_L50_112_-53",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "HEAD_lower_R",
+      "upper_part": "HEAD_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            74.0
+          ]
+        }
+      ],
+      "lower_bolt": "HEAD_lower_M3x8_112_-53",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "HEAD_upper_M3x8_112_-53",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "CHEST",
+      "xy_local_mm": [
+        5,
+        74
+      ],
+      "xy_world_mm": [
+        155,
+        74
+      ],
+      "column": "CHEST_structure_FF_M3_L50_5_74",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "CHEST_lower_L",
+      "upper_part": "CHEST_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            68.0
+          ]
+        }
+      ],
+      "lower_bolt": "CHEST_lower_M3x8_5_74",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "CHEST_upper_M3x8_5_74",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "CHEST",
+      "xy_local_mm": [
+        92,
+        53
+      ],
+      "xy_world_mm": [
+        242,
+        53
+      ],
+      "column": "CHEST_structure_FF_M3_L50_92_53",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "CHEST_lower_L",
+      "upper_part": "CHEST_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            68.0
+          ]
+        }
+      ],
+      "lower_bolt": "CHEST_lower_M3x8_92_53",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "CHEST_upper_M3x8_92_53",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "CHEST",
+      "xy_local_mm": [
+        112,
+        53
+      ],
+      "xy_world_mm": [
+        262,
+        53
+      ],
+      "column": "CHEST_structure_FF_M3_L50_112_53",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "CHEST_lower_L",
+      "upper_part": "CHEST_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            68.0
+          ]
+        }
+      ],
+      "lower_bolt": "CHEST_lower_M3x8_112_53",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "CHEST_upper_M3x8_112_53",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "CHEST",
+      "xy_local_mm": [
+        5,
+        -74
+      ],
+      "xy_world_mm": [
+        155,
+        -74
+      ],
+      "column": "CHEST_structure_FF_M3_L50_5_-74",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "CHEST_lower_R",
+      "upper_part": "CHEST_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            74.0
+          ]
+        }
+      ],
+      "lower_bolt": "CHEST_lower_M3x8_5_-74",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "CHEST_upper_M3x8_5_-74",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "CHEST",
+      "xy_local_mm": [
+        92,
+        -53
+      ],
+      "xy_world_mm": [
+        242,
+        -53
+      ],
+      "column": "CHEST_structure_FF_M3_L50_92_-53",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "CHEST_lower_R",
+      "upper_part": "CHEST_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            68.0
+          ]
+        },
+        {
+          "radius_mm": 5.0,
+          "z_mm": [
+            64.0,
+            68.0
+          ]
+        }
+      ],
+      "lower_bolt": "CHEST_lower_M3x8_92_-53",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "CHEST_upper_M3x8_92_-53",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "CHEST",
+      "xy_local_mm": [
+        112,
+        -53
+      ],
+      "xy_world_mm": [
+        262,
+        -53
+      ],
+      "column": "CHEST_structure_FF_M3_L50_112_-53",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "CHEST_lower_R",
+      "upper_part": "CHEST_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            74.0
+          ]
+        }
+      ],
+      "lower_bolt": "CHEST_lower_M3x8_112_-53",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "CHEST_upper_M3x8_112_-53",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "ABDOMEN",
+      "xy_local_mm": [
+        5,
+        74
+      ],
+      "xy_world_mm": [
+        305,
+        74
+      ],
+      "column": "ABDOMEN_structure_FF_M3_L50_5_74",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "ABDOMEN_lower_L",
+      "upper_part": "ABDOMEN_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            68.0
+          ]
+        }
+      ],
+      "lower_bolt": "ABDOMEN_lower_M3x8_5_74",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "ABDOMEN_upper_M3x8_5_74",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "ABDOMEN",
+      "xy_local_mm": [
+        92,
+        53
+      ],
+      "xy_world_mm": [
+        392,
+        53
+      ],
+      "column": "ABDOMEN_structure_FF_M3_L50_92_53",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "ABDOMEN_lower_L",
+      "upper_part": "ABDOMEN_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            68.0
+          ]
+        }
+      ],
+      "lower_bolt": "ABDOMEN_lower_M3x8_92_53",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "ABDOMEN_upper_M3x8_92_53",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "ABDOMEN",
+      "xy_local_mm": [
+        112,
+        53
+      ],
+      "xy_world_mm": [
+        412,
+        53
+      ],
+      "column": "ABDOMEN_structure_FF_M3_L50_112_53",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "ABDOMEN_lower_L",
+      "upper_part": "ABDOMEN_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            68.0
+          ]
+        }
+      ],
+      "lower_bolt": "ABDOMEN_lower_M3x8_112_53",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "ABDOMEN_upper_M3x8_112_53",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "ABDOMEN",
+      "xy_local_mm": [
+        5,
+        -74
+      ],
+      "xy_world_mm": [
+        305,
+        -74
+      ],
+      "column": "ABDOMEN_structure_FF_M3_L50_5_-74",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "ABDOMEN_lower_R",
+      "upper_part": "ABDOMEN_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            74.0
+          ]
+        }
+      ],
+      "lower_bolt": "ABDOMEN_lower_M3x8_5_-74",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "ABDOMEN_upper_M3x8_5_-74",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "ABDOMEN",
+      "xy_local_mm": [
+        92,
+        -53
+      ],
+      "xy_world_mm": [
+        392,
+        -53
+      ],
+      "column": "ABDOMEN_structure_FF_M3_L50_92_-53",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "ABDOMEN_lower_R",
+      "upper_part": "ABDOMEN_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            68.0
+          ]
+        },
+        {
+          "radius_mm": 5.0,
+          "z_mm": [
+            64.0,
+            68.0
+          ]
+        }
+      ],
+      "lower_bolt": "ABDOMEN_lower_M3x8_92_-53",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "ABDOMEN_upper_M3x8_92_-53",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    },
+    {
+      "module": "ABDOMEN",
+      "xy_local_mm": [
+        112,
+        -53
+      ],
+      "xy_world_mm": [
+        412,
+        -53
+      ],
+      "column": "ABDOMEN_structure_FF_M3_L50_112_-53",
+      "body_z_mm": [
+        14.0,
+        64.0
+      ],
+      "lower_part": "ABDOMEN_lower_R",
+      "upper_part": "ABDOMEN_upper_base",
+      "lower_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            10.1,
+            14.0
+          ]
+        }
+      ],
+      "upper_cylinders": [
+        {
+          "radius_mm": 1.65,
+          "z_mm": [
+            64.0,
+            66.5
+          ]
+        },
+        {
+          "radius_mm": 3.65,
+          "z_mm": [
+            66.5,
+            68.0
+          ]
+        }
+      ],
+      "lower_bolt": "ABDOMEN_lower_M3x8_112_-53",
+      "lower_bolt_z_mm": [
+        7.1,
+        18.1
+      ],
+      "upper_bolt": "ABDOMEN_upper_M3x8_112_-53",
+      "upper_bolt_z_mm": [
+        58.5,
+        69.5
+      ],
+      "lower_grip_mm": 3.9,
+      "upper_grip_mm": 2.5,
+      "lower_engagement_mm": 4.1,
+      "upper_engagement_mm": 5.5
+    }
+  ]
+}

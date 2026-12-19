@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>mascot_robot</name>
+  <version>0.1.0</version>
+  <description>MASCOT robot driver on the Raspberry Pi 4: MDD3A drive motors, N20 Hall encoders, A076-B gate/hook servos, GY-521 IMU and status LED over GPIO/I2C, plus launch files for the RPLIDAR C1 (sllidar_ros2) and the camera (camera_ros). Same ROS interface as mascot_sim.</description>
+  <maintainer email="leesg0107@gmail.com">MASCOT team</maintainer>
+  <license>Apache-2.0</license>
+
+  <exec_depend>mascot_base</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <!-- On the robot only: python3-lgpio (apt), sllidar_ros2 (source), camera_ros (apt: ros-humble-camera-ros) -->
+
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

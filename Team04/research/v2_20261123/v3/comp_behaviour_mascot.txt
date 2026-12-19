@@ -1,0 +1,81 @@
+per (sets, radio, arm): share of missions with a split at t=0 (any set / M1), per mission: changes, mid-mission splits, redocks, moves to all apart
+1 set   1 G0: start split 0.00 (M1 0.00); changes 0.65, mid splits 0.14, redocks 0.18, to apart 0.22
+1 set   1 G1: start split 0.00 (M1 0.00); changes 0.01, mid splits 0.01, redocks 0.00, to apart 0.01
+1 set   1 G2: start split 0.00 (M1 0.00); changes 0.00, mid splits 0.00, redocks 0.00, to apart 0.00
+1 set   1 L0: start split 0.00 (M1 0.00); changes 0.60, mid splits 0.12, redocks 0.16, to apart 0.21
+1 set   1 L1: start split 0.00 (M1 0.00); changes 0.00, mid splits 0.00, redocks 0.00, to apart 0.00
+1 set   1 L2: start split 0.00 (M1 0.00); changes 0.02, mid splits 0.01, redocks 0.00, to apart 0.00
+1 set   2 G0: start split 0.00 (M1 0.00); changes 2.20, mid splits 0.55, redocks 0.53, to apart 0.65
+1 set   2 G1: start split 0.00 (M1 0.00); changes 0.43, mid splits 0.24, redocks 0.16, to apart 0.08
+1 set   2 G2: start split 0.03 (M1 0.03); changes 0.11, mid splits 0.02, redocks 0.04, to apart 0.03
+1 set   2 L0: start split 0.00 (M1 0.00); changes 2.55, mid splits 0.62, redocks 0.59, to apart 0.79
+1 set   2 L1: start split 0.00 (M1 0.00); changes 0.59, mid splits 0.31, redocks 0.22, to apart 0.12
+1 set   2 L2: start split 0.03 (M1 0.03); changes 0.12, mid splits 0.01, redocks 0.05, to apart 0.03
+1 set   3 G0: start split 0.98 (M1 0.98); changes 4.22, mid splits 0.04, redocks 0.90, to apart 1.51
+1 set   3 G1: start split 0.00 (M1 0.00); changes 1.91, mid splits 0.76, redocks 0.62, to apart 0.55
+1 set   3 G2: start split 1.00 (M1 1.00); changes 3.19, mid splits 0.00, redocks 0.93, to apart 1.12
+1 set   3 L0: start split 0.98 (M1 0.98); changes 4.18, mid splits 0.03, redocks 0.89, to apart 1.50
+1 set   3 L1: start split 0.00 (M1 0.00); changes 2.12, mid splits 0.87, redocks 0.68, to apart 0.66
+1 set   3 L2: start split 1.00 (M1 1.00); changes 3.19, mid splits 0.00, redocks 0.94, to apart 1.10
+1 set inf G0: start split 0.00 (M1 0.00); changes 1.79, mid splits 0.95, redocks 0.45, to apart 0.37
+1 set inf G1: start split 1.00 (M1 1.00); changes 3.75, mid splits 0.41, redocks 0.95, to apart 1.17
+1 set inf G2: start split 1.00 (M1 1.00); changes 2.95, mid splits 0.07, redocks 0.89, to apart 1.01
+1 set inf L0: start split 0.00 (M1 0.00); changes 1.90, mid splits 0.99, redocks 0.46, to apart 0.45
+1 set inf L1: start split 1.00 (M1 1.00); changes 3.66, mid splits 0.42, redocks 0.91, to apart 1.13
+1 set inf L2: start split 1.00 (M1 1.00); changes 2.89, mid splits 0.04, redocks 0.86, to apart 1.00
+2 set   1 G0: start split 0.99 (M1 0.00); changes 4.82, mid splits 0.76, redocks 1.87, to apart 1.55
+2 set   1 G1: start split 1.00 (M1 0.00); changes 5.69, mid splits 1.11, redocks 2.15, to apart 1.33
+2 set   1 G2: start split 0.00 (M1 0.00); changes 2.87, mid splits 1.16, redocks 0.82, to apart 0.89
+2 set   1 L0: start split 0.99 (M1 0.00); changes 5.00, mid splits 0.73, redocks 1.96, to apart 1.48
+2 set   1 L1: start split 1.00 (M1 0.00); changes 5.91, mid splits 1.11, redocks 2.10, to apart 1.41
+2 set   1 L2: start split 0.00 (M1 0.00); changes 3.19, mid splits 1.31, redocks 0.90, to apart 0.99
+2 set   2 G0: start split 0.99 (M1 0.00); changes 5.92, mid splits 0.96, redocks 2.01, to apart 1.86
+2 set   2 G1: start split 0.99 (M1 0.01); changes 5.87, mid splits 1.05, redocks 1.92, to apart 1.32
+2 set   2 G2: start split 0.03 (M1 0.03); changes 3.91, mid splits 1.46, redocks 1.15, to apart 1.17
+2 set   2 L0: start split 0.99 (M1 0.00); changes 5.43, mid splits 0.88, redocks 1.78, to apart 1.68
+2 set   2 L1: start split 0.99 (M1 0.01); changes 6.45, mid splits 1.29, redocks 2.07, to apart 1.49
+2 set   2 L2: start split 0.03 (M1 0.03); changes 3.96, mid splits 1.55, redocks 1.14, to apart 1.14
+2 set   3 G0: start split 1.00 (M1 0.98); changes 7.31, mid splits 0.31, redocks 2.27, to apart 2.48
+2 set   3 G1: start split 0.01 (M1 0.01); changes 6.25, mid splits 1.99, redocks 1.75, to apart 1.75
+2 set   3 G2: start split 1.00 (M1 0.99); changes 7.62, mid splits 0.37, redocks 2.25, to apart 2.77
+2 set   3 L0: start split 1.00 (M1 0.98); changes 7.25, mid splits 0.27, redocks 2.21, to apart 2.47
+2 set   3 L1: start split 0.01 (M1 0.01); changes 6.96, mid splits 2.23, redocks 1.99, to apart 1.88
+2 set   3 L2: start split 1.00 (M1 0.99); changes 7.35, mid splits 0.32, redocks 2.10, to apart 2.64
+2 set inf G0: start split 0.99 (M1 0.00); changes 5.89, mid splits 0.47, redocks 1.09, to apart 2.13
+2 set inf G1: start split 1.00 (M1 1.00); changes 7.74, mid splits 1.32, redocks 1.68, to apart 2.94
+2 set inf G2: start split 0.99 (M1 0.99); changes 3.41, mid splits 0.20, redocks 0.55, to apart 1.33
+2 set inf L0: start split 0.99 (M1 0.00); changes 5.32, mid splits 0.39, redocks 0.89, to apart 1.96
+2 set inf L1: start split 1.00 (M1 1.00); changes 7.26, mid splits 1.14, redocks 1.37, to apart 2.70
+2 set inf L2: start split 0.99 (M1 0.99); changes 3.22, mid splits 0.21, redocks 0.41, to apart 1.27
+3 set   1 G0: start split 1.00 (M1 0.00); changes 9.12, mid splits 1.12, redocks 3.36, to apart 2.97
+3 set   1 G1: start split 1.00 (M1 0.00); changes 10.09, mid splits 1.30, redocks 3.63, to apart 2.37
+3 set   1 G2: start split 0.04 (M1 0.00); changes 5.91, mid splits 2.04, redocks 1.76, to apart 1.80
+3 set   1 L0: start split 1.00 (M1 0.00); changes 10.04, mid splits 1.27, redocks 3.83, to apart 2.97
+3 set   1 L1: start split 1.00 (M1 0.00); changes 10.47, mid splits 1.34, redocks 3.83, to apart 2.43
+3 set   1 L2: start split 0.04 (M1 0.00); changes 6.90, mid splits 2.36, redocks 2.08, to apart 1.94
+3 set   2 G0: start split 1.00 (M1 0.00); changes 9.85, mid splits 1.16, redocks 3.25, to apart 3.19
+3 set   2 G1: start split 1.00 (M1 0.00); changes 11.37, mid splits 1.43, redocks 3.84, to apart 2.60
+3 set   2 G2: start split 1.00 (M1 0.01); changes 8.47, mid splits 1.49, redocks 2.15, to apart 2.86
+3 set   2 L0: start split 1.00 (M1 0.00); changes 10.35, mid splits 1.24, redocks 3.23, to apart 3.25
+3 set   2 L1: start split 1.00 (M1 0.00); changes 11.44, mid splits 1.53, redocks 3.82, to apart 2.60
+3 set   2 L2: start split 1.00 (M1 0.01); changes 8.89, mid splits 1.67, redocks 2.31, to apart 2.81
+3 set   3 G0: start split 1.00 (M1 0.99); changes 11.80, mid splits 0.52, redocks 3.65, to apart 3.97
+3 set   3 G1: start split 0.99 (M1 0.00); changes 10.91, mid splits 2.26, redocks 3.52, to apart 2.78
+3 set   3 G2: start split 1.00 (M1 1.00); changes 12.08, mid splits 0.37, redocks 3.39, to apart 4.38
+3 set   3 L0: start split 1.00 (M1 0.99); changes 12.17, mid splits 0.60, redocks 3.54, to apart 4.09
+3 set   3 L1: start split 0.99 (M1 0.00); changes 12.08, mid splits 2.45, redocks 3.79, to apart 3.05
+3 set   3 L2: start split 1.00 (M1 1.00); changes 12.09, mid splits 0.44, redocks 3.42, to apart 4.30
+3 set inf G0: start split 0.99 (M1 0.00); changes 12.98, mid splits 2.42, redocks 2.55, to apart 4.00
+3 set inf G1: start split 1.00 (M1 1.00); changes 12.33, mid splits 3.10, redocks 3.52, to apart 3.65
+3 set inf G2: start split 1.00 (M1 1.00); changes 7.27, mid splits 0.37, redocks 1.40, to apart 2.65
+3 set inf L0: start split 0.99 (M1 0.00); changes 12.96, mid splits 2.27, redocks 2.15, to apart 4.05
+3 set inf L1: start split 1.00 (M1 1.00); changes 12.59, mid splits 2.92, redocks 3.13, to apart 3.57
+3 set inf L2: start split 1.00 (M1 1.00); changes 6.68, mid splits 0.32, redocks 1.26, to apart 2.44
+(2, 1.0) L 1840 FIXsplit 1763 H1split 1862 H1none 1900 H1apart 1898
+(2, 2.0) L 1675 FIXsplit 1595 H1split 1683 H1none 1772 H1apart 1684
+(2, 3.0) L 1593 FIXsplit 1508 H1split 1629 H1none 1710 H1apart 1581
+(2, inf) L 1446 FIXsplit 1426 H1split 1578 H1none 1695 H1apart 1497
+(3, 1.0) L 2122 FIXsplit 2063 H1split 2137 H1none 2201 H1apart 2120
+(3, 2.0) L 1858 FIXsplit 1812 H1split 1925 H1none 1989 H1apart 1860
+(3, 3.0) L 1739 FIXsplit 1677 H1split 1822 H1none 1890 H1apart 1743
+(3, inf) L 1620 FIXsplit 1542 H1split 1752 H1none 1851 H1apart 1624

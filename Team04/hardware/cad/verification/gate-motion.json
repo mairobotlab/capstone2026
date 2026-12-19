@@ -1,0 +1,8 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "checks": 2912,
+  "failures": 0,
+  "pass_": true,
+  "rows": [],
+  "note": "1deg sampling; no continuous-sweep or torque/lock retention guarantee"
+}

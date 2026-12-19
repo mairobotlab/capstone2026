@@ -1,0 +1,43 @@
+category,item,spec_or_use,qty_head,qty_chest,qty_abdomen,qty_total,unit_price_krw,subtotal_krw,link,note
+Electronics,Raspberry Pi 4 Model B,"Main computer, one per robot",1,1,1,3,,,https://www.raspberrypi.com/products/raspberry-pi-4-model-b/,RAM size not fixed by the design; price not recorded
+Electronics,SLAMTEC RPLIDAR C1,"360 deg lidar, factory USB adapter kept",1,1,1,3,99000,297000,https://www.devicemart.co.kr/goods/view?no=15274068,USB adapter sits on the -y side of the C1
+Electronics,Arducam B0176 OV5647 motorized-focus camera,"Pi CSI camera, docking/front view",1,1,1,3,25520,76560,https://www.devicemart.co.kr/goods/view?no=12231992,
+Electronics,15-pin FFC cable 200 mm,Camera to Pi CSI,1,1,1,3,,,,
+Electronics,Cytron MDD3A dual DC motor driver,"VB 4-16 V, fed straight from the 3S battery",1,1,1,3,14410,43230,https://www.devicemart.co.kr/goods/view?no=13179309,
+Electronics,Hobbywing UBEC 5A (30607000),5 V for Pi USB-C and servos; output jumper set to 5 V,1,1,1,3,19910,59730,https://www.devicemart.co.kr/goods/view?no=15692295,One per robot
+Electronics,"RGB LED module, common cathode, resistors on board",Status LED on Pi GPIO 18/24/25,1,1,1,3,,,,Wi-Fi search / connected / driving / docked / low battery
+Electronics,Electrolytic capacitor 1000 uF 16 V,Across the servo 5 V branch,1,1,1,3,,,,
+Electronics,GY-521 (MPU-6050) IMU module,"Gyro + accelerometer on I2C bus 1 (pins 3 SDA, 5 SCL); taped flat on the roof",1,1,1,3,,,,Price not confirmed. Mount with the X arrow pointing forward
+Drive,Waveshare DCGM-N20-12V-EN-200RPM,"N20 12 V 150:1 gear motor, Hall encoder, L-type 6-pin",2,2,2,6,19008,114048,https://eleparts.co.kr/goods/view?no=13887908,"2026-09-27 Eleparts EPY8F8AC: KRW 17,280 ex VAT / 19,008 inc VAT. Manufacturer package photo shows bracket, 2 screws, 2 nuts and 2 cable types. Bracket dimensions and screw sizes unconfirmed; keep printed caps until qualified. Supplier STEP is surface-only; see Included-Accessories-KO.md."
+Included,Motor 6-pin encoder pigtail (bundled),Need 2 per robot / 6 total; separate order quantities below are zero,0,0,0,0,0,0,https://www.waveshare.com/dcgm-n20-12v-en-200rpm.htm,"Manufacturer Package Content photo shows open-wire and double-ended cable. Confirm same bundle for Eleparts order; buy separately only if omitted or too short. Use open-wire pigtail, retain motor connector."
+Drive,Pololu 1420 wheel 60x8 mm (pair),3 mm D-shaft,1,1,1,3,11880,35640,https://www.devicemart.co.kr/goods/view?no=15855486,Price is per pair
+Actuators,M5Stack A076-B servo kit (2 servos per kit),4 servos + 4 wheels + 4 M2x4 screws + 4 extension leads + 2 clamp A + 2 clamp B across 2 kits,1,0.5,0.5,2,25300,50600,https://www.devicemart.co.kr/goods/view?no=15775915,"4 servos: HEAD gate + hook, CHEST hook, ABDOMEN gate. Included parts are not extra purchases. Clamp A/B mapping and wheel thickness remain unqualified. Kit screws do not replace separate M3/M4 structural bolts. See Included-Accessories-KO.md."
+Power,"VEGA 3S 11.1 V 650 mAh LiPo, XT30","Body 57x32x17 mm, 60 g",1,1,1,3,18000,54000,https://www.rcbank.co.kr/m2/goods/view.php?goodsno=65133,Charger not included
+Power,XT30 male pigtail,Battery lead,1,1,1,3,,,,
+Power,Inline mini blade fuse holder + 7.5 A fuse,Fuse right after the battery,1,1,1,3,,,,Buy 6 fuses (spares)
+Power,3S LiPo voltage alarm (balance plug buzzer),Low-voltage warning,1,1,1,3,,,,
+Electronics,ADS1115 16-bit ADC module (I2C 0x48),Hook servo potentiometer (dock latch); I2C bus 1 at 3.3 V,1,1,0,2,,,,Added 2026-11-02
+Electronics,Resistor 10 kOhm 1 %,"Two 10k/10k dividers per hook: pot wiper to AIN0, servo supply to AIN1",4,4,0,8,,,,Wire soldered to the servo's pot wiper
+Electronics,"microSD card 32 GB, A1/A2",Ubuntu 22.04 Server,1,1,1,3,,,,
+Electronics,Raspberry Pi 4 heatsink,HEAD carries the mission and camera work,1,1,1,3,,,,
+Power,USB-C male to wire pigtail,UBEC 5 V to Pi 4,1,1,1,3,,,,
+Wiring,Dupont F-F jumper 20 cm,Pi header connections,5,5,5,15,,,,
+Wiring,Dupont female housings + crimp pins (+ crimper),Custom leads,14,13,13,40,,,,40 pins in total
+Wiring,Dupont 1-to-2 splitter jumper,"Shares Pi pin 1 (3.3 V) between the ""motor L"" encoder and the IMU; on H and C also the ADS1115 (3.3 V 3-way, SDA and SCL shared with the IMU). Or one small perfboard per robot",4,4,1,9,,,,
+Wiring,Double-sided foam tape,IMU mount,,,,,,,,A few cm per robot
+Wiring,"20 AWG silicone wire red/black, heat shrink, ferrules 20/22 AWG",Power harness,,,,,,,,Red and black 1 m each for all three robots
+Structure,"M3 female-female steel standoff 50 mm, hex 5 mm",Roof columns,6,6,6,18,,,https://parts-parts.co.kr/product/detail.html?product_no=2486,PP-D105 50 mm option. Confirm thread depth >= 5.5 mm
+Structure,M3x8 socket head screw,Column to lower plate / roof,12,12,12,36,,,,
+Structure,M3x12 socket head screw,"Gate horn, catch pin",2,1,3,6,,,,
+Structure,M3x20 socket head screw,"Hook horn bolts, gate bearing cross bolts",4,2,2,8,,,,
+Structure,M3x30 socket head screw,Motor caps,4,4,4,12,,,,
+Structure,M3x8 countersunk screw (ISO 10642),Gate flap to gate hinge,4,0,4,8,,,,
+Structure,M3x10 countersunk screw,Hook axle,1,1,0,2,,,,
+Structure,"M3 thin nut DIN 439 (AF5.5, H1.8)",Every M3 nut,15,8,13,36,,,,
+Structure,M3 washer 3.2/7/0.5,"Hook axle, hook horn bolts, catch spacer",6,8,2,16,,,,Includes the two-washer stacks under the hook horn bolts
+Structure,Steel sleeve OD5 / ID3 / L5 (M3 unthreaded round spacer),"Hook axle sleeve, catch sleeve",1,2,1,4,,,,
+Structure,M4x25 button head screw (ISO 7380),Servo bracket mounts,4,2,2,8,,,,
+Structure,M4 nut (AF7),Servo bracket mounts,4,2,2,8,,,,
+Electronics mounting,M2.5x12 socket head screw,"Pi 4, MDD3A, lidar top plate",12,12,12,36,,,,
+Electronics mounting,M2.5 nut,"Pi 4, MDD3A, lidar top plate (captive in the roof)",12,12,12,36,,,,
+Electronics mounting,M2x10 screw + M2 nut,Camera,4,4,4,12,,,,

@@ -1,0 +1,21 @@
+# Split a docked train at one joint. The leader (head | chest) opens its hook and holds still with its train; the
+# follower backs straight away with its train while its camera checks that the leader's tag draws away and the
+# leader's wheels stay still (the hook released). Then the leader's hook closes again. The follower pulls only once
+# the hook's potentiometer reads it open beyond doubt; if it does not open, it pushes in to take the load off the claw
+# and tries again, and in the end leaves them latched and reports it.
+string leader             # head | chest
+string follower           # chest | abdomen
+string[] leader_train     # robots docked to the leader: they hold still with it
+string[] follower_train   # robots docked behind the follower: they back away with it
+float32 clearance_mm      # the gap to leave between them (0: 100 mm)
+---
+bool separated
+uint8 code                # SkillCode
+string outcome            # separated, or why not
+int32 attempts
+float32 gap_mm            # the gap left, from the camera
+float32 leader_moved_mm   # how far the leader was drawn, from its own wheels
+float32 hook_deg          # the leader's hook before the pull, from its potentiometer (open +; NaN: no reading)
+---
+string phase              # check | open | back_off | close | reseat
+float32 gap_mm

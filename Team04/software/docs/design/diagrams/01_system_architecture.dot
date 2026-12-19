@@ -1,0 +1,26 @@
+digraph G {
+  graph [rankdir=TB, fontname="Noto Sans CJK KR", fontsize=13, nodesep=0.45, ranksep=0.45, pad=0.25, newrank=true];
+  node  [fontname="Noto Sans CJK KR", fontsize=11, shape=box, style="rounded,filled", fillcolor=white, color="#555555", margin="0.18,0.08"];
+  edge  [fontname="Noto Sans CJK KR", fontsize=9.5, color="#555555", fontcolor="#333333"];
+
+  learn [label="학습 기반 의사결정 계층  (설계 중)\n탐색 · 운반 · 분리/합체를 사건 단위로 결정\n학습: 개발 PC (오프라인) · 추론: 로봇 Pi\nMASCOT 여러 대: 시뮬레이션에서만", style="rounded,dashed", color="#888888", fontcolor="#666666"];
+
+  subgraph cluster_robot {
+    label="MASCOT 1대 = 로봇 3대 (HEAD · CHEST · ABDOMEN, 각 Raspberry Pi 4) — 결정과 임무 진행은 모두 여기서\n로봇 사이: Wi-Fi · ROS 2 (CycloneDDS 유니캐스트) · chrony (HEAD 시계 기준)";
+    labelloc=b; style="rounded,filled"; fillcolor="#eef7ea"; color="#86b37a";
+    mission [label="임무 계층 — 로봇 한 대의 Pi (기본 HEAD, MISSION_ON)\nmission 노드: 지도(점유 격자) · 위치추정(스캔 매칭) · 지식베이스\n경로 계획(격자 탐색) · 임무 결정 M1 / M2", fillcolor="#eaf2fb", color="#7a9cc6"];
+    skills  [label="스킬 계층 — 각 로봇\ntrain_agent: 도킹된 열차를 한 몸처럼 주행\nLoadBox (HEAD) · Unload (ABDOMEN) · Dock / Undock\nobjects: 카메라·라이다로 상자·타워 식별"];
+    base    [label="기반 계층 — 각 로봇\nrobot_driver: 바퀴 속도·자이로 루프, 오도메트리, 게이트·훅 서보\nscan_adapter (RPLIDAR C1) · camera_ros (Arducam)"];
+    mission -> skills [dir=both, label=" TrainPlan · 스킬 액션  /  상태 · 스캔 · 인식 결과"];
+    skills  -> base   [label=" cmd_vel · gate/hook 명령"];
+  }
+
+  laptop [label="노트북 — 보기와 시작 · 정지만 (결정하지 않음)\npreflight 점검 · RViz · /mission/start · /train/stop", fillcolor="#f3f3f3"];
+  sim    [label="MuJoCo 시뮬레이터 (sim_bridge)\n기반 계층 + 하드웨어를 같은 토픽으로 대체\nGPU 카메라 렌더링 · 무작위 월드 · 실물 오차 모델", fillcolor="#fff4e0", color="#c9a35e"];
+
+  learn  -> mission [style=dashed, color="#888888", fontcolor="#777777", label=" 결정 (예정)"];
+  laptop -> mission [dir=both, style=dotted, label=" Wi-Fi: 지도 · 위치 · 사건  /  시작 · 정지"];
+  sim    -> base    [dir=both, style=dashed, color="#c9a35e", fontcolor="#9a7a3a", label=" 시뮬레이션일 때"];
+  { rank=same; learn; laptop; }
+  { rank=same; base; sim; }
+}

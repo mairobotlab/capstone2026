@@ -1,0 +1,837 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MASCOT CAD 뷰어</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --ground:#EEF1F4; --panel:#FFFFFF; --sunk:#E3E8ED; --line:#CFD7E0; --line-2:#E4E9EF;
+    --ink:#141A21; --ink-2:#4E5A68; --ink-3:#7E8B99;
+    --accent:#C8551F; --accent-ink:#FFFFFF; --focus:#1F6FD6;
+    --head:#D24436; --chest:#C79425; --abdomen:#2F91A1; --hook:#EE7B20;
+    --ok:#2E7D5B; --warn:#B6761A; --stop:#B23B2E;
+    --canvas-top:#DFE5EB; --canvas-bot:#C8D1DA; --grid:rgba(20,26,33,.16);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground:#12161B; --panel:#1A1F26; --sunk:#151A20; --line:#2C343E; --line-2:#242B33;
+      --ink:#E7ECF2; --ink-2:#A3AEBB; --ink-3:#727E8B;
+      --accent:#E8802F; --accent-ink:#12161B; --focus:#6FA8FF;
+      --head:#E05544; --chest:#DCA934; --abdomen:#3FA8B9; --hook:#F58F36;
+      --ok:#4FB98A; --warn:#D79A34; --stop:#DD6152;
+      --canvas-top:#1D242C; --canvas-bot:#11161B; --grid:rgba(231,236,242,.14);
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground:#12161B; --panel:#1A1F26; --sunk:#151A20; --line:#2C343E; --line-2:#242B33;
+    --ink:#E7ECF2; --ink-2:#A3AEBB; --ink-3:#727E8B;
+    --accent:#E8802F; --accent-ink:#12161B; --focus:#6FA8FF;
+    --head:#E05544; --chest:#DCA934; --abdomen:#3FA8B9; --hook:#F58F36;
+    --ok:#4FB98A; --warn:#D79A34; --stop:#DD6152;
+    --canvas-top:#1D242C; --canvas-bot:#11161B; --grid:rgba(231,236,242,.14);
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; background:var(--ground); color:var(--ink);
+    font:14px/1.55 "IBM Plex Sans KR","IBM Plex Sans",system-ui,sans-serif;
+    padding-inline:16px; padding-block:14px 28px;
+  }
+  h1,h2,h3 { margin:0; font-weight:600; text-wrap:balance; }
+  .mono { font-family:"IBM Plex Mono",ui-monospace,monospace; font-variant-numeric:tabular-nums; }
+  .wrap { max-width:1400px; margin:0 auto; }
+
+  header.top { display:flex; flex-wrap:wrap; align-items:flex-end; gap:8px 24px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+  header.top h1 { font-size:20px; letter-spacing:.01em; }
+  header.top .rev { font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--accent); font-weight:600; letter-spacing:.06em; }
+  header.top .sub { color:var(--ink-2); font-size:13px; }
+  .spacer { flex:1 1 auto; }
+  .ghostbtn { font:inherit; font-size:12px; padding:5px 10px; border:1px solid var(--line); background:var(--panel); color:var(--ink-2); border-radius:3px; cursor:pointer; }
+  .ghostbtn:hover { color:var(--ink); border-color:var(--ink-3); }
+
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(132px,1fr)); gap:1px; background:var(--line-2); border:1px solid var(--line-2); margin-top:14px; }
+  .stats div { background:var(--panel); padding:9px 12px; }
+  .stats dt { font-size:10.5px; letter-spacing:.09em; text-transform:uppercase; color:var(--ink-3); margin:0 0 2px; }
+  .stats dd { margin:0; font-family:"IBM Plex Mono",monospace; font-size:17px; font-variant-numeric:tabular-nums; }
+  .stats dd small { font-size:11px; color:var(--ink-2); font-weight:400; }
+
+  .app { display:grid; grid-template-columns:272px minmax(0,1fr); gap:14px; margin-top:14px; align-items:start; }
+  @media (max-width:900px) { .app { grid-template-columns:1fr; } }
+  .rail { display:flex; flex-direction:column; gap:12px; min-width:0; }
+  .block { background:var(--panel); border:1px solid var(--line); padding:11px 12px 12px; display:flex; flex-direction:column; gap:9px; }
+  .block > h2 { font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-3); }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:4px; }
+  .grid4 { display:grid; grid-template-columns:repeat(4,1fr); gap:4px; }
+  button.seg { font:inherit; font-size:12.5px; font-weight:500; padding:6px 4px; border:1px solid var(--line); background:var(--sunk); color:var(--ink-2); border-radius:3px; cursor:pointer; }
+  button.seg:hover { color:var(--ink); }
+  button.seg[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:var(--accent-ink); }
+  button:focus-visible, input:focus-visible, li:focus-visible { outline:2px solid var(--focus); outline-offset:1px; }
+
+  #previewBtn { grid-column:1 / -1; }
+  .prevnote { margin:0; font-size:11.5px; line-height:1.45; color:var(--ink-2); border-left:2px solid var(--accent); padding-left:8px; }
+  .layer { display:flex; align-items:center; gap:8px; font-size:12.5px; cursor:pointer; padding:1px 0; }
+  .layer input { accent-color:var(--accent); margin:0; }
+  .layer .sw { width:11px; height:11px; border:1px solid rgba(0,0,0,.25); flex:none; }
+  .layer .n { flex:1 1 auto; color:var(--ink-2); }
+  .layer .c { font-family:"IBM Plex Mono",monospace; font-size:11px; color:var(--ink-3); }
+
+  .slider { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:2px 8px; align-items:baseline; }
+  .slider label { font-size:12px; color:var(--ink-2); min-width:0; overflow-wrap:anywhere; }
+  .slider output { font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--ink); white-space:nowrap; }
+  .slider input { grid-column:1/-1; width:100%; accent-color:var(--accent); margin:0; }
+
+  ul.parts { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; max-height:290px; overflow-y:auto; }
+  ul.parts li { display:grid; grid-template-columns:3px 1fr auto; gap:8px; align-items:center; padding:5px 4px 5px 0; border-bottom:1px solid var(--line-2); cursor:pointer; }
+  ul.parts li:last-child { border-bottom:0; }
+  ul.parts li:hover { background:var(--sunk); }
+  ul.parts li[aria-selected="true"] { background:var(--sunk); box-shadow:inset 0 0 0 1px var(--accent); }
+  ul.parts .tag { height:100%; min-height:20px; }
+  ul.parts .nm { font-size:12px; line-height:1.3; overflow-wrap:anywhere; }
+  ul.parts .dim { font-family:"IBM Plex Mono",monospace; font-size:10.5px; color:var(--ink-3); white-space:nowrap; }
+
+  .stage { border:1px solid var(--line); background:var(--panel); display:flex; flex-direction:column; min-width:0; }
+  .stagebar { display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; padding:7px 10px; border-bottom:1px solid var(--line-2); }
+  .stagebar .views { display:flex; gap:4px; }
+  .stagebar .views button { font:inherit; font-size:11.5px; letter-spacing:.04em; padding:4px 9px; border:1px solid var(--line); background:var(--sunk); color:var(--ink-2); border-radius:3px; cursor:pointer; }
+  .stagebar .views button:hover { color:var(--ink); }
+  .stagebar .hint { font-size:11.5px; color:var(--ink-3); }
+  [hidden] { display:none !important; }
+  .canvaswrap { position:relative; width:100%; aspect-ratio:16/10; max-width:100%; background:linear-gradient(180deg,var(--canvas-top),var(--canvas-bot)); }
+  @media (max-width:900px) { .canvaswrap { aspect-ratio:4/3; } }
+  .canvaswrap canvas { position:absolute; inset:0; width:100%; height:100%; display:block; touch-action:none; }
+  .overlay { position:absolute; left:10px; bottom:9px; font-family:"IBM Plex Mono",monospace; font-size:11px; color:var(--ink-2); background:color-mix(in srgb,var(--panel) 78%,transparent); padding:4px 7px; border:1px solid var(--line-2); pointer-events:none; }
+  .loading { position:absolute; inset:0; display:grid; place-items:center; font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--ink-2); }
+  .detail { border-top:1px solid var(--line-2); padding:9px 11px; display:grid; grid-template-columns:auto 1fr; gap:3px 14px; font-size:12.5px; min-height:60px; align-content:start; }
+  .detail dt { color:var(--ink-3); font-size:11px; letter-spacing:.05em; text-transform:uppercase; }
+  .detail dd { margin:0; }
+  .detail .note { grid-column:1/-1; color:var(--ink-2); font-size:12px; border-top:1px dashed var(--line-2); padding-top:6px; margin-top:3px; }
+
+  .sheets { display:grid; grid-template-columns:repeat(auto-fit,minmax(310px,1fr)); gap:14px; margin-top:14px; }
+  .sheet { background:var(--panel); border:1px solid var(--line); padding:13px 14px 15px; }
+  .sheet h2 { font-size:13px; margin-bottom:9px; }
+  .sheet h2 span { font-weight:400; color:var(--ink-3); font-size:11.5px; margin-left:6px; }
+  table { width:100%; border-collapse:collapse; font-size:12.5px; }
+  th,td { text-align:left; padding:4px 6px 4px 0; border-bottom:1px solid var(--line-2); vertical-align:top; }
+  th { font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--ink-3); font-weight:500; }
+  td.num { font-family:"IBM Plex Mono",monospace; text-align:right; padding-right:0; font-variant-numeric:tabular-nums; }
+  .pill { background:var(--sunk); color:var(--ink-2); display:inline-block; font-family:"IBM Plex Mono",monospace; font-size:10.5px; font-weight:600; letter-spacing:.06em; padding:1px 6px; border-radius:2px; }
+  .pill.ok { background:color-mix(in srgb,var(--ok) 16%,transparent); color:var(--ok); }
+  .pill.stop { background:color-mix(in srgb,var(--stop) 16%,transparent); color:var(--stop); }
+  .blocker { display:grid; grid-template-columns:auto 1fr; gap:4px 10px; padding:7px 0; border-bottom:1px solid var(--line-2); }
+  .blocker:last-child { border-bottom:0; }
+  .blocker .id { font-family:"IBM Plex Mono",monospace; font-size:11.5px; font-weight:600; color:var(--stop); }
+  .blocker p { margin:0; font-size:12.5px; color:var(--ink-2); }
+  .banner { margin-top:14px; border:1px solid var(--line); border-left:3px solid var(--stop); background:var(--panel); padding:10px 13px; font-size:12.5px; color:var(--ink-2); }
+  .banner b { color:var(--ink); font-weight:600; }
+  footer { margin-top:16px; padding-top:10px; border-top:1px solid var(--line); font-size:11.5px; color:var(--ink-3); display:flex; flex-wrap:wrap; gap:4px 18px; }
+  footer .mono { color:var(--ink-2); overflow-wrap:anywhere; }
+  @media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <div class="rev" id="revLine"></div>
+      <h1 id="revTitle"></h1>
+      <div class="sub" id="revSub"></div>
+    </div>
+    <div class="spacer"></div>
+    <button class="ghostbtn" id="themeBtn" type="button">테마 전환</button>
+  </header>
+
+  <dl class="stats" id="stats"></dl>
+
+  <div class="app">
+    <div class="rail">
+      <section class="block">
+        <h2>구성 보기</h2>
+        <div class="grid2" id="presets">
+          <button class="seg" type="button" data-preset="dock3" aria-pressed="true">3단 도킹</button>
+          <button class="seg" type="button" data-preset="dock2">2단 머리+가슴</button>
+          <button class="seg" type="button" data-preset="prints">출력물만</button>
+          <button class="seg" type="button" data-preset="frame">브리지 프레임</button>
+          <button class="seg" type="button" data-preset="preview" id="previewBtn" hidden></button>
+        </div>
+        <p class="prevnote" id="prevNote" hidden></p>
+        <div class="grid4" id="mods">
+          <button class="seg" type="button" data-mod="ALL" aria-pressed="true">전체</button>
+          <button class="seg" type="button" data-mod="HEAD">머리</button>
+          <button class="seg" type="button" data-mod="CHEST">가슴</button>
+          <button class="seg" type="button" data-mod="ABDOMEN">배</button>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>부품 분류 표시</h2>
+        <div id="kinds"></div>
+      </section>
+
+      <section class="block">
+        <h2>기구 동작 · 분해</h2>
+        <div class="slider">
+          <label for="hookA" id="hookLabel">후크 열림</label><output id="hookO" class="mono">0°</output>
+          <input id="hookA" type="range" min="0" max="75" step="1" value="0">
+        </div>
+        <div class="slider">
+          <label for="gateA">접이 게이트 · 0 닫힘 → 90 열림</label><output id="gateO" class="mono">STEP 저장 자세</output>
+          <input id="gateA" type="range" min="-1" max="90" step="1" value="-1">
+        </div>
+        <div class="slider">
+          <label for="expA">모듈 분해</label><output id="expO" class="mono">0 mm</output>
+          <input id="expA" type="range" min="0" max="100" step="1" value="0">
+        </div>
+        <div id="deckControl" class="slider" hidden>
+            <label for="deckA">상판·전장·서포터 들어올리기</label><output id="deckO" class="mono">0 mm</output>
+            <input id="deckA" type="range" min="0" max="90" step="1" value="0">
+            <p class="note" style="grid-column:1/-1;margin:4px 0">도킹 해제·배선 분리·하부 볼트6개 제거 후의 조립 보기입니다.</p>
+        </div>
+        <label class="layer" for="rays"><input id="rays" type="checkbox"><span class="n" id="raysLabel">카메라 시선·도킹 축 표시</span></label>
+      </section>
+
+      <section class="block">
+        <h2><span id="printCount">출력물</span> <span class="mono" style="color:var(--ink-3);font-size:11px">클릭 = 단독 보기</span></h2>
+        <ul class="parts" id="printList"></ul>
+        <button class="seg" id="clearSel" type="button">단독 보기 해제</button>
+      </section>
+    </div>
+
+    <div class="stage">
+      <div class="stagebar">
+        <div class="views">
+          <button type="button" data-view="iso">ISO</button>
+          <button type="button" data-view="front">앞(입구)</button>
+          <button type="button" data-view="side">옆</button>
+          <button type="button" data-view="top">위</button>
+          <button type="button" data-view="rear">뒤(도킹)</button>
+        </div>
+        <span class="hint">드래그 회전 · 휠 확대 · 부품 클릭</span>
+      </div>
+      <div class="canvaswrap" id="cw">
+        <div class="loading" id="loading">CAD 표면 불러오는 중…</div>
+        <div class="overlay mono" id="ovl"></div>
+      </div>
+      <dl class="detail" id="detail">
+        <dt>선택</dt><dd id="dName">부품을 클릭하면 분류·체적·치수와 원본 주석을 표시합니다.</dd>
+      </dl>
+    </div>
+  </div>
+
+  <div class="banner" id="banner"></div>
+
+  <div class="sheets">
+    <section class="sheet">
+      <h2>명목 검사 결과 <span>동일 STEP 해시 기준</span></h2>
+      <table>
+        <thead><tr><th>검사</th><th class="num">검사 수</th><th class="num">판정</th></tr></thead>
+        <tbody id="checkRows"></tbody>
+      </table>
+    </section>
+
+    <section class="sheet">
+      <h2>구조 요약 <span id="summaryNote"></span></h2>
+      <table><tbody id="summaryRows"></tbody></table>
+    </section>
+
+    <section class="sheet">
+      <h2>남은 차단 항목 <span id="blockNote"></span></h2>
+      <div id="blockers"></div>
+    </section>
+  </div>
+
+  <footer>
+    <span>STEP SHA-256 <span class="mono" id="hash"></span></span>
+    <span id="footNote"></span>
+  </footer>
+</div>
+
+<script src="geom.js"></script>
+<script>
+(function () {
+  "use strict";
+  var D = window.MASCOT;
+  var el = function (id) { return document.getElementById(id); };
+  if (!D) { el("loading").textContent = "형상 데이터를 불러오지 못했습니다."; return; }
+  var M = D.meta;
+  el("hash").textContent = M.source_step_sha256;
+  document.title = M.page_title;
+  el("revLine").textContent = M.rev_line;
+  el("revTitle").textContent = M.page_title;
+  el("revSub").textContent = M.sub;
+  el("banner").innerHTML = M.banner;
+  el("footNote").textContent = M.surface_note;
+  el("summaryNote").textContent = M.summary_note;
+  el("blockNote").textContent = M.blockers_note || "release-verdict.json";
+  el("stats").innerHTML = M.stats.map(function (t) {
+    return "<div><dt>" + t[0] + "</dt><dd>" + t[1] + "<small> " + t[2] + "</small></dd></div>";
+  }).join("");
+  el("summaryRows").innerHTML = M.summary.map(function (r) {
+    return "<tr><td>" + r[0] + '</td><td class="num">' + r[1] + "</td></tr>";
+  }).join("");
+
+  /* ================= packed CAD surfaces ================= */
+  function b64(s) {
+    var bin = atob(s), u = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+    return u;
+  }
+  var vb = b64(D.verts), V = new Uint16Array(vb.buffer, 0, vb.length >> 1);
+  var ib = b64(D.idx16), I16 = new Uint16Array(ib.buffer, 0, ib.length >> 1);
+  var jb = b64(D.idx32), I32 = new Uint32Array(jb.buffer, 0, jb.length >> 2);
+  var LO = D.meta.lo, SC = D.meta.scale;
+
+  var MODC = { HEAD: [0.824, 0.267, 0.212], CHEST: [0.780, 0.580, 0.145], ABDOMEN: [0.184, 0.569, 0.631] };
+  var HOOKC = [0.933, 0.482, 0.125], STEEL = [0.604, 0.655, 0.690], DARK = [0.204, 0.224, 0.247],
+      BOARD = [0.212, 0.494, 0.333], RESV = [0.690, 0.486, 0.776], BATT = [0.898, 0.698, 0.204],
+      CONV = [0.435, 0.341, 0.624];
+  function colorOf(p) {
+    if (p.k === "RESERVE") return RESV;
+    if (p.k === "PRINT") return p.r === "hook" ? HOOKC : MODC[p.m];
+    if (p.r === "battery") return BATT;
+    if (p.r === "power_converter" || p.r === "driver") return CONV;
+    if (p.r === "wheel" || p.r === "caster" || p.r === "lidar") return DARK;
+    if (p.r === "pi4" || p.r === "pi4_connector" || p.r === "camera") return BOARD;
+    return STEEL;
+  }
+  function hex(c) {
+    return "#" + c.map(function (v) { return ("0" + Math.round(v * 255).toString(16)).slice(-2); }).join("");
+  }
+
+  /* ================= WebGL ================= */
+  var wrap = el("cw"), cv = document.createElement("canvas");
+  wrap.appendChild(cv);
+  var gl = cv.getContext("webgl2", { antialias: true }) || cv.getContext("webgl", { antialias: true });
+  if (!gl) { el("loading").textContent = "이 브라우저에서 WebGL을 사용할 수 없습니다."; return; }
+
+  function shader(type, src) {
+    var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+    return s;
+  }
+  var VS = [
+    "attribute vec3 aPos; attribute vec3 aNorm;",
+    "uniform mat4 uVP; uniform mat4 uModel;",
+    "varying vec3 vN;",
+    "void main(){ vN = mat3(uModel) * aNorm; gl_Position = uVP * uModel * vec4(aPos,1.0); }"
+  ].join("\n");
+  var FS = [
+    "precision mediump float;",
+    "uniform vec3 uColor; uniform float uAlpha; uniform float uFlat;",
+    "varying vec3 vN;",
+    "void main(){",
+    "  if (uFlat > 0.5) { gl_FragColor = vec4(uColor, uAlpha); return; }",
+    "  vec3 n = normalize(vN); if (!gl_FrontFacing) n = -n;",
+    "  float k1 = max(dot(n, normalize(vec3(-0.38,-0.72,0.58))), 0.0);",
+    "  float k2 = max(dot(n, normalize(vec3(0.62,0.42,0.22))), 0.0);",
+    "  float amb = 0.40 + 0.13 * n.z;",
+    "  gl_FragColor = vec4(uColor * (amb + 0.52 * k1 + 0.18 * k2), uAlpha);",
+    "}"
+  ].join("\n");
+  var prog = gl.createProgram();
+  gl.attachShader(prog, shader(gl.VERTEX_SHADER, VS));
+  gl.attachShader(prog, shader(gl.FRAGMENT_SHADER, FS));
+  gl.linkProgram(prog);
+  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) { el("loading").textContent = "셰이더 링크 실패"; return; }
+  gl.useProgram(prog);
+  var A_POS = gl.getAttribLocation(prog, "aPos"), A_NRM = gl.getAttribLocation(prog, "aNorm");
+  var U_VP = gl.getUniformLocation(prog, "uVP"), U_M = gl.getUniformLocation(prog, "uModel"),
+      U_C = gl.getUniformLocation(prog, "uColor"), U_A = gl.getUniformLocation(prog, "uAlpha"),
+      U_F = gl.getUniformLocation(prog, "uFlat");
+  gl.enableVertexAttribArray(A_POS); gl.enableVertexAttribArray(A_NRM);
+  gl.enable(gl.DEPTH_TEST);
+
+  /* ---- expand to flat-shaded triangles, one buffer set per part ---- */
+  if (M.dock2) document.querySelector('[data-preset="dock2"]').textContent = M.dock2.label;
+  var MODX = M.module_x, HOOK = M.motion.hook, GATE = M.motion.gate;
+  var HOOK_ROLES = {}, GATE_ROLES = {};
+  HOOK.roles.forEach(function (r) { HOOK_ROLES[r] = 1; });
+  GATE.roles.forEach(function (r) { GATE_ROLES[r] = 1; });
+  var parts = [], tris = 0, byName = {};
+
+  D.parts.forEach(function (p) {
+    var n = p.ic / 3, src = p.w ? I32 : I16;
+    var pos = new Float32Array(n * 9), nrm = new Float32Array(n * 9);
+    var pivot = [0, 0, 0], joint = null;
+    if (p.k !== "RESERVE" && HOOK_ROLES[p.r] && HOOK.modules.indexOf(p.m) >= 0) {
+      pivot = [MODX[p.m] + HOOK.pivot[0], HOOK.pivot[1], HOOK.pivot[2]]; joint = "hook";
+    } else if (GATE_ROLES[p.r]) {
+      pivot = [MODX[p.m] + GATE.x[p.m], 0, GATE.z]; joint = "gate";
+    }
+    var ax = [1e9, 1e9, 1e9], bx = [-1e9, -1e9, -1e9];
+    for (var t = 0; t < n; t++) {
+      var x = [], y = [], z = [];
+      for (var k = 0; k < 3; k++) {
+        var o = (p.vo + src[p.io + t * 3 + k]) * 3;
+        x[k] = V[o] * SC[0] + LO[0] - pivot[0];
+        y[k] = V[o + 1] * SC[1] + LO[1] - pivot[1];
+        z[k] = V[o + 2] * SC[2] + LO[2] - pivot[2];
+        var b = t * 9 + k * 3;
+        pos[b] = x[k]; pos[b + 1] = y[k]; pos[b + 2] = z[k];
+        if (x[k] < ax[0]) ax[0] = x[k]; if (x[k] > bx[0]) bx[0] = x[k];
+        if (y[k] < ax[1]) ax[1] = y[k]; if (y[k] > bx[1]) bx[1] = y[k];
+        if (z[k] < ax[2]) ax[2] = z[k]; if (z[k] > bx[2]) bx[2] = z[k];
+      }
+      var ux = x[1] - x[0], uy = y[1] - y[0], uz = z[1] - z[0];
+      var vx = x[2] - x[0], vy = y[2] - y[0], vz = z[2] - z[0];
+      var nx = uy * vz - uz * vy, ny = uz * vx - ux * vz, nz = ux * vy - uy * vx;
+      var L = Math.sqrt(nx * nx + ny * ny + nz * nz) || 1;
+      nx /= L; ny /= L; nz /= L;
+      for (var j = 0; j < 3; j++) { var q = t * 9 + j * 3; nrm[q] = nx; nrm[q + 1] = ny; nrm[q + 2] = nz; }
+    }
+    var pb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, pb); gl.bufferData(gl.ARRAY_BUFFER, pos, gl.STATIC_DRAW);
+    var nb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, nb); gl.bufferData(gl.ARRAY_BUFFER, nrm, gl.STATIC_DRAW);
+    var rec = {
+      d: p, pb: pb, nb: nb, count: n * 3, pos: pos, min: ax, max: bx,
+      pivot: pivot, joint: joint, color: colorOf(p), on: true, alpha: 1
+    };
+    parts.push(rec); byName[p.n] = rec; tris += n;
+  });
+
+  /* ---- annotation and grid lines ---- */
+  function lineBuffer(pts) {
+    var a = new Float32Array(pts.length * 3);
+    pts.forEach(function (q, i) { a[i * 3] = q[0]; a[i * 3 + 1] = q[1]; a[i * 3 + 2] = q[2]; });
+    var b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, a, gl.STATIC_DRAW);
+    return { b: b, n: pts.length };
+  }
+  var gridPts = [];
+  for (var gi = -2; gi <= 8; gi++) {
+    gridPts.push([gi * 60, -300, 0], [gi * 60, 300, 0]);
+    if (gi >= -5) gridPts.push([-120, gi * 60, 0], [600, gi * 60, 0]);
+  }
+  var GRID = lineBuffer(gridPts);
+  /* annotation lines are built per module in module-local x and drawn with that module's offset */
+  var C = M.camera, ANNOT = {};
+  Object.keys(MODX).forEach(function (m) {
+    var x = MODX[m], a = C.pitch_down_deg * Math.PI / 180, L = 320, cam = [], guide = [], ring = [];
+    cam.push([x + C.origin_local_mm[0], C.origin_local_mm[1], C.origin_local_mm[2]],
+      [x + C.origin_local_mm[0] - L * Math.cos(a), C.origin_local_mm[1], C.origin_local_mm[2] - L * Math.sin(a)]);
+    M.guides.y.forEach(function (y) { guide.push([x - 26, y, M.guides.z], [x + 174, y, M.guides.z]); });
+    if (M.lidar) {
+      var o = M.lidar.origin_local_mm, r = M.lidar.ring_radius_mm || 60;
+      for (var i = 0; i < 72; i++) {
+        var a0 = i * Math.PI / 36, a1 = (i + 1) * Math.PI / 36;
+        ring.push([x + o[0] + r * Math.cos(a0), o[1] + r * Math.sin(a0), o[2]],
+                  [x + o[0] + r * Math.cos(a1), o[1] + r * Math.sin(a1), o[2]]);
+      }
+    }
+    ANNOT[m] = { cam: lineBuffer(cam), guide: lineBuffer(guide), ring: ring.length ? lineBuffer(ring) : null };
+  });
+
+  /* ================= matrices ================= */
+  function mul(a, b) {
+    var o = new Float32Array(16);
+    for (var i = 0; i < 4; i++) for (var j = 0; j < 4; j++) {
+      o[i * 4 + j] = a[j] * b[i * 4] + a[4 + j] * b[i * 4 + 1] + a[8 + j] * b[i * 4 + 2] + a[12 + j] * b[i * 4 + 3];
+    }
+    return o;
+  }
+  function perspective(fovy, asp, near, far) {
+    var f = 1 / Math.tan(fovy / 2), o = new Float32Array(16);
+    o[0] = f / asp; o[5] = f; o[10] = (far + near) / (near - far); o[11] = -1; o[14] = 2 * far * near / (near - far);
+    return o;
+  }
+  function lookAt(e, c, up) {
+    var z = norm([e[0] - c[0], e[1] - c[1], e[2] - c[2]]);
+    var x = norm(cross(up, z)), y = cross(z, x);
+    return new Float32Array([
+      x[0], y[0], z[0], 0, x[1], y[1], z[1], 0, x[2], y[2], z[2], 0,
+      -dot(x, e), -dot(y, e), -dot(z, e), 1
+    ]);
+  }
+  function cross(a, b) { return [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]; }
+  function dot(a, b) { return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]; }
+  function norm(a) { var l = Math.hypot(a[0], a[1], a[2]) || 1; return [a[0] / l, a[1] / l, a[2] / l]; }
+  function modelMatrix(rec) {
+    var a = rec.joint ? jointAngle(rec) : 0, c = Math.cos(a), s = Math.sin(a);
+    var tx = rec.pivot[0] + explodeX(rec.d.m), ty = rec.pivot[1], tz = rec.pivot[2] + deckZ(rec.d);
+    /* column-major: rotation about +Y then translation back to the pivot */
+    return new Float32Array([c, 0, -s, 0, 0, 1, 0, 0, s, 0, c, 0, tx, ty, tz, 1]);
+  }
+  function jointAngle(rec) {
+    var m = rec.d.m;
+    if (rec.joint === "hook") return HOOK.sign * state.hook * Math.PI / 180;
+    if (state.gate < 0) return 0;  /* stored STEP pose: no rotation applied */
+    var deg = GATE.sign[m] * state.gate + (GATE.offset[m] || 0);
+    return deg * Math.PI / 180;
+  }
+  function explodeX(m) { return (state.preset === "dock2" && M.dock2 ? (M.dock2.shift[m] || 0) : 0) + (m === "HEAD" ? -1 : m === "ABDOMEN" ? 1 : 0) * state.exp * 1.2; }
+  function deckZ(p) {
+    if (String(M.revision).indexOf("R36") !== 0 || !state.deck) return 0;
+    var stay = ["lower_base","motor","motor_cap","motor_cap_fastener","wheel","gate","servo","gate_wheel","gate_horn_fastener","gate_mount_fastener","gate_bearing_fastener","structure_lower_bolt","structure_lower_washer"];
+    return stay.indexOf(p.r) < 0 ? state.deck : 0;
+  }
+
+  /* ================= camera ================= */
+  var target = [225, 0, 85], az = -126, elv = 22, dist = 1150, VP = null;
+  function updateVP() {
+    var r = wrap.getBoundingClientRect(), asp = Math.max(0.2, r.width / Math.max(1, r.height));
+    var a = az * Math.PI / 180, e = elv * Math.PI / 180;
+    var eye = [
+      target[0] + dist * Math.cos(e) * Math.cos(a),
+      target[1] + dist * Math.cos(e) * Math.sin(a),
+      target[2] + dist * Math.sin(e)
+    ];
+    VP = mul(perspective(32 * Math.PI / 180, asp, 8, 8000), lookAt(eye, target, [0, 0, 1]));
+    VP.eye = eye;
+  }
+  function fit(pad) {
+    var lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9], any = false;
+    parts.forEach(function (rec) {
+      if (!rec.on || rec.alpha < 0.5) return;
+      any = true;
+      var dx = rec.pivot[0] + explodeX(rec.d.m), dy = rec.pivot[1], dz = rec.pivot[2] + deckZ(rec.d);
+      var a = rec.joint ? jointAngle(rec) : 0, c = Math.cos(a), s = Math.sin(a);
+      for (var i = 0; i < 8; i++) {
+        var x = (i & 1 ? rec.max : rec.min)[0], y = (i & 2 ? rec.max : rec.min)[1], z = (i & 4 ? rec.max : rec.min)[2];
+        var wx = c * x + s * z + dx, wy = y + dy, wz = -s * x + c * z + dz;
+        lo[0] = Math.min(lo[0], wx); hi[0] = Math.max(hi[0], wx);
+        lo[1] = Math.min(lo[1], wy); hi[1] = Math.max(hi[1], wy);
+        lo[2] = Math.min(lo[2], wz); hi[2] = Math.max(hi[2], wz);
+      }
+    });
+    if (!any) return;
+    target = [(lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, (lo[2] + hi[2]) / 2];
+    var a = az * Math.PI / 180, e = elv * Math.PI / 180;
+    var fwd = [-Math.cos(e) * Math.cos(a), -Math.cos(e) * Math.sin(a), -Math.sin(e)];
+    var right = norm(cross(fwd, [0, 0, 1])), up = cross(right, fwd);
+    var rr = wrap.getBoundingClientRect(), asp = Math.max(0.2, rr.width / Math.max(1, rr.height));
+    var th = Math.tan(16 * Math.PI / 180), eR = 0, eU = 0, eF = 0;
+    for (var i = 0; i < 8; i++) {
+      var c = [(i & 1 ? hi : lo)[0] - target[0], (i & 2 ? hi : lo)[1] - target[1], (i & 4 ? hi : lo)[2] - target[2]];
+      eR = Math.max(eR, Math.abs(dot(c, right)));
+      eU = Math.max(eU, Math.abs(dot(c, up)));
+      eF = Math.max(eF, Math.abs(dot(c, fwd)));
+    }
+    dist = (Math.max(eU / th, eR / (th * asp)) + eF) * (pad || 1.12);
+    updateVP();
+  }
+
+  /* ================= draw ================= */
+  function bind(rec) {
+    gl.bindBuffer(gl.ARRAY_BUFFER, rec.pb); gl.vertexAttribPointer(A_POS, 3, gl.FLOAT, false, 0, 0);
+    gl.bindBuffer(gl.ARRAY_BUFFER, rec.nb); gl.vertexAttribPointer(A_NRM, 3, gl.FLOAT, false, 0, 0);
+  }
+  var IDENT = new Float32Array([1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]);
+  function drawLines(buf, color, alpha, tx) {
+    var mat = IDENT;
+    if (tx) { mat = new Float32Array(IDENT); mat[12] = tx; }
+    gl.uniformMatrix4fv(U_M, false, mat); gl.uniform1f(U_F, 1);
+    gl.uniform3fv(U_C, color); gl.uniform1f(U_A, alpha);
+    gl.bindBuffer(gl.ARRAY_BUFFER, buf.b); gl.vertexAttribPointer(A_POS, 3, gl.FLOAT, false, 0, 0);
+    gl.vertexAttribPointer(A_NRM, 3, gl.FLOAT, false, 0, 0);
+    gl.drawArrays(gl.LINES, 0, buf.n);
+    gl.uniform1f(U_F, 0);
+  }
+  function render() {
+    var r = wrap.getBoundingClientRect();
+    var dpr = Math.min(2, window.devicePixelRatio || 1);
+    var w = Math.max(1, Math.round(r.width * dpr)), h = Math.max(1, Math.round(r.height * dpr));
+    if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; updateVP(); }
+    gl.viewport(0, 0, w, h);
+    gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+    gl.uniformMatrix4fv(U_VP, false, VP);
+
+    gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+    gl.depthMask(false);
+    drawLines(GRID, dark() ? [0.44, 0.50, 0.56] : [0.42, 0.48, 0.55], 0.30);
+    if (state.annot && !state.deck) {
+      Object.keys(ANNOT).forEach(function (m) {
+        if (!parts.some(function (rec) { return rec.on && rec.d.m === m; })) return;
+        var A = ANNOT[m], tx = explodeX(m);
+        drawLines(A.cam, HOOKC, 0.95, tx); drawLines(A.guide, [0.20, 0.52, 0.86], 0.9, tx);
+        if (A.ring) drawLines(A.ring, [0.16, 0.60, 0.40], 0.95, tx);
+      });
+    }
+    gl.depthMask(true); gl.disable(gl.BLEND);
+
+    parts.forEach(function (rec) {
+      if (!rec.on || rec.alpha < 0.9) return;
+      gl.uniformMatrix4fv(U_M, false, modelMatrix(rec));
+      gl.uniform3fv(U_C, rec.color); gl.uniform1f(U_A, 1);
+      bind(rec); gl.drawArrays(gl.TRIANGLES, 0, rec.count);
+    });
+    gl.enable(gl.BLEND); gl.depthMask(false);
+    parts.forEach(function (rec) {
+      if (!rec.on || rec.alpha >= 0.9) return;
+      gl.uniformMatrix4fv(U_M, false, modelMatrix(rec));
+      gl.uniform3fv(U_C, rec.color); gl.uniform1f(U_A, rec.alpha);
+      bind(rec); gl.drawArrays(gl.TRIANGLES, 0, rec.count);
+    });
+    gl.depthMask(true); gl.disable(gl.BLEND);
+  }
+  function dark() {
+    var t = document.documentElement.getAttribute("data-theme");
+    return t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+
+  /* ================= interaction ================= */
+  var drag = null, pts = {};
+  cv.addEventListener("pointerdown", function (e) {
+    cv.setPointerCapture(e.pointerId); pts[e.pointerId] = { x: e.clientX, y: e.clientY };
+    drag = { x: e.clientX, y: e.clientY, moved: 0 };
+  });
+  cv.addEventListener("pointermove", function (e) {
+    if (!pts[e.pointerId]) return;
+    var ids = Object.keys(pts);
+    if (ids.length >= 2) {
+      var prev = pinch(); pts[e.pointerId] = { x: e.clientX, y: e.clientY };
+      var now = pinch();
+      if (prev && now) { dist = clamp(dist * prev / now, 70, 5200); updateVP(); }
+      return;
+    }
+    if (!drag) return;
+    var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    drag.moved += Math.abs(dx) + Math.abs(dy);
+    az -= dx * 0.4; elv = clamp(elv + dy * 0.32, -88, 88);
+    drag.x = e.clientX; drag.y = e.clientY; pts[e.pointerId] = { x: e.clientX, y: e.clientY };
+    updateVP();
+  });
+  function pinch() {
+    var k = Object.keys(pts); if (k.length < 2) return 0;
+    return Math.hypot(pts[k[0]].x - pts[k[1]].x, pts[k[0]].y - pts[k[1]].y);
+  }
+  cv.addEventListener("pointerup", function (e) {
+    if (drag && drag.moved < 5) pick(e);
+    delete pts[e.pointerId]; drag = null;
+  });
+  cv.addEventListener("pointercancel", function (e) { delete pts[e.pointerId]; drag = null; });
+  cv.addEventListener("wheel", function (e) {
+    e.preventDefault(); dist = clamp(dist * (e.deltaY > 0 ? 1.1 : 0.909), 70, 5200); updateVP();
+  }, { passive: false });
+  function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
+
+  /* ---- CPU ray pick against the same triangles that are drawn ---- */
+  function pick(e) {
+    var r = cv.getBoundingClientRect();
+    var ndcx = ((e.clientX - r.left) / r.width) * 2 - 1, ndcy = -((e.clientY - r.top) / r.height) * 2 + 1;
+    var a = az * Math.PI / 180, ev = elv * Math.PI / 180;
+    var eye = VP.eye;
+    var fwd = norm([target[0] - eye[0], target[1] - eye[1], target[2] - eye[2]]);
+    var right = norm(cross(fwd, [0, 0, 1])), up = cross(right, fwd);
+    var rr = wrap.getBoundingClientRect(), asp = rr.width / rr.height;
+    var th = Math.tan(16 * Math.PI / 180);
+    var dir = norm([
+      fwd[0] + right[0] * ndcx * th * asp + up[0] * ndcy * th,
+      fwd[1] + right[1] * ndcx * th * asp + up[1] * ndcy * th,
+      fwd[2] + right[2] * ndcx * th * asp + up[2] * ndcy * th
+    ]);
+    var best = null, bestT = Infinity;
+    parts.forEach(function (rec) {
+      if (!rec.on || rec.alpha < 0.9) return;
+      var ang = rec.joint ? jointAngle(rec) : 0, c = Math.cos(-ang), s = Math.sin(-ang);
+      var ox = eye[0] - rec.pivot[0] - explodeX(rec.d.m), oy = eye[1] - rec.pivot[1], oz = eye[2] - rec.pivot[2] - deckZ(rec.d);
+      var O = [c * ox + s * oz, oy, -s * ox + c * oz];
+      var Dd = [c * dir[0] + s * dir[2], dir[1], -s * dir[0] + c * dir[2]];
+      if (!slab(O, Dd, rec.min, rec.max, bestT)) return;
+      var P = rec.pos;
+      for (var i = 0; i < P.length; i += 9) {
+        var t = tri(O, Dd, P, i);
+        if (t !== null && t < bestT) { bestT = t; best = rec; }
+      }
+    });
+    if (best) { selected = best.d.n; showDetail(best.d); }
+  }
+  function slab(O, Dd, mn, mx, limit) {
+    var t0 = 0, t1 = limit;
+    for (var i = 0; i < 3; i++) {
+      var inv = 1 / (Dd[i] || 1e-12);
+      var a = (mn[i] - 4 - O[i]) * inv, b = (mx[i] + 4 - O[i]) * inv;
+      if (a > b) { var tmp = a; a = b; b = tmp; }
+      t0 = Math.max(t0, a); t1 = Math.min(t1, b);
+      if (t1 < t0) return false;
+    }
+    return true;
+  }
+  function tri(O, Dd, P, i) {
+    var e1x = P[i + 3] - P[i], e1y = P[i + 4] - P[i + 1], e1z = P[i + 5] - P[i + 2];
+    var e2x = P[i + 6] - P[i], e2y = P[i + 7] - P[i + 1], e2z = P[i + 8] - P[i + 2];
+    var px = Dd[1] * e2z - Dd[2] * e2y, py = Dd[2] * e2x - Dd[0] * e2z, pz = Dd[0] * e2y - Dd[1] * e2x;
+    var det = e1x * px + e1y * py + e1z * pz;
+    if (Math.abs(det) < 1e-9) return null;
+    var inv = 1 / det, tx = O[0] - P[i], ty = O[1] - P[i + 1], tz = O[2] - P[i + 2];
+    var u = (tx * px + ty * py + tz * pz) * inv;
+    if (u < 0 || u > 1) return null;
+    var qx = ty * e1z - tz * e1y, qy = tz * e1x - tx * e1z, qz = tx * e1y - ty * e1x;
+    var v = (Dd[0] * qx + Dd[1] * qy + Dd[2] * qz) * inv;
+    if (v < 0 || u + v > 1) return null;
+    var t = (e2x * qx + e2y * qy + e2z * qz) * inv;
+    return t > 0.5 ? t : null;
+  }
+
+  /* ================= UI ================= */
+  var KIND_KO = {
+    PRINT: ["출력물 (PRINT)", hex(MODC.HEAD)],
+    OEM_CAD: ["공식 CAD · 바퀴/캐스터/LiDAR", hex(DARK)],
+    SUPPLIER_CAD: ["공급사 CAD · 일부 불완전", hex(STEEL)],
+    REFERENCE: ["도면 기준 · 기판/모터", hex(BOARD)],
+    SUPPLIER_ENVELOPE: ["공급사 미확정 체적", hex(STEEL)],
+    HARDWARE_REF: ["볼트·너트·와셔", hex(STEEL)],
+    RESERVE: ["미선정 여유 공간 (RESERVE)", hex(RESV)]
+  };
+  var KINDS = Object.keys(KIND_KO).filter(function (k) {
+    return D.parts.some(function (p) { return p.k === k; });
+  }).map(function (k) {
+    return { k: k, ko: KIND_KO[k][0], c: KIND_KO[k][1], on: k !== "RESERVE" };
+  });
+  var state = { preset: "dock3", mod: "ALL", kinds: {}, hook: 0, gate: -1, exp: 0, deck: 0, annot: false };
+  KINDS.forEach(function (k) { state.kinds[k.k] = k.on; });
+  var selected = null;
+  var detail = el("detail");
+
+  function esc(s) { return String(s).replace(/[&<>]/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]; }); }
+  function showDetail(p) {
+    var d = [p.b[3] - p.b[0], p.b[4] - p.b[1], p.b[5] - p.b[2]].map(function (v) { return v.toFixed(1); });
+    detail.innerHTML =
+      '<dt>부품</dt><dd class="mono">' + esc(p.n) + "</dd>" +
+      "<dt>분류</dt><dd>" + esc(p.k) + " · " + esc(p.r) + " · " + esc(p.m) + "</dd>" +
+      '<dt>치수·체적</dt><dd class="mono">' + d.join(" × ") + " mm · " + (p.vol / 1000).toFixed(2) + " cm³</dd>" +
+      '<dd class="note">' + esc(p.note || "") + "</dd>";
+    applyVisibility(); markList();
+  }
+  function clearDetail() {
+    detail.innerHTML = "<dt>선택</dt><dd>부품을 클릭하면 분류·체적·치수와 원본 주석을 표시합니다.</dd>";
+  }
+
+  var kindsBox = el("kinds");
+  KINDS.forEach(function (k) {
+    var n = D.parts.filter(function (p) { return p.k === k.k; }).length;
+    var lab = document.createElement("label");
+    lab.className = "layer";
+    lab.innerHTML = '<input type="checkbox" id="kind_' + k.k + '"' + (k.on ? " checked" : "") +
+      '><span class="sw" style="background:' + k.c + '"></span><span class="n">' + k.ko +
+      '</span><span class="c">' + n + "</span>";
+    lab.querySelector("input").addEventListener("change", function (e) {
+      state.kinds[k.k] = e.target.checked; applyVisibility();
+    });
+    kindsBox.appendChild(lab);
+  });
+
+  var printList = el("printList");
+  D.parts.filter(function (p) { return p.k === "PRINT"; })
+    .sort(function (a, b) { return b.vol - a.vol; })
+    .forEach(function (p) {
+      var li = document.createElement("li");
+      li.tabIndex = 0; li.dataset.name = p.n;
+      var d = [p.b[3] - p.b[0], p.b[4] - p.b[1], p.b[5] - p.b[2]];
+      li.innerHTML = '<span class="tag" style="background:' + hex(colorOf(p)) + '"></span>' +
+        '<span class="nm">' + esc(p.n) + '</span><span class="dim">' +
+        d.map(function (v) { return Math.round(v); }).join("×") + "</span>";
+      function act() {
+        if (selected === p.n) { selected = null; clearDetail(); applyVisibility(); markList(); }
+        else { selected = p.n; showDetail(p); }
+      }
+      li.addEventListener("click", act);
+      li.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); act(); }
+      });
+      printList.appendChild(li);
+    });
+  function markList() {
+    Array.prototype.forEach.call(printList.children, function (li) {
+      li.setAttribute("aria-selected", li.dataset.name === selected ? "true" : "false");
+    });
+  }
+  el("clearSel").addEventListener("click", function () {
+    selected = null; clearDetail(); applyVisibility(); markList();
+  });
+
+  function hiddenByPreview(p) {
+    var v = M.preview;
+    return !!v && p.m === v.hide.module && v.hide.roles.indexOf(p.r) >= 0;
+  }
+  function presetAllows(p) {
+    if (String(M.revision).indexOf("R36") === 0 && state.deck && ["structure_lower_bolt","structure_lower_washer"].indexOf(p.r) >= 0) return false;
+    if (state.preset === "preview") return !hiddenByPreview(p);
+    if (state.preset === "prints") return p.k === "PRINT";
+    if (state.preset === "frame") return ["bridge_frame","lower_base","upper_base","structure_standoff"].indexOf(p.r) >= 0;
+    if (state.preset === "dock2") return p.m !== (M.dock2 ? M.dock2.hide : "ABDOMEN");
+    return true;
+  }
+  function applyVisibility() {
+    var shown = 0, vol = 0;
+    parts.forEach(function (rec) {
+      var p = rec.d;
+      var on = state.kinds[p.k] && presetAllows(p) && (state.mod === "ALL" || state.mod === p.m);
+      rec.on = on;
+      if (!on) { rec.alpha = 1; return; }
+      shown++; if (p.k === "PRINT") vol += p.vol;
+      rec.alpha = (selected && selected !== p.n) ? 0.07 : 1;
+    });
+    el("ovl").textContent = "표시 " + shown + " / " + D.parts.length + " 부품 · 삼각형 " + Math.round(tris / 1000) +
+      "k · 출력물 체적 " + (vol / 1000).toFixed(1) + " cm³";
+  }
+  function applyMotion() {
+    el("hookO").textContent = state.hook + "°" + (state.hook === 0 ? " 닫힘" : state.hook >= 75 ? " 완전 열림" : "");
+    el("gateO").textContent = state.gate < 0 ? "저장 자세" : state.gate + "°";
+    el("expO").textContent = Math.round(state.exp * 1.2) + " mm";
+  }
+
+  el("hookA").addEventListener("input", function (e) { state.hook = +e.target.value; applyMotion(); });
+  el("gateA").addEventListener("input", function (e) { state.gate = +e.target.value; applyMotion(); });
+  el("expA").addEventListener("input", function (e) { state.exp = +e.target.value; applyMotion(); });
+  if (String(M.revision).indexOf("R36") === 0) el("deckControl").hidden = false;
+  el("deckA").addEventListener("input", function (e) { state.deck = +e.target.value; el("deckO").textContent = state.deck + " mm"; applyVisibility(); fit(1.12); });
+  el("rays").addEventListener("change", function (e) { state.annot = e.target.checked; });
+  el("gateA").value = state.gate;
+  el("hookLabel").textContent = "후크 열림 (" + HOOK.modules.map(function (m) { return M.module_ko[m]; }).join("·") + ")";
+  el("hookA").max = HOOK.max_deg;
+  el("gateA").max = GATE.max_deg;
+  el("raysLabel").textContent = "카메라 하향 " + C.pitch_down_deg + "° 시선·도킹 축" + (M.lidar ? "·스캔면 " + M.lidar.origin_local_mm[2] + " mm" : "") + " 표시";
+  el("printCount").textContent = "출력물 " + D.parts.filter(function (p) { return p.k === "PRINT"; }).length + "개";
+  if (M.preview) {
+    var n = D.parts.filter(hiddenByPreview).length;
+    el("previewBtn").textContent = M.preview.label;
+    el("previewBtn").hidden = false;
+    el("prevNote").textContent = M.preview.note.replace("{n}", n);
+  }
+
+  el("presets").addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-preset]"); if (!b) return;
+    state.preset = b.dataset.preset;
+    Array.prototype.forEach.call(this.querySelectorAll("button"), function (x) {
+      x.setAttribute("aria-pressed", x === b ? "true" : "false");
+    });
+    if (state.preset === "dock2") state.gate = 0;
+    if (state.preset === "dock3" || state.preset === "preview") state.gate = -1;
+    el("prevNote").hidden = state.preset !== "preview";
+    el("gateA").value = state.gate;
+    applyMotion(); applyVisibility(); fit();
+  });
+  el("mods").addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-mod]"); if (!b) return;
+    state.mod = b.dataset.mod;
+    Array.prototype.forEach.call(this.querySelectorAll("button"), function (x) {
+      x.setAttribute("aria-pressed", x === b ? "true" : "false");
+    });
+    applyVisibility(); fit();
+  });
+  document.querySelector(".views").addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-view]"); if (!b) return;
+    var v = b.dataset.view;
+    if (v === "iso") { az = -126; elv = 22; }
+    if (v === "front") { az = 180; elv = 6; }
+    if (v === "side") { az = -90; elv = 0; }
+    if (v === "top") { az = -90; elv = 87; }
+    if (v === "rear") { az = 0; elv = 6; }
+    fit(v === "iso" ? 1.12 : 1.06);
+  });
+  el("themeBtn").addEventListener("click", function () {
+    document.documentElement.setAttribute("data-theme", dark() ? "light" : "dark");
+  });
+
+  /* ---- verification tables ---- */
+  el("checkRows").innerHTML = M.checks.map(function (c) {
+    var cls = c[2] === "PASS" ? "pill ok" : c[2] === "FAIL" ? "pill stop" : "pill";
+    return "<tr><td>" + c[0] + '</td><td class="num">' + (c[1] === null ? "—" : c[1]) +
+      '</td><td class="num"><span class="' + cls + '">' + c[2] + "</span></td></tr>";
+  }).join("");
+  el("blockers").innerHTML = M.blockers.map(function (b) {
+    return '<div class="blocker"><span class="id">' + b[0] + "</span><p>" + b[1] + "</p></div>";
+  }).join("");
+
+  /* ---- go ---- */
+  applyVisibility(); applyMotion(); updateVP(); fit();
+  el("loading").remove();
+  (function loop() { requestAnimationFrame(loop); render(); })();
+})();
+</script>

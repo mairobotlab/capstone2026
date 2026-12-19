@@ -1,0 +1,81 @@
+{
+  "status": "PHYSICAL_FIT_TRIAL_CANDIDATE",
+  "manufacturing_release": false,
+  "physical_assembly_or_operation_qualified": false,
+  "candidate_step_sha256": "d3d4154abb01fe05ee852e191a2fef83c608b6d9613e0a5d48fcaf763e18a6cf",
+  "baseline_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "printed_parts": 24,
+  "geometry_modified_parts": 18,
+  "mesh_only_repair": [
+    "HEAD_gate_flap"
+  ],
+  "full_3mf_plates": 6,
+  "small_trial_stls": 6,
+  "small_trial_3mf_plates": 1,
+  "passed": [
+    "three-module incremental static geometry",
+    "Pi4 and Pi5 reference/envelope checks",
+    "sampled three-module hook/gate changes",
+    "bounded H-A incremental geometry checks",
+    "STEP roundtrip413parts",
+    "master-cache exact371part provenance",
+    "STL/3MF integrity and placement"
+  ],
+  "remaining": [
+    "actual motor clamp fit/preload/retention",
+    "actual FIT0064 dimensions and special nut insertion",
+    "camera/servo/KS0170/BX100 and connected harness fit",
+    "unbought UBEC and missing fasteners",
+    "actual load/temperature/vibration/power/sensing/running tests"
+  ],
+  "files": [
+    {
+      "file": "hardware/cad/prototypes/arrival-fit-candidate/manifest.json",
+      "sha256": "5ef95e19559193ce622bd8aa0c47e5231125293bb69eb8e33586bfab09fa0a65"
+    },
+    {
+      "file": "hardware/cad/prototypes/arrival-fit-candidate/MASCOT_ARRIVAL_CANDIDATE.step.gz",
+      "sha256": "1984f3c44d6a018b04cdaaf4b452405093b820a3dc8076f605d6b80a55b2097e"
+    },
+    {
+      "file": "hardware/cad/prototypes/arrival-fit-candidate/model-index.json",
+      "sha256": "91ede71fe9521a4c843d312ddea3fc5f481665b3cf9794f74bfa9de27f2b001e"
+    },
+    {
+      "file": "hardware/cad/prototypes/arrival-fit-candidate/combined-verification.json",
+      "sha256": "14cfe35fbf77fb7221fbb6da9bae4101a3719b08c252a55b2778de1835d458d5"
+    },
+    {
+      "file": "hardware/cad/prototypes/arrival-fit-candidate/baseline-cache-provenance.json",
+      "sha256": "6c46e1667fe1b1161b0672793802af66b9c139e290c4a47d7b785867838847d2"
+    },
+    {
+      "file": "hardware/cad/prototypes/arrival-fit-candidate/print-manifest.json",
+      "sha256": "f79a576ad46006bad403129a3a5369ffb18065e42c6a09732a514bf1fbee62a8"
+    },
+    {
+      "file": "hardware/print/arrival-fit-candidate/manifest.json",
+      "sha256": "e816afab0ab383acd9b7c2e60359243376ccdae92c15f3168ae272a219ab7860"
+    },
+    {
+      "file": "hardware/print/arrival-fit-candidate/layout-checks.json",
+      "sha256": "36412badc219c1f1945409b6fc9c60a45232fb3ddf6c9d3fe216a3147ca38f94"
+    },
+    {
+      "file": "hardware/cad/prototypes/arrival-two-module-check/verification.json",
+      "sha256": "faf2501f49dd7539009f1ab22c7b01b503f37e3e26f7b788319bddf94b6e93f8"
+    },
+    {
+      "file": "hardware/cad/prototypes/arrival-c1-engagement-check/preflight.json",
+      "sha256": "ccb8b716ffa21bc8047c928960e5aabad6f2bf6ac07940d1f01379810f677774"
+    },
+    {
+      "file": "hardware/print/arrival-fit-trials/MASCOT_fit_trials_6_parts.zip",
+      "sha256": "dd209a393de8c330cda5dba9fdd84c9ce926197875ac6c1e73d44e2c2b267a04"
+    },
+    {
+      "file": "hardware/print/arrival-fit-trials/trial-layout-manifest.json",
+      "sha256": "ef08ddede310ed53257d461d1b4fd6f31ff0f0ce66e8cb0b253d2dba802821ce"
+    }
+  ]
+}

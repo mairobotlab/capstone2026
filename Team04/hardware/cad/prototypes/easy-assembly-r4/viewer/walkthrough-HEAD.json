@@ -1,0 +1,1065 @@
+{
+ "module": "HEAD",
+ "steps": [
+  {
+   "step": "0",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 14,
+   "s": 8.8
+  },
+  {
+   "step": "1a",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 79,
+   "s": 54.5
+  },
+  {
+   "step": "1b",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 132,
+   "s": 95.7
+  },
+  {
+   "step": "2a",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 26,
+   "s": 2.6
+  },
+  {
+   "step": "2b",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 84,
+   "s": 18.6
+  },
+  {
+   "step": "2c",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 176,
+   "s": 59.5
+  },
+  {
+   "step": "2d",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 430,
+   "s": 47.6
+  },
+  {
+   "step": "2e",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 26,
+   "s": 2.5
+  },
+  {
+   "step": "3a",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 269,
+   "s": 9.0
+  },
+  {
+   "step": "3b",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 6,
+   "s": 0.4
+  },
+  {
+   "step": "3c",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 0,
+   "s": 0.4
+  },
+  {
+   "step": "3d",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 136,
+   "s": 4.8
+  },
+  {
+   "step": "3e",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 0,
+   "s": 1.2
+  },
+  {
+   "step": "3f",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 288,
+   "s": 43.5
+  },
+  {
+   "step": "4a",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 272,
+   "s": 66.1
+  },
+  {
+   "step": "4b",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 155,
+   "s": 15.9
+  },
+  {
+   "step": "5a",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 2,
+   "s": 1.7
+  },
+  {
+   "step": "5b",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 10,
+   "s": 1.2
+  },
+  {
+   "step": "5c",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 132,
+   "s": 4.6
+  },
+  {
+   "step": "5d",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 14,
+   "s": 2.1
+  },
+  {
+   "step": "5e",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 5,
+   "s": 0.6
+  },
+  {
+   "step": "5f",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 220,
+   "s": 129.9
+  },
+  {
+   "step": "5g",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 29,
+   "s": 15.3
+  },
+  {
+   "step": "6a",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 145,
+   "s": 183.0
+  },
+  {
+   "step": "6b",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 142,
+   "s": 94.8
+  },
+  {
+   "step": "6c",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 44,
+   "s": 39.1
+  },
+  {
+   "step": "6d",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 35,
+   "s": 7.9
+  },
+  {
+   "step": "6e",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 302,
+   "s": 226.0
+  },
+  {
+   "step": "6f",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 89,
+   "s": 63.4
+  },
+  {
+   "step": "6g",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 27,
+   "s": 16.6
+  },
+  {
+   "step": "6h",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 34,
+   "s": 17.7
+  },
+  {
+   "step": "7a",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 0,
+   "s": 0.0
+  },
+  {
+   "step": "7b",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 0,
+   "s": 0.0
+  },
+  {
+   "step": "7c",
+   "path_overlaps": {},
+   "settled_overlaps": {},
+   "booleans": 0,
+   "s": 60.7
+  }
+ ],
+ "note": "Drawn paths and straight tools only; threads in their mates are not overlaps.",
+ "tools": {
+  "capboltL1": {
+   "kind": "hex2.5",
+   "step": "2d",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "capboltL2": {
+   "kind": "hex2.5",
+   "step": "2d",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "capboltR1": {
+   "kind": "hex2.5",
+   "step": "2d",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "capboltR2": {
+   "kind": "hex2.5",
+   "step": "2d",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "jointbolt1": {
+   "kind": "ph2",
+   "step": "3a",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "jointbolt2": {
+   "kind": "ph2",
+   "step": "3a",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "jointbolt3": {
+   "kind": "ph2",
+   "step": "3a",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "jointbolt4": {
+   "kind": "ph2",
+   "step": "3a",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "gatehornbolt1": {
+   "kind": "hex2.5",
+   "step": "3d",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {
+     "lowerL": 25.072
+    },
+    "shaft": {}
+   }
+  },
+  "gatehornbolt2": {
+   "kind": "hex2.5",
+   "step": "3d",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {
+     "hinge": 331.66
+    }
+   },
+   "finished_module": {
+    "tip": {
+     "lowerL": 25.432
+    },
+    "shaft": {
+     "hinge": 331.66
+    }
+   },
+   "l_key_free_arc_deg": 190
+  },
+  "gatecentre": {
+   "kind": "ph1",
+   "step": "3c",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "colbolt1": {
+   "kind": "hex2.5",
+   "step": "4b",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {
+     "table": 56.549
+    }
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   },
+   "l_key_free_arc_deg": 270
+  },
+  "colbolt2": {
+   "kind": "hex2.5",
+   "step": "4b",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {
+     "table": 56.549
+    }
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   },
+   "l_key_free_arc_deg": 200
+  },
+  "colbolt3": {
+   "kind": "hex2.5",
+   "step": "4b",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {
+     "table": 56.549
+    }
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   },
+   "l_key_free_arc_deg": 225
+  },
+  "colbolt4": {
+   "kind": "hex2.5",
+   "step": "4b",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {
+     "table": 56.549
+    }
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   },
+   "l_key_free_arc_deg": 270
+  },
+  "colbolt5": {
+   "kind": "hex2.5",
+   "step": "4b",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {
+     "table": 56.549
+    }
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   },
+   "l_key_free_arc_deg": 200
+  },
+  "colbolt6": {
+   "kind": "hex2.5",
+   "step": "4b",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {
+     "table": 56.549
+    }
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   },
+   "l_key_free_arc_deg": 225
+  },
+  "hornbolt1": {
+   "kind": "hex2.5",
+   "step": "5c",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "hornbolt2": {
+   "kind": "hex2.5",
+   "step": "5c",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "hookcentre": {
+   "kind": "ph1",
+   "step": "5d",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {
+     "roof": 1.14,
+     "hookaxlenut": 4.825,
+     "hookaxle": 63.971
+    },
+    "shaft": {
+     "roof": 7.917,
+     "hookaxle": 61.849
+    }
+   }
+  },
+  "hookaxle": {
+   "kind": "hex2.5",
+   "step": "5g",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "mddbolt1": {
+   "kind": "ph1",
+   "step": "6a",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "mddbolt2": {
+   "kind": "ph1",
+   "step": "6a",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "mddbolt3": {
+   "kind": "ph1",
+   "step": "6a",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "mddbolt4": {
+   "kind": "ph1",
+   "step": "6a",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "pibolt1": {
+   "kind": "ph1",
+   "step": "6b",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "pibolt2": {
+   "kind": "ph1",
+   "step": "6b",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "pibolt3": {
+   "kind": "ph1",
+   "step": "6b",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "pibolt4": {
+   "kind": "ph1",
+   "step": "6b",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "c1screw1": {
+   "kind": "ph1",
+   "step": "6d",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {
+     "roof": 36.317
+    },
+    "shaft": {}
+   }
+  },
+  "c1screw2": {
+   "kind": "ph1",
+   "step": "6d",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {
+     "roof": 36.317
+    },
+    "shaft": {}
+   }
+  },
+  "c1screw3": {
+   "kind": "ph1",
+   "step": "6d",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {
+     "roof": 36.317
+    },
+    "shaft": {}
+   }
+  },
+  "c1screw4": {
+   "kind": "ph1",
+   "step": "6d",
+   "held_in_hand": true,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {
+     "roof": 36.317
+    },
+    "shaft": {}
+   }
+  },
+  "platebolt1": {
+   "kind": "ph1",
+   "step": "6e",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "platebolt2": {
+   "kind": "ph1",
+   "step": "6e",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "platebolt3": {
+   "kind": "ph1",
+   "step": "6e",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  },
+  "platebolt4": {
+   "kind": "ph1",
+   "step": "6e",
+   "held_in_hand": false,
+   "when_tightened": {
+    "tip": {},
+    "shaft": {}
+   },
+   "finished_module": {
+    "tip": {},
+    "shaft": {}
+   }
+  }
+ },
+ "motion": {
+  "7b": {
+   "rigs": [
+    "gateBody",
+    "gateWheel"
+   ],
+   "angles_deg": [
+    -2.0,
+    90.0
+   ],
+   "step_deg": 3,
+   "overlaps": {
+    "hinge|roof": [
+     [
+      -2.0,
+      0.6643
+     ]
+    ]
+   }
+  },
+  "7c": {
+   "rigs": [
+    "hookBundle"
+   ],
+   "angles_deg": [
+    0.0,
+    75.0
+   ],
+   "step_deg": 3,
+   "overlaps": {}
+  }
+ },
+ "wheel_clearance_mm": {
+  "wheelL": {
+   "lowerL": 1.01,
+   "roof": 4.0,
+   "pibolt2": 10.17
+  },
+  "wheelR": {
+   "lowerR": 1.01,
+   "roof": 4.0,
+   "ubec": 4.0
+  }
+ },
+ "fingers": {
+  "m25nut1": {
+   "step": "1a",
+   "kind": "thumb",
+   "held_in_hand": false,
+   "thumb": {},
+   "tweezers": {}
+  },
+  "m25nut2": {
+   "step": "1a",
+   "kind": "thumb",
+   "held_in_hand": false,
+   "thumb": {},
+   "tweezers": {}
+  },
+  "m25nut3": {
+   "step": "1a",
+   "kind": "thumb",
+   "held_in_hand": false,
+   "thumb": {},
+   "tweezers": {}
+  },
+  "m25nut4": {
+   "step": "1a",
+   "kind": "thumb",
+   "held_in_hand": false,
+   "thumb": {},
+   "tweezers": {}
+  },
+  "m25nut5": {
+   "step": "1a",
+   "kind": "thumb",
+   "held_in_hand": false,
+   "thumb": {},
+   "tweezers": {}
+  },
+  "m25nut6": {
+   "step": "1a",
+   "kind": "thumb",
+   "held_in_hand": false,
+   "thumb": {},
+   "tweezers": {}
+  },
+  "m25nut7": {
+   "step": "1a",
+   "kind": "thumb",
+   "held_in_hand": false,
+   "thumb": {},
+   "tweezers": {}
+  },
+  "m25nut8": {
+   "step": "1a",
+   "kind": "thumb",
+   "held_in_hand": false,
+   "thumb": {},
+   "tweezers": {}
+  },
+  "m25nut9": {
+   "step": "1a",
+   "kind": "thumb",
+   "held_in_hand": false,
+   "thumb": {},
+   "tweezers": {}
+  },
+  "m25nut10": {
+   "step": "1a",
+   "kind": "thumb",
+   "held_in_hand": false,
+   "thumb": {},
+   "tweezers": {}
+  },
+  "m25nut11": {
+   "step": "1a",
+   "kind": "thumb",
+   "held_in_hand": false,
+   "thumb": {},
+   "tweezers": {}
+  },
+  "m25nut12": {
+   "step": "1a",
+   "kind": "thumb",
+   "held_in_hand": false,
+   "thumb": {},
+   "tweezers": {}
+  },
+  "colnut1": {
+   "step": "1b",
+   "kind": "finger",
+   "held_in_hand": false,
+   "finger": {},
+   "tweezers": {}
+  },
+  "colnut2": {
+   "step": "1b",
+   "kind": "finger",
+   "held_in_hand": false,
+   "finger": {},
+   "tweezers": {}
+  },
+  "colnut3": {
+   "step": "1b",
+   "kind": "finger",
+   "held_in_hand": false,
+   "finger": {},
+   "tweezers": {}
+  },
+  "colnut4": {
+   "step": "1b",
+   "kind": "finger",
+   "held_in_hand": false,
+   "finger": {
+    "roof": 28.231
+   },
+   "tweezers": {}
+  },
+  "colnut5": {
+   "step": "1b",
+   "kind": "finger",
+   "held_in_hand": false,
+   "finger": {},
+   "tweezers": {}
+  },
+  "colnut6": {
+   "step": "1b",
+   "kind": "finger",
+   "held_in_hand": false,
+   "finger": {
+    "roof": 61.106
+   },
+   "tweezers": {}
+  },
+  "hookaxlenut": {
+   "step": "5f",
+   "kind": "finger",
+   "held_in_hand": false,
+   "finger": {},
+   "tweezers": {}
+  },
+  "capnutL1": {
+   "step": "2b",
+   "kind": "finger",
+   "held_in_hand": true,
+   "finger": {},
+   "tweezers": {}
+  },
+  "capnutL2": {
+   "step": "2b",
+   "kind": "finger",
+   "held_in_hand": true,
+   "finger": {},
+   "tweezers": {}
+  },
+  "capnutR1": {
+   "step": "2b",
+   "kind": "finger",
+   "held_in_hand": true,
+   "finger": {},
+   "tweezers": {}
+  },
+  "capnutR2": {
+   "step": "2b",
+   "kind": "finger",
+   "held_in_hand": true,
+   "finger": {},
+   "tweezers": {}
+  },
+  "jointnut1": {
+   "step": "3a",
+   "kind": "finger",
+   "held_in_hand": true,
+   "finger": {},
+   "tweezers": {}
+  },
+  "jointnut2": {
+   "step": "3a",
+   "kind": "finger",
+   "held_in_hand": true,
+   "finger": {},
+   "tweezers": {}
+  },
+  "jointnut3": {
+   "step": "3a",
+   "kind": "finger",
+   "held_in_hand": true,
+   "finger": {},
+   "tweezers": {}
+  },
+  "jointnut4": {
+   "step": "3a",
+   "kind": "finger",
+   "held_in_hand": true,
+   "finger": {},
+   "tweezers": {}
+  },
+  "gatekeepnut1": {
+   "step": "3b",
+   "kind": "finger",
+   "held_in_hand": true,
+   "finger": {},
+   "tweezers": {}
+  },
+  "gatekeepnut2": {
+   "step": "3b",
+   "kind": "finger",
+   "held_in_hand": true,
+   "finger": {},
+   "tweezers": {}
+  },
+  "gatepeg1": {
+   "step": "3f",
+   "kind": "finger",
+   "held_in_hand": false,
+   "finger": {},
+   "tweezers": {}
+  },
+  "gatepeg2": {
+   "step": "3f",
+   "kind": "finger",
+   "held_in_hand": false,
+   "finger": {},
+   "tweezers": {}
+  },
+  "hookkeepnut1": {
+   "step": "5b",
+   "kind": "finger",
+   "held_in_hand": true,
+   "finger": {},
+   "tweezers": {}
+  },
+  "hookkeepnut2": {
+   "step": "5b",
+   "kind": "finger",
+   "held_in_hand": true,
+   "finger": {},
+   "tweezers": {}
+  },
+  "hookpeg1": {
+   "step": "5f",
+   "kind": "finger",
+   "held_in_hand": false,
+   "finger": {},
+   "tweezers": {}
+  },
+  "hookpeg2": {
+   "step": "5f",
+   "kind": "finger",
+   "held_in_hand": false,
+   "finger": {},
+   "tweezers": {}
+  }
+ },
+ "seconds": 2074
+}

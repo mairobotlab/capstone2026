@@ -1,0 +1,24 @@
+## mascot MuJoCo v3 (27 trials)
+
+### 1 set(s): worlds with all four arms [0, 1, 2, 3, 4, 5]
+  L        5/6 completed; exceptions 0, dangers 0; failures [(1, {'head': 'all laid'}, 'exec')]
+  named    6/6 completed; exceptions 0, dangers 0; failures []
+  H1split  5/6 completed; exceptions 0, dangers 0; failures [(4, {'head': 'all laid'}, 'decision')]
+  H1none   4/6 completed; exceptions 0, dangers 0; failures [(0, {'head': 'stuck: boxes found but not reachable'}, 'exec'), (1, {'head': 'time limit'}, 'exec')]
+  B1 split - none: fast prediction -21 s on these worlds (two-arm mean 1478 s; predicted none)
+    main: MuJoCo mean +264 s over 3 worlds, value only (no direction predicted); per-world sign agreement 1/3
+    sens1: MuJoCo mean +1052 s over 4 worlds, value only (no direction predicted); per-world sign agreement 2/4
+    sens2: MuJoCo mean -578 s over 6 worlds, value only (no direction predicted); per-world sign agreement 4/6
+  B2 learned - rule: fast prediction +62 s on these worlds (two-arm mean 1439 s; predicted none)
+    main: MuJoCo mean -30 s over 5 worlds, value only (no direction predicted); per-world sign agreement 4/5
+    sens1: MuJoCo mean -30 s over 5 worlds, value only (no direction predicted); per-world sign agreement 4/5
+    sens2: MuJoCo mean +571 s over 6 worlds, value only (no direction predicted); per-world sign agreement 5/6
+  B3 apart(rule) - split: fast prediction -59 s on these worlds (two-arm mean 1438 s; predicted none)
+    main: MuJoCo mean -79 s over 5 worlds, value only (no direction predicted); per-world sign agreement 4/5
+    sens1: MuJoCo mean -578 s over 6 worlds, value only (no direction predicted); per-world sign agreement 5/6
+    sens2: MuJoCo mean -578 s over 6 worlds, value only (no direction predicted); per-world sign agreement 5/6
+  mean time of completed trials, MuJoCo (fast simulator, same worlds): L 1444 (1470), named 1433 (1408), H1split 1452 (1467), H1none 1482 (1488)
+
+### 2 set(s): worlds with all four arms []
+  L        1/1 completed; exceptions 0, dangers 0; failures []
+  named    1/1 completed; exceptions 0, dangers 0; failures []

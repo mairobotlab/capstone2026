@@ -1,0 +1,21 @@
+20 missions to run (0 done)
+1 0 710006 L0 L0 True 1165.0 0
+1 1 710007 L0 L0 True 1569.0 0
+1 0 710006 named H1apart True 1126.0 None
+1 1 710007 named H1apart True 1679.0 None
+1 0 710006 H1split H1split True 1244.0 None
+1 1 710007 H1split H1split True 1474.0 None
+1 0 710006 H1none H1none True 1165.0 None
+1 1 710007 H1none H1none True 1516.0 None
+2 0 720006 L0 L0 True 1182.0 0
+2 1 720007 L0 L0 True 1677.0 0
+2 0 720006 named FIXsplit True 1105.0 None
+2 1 720007 named FIXsplit True 1397.0 None
+2 0 720006 H1split H1split True 1326.0 None
+2 1 720007 H1split H1split True 1622.0 None
+2 0 720006 H1none H1none True 1450.0 None
+2 1 720007 H1none H1none True 1730.0 None
+3 0 730006 L0 L0 True 1189.0 0
+3 0 730006 named FIXsplit True 1269.0 None
+3 0 730006 H1split H1split True 1506.0 None
+3 0 730006 H1none H1none True 1591.0 None

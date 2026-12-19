@@ -1,0 +1,1155 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-06",
+  "scope": "R2 latest22 PRINT review candidate. Two hook-axle socket seats changed; parent22 snapshot retained. No purchase, supplier contact or physical manufacturing release.",
+  "source_sha256": {
+    "hardware/parts/easy-assembly-fasteners.json": "016111990f8b445515147bf7122e73c5d84b2e4edf6be48e7770f9872e40ca6c",
+    "hardware/parts/Easy-Assembly-Fasteners-KO.md": "8616374ed0a5d804839ae7e0adc54fe22e80932e2e3b1955163d1ccd78f3b15b",
+    "hardware/parts/arrival-measurements.json": "9aa883bbbed94b3b82299ebfbb349e948e5bfc40d83c503f790b00c879f85188",
+    "hardware/cad/prototypes/easy-assembly-candidate/manifest.json": "25913c95a2d736dcc7ea7e6f3891308824ff51a93d4e052dcd57984b79a79a4f",
+    "hardware/cad/prototypes/easy-assembly-candidate/model-index.json": "c653b42cb3da39f0a9975ba8bb5b4c3cf5d4ca06b683ca0b11d9e922fa14ac0d",
+    "hardware/cad/prototypes/arrival-fit-candidate/model-index.json": "91ede71fe9521a4c843d312ddea3fc5f481665b3cf9794f74bfa9de27f2b001e",
+    "hardware/parts/research/20261106/servo-standoff-evidence.md": "a23304479e4ea06aa4e2446e54606bcdf37896a7d36442466c40f2f77a588af5",
+    "hardware/parts/research/20261106/servo-standoff/sources.json": "df53b8c8a5e7a3ca044f8c34dd9990a89c3506c81f986d7ce07bbdd03d9eda3a",
+    "hardware/parts/research/20261106/servo-standoff/A076-servo-kit-current.pdf": "629965bc37940c9ff0896d36559b79fff110093bb1de9ddb0b67410c0e6621c1",
+    "hardware/parts/research/20261106/servo-standoff/A076-servo-kit-1.png": "0598267544beb6284bb16f80cde3bc71c9fba7dd2af222cf608c1dcbb135bf9b",
+    "hardware/parts/research/20261106/servo-standoff/servo_kit_180_04.webp": "65deaf25cb55cf712c0db2e4aed4b908c780c2dc10971a07662f2e032b8965c7",
+    "hardware/parts/research/20261106/C1-mount-evidence.md": "ca394b40a3a4fbd293f692ffb8bec68220530001ce0aba4c8ff279f75e236d2e",
+    "hardware/cad/prototypes/easy-servo-joints/verification.json": "48749fb9b22e288a05b39d7a61ee55fdcca90f72068129bc1c111a3513fccdbe",
+    "hardware/cad/prototypes/stock-servo-fasteners/manifest.json": "bbf4fdb65733cd35faa0601c3b25610f960d630381b971ca1b8395f1964801fc",
+    "hardware/cad/prototypes/stock-servo-fasteners/verification.json": "999fc8151f09f387f2510bd27ab6d1a49492682bb93e8b81f07c826dae3bf3ce",
+    "hardware/cad/prototypes/easy-assembly-r2/manifest.json": "a0b99b8d4e3b2d130017c9a66c5f2f537234f8199ceb237a2d5019c2db1462ad"
+  },
+  "candidate_printed_count": 22,
+  "physical_fastener_pieces_including_columns": 234,
+  "manufacturing_release": false,
+  "physical_fit_pass": false,
+  "purchase_executed": false,
+  "all_specifications_purchase_ready": false,
+  "M4_legacy_label_correction": {
+    "previous_label": "M4x25_button ×8",
+    "corrected_scope": "Only a combined count. Gate4 uses D7/H4 envelope, dock4 D7.6/H2.2. NominalL25 and actual head bearing/driver fit not qualified.",
+    "gate_quantity": 4,
+    "dock_quantity": 4,
+    "total_quantity": 8
+  },
+  "minimum_acquisition_targets_for_retained_design": [
+    {
+      "spec_id": "M3x20_socket",
+      "cad_target_spec": "M3×20 소켓머리",
+      "current_required": 8,
+      "credited_inventory": 5,
+      "minimum_quantity_gap_if_current_design_retained": 3,
+      "by_module": {
+        "HEAD": 4,
+        "CHEST": 2,
+        "ABDOMEN": 2
+      },
+      "joint_roles": {
+        "gate_bearing_fastener": 4,
+        "horn_fastener": 4
+      },
+      "joint_description": "게이트 베어링4 + 후크 혼4. 현재5개는 양쪽 용도로 합쳐 한 번만 배정한다.",
+      "small_fit_test_without_caliper": "기존 M3×20으로 게이트 베어링1곳과 후크 혼1곳의 머리 진입/너트까지 도달/끝 간섭을 각각 확인. 후크 혼에는 M3×30을 직접 대체하지 않는다.",
+      "test_limitations": "기존 출력 게이트/후크 사용 가능. 실제 A076 휠 두께와 얇은너트가 없으면 전체 스택 합격은 불가.",
+      "alternative_status": "게이트 베어링의 M3×30+10mm 지지관 대안은 상판 간섭/조립 복잡도로 거절. 현재 M3×20 부족3 유지. 최종 원본 검토보고서 연결 대기.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M3_nut_thin_1p8",
+      "cad_target_spec": "얇은 M3 너트 AF5.5/H1.8",
+      "current_required": 16,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 16,
+      "by_module": {
+        "HEAD": 7,
+        "CHEST": 4,
+        "ABDOMEN": 5
+      },
+      "joint_roles": {
+        "gate_horn_fastener": 4,
+        "gate_bearing_fastener": 4,
+        "hook_nut": 2,
+        "horn_fastener": 4,
+        "catch": 2
+      },
+      "joint_description": "게이트혼4 + 게이트베어링4 + 후크혼4 + 후크축2 + 캐치축2. 일반너트30과 별도.",
+      "small_fit_test_without_caliper": "기존 너트포켓에 후보 얇은너트1개가 끝까지 앉고 손으로 빠질 정도의 헐거움/회전이 없는지 확인. 각 조인트 대표에서 나사 물림·끝 간섭을 확인.",
+      "test_limitations": "AF5.5/H1.8은 현재 CAD 목표값; 일반너트를 임의로 깎거나 동일품으로 계산하지 않음.",
+      "alternative_status": "게이트 일체화로24→16이 이미 반영됨.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M3_washer_3p2_7_0p5",
+      "cad_target_spec": "M3 와셔 ID3.2/OD7/t0.5",
+      "current_required": 16,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 16,
+      "by_module": {
+        "HEAD": 6,
+        "CHEST": 8,
+        "ABDOMEN": 2
+      },
+      "joint_roles": {
+        "hook_washer": 4,
+        "horn_fastener": 8,
+        "catch": 4
+      },
+      "joint_description": "후크혼4곳×2=8 + 후크축2곳×2=4 + 캐치축2곳×2=4.",
+      "small_fit_test_without_caliper": "축1세트를 와셔 양쪽까지 조립하고 서보혼을 분리한 상태에서 손으로 움직여 프린트끼리 조여 붙지 않는지 확인.",
+      "test_limitations": "ID3.2/OD7/t0.5는 CAD 공간/간격 목표. 한쪽2장 스택을1장으로 줄이면 축방향 간격이 달라짐.",
+      "alternative_status": "일반 구조용 와셔 추가 수량을 임의로 넣지 않음.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "sleeve_OD5_ID3_L5",
+      "cad_target_spec": "금속 슬리브 OD5/ID3/L5",
+      "current_required": 4,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 4,
+      "by_module": {
+        "HEAD": 1,
+        "CHEST": 2,
+        "ABDOMEN": 1
+      },
+      "joint_roles": {
+        "hook_sleeve": 2,
+        "catch": 2
+      },
+      "joint_description": "후크축2 + 캐치축2. 금속 슬리브가 회전 접촉과 조임 간격을 담당하는 현재 설계.",
+      "small_fit_test_without_caliper": "대표 후크/캐치 축1개씩에 후보 슬리브를 끼워 손으로 삽입/회전/옆 유격을 확인.",
+      "test_limitations": "OD5/ID3/L5는 CAD 목표; 실제 공차/표면/동심도/마모 합격은 간단 삽입시험으로 증명되지 않음.",
+      "alternative_status": "프린트 슬리브나 나사 몸통을 자동 대체재로 계산하지 않음.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M4_nut",
+      "cad_target_spec": "M4 너트 AF7",
+      "current_required": 8,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 8,
+      "by_module": {
+        "HEAD": 4,
+        "CHEST": 2,
+        "ABDOMEN": 2
+      },
+      "joint_roles": {
+        "gate_mount_fastener": 4,
+        "kit_fastener": 4
+      },
+      "joint_description": "게이트 클램프4 + 도킹 클램프4. A076 공식 키트 동봉 목록에는 해당 규격이 없다.",
+      "small_fit_test_without_caliper": "클램프 A/B 배정 후 실제 후보너트를 각 형식의 측면 포켓에 삽입하고 머리 좌면이 뜨지 않는지 확인.",
+      "test_limitations": "CAD AF7/H3.2. 실제 너트 치수/포켓/볼트 물림은 미검증.",
+      "alternative_status": "길이25와 머리형상은 A/B 스택 시험 전 확정하지 않음.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M2p5x12",
+      "cad_target_spec": "M2.5×12",
+      "current_required": 36,
+      "credited_inventory": 25,
+      "minimum_quantity_gap_if_current_design_retained": 11,
+      "by_module": {
+        "HEAD": 12,
+        "CHEST": 12,
+        "ABDOMEN": 12
+      },
+      "joint_roles": {
+        "driver_fastener": 12,
+        "pi_fastener": 12,
+        "lidar_mount_top": 12
+      },
+      "joint_description": "Pi12 + MDD3A12 + C1판–상판12. 주문25는 세 군데에 중복 배정할 수 없음.",
+      "small_fit_test_without_caliper": "보유 십자 둥근머리 M2.5×12 한 개와 보유너트로 Pi/MDD3A/C1판 각 대표1곳의 머리좌면·드라이버·포켓을 비교.",
+      "test_limitations": "CAD socket-head 공간과 주문 pan-head는 동일품 확정이 아님. Pi 또는 MDD3A 전부를 테이프로 바꾸는 설계 선택 시12개가 줄어 부족0.",
+      "alternative_status": "현재 카메라만 테이프 CAD 반영. 나머지 테이프 대안은 아직 미반영.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M2p5x6",
+      "cad_target_spec": "M2.5×6 (C1 센서 후보)",
+      "current_required": 12,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 12,
+      "by_module": {
+        "HEAD": 4,
+        "CHEST": 4,
+        "ABDOMEN": 4
+      },
+      "joint_roles": {
+        "c1_sensor_fastener": 12
+      },
+      "joint_description": "C1센서–판4개×3대. C1판–상판 M2.5×12와 서로 다른 체결.",
+      "small_fit_test_without_caliper": "먼저 출력 C1판만 센서 밑면에 대어 네 구멍을 동시에 확인. 실제 길이/머리 검증된 후보나사로 별도 센서–판 조립체를 만든 뒤 상판에 설치.",
+      "test_limitations": "명목 두께3, 길이6이면 진입3. 제조사 최대4를 만족하려면 Lmax−tmin≤4가 필요. 육안/손맞춤만으로 이 한도를 확정할 수 없음. 머리Ø5/H2.5는 공간검사 가정.",
+      "alternative_status": "보유 M2.5×12는 이 센서 바닥 체결에 사용하지 않음; 최소 물림·토크 공식값 없음.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M4x25_gate_reference",
+      "legacy_spec_id": "M4x25_button",
+      "cad_target_spec": "M4×25, H/A 게이트 클램프 참조 머리 Ø7/H4",
+      "current_required": 4,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 4,
+      "joint_roles": {
+        "gate_mount_fastener": 4
+      },
+      "joint_description": "H/A 게이트 클램프 각2곳",
+      "cad_parts": [
+        "HEAD_gate_mount_bolt_M4x25_-21.38",
+        "HEAD_gate_mount_bolt_M4x25_10.62",
+        "ABDOMEN_gate_mount_bolt_M4x25_-21.38",
+        "ABDOMEN_gate_mount_bolt_M4x25_10.62"
+      ],
+      "nominal_head_envelope_mm": {
+        "diameter": 7,
+        "height": 4
+      },
+      "source_of_head_dimensions": "Current CAD metadata/bounds; not official A076 fastening recommendation or purchased screw drawing.",
+      "small_fit_test_without_caliper": "먼저 A/B 실물 클램프와 기존 장착부의 좌면·두 구멍·서보축을 동시에 맞춰 확인. 후보나사 입수 후 각 형식1세트에서 머리 좌면/드라이버 진입/너트 물림/끝 간섭 확인.",
+      "test_limitations": "A/B 각각의 귀 두께·축 오프셋과 실제 나사 머리 상세가 공식 도면에 없어 길이25/머리를 최종 구매규격으로 확정하지 않음.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M4x25_dock_reference",
+      "legacy_spec_id": "M4x25_button",
+      "cad_target_spec": "M4×25, H/C 도킹 클램프 참조 머리 Ø7.6/H2.2",
+      "current_required": 4,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 4,
+      "joint_roles": {
+        "kit_fastener": 4
+      },
+      "joint_description": "H/C 도킹 클램프 각2곳",
+      "cad_parts": [
+        "HEAD_kit_bolt_M4x25_98.62",
+        "HEAD_kit_bolt_M4x25_130.62",
+        "CHEST_kit_bolt_M4x25_98.62",
+        "CHEST_kit_bolt_M4x25_130.62"
+      ],
+      "nominal_head_envelope_mm": {
+        "diameter": 7.6,
+        "height": 2.2
+      },
+      "source_of_head_dimensions": "Current CAD metadata/bounds; not official A076 fastening recommendation or purchased screw drawing.",
+      "small_fit_test_without_caliper": "먼저 A/B 실물 클램프와 기존 장착부의 좌면·두 구멍·서보축을 동시에 맞춰 확인. 후보나사 입수 후 각 형식1세트에서 머리 좌면/드라이버 진입/너트 물림/끝 간섭 확인.",
+      "test_limitations": "A/B 각각의 귀 두께·축 오프셋과 실제 나사 머리 상세가 공식 도면에 없어 길이25/머리를 최종 구매규격으로 확정하지 않음.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    }
+  ],
+  "quantity_covered_but_fit_unqualified": {
+    "regular_M3_nuts": {
+      "required": 30,
+      "credited_lower_bound": 30,
+      "FIT0064_to_columns": 18,
+      "FIT0064_to_motors": 2,
+      "motor_bundle_to_motors": 10,
+      "additional_quantity_gap": 0
+    },
+    "M3x8_socket": {
+      "required": 15,
+      "credited": 40
+    },
+    "M3x8_csk": {
+      "required": 3,
+      "credited": 5
+    },
+    "MF_columns": {
+      "required": 18,
+      "credited": 20
+    },
+    "A076_M2x4_center_selftap": {
+      "required": 4,
+      "official_kit_count": 4
+    },
+    "camera_M2_screws_and_nuts_required": 0,
+    "R2_M3x10_socket": {
+      "required": 2,
+      "credited": 5,
+      "remaining": 3,
+      "joint": "HEAD/CHEST hook axle",
+      "physical_thread_engagement_qualified": false
+    },
+    "R2_M3x10_countersunk_required": 0
+  },
+  "servo_official_evidence": {
+    "manufacturer_url": "https://docs.m5stack.com/en/accessory/Servo_Kit_180",
+    "drawing_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1165/A076-servo-kit.pdf",
+    "package_photo_url": "https://static-cdn.m5stack.com/resource/docs/products/accessory/servo_kit/servo_kit_180_04.webp",
+    "latest_page_rechecked": "2026-11-06",
+    "verified_for_two_kits": {
+      "servos": 4,
+      "clamp_A": 2,
+      "clamp_B": 2,
+      "wheel_D24": 4,
+      "M2x4_center_selftap": 4
+    },
+    "drawing_nominal_mm": {
+      "mount_hole_pitch": 32,
+      "mount_hole_diameter": 4.85,
+      "wheel_diameter": 24,
+      "wheel_hole_diameter": 5,
+      "wheel_opposing_hole_pitch": 16
+    },
+    "not_defined_in_official_drawing": [
+      "Separate A/B mounting transform and which variant is drawn",
+      "Separate A/B seating face and axial offset",
+      "Mount ear thickness and usable head bearing face",
+      "Wheel axial thickness (CAD6 is assumption)",
+      "Clamp dimensional tolerance",
+      "Actual supplied center-screw engagement limits",
+      "Specific structural M4 head/length recommendation"
+    ],
+    "unconfirmed_accessories_not_credited": [
+      "M4 bolts/nuts",
+      "M3 thin nuts",
+      "M3 washers",
+      "metal sleeves"
+    ]
+  },
+  "servo_slots": [
+    {
+      "slot_id": "HEAD_gate",
+      "module": "HEAD",
+      "role": "gate",
+      "servo_part": "HEAD_GATE_M5_A076B",
+      "wheel_part": "HEAD_gate_OEM_wheel",
+      "nominal_servo_envelope_bounds_mm": [
+        11.119999999999997,
+        62.25,
+        51.879999999999995,
+        51.12,
+        88.86,
+        68.48
+      ],
+      "nominal_wheel_axis_parallel_to": "Y",
+      "nominal_wheel_center_global_mm": [
+        36.5,
+        56.0,
+        60.0
+      ],
+      "mount_bolt_axes": [
+        {
+          "source_part": "HEAD_gate_mount_bolt_M4x25_-21.38",
+          "axis_parallel_to": "Z",
+          "xy_global_mm": [
+            15.120000000000001,
+            77.19
+          ],
+          "tip_z_mm": 43.48,
+          "head_seat_z_mm": 68.47999999999999,
+          "head_top_z_mm": 72.48
+        },
+        {
+          "source_part": "HEAD_gate_mount_bolt_M4x25_10.62",
+          "axis_parallel_to": "Z",
+          "xy_global_mm": [
+            47.12,
+            77.19
+          ],
+          "tip_z_mm": 43.48,
+          "head_seat_z_mm": 68.47999999999999,
+          "head_top_z_mm": 72.48
+        }
+      ],
+      "nominal_mount_pitch_mm": 32,
+      "source_CAD_wheel_thickness_mm": 6,
+      "actual_wheel_thickness_mm": null,
+      "assigned_clamp_A_or_B": null,
+      "actual_fit_status": "NOT_TESTED",
+      "same_mount_reference_family_as": "ABDOMEN_gate",
+      "source_warning_override": "Legacy MG92B warning is not current user identity. User confirmed actual A076-B4. Full OEM geometry remains unavailable."
+    },
+    {
+      "slot_id": "HEAD_dock",
+      "module": "HEAD",
+      "role": "dock",
+      "servo_part": "HEAD_M5_A076B_bracket_servo",
+      "wheel_part": "HEAD_M5_A076B_wheel",
+      "nominal_servo_envelope_bounds_mm": [
+        106.62,
+        -71.86,
+        79.88,
+        146.62,
+        -45.25,
+        96.48
+      ],
+      "nominal_wheel_axis_parallel_to": "Y",
+      "nominal_wheel_center_global_mm": [
+        132.0,
+        -39.0,
+        88.0
+      ],
+      "mount_bolt_axes": [
+        {
+          "source_part": "HEAD_kit_bolt_M4x25_130.62",
+          "axis_parallel_to": "Z",
+          "xy_global_mm": [
+            142.62,
+            -60.19
+          ],
+          "tip_z_mm": 71.48,
+          "head_seat_z_mm": 96.48,
+          "head_top_z_mm": 98.68
+        },
+        {
+          "source_part": "HEAD_kit_bolt_M4x25_98.62",
+          "axis_parallel_to": "Z",
+          "xy_global_mm": [
+            110.62,
+            -60.19
+          ],
+          "tip_z_mm": 71.48,
+          "head_seat_z_mm": 96.48,
+          "head_top_z_mm": 98.68
+        }
+      ],
+      "nominal_mount_pitch_mm": 32,
+      "source_CAD_wheel_thickness_mm": 6,
+      "actual_wheel_thickness_mm": null,
+      "assigned_clamp_A_or_B": null,
+      "actual_fit_status": "NOT_TESTED",
+      "same_mount_reference_family_as": "CHEST_dock",
+      "source_warning_override": "Legacy MG92B warning is not current user identity. User confirmed actual A076-B4. Full OEM geometry remains unavailable."
+    },
+    {
+      "slot_id": "CHEST_dock",
+      "module": "CHEST",
+      "role": "dock",
+      "servo_part": "CHEST_M5_A076B_bracket_servo",
+      "wheel_part": "CHEST_M5_A076B_wheel",
+      "nominal_servo_envelope_bounds_mm": [
+        256.62,
+        -71.86,
+        79.88,
+        296.62,
+        -45.25,
+        96.48
+      ],
+      "nominal_wheel_axis_parallel_to": "Y",
+      "nominal_wheel_center_global_mm": [
+        282.0,
+        -39.0,
+        88.0
+      ],
+      "mount_bolt_axes": [
+        {
+          "source_part": "CHEST_kit_bolt_M4x25_130.62",
+          "axis_parallel_to": "Z",
+          "xy_global_mm": [
+            292.62,
+            -60.19
+          ],
+          "tip_z_mm": 71.48,
+          "head_seat_z_mm": 96.48,
+          "head_top_z_mm": 98.68
+        },
+        {
+          "source_part": "CHEST_kit_bolt_M4x25_98.62",
+          "axis_parallel_to": "Z",
+          "xy_global_mm": [
+            260.62,
+            -60.19
+          ],
+          "tip_z_mm": 71.48,
+          "head_seat_z_mm": 96.48,
+          "head_top_z_mm": 98.68
+        }
+      ],
+      "nominal_mount_pitch_mm": 32,
+      "source_CAD_wheel_thickness_mm": 6,
+      "actual_wheel_thickness_mm": null,
+      "assigned_clamp_A_or_B": null,
+      "actual_fit_status": "NOT_TESTED",
+      "same_mount_reference_family_as": "HEAD_dock",
+      "source_warning_override": "Legacy MG92B warning is not current user identity. User confirmed actual A076-B4. Full OEM geometry remains unavailable."
+    },
+    {
+      "slot_id": "ABDOMEN_gate",
+      "module": "ABDOMEN",
+      "role": "gate",
+      "servo_part": "ABDOMEN_GATE_M5_A076B",
+      "wheel_part": "ABDOMEN_gate_OEM_wheel",
+      "nominal_servo_envelope_bounds_mm": [
+        409.62,
+        62.25,
+        51.879999999999995,
+        449.62,
+        88.86,
+        68.48
+      ],
+      "nominal_wheel_axis_parallel_to": "Y",
+      "nominal_wheel_center_global_mm": [
+        435.0,
+        56.0,
+        60.0
+      ],
+      "mount_bolt_axes": [
+        {
+          "source_part": "ABDOMEN_gate_mount_bolt_M4x25_-21.38",
+          "axis_parallel_to": "Z",
+          "xy_global_mm": [
+            413.62,
+            77.19
+          ],
+          "tip_z_mm": 43.48,
+          "head_seat_z_mm": 68.47999999999999,
+          "head_top_z_mm": 72.48
+        },
+        {
+          "source_part": "ABDOMEN_gate_mount_bolt_M4x25_10.62",
+          "axis_parallel_to": "Z",
+          "xy_global_mm": [
+            445.62,
+            77.19
+          ],
+          "tip_z_mm": 43.48,
+          "head_seat_z_mm": 68.47999999999999,
+          "head_top_z_mm": 72.48
+        }
+      ],
+      "nominal_mount_pitch_mm": 32,
+      "source_CAD_wheel_thickness_mm": 6,
+      "actual_wheel_thickness_mm": null,
+      "assigned_clamp_A_or_B": null,
+      "actual_fit_status": "NOT_TESTED",
+      "same_mount_reference_family_as": "HEAD_gate",
+      "source_warning_override": "Legacy MG92B warning is not current user identity. User confirmed actual A076-B4. Full OEM geometry remains unavailable."
+    }
+  ],
+  "clamp_allocation": {
+    "available_A": 2,
+    "available_B": 2,
+    "confirmed_assignments": 0,
+    "assignment_constraint": "Exactly2A and2B across4 slots if one clamp per servo. Do not infer gate=A/dock=B or the reverse from mirrored-looking photos.",
+    "all_six_possible_label_allocations_are_untested": true,
+    "next_test": "Try one A and one B in each two reference families on existing prints, then verify every selected actual slot. A/B are not assumed interchangeable."
+  },
+  "no_caliper_test_sequence": [
+    {
+      "id": "AB-01",
+      "status": "existing_parts_available",
+      "action": "A/B 표시를 구분하고 각2개 확보. 전원 없이 클램프를 끼운 서보를 H 게이트와 H 도킹자리에 각각 번갈아 대어 좌면이 평평하게 닿는지·두 장착공을 동시에 통과하는지·혼 축이 인쇄 축과 맞는지 확인.",
+      "does_not_prove": "그럴듯한 겹침만으로32mm/공차/물림 깊이 수치 확정 불가."
+    },
+    {
+      "id": "AB-02",
+      "status": "existing_parts_available",
+      "action": "A2/B2 배정이 가능한 조합을 고른 뒤 H 게이트/H 도킹/C 도킹/A 게이트 전부에서 케이블 출구, 후크/게이트, 기둥/너트공구 경로를 확인.",
+      "does_not_prove": "같은 설계 계열 대표1곳의 합격을다른3자리 실물 합격으로 복제하지 않음."
+    },
+    {
+      "id": "HORN-01",
+      "status": "existing_parts_available_with_missing_hardware",
+      "action": "순정 휠을 출력 혼에 대어 중심과 대향16mm 구멍이 동시에 맞는지 확인. 순정 중심M2×4는 원래 서보에만 사용. 확보된 볼트/얇은너트/와셔가 모인 뒤 대표 gate/hook 스택을 조립.",
+      "does_not_prove": "휠Ø5에M3가 통과하는 것만으로 중심 정렬·미끄럼저항·최종 축방향 간격을 증명하지 않음."
+    },
+    {
+      "id": "ROTATE-01",
+      "status": "requires_complete_representative_joint",
+      "action": "축·슬리브·와셔를 갖춘후 서보혼을 분리하여 움직임/옆유격/인쇄면끼리의 끼임을 확인. 서보 출력축을 강제로 끝까지 비틀어 시험하지 않음.",
+      "does_not_prove": "무부하 손맞춤은 하중/피로/구동토크/동적 정지점 검증을 대신하지 않음.",
+      "additional_R2_trial_STL": "hardware/cad/prototypes/stock-servo-fasteners/stl/HOOK_SOCKET_AXLE_TRIAL.stl"
+    },
+    {
+      "id": "C1-01",
+      "status": "existing_C1_plate_candidate_available",
+      "action": "센서판4공 동시 맞춤과 바닥좌면을 우선 확인. 후보볼트의 실제 길이/머리와 최소실효판두께 근거가 확보된 뒤 센서–판을 먼저 체결.",
+      "does_not_prove": "최대진입4mm는 손맞춤만으로 합격 불가. 재고M2.5×12를 센서 바닥에 시험삽입하지 않음."
+    }
+  ],
+  "tape_quantity_alternatives": [
+    {
+      "scenario": "Current camera tape only",
+      "camera_M2_fasteners_required": 0,
+      "M2p5x12_required": 36,
+      "M2p5x12_freed_from_current": 0,
+      "M2p5_nuts_required": 36,
+      "M2p5x12_shortfall_against25": 11,
+      "M2p5x6_required": 12,
+      "M2p5x6_freed_from_current": 0,
+      "implemented_in_latest_CAD": true,
+      "physical_fit_qualified": false,
+      "C1_carrier_to_roof_M2p5x12_retained": 12
+    },
+    {
+      "scenario": "Pi tape on all3, C1 mechanical",
+      "camera_M2_fasteners_required": 0,
+      "M2p5x12_required": 24,
+      "M2p5x12_freed_from_current": 12,
+      "M2p5_nuts_required": 24,
+      "M2p5x12_shortfall_against25": 0,
+      "M2p5x6_required": 12,
+      "M2p5x6_freed_from_current": 0,
+      "implemented_in_latest_CAD": false,
+      "physical_fit_qualified": false,
+      "C1_carrier_to_roof_M2p5x12_retained": 12
+    },
+    {
+      "scenario": "MDD3A tape on all3, C1 mechanical",
+      "camera_M2_fasteners_required": 0,
+      "M2p5x12_required": 24,
+      "M2p5x12_freed_from_current": 12,
+      "M2p5_nuts_required": 24,
+      "M2p5x12_shortfall_against25": 0,
+      "M2p5x6_required": 12,
+      "M2p5x6_freed_from_current": 0,
+      "implemented_in_latest_CAD": false,
+      "physical_fit_qualified": false,
+      "C1_carrier_to_roof_M2p5x12_retained": 12
+    },
+    {
+      "scenario": "Pi+MDD3A tape on all3, C1 mechanical",
+      "camera_M2_fasteners_required": 0,
+      "M2p5x12_required": 12,
+      "M2p5x12_freed_from_current": 24,
+      "M2p5_nuts_required": 12,
+      "M2p5x12_shortfall_against25": 0,
+      "M2p5x6_required": 12,
+      "M2p5x6_freed_from_current": 0,
+      "implemented_in_latest_CAD": false,
+      "physical_fit_qualified": false,
+      "C1_carrier_to_roof_M2p5x12_retained": 12
+    },
+    {
+      "scenario": "C1 body tape only; carrier still bolted",
+      "camera_M2_fasteners_required": 0,
+      "M2p5x12_required": 36,
+      "M2p5x12_freed_from_current": 0,
+      "M2p5_nuts_required": 36,
+      "M2p5x12_shortfall_against25": 11,
+      "M2p5x6_required": 0,
+      "M2p5x6_freed_from_current": 12,
+      "implemented_in_latest_CAD": false,
+      "physical_fit_qualified": false,
+      "C1_carrier_to_roof_M2p5x12_retained": 12
+    },
+    {
+      "scenario": "Pi+MDD3A+C1 body tape; carrier still bolted",
+      "camera_M2_fasteners_required": 0,
+      "M2p5x12_required": 12,
+      "M2p5x12_freed_from_current": 24,
+      "M2p5_nuts_required": 12,
+      "M2p5x12_shortfall_against25": 0,
+      "M2p5x6_required": 0,
+      "M2p5x6_freed_from_current": 12,
+      "implemented_in_latest_CAD": false,
+      "physical_fit_qualified": false,
+      "C1_carrier_to_roof_M2p5x12_retained": 12
+    }
+  ],
+  "pending_alternatives": [
+    {
+      "id": "reuse_M3x30_for_gate_bearing",
+      "owner": "servo_standoff_sources",
+      "status": "REJECTED_NOT_ADOPTED",
+      "current_gap_not_reduced_yet": 3,
+      "reason": "Parent reported upper-roof collision and added assembly/strength complexity for M3x30 plus10mm support tube.",
+      "evidence": "Parent engineering update2026-11-06; final agent source report pending."
+    },
+    {
+      "id": "reuse_M3x10_socket_for_hook_axle",
+      "owner": "servo_standoff_sources",
+      "status": "SELECTED_IN_R2_NOMINAL_NOT_PHYSICAL",
+      "current_gap_not_reduced_yet": 0,
+      "source_manifest_sha256": "bbf4fdb65733cd35faa0601c3b25610f960d630381b971ca1b8395f1964801fc"
+    }
+  ],
+  "trial_pack_scope": {
+    "planned_path": "hardware/print/easy-assembly-trials/",
+    "scope_confirmed_by_parent": "7 parts focused on local motor mount, cap, nut loader,4column samples. A076 mount/horn tests not included.",
+    "fit_test_not_created_here": true,
+    "available_path": "hardware/print/easy-assembly-trials/",
+    "status": "BASIC7_TRIAL_PACK_AVAILABLE",
+    "separate_R2_hook_trial": "hardware/cad/prototypes/stock-servo-fasteners/stl/HOOK_SOCKET_AXLE_TRIAL.stl"
+  },
+  "limitations": [
+    "No dimensional measurements supplied.",
+    "Existing fit tests cannot prove complete thread engagement, numerical tolerances or maximum C1 insertion.",
+    "No bracket A/B assignment is fabricated.",
+    "No all-stock-only assembly or successful powered operation is claimed."
+  ],
+  "CAD_metadata_head_envelope_consistency_checks": {
+    "scope": "Reference metadata/bounds/volume consistency only; not a fresh BREP topology check or actual screw/seat measurement.",
+    "rows": [
+      {
+        "cad_part": "HEAD_gate_mount_bolt_M4x25_-21.38",
+        "head_reference_diameter_mm": 7,
+        "head_reference_height_mm": 4,
+        "metadata_volume_mm3": 468.09730538487565,
+        "two_cylinder_reference_volume_mm3": 468.0973053848792,
+        "absolute_difference_mm3": 3.524291969370097e-12
+      },
+      {
+        "cad_part": "HEAD_gate_mount_bolt_M4x25_10.62",
+        "head_reference_diameter_mm": 7,
+        "head_reference_height_mm": 4,
+        "metadata_volume_mm3": 468.0973053848759,
+        "two_cylinder_reference_volume_mm3": 468.0973053848792,
+        "absolute_difference_mm3": 3.296918293926865e-12
+      },
+      {
+        "cad_part": "ABDOMEN_gate_mount_bolt_M4x25_-21.38",
+        "head_reference_diameter_mm": 7,
+        "head_reference_height_mm": 4,
+        "metadata_volume_mm3": 468.09730538487656,
+        "two_cylinder_reference_volume_mm3": 468.0973053848792,
+        "absolute_difference_mm3": 2.6147972675971687e-12
+      },
+      {
+        "cad_part": "ABDOMEN_gate_mount_bolt_M4x25_10.62",
+        "head_reference_diameter_mm": 7,
+        "head_reference_height_mm": 4,
+        "metadata_volume_mm3": 468.09730538487656,
+        "two_cylinder_reference_volume_mm3": 468.0973053848792,
+        "absolute_difference_mm3": 2.6147972675971687e-12
+      },
+      {
+        "cad_part": "HEAD_kit_bolt_M4x25_98.62",
+        "head_reference_diameter_mm": 7.6,
+        "head_reference_height_mm": 2.2,
+        "metadata_volume_mm3": 413.96138077821485,
+        "two_cylinder_reference_volume_mm3": 413.9613807782199,
+        "absolute_difference_mm3": 5.059064278611913e-12
+      },
+      {
+        "cad_part": "HEAD_kit_bolt_M4x25_130.62",
+        "head_reference_diameter_mm": 7.6,
+        "head_reference_height_mm": 2.2,
+        "metadata_volume_mm3": 413.96138077821524,
+        "two_cylinder_reference_volume_mm3": 413.9613807782199,
+        "absolute_difference_mm3": 4.661160346586257e-12
+      },
+      {
+        "cad_part": "CHEST_kit_bolt_M4x25_98.62",
+        "head_reference_diameter_mm": 7.6,
+        "head_reference_height_mm": 2.2,
+        "metadata_volume_mm3": 413.96138077821587,
+        "two_cylinder_reference_volume_mm3": 413.9613807782199,
+        "absolute_difference_mm3": 4.035882739117369e-12
+      },
+      {
+        "cad_part": "CHEST_kit_bolt_M4x25_130.62",
+        "head_reference_diameter_mm": 7.6,
+        "head_reference_height_mm": 2.2,
+        "metadata_volume_mm3": 413.96138077821587,
+        "two_cylinder_reference_volume_mm3": 413.9613807782199,
+        "absolute_difference_mm3": 4.035882739117369e-12
+      }
+    ],
+    "all_pass": true
+  },
+  "candidate_revision": "easy-assembly-r2",
+  "parent22_minimum_acquisition_targets_snapshot": [
+    {
+      "spec_id": "M3x20_socket",
+      "cad_target_spec": "M3×20 소켓머리",
+      "current_required": 8,
+      "credited_inventory": 5,
+      "minimum_quantity_gap_if_current_design_retained": 3,
+      "by_module": {
+        "HEAD": 4,
+        "CHEST": 2,
+        "ABDOMEN": 2
+      },
+      "joint_roles": {
+        "gate_bearing_fastener": 4,
+        "horn_fastener": 4
+      },
+      "joint_description": "게이트 베어링4 + 후크 혼4. 현재5개는 양쪽 용도로 합쳐 한 번만 배정한다.",
+      "small_fit_test_without_caliper": "기존 M3×20으로 게이트 베어링1곳과 후크 혼1곳의 머리 진입/너트까지 도달/끝 간섭을 각각 확인. 후크 혼에는 M3×30을 직접 대체하지 않는다.",
+      "test_limitations": "기존 출력 게이트/후크 사용 가능. 실제 A076 휠 두께와 얇은너트가 없으면 전체 스택 합격은 불가.",
+      "alternative_status": "게이트 베어링의 M3×30+10mm 지지관 대안은 상판 간섭/조립 복잡도로 거절. 현재 M3×20 부족3 유지. 최종 원본 검토보고서 연결 대기.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M3x10_csk",
+      "cad_target_spec": "M3×10 접시머리",
+      "current_required": 2,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 2,
+      "by_module": {
+        "HEAD": 1,
+        "CHEST": 1,
+        "ABDOMEN": 0
+      },
+      "joint_roles": {
+        "hook_axle": 2
+      },
+      "joint_description": "H/C 후크 축 각1. 주문 M3×10 소켓머리5개는 현재 접시좌면에 그대로 대체되지 않는다.",
+      "small_fit_test_without_caliper": "기존 후크축 좌면과 보유 소켓머리를 비교하되 억지로 체결하지 않음. 소켓좌면 대안은 별도 CAD/시험품이 확정된 뒤 시험.",
+      "test_limitations": "현재 구매머리형상 미선정; 축·슬리브·와셔 조립이 필요.",
+      "alternative_status": "보유 소켓 M3×10 활용 CAD 후보 검토 중; 채택 전 부족2 유지.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M3_nut_thin_1p8",
+      "cad_target_spec": "얇은 M3 너트 AF5.5/H1.8",
+      "current_required": 16,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 16,
+      "by_module": {
+        "HEAD": 7,
+        "CHEST": 4,
+        "ABDOMEN": 5
+      },
+      "joint_roles": {
+        "gate_horn_fastener": 4,
+        "gate_bearing_fastener": 4,
+        "hook_nut": 2,
+        "horn_fastener": 4,
+        "catch": 2
+      },
+      "joint_description": "게이트혼4 + 게이트베어링4 + 후크혼4 + 후크축2 + 캐치축2. 일반너트30과 별도.",
+      "small_fit_test_without_caliper": "기존 너트포켓에 후보 얇은너트1개가 끝까지 앉고 손으로 빠질 정도의 헐거움/회전이 없는지 확인. 각 조인트 대표에서 나사 물림·끝 간섭을 확인.",
+      "test_limitations": "AF5.5/H1.8은 현재 CAD 목표값; 일반너트를 임의로 깎거나 동일품으로 계산하지 않음.",
+      "alternative_status": "게이트 일체화로24→16이 이미 반영됨.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M3_washer_3p2_7_0p5",
+      "cad_target_spec": "M3 와셔 ID3.2/OD7/t0.5",
+      "current_required": 16,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 16,
+      "by_module": {
+        "HEAD": 6,
+        "CHEST": 8,
+        "ABDOMEN": 2
+      },
+      "joint_roles": {
+        "hook_washer": 4,
+        "horn_fastener": 8,
+        "catch": 4
+      },
+      "joint_description": "후크혼4곳×2=8 + 후크축2곳×2=4 + 캐치축2곳×2=4.",
+      "small_fit_test_without_caliper": "축1세트를 와셔 양쪽까지 조립하고 서보혼을 분리한 상태에서 손으로 움직여 프린트끼리 조여 붙지 않는지 확인.",
+      "test_limitations": "ID3.2/OD7/t0.5는 CAD 공간/간격 목표. 한쪽2장 스택을1장으로 줄이면 축방향 간격이 달라짐.",
+      "alternative_status": "일반 구조용 와셔 추가 수량을 임의로 넣지 않음.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "sleeve_OD5_ID3_L5",
+      "cad_target_spec": "금속 슬리브 OD5/ID3/L5",
+      "current_required": 4,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 4,
+      "by_module": {
+        "HEAD": 1,
+        "CHEST": 2,
+        "ABDOMEN": 1
+      },
+      "joint_roles": {
+        "hook_sleeve": 2,
+        "catch": 2
+      },
+      "joint_description": "후크축2 + 캐치축2. 금속 슬리브가 회전 접촉과 조임 간격을 담당하는 현재 설계.",
+      "small_fit_test_without_caliper": "대표 후크/캐치 축1개씩에 후보 슬리브를 끼워 손으로 삽입/회전/옆 유격을 확인.",
+      "test_limitations": "OD5/ID3/L5는 CAD 목표; 실제 공차/표면/동심도/마모 합격은 간단 삽입시험으로 증명되지 않음.",
+      "alternative_status": "프린트 슬리브나 나사 몸통을 자동 대체재로 계산하지 않음.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M4_nut",
+      "cad_target_spec": "M4 너트 AF7",
+      "current_required": 8,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 8,
+      "by_module": {
+        "HEAD": 4,
+        "CHEST": 2,
+        "ABDOMEN": 2
+      },
+      "joint_roles": {
+        "gate_mount_fastener": 4,
+        "kit_fastener": 4
+      },
+      "joint_description": "게이트 클램프4 + 도킹 클램프4. A076 공식 키트 동봉 목록에는 해당 규격이 없다.",
+      "small_fit_test_without_caliper": "클램프 A/B 배정 후 실제 후보너트를 각 형식의 측면 포켓에 삽입하고 머리 좌면이 뜨지 않는지 확인.",
+      "test_limitations": "CAD AF7/H3.2. 실제 너트 치수/포켓/볼트 물림은 미검증.",
+      "alternative_status": "길이25와 머리형상은 A/B 스택 시험 전 확정하지 않음.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M2p5x12",
+      "cad_target_spec": "M2.5×12",
+      "current_required": 36,
+      "credited_inventory": 25,
+      "minimum_quantity_gap_if_current_design_retained": 11,
+      "by_module": {
+        "HEAD": 12,
+        "CHEST": 12,
+        "ABDOMEN": 12
+      },
+      "joint_roles": {
+        "driver_fastener": 12,
+        "pi_fastener": 12,
+        "lidar_mount_top": 12
+      },
+      "joint_description": "Pi12 + MDD3A12 + C1판–상판12. 주문25는 세 군데에 중복 배정할 수 없음.",
+      "small_fit_test_without_caliper": "보유 십자 둥근머리 M2.5×12 한 개와 보유너트로 Pi/MDD3A/C1판 각 대표1곳의 머리좌면·드라이버·포켓을 비교.",
+      "test_limitations": "CAD socket-head 공간과 주문 pan-head는 동일품 확정이 아님. Pi 또는 MDD3A 전부를 테이프로 바꾸는 설계 선택 시12개가 줄어 부족0.",
+      "alternative_status": "현재 카메라만 테이프 CAD 반영. 나머지 테이프 대안은 아직 미반영.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M2p5x6",
+      "cad_target_spec": "M2.5×6 (C1 센서 후보)",
+      "current_required": 12,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 12,
+      "by_module": {
+        "HEAD": 4,
+        "CHEST": 4,
+        "ABDOMEN": 4
+      },
+      "joint_roles": {
+        "c1_sensor_fastener": 12
+      },
+      "joint_description": "C1센서–판4개×3대. C1판–상판 M2.5×12와 서로 다른 체결.",
+      "small_fit_test_without_caliper": "먼저 출력 C1판만 센서 밑면에 대어 네 구멍을 동시에 확인. 실제 길이/머리 검증된 후보나사로 별도 센서–판 조립체를 만든 뒤 상판에 설치.",
+      "test_limitations": "명목 두께3, 길이6이면 진입3. 제조사 최대4를 만족하려면 Lmax−tmin≤4가 필요. 육안/손맞춤만으로 이 한도를 확정할 수 없음. 머리Ø5/H2.5는 공간검사 가정.",
+      "alternative_status": "보유 M2.5×12는 이 센서 바닥 체결에 사용하지 않음; 최소 물림·토크 공식값 없음.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M4x25_gate_reference",
+      "legacy_spec_id": "M4x25_button",
+      "cad_target_spec": "M4×25, H/A 게이트 클램프 참조 머리 Ø7/H4",
+      "current_required": 4,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 4,
+      "joint_roles": {
+        "gate_mount_fastener": 4
+      },
+      "joint_description": "H/A 게이트 클램프 각2곳",
+      "cad_parts": [
+        "HEAD_gate_mount_bolt_M4x25_-21.38",
+        "HEAD_gate_mount_bolt_M4x25_10.62",
+        "ABDOMEN_gate_mount_bolt_M4x25_-21.38",
+        "ABDOMEN_gate_mount_bolt_M4x25_10.62"
+      ],
+      "nominal_head_envelope_mm": {
+        "diameter": 7,
+        "height": 4
+      },
+      "source_of_head_dimensions": "Current CAD metadata/bounds; not official A076 fastening recommendation or purchased screw drawing.",
+      "small_fit_test_without_caliper": "먼저 A/B 실물 클램프와 기존 장착부의 좌면·두 구멍·서보축을 동시에 맞춰 확인. 후보나사 입수 후 각 형식1세트에서 머리 좌면/드라이버 진입/너트 물림/끝 간섭 확인.",
+      "test_limitations": "A/B 각각의 귀 두께·축 오프셋과 실제 나사 머리 상세가 공식 도면에 없어 길이25/머리를 최종 구매규격으로 확정하지 않음.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    },
+    {
+      "spec_id": "M4x25_dock_reference",
+      "legacy_spec_id": "M4x25_button",
+      "cad_target_spec": "M4×25, H/C 도킹 클램프 참조 머리 Ø7.6/H2.2",
+      "current_required": 4,
+      "credited_inventory": 0,
+      "minimum_quantity_gap_if_current_design_retained": 4,
+      "joint_roles": {
+        "kit_fastener": 4
+      },
+      "joint_description": "H/C 도킹 클램프 각2곳",
+      "cad_parts": [
+        "HEAD_kit_bolt_M4x25_98.62",
+        "HEAD_kit_bolt_M4x25_130.62",
+        "CHEST_kit_bolt_M4x25_98.62",
+        "CHEST_kit_bolt_M4x25_130.62"
+      ],
+      "nominal_head_envelope_mm": {
+        "diameter": 7.6,
+        "height": 2.2
+      },
+      "source_of_head_dimensions": "Current CAD metadata/bounds; not official A076 fastening recommendation or purchased screw drawing.",
+      "small_fit_test_without_caliper": "먼저 A/B 실물 클램프와 기존 장착부의 좌면·두 구멍·서보축을 동시에 맞춰 확인. 후보나사 입수 후 각 형식1세트에서 머리 좌면/드라이버 진입/너트 물림/끝 간섭 확인.",
+      "test_limitations": "A/B 각각의 귀 두께·축 오프셋과 실제 나사 머리 상세가 공식 도면에 없어 길이25/머리를 최종 구매규격으로 확정하지 않음.",
+      "purchase_spec_finalized": false,
+      "physical_fit_pass": false
+    }
+  ],
+  "R2_hook_axle_selected_design": {
+    "source_manifest_sha256": "bbf4fdb65733cd35faa0601c3b25610f960d630381b971ca1b8395f1964801fc",
+    "R2_manifest_sha256": "a0b99b8d4e3b2d130017c9a66c5f2f537234f8199ceb237a2d5019c2db1462ad",
+    "screw": {
+      "thread": "M3",
+      "length_mm": 10,
+      "head": "socket",
+      "required": 2,
+      "ordered_quantity": 5,
+      "already_allocated_elsewhere": 0,
+      "selection_status": "CAD_FIT_CANDIDATE_ONLY_THREAD_END_UNQUALIFIED"
+    },
+    "joints": [
+      {
+        "module": "HEAD",
+        "print_replacement": "HEAD_upper_base",
+        "bolt_reference": "HEAD_hook_axle_M3x10_SOCKET_REF",
+        "stationary_axle_axis_xz_mm": [
+          132.0,
+          88.0
+        ],
+        "head_bearing_y_mm": -23.4,
+        "head_outer_y_mm": -20.4,
+        "tip_y_mm": -33.4,
+        "reference_head_diameter_mm": 5.68,
+        "reference_head_height_mm": 3.0,
+        "reference_counterbore_diameter_mm": 6.08,
+        "counterbore_recess_depth_mm": 0.4,
+        "restored_material_mm3": 12.084688484581736,
+        "removed_material_mm3": 0.7479682582779787,
+        "flat_seat_radial_area_mm2": 17.296352513603964,
+        "original_ear_axial_thickness_mm": 2.0,
+        "remaining_continuous_bearing_web_mm": 1.6,
+        "missing_bearing_web_mm3": 0.0,
+        "nominal_nut_span_covered_mm": 1.8000000000000007,
+        "tip_past_thin_nut_mm": 0.5,
+        "M3x8_countersunk_nominal_nut_span_covered_mm": 0.0,
+        "M3x8_countersunk_tip_gap_before_nut_mm": 0.1,
+        "physical_thread_engagement_qualified": false,
+        "unchanged_parts": [
+          "HEAD_direct_hook",
+          "HEAD_hook_sleeve",
+          "HEAD_hook_nut",
+          "HEAD_hook_washer_-31",
+          "HEAD_hook_washer_-25.5"
+        ]
+      },
+      {
+        "module": "CHEST",
+        "print_replacement": "CHEST_upper_base",
+        "bolt_reference": "CHEST_hook_axle_M3x10_SOCKET_REF",
+        "stationary_axle_axis_xz_mm": [
+          282.0,
+          88.0
+        ],
+        "head_bearing_y_mm": -23.4,
+        "head_outer_y_mm": -20.4,
+        "tip_y_mm": -33.4,
+        "reference_head_diameter_mm": 5.68,
+        "reference_head_height_mm": 3.0,
+        "reference_counterbore_diameter_mm": 6.08,
+        "counterbore_recess_depth_mm": 0.4,
+        "restored_material_mm3": 12.084688484581726,
+        "removed_material_mm3": 0.7479682582925307,
+        "flat_seat_radial_area_mm2": 17.296352513603964,
+        "original_ear_axial_thickness_mm": 2.0,
+        "remaining_continuous_bearing_web_mm": 1.6,
+        "missing_bearing_web_mm3": 0.0,
+        "nominal_nut_span_covered_mm": 1.8000000000000007,
+        "tip_past_thin_nut_mm": 0.5,
+        "M3x8_countersunk_nominal_nut_span_covered_mm": 0.0,
+        "M3x8_countersunk_tip_gap_before_nut_mm": 0.1,
+        "physical_thread_engagement_qualified": false,
+        "unchanged_parts": [
+          "CHEST_direct_hook",
+          "CHEST_hook_sleeve",
+          "CHEST_hook_nut",
+          "CHEST_hook_washer_-31",
+          "CHEST_hook_washer_-25.5"
+        ]
+      }
+    ],
+    "remaining_M3x20_gap": 3,
+    "trial_STL": "hardware/cad/prototypes/stock-servo-fasteners/stl/HOOK_SOCKET_AXLE_TRIAL.stl",
+    "trial_STL_sha256": "018b7eb1bb7c54e3aba555a08d1a74ba78c05c78c8c2592b0b6de5811adb884f",
+    "physical_thread_engagement_qualified": false,
+    "rejected_options": [
+      {
+        "option": "Three M3x30 instead of gate-bearing M3x20 with 10mm external tubular supports",
+        "status": "REJECTED_NOT_EXPORTED",
+        "candidate_bore_mm": 3.3,
+        "outer_diameters_tested_mm": [
+          7,
+          9
+        ],
+        "upper_roof_intersection_mm3": {
+          "HEAD_minusY": {
+            "OD7": 42.50953560034486,
+            "OD9": 62.72281532287972
+          },
+          "HEAD_plusY": {
+            "OD7": 106.27383900086207,
+            "OD9": 157.36876363833736
+          },
+          "ABDOMEN_minusY": {
+            "OD7": 7.084922600057205,
+            "OD9": 10.453802553812775
+          },
+          "ABDOMEN_plusY": {
+            "OD7": 17.712306500143093,
+            "OD9": 26.13450638453271
+          }
+        },
+        "decision": "All four positions collide with the frozen roof. Additional roof slots were not adopted; retain M3x20 and buy the missing three. No long screw inserted unchanged."
+      },
+      {
+        "option": "Two remaining M3x8 countersunk screws as hook axles",
+        "status": "REJECTED_NO_NUT_ENGAGEMENT",
+        "unchanged_head_plane_Y_mm": -23,
+        "tip_Y_mm": -31,
+        "thin_nut_Y_span_mm": [
+          -32.9,
+          -31.1
+        ],
+        "tip_gap_before_nut_mm": 0.1,
+        "nominal_engagement_mm": 0,
+        "decision": "Keeping the sleeve, washers and supports leaves no thread overlap; not adopted."
+      },
+      {
+        "option": "Owned M3x12 socket screws at the unchanged hook axle seat",
+        "status": "REJECTED_NOMINAL_CENTRE_SCREW_COLLISION",
+        "checks": [
+          {
+            "module": "HEAD",
+            "other": "HEAD_OEM_M2_centre_screw_envelope",
+            "M3x12_tip_y_mm": -35.0,
+            "centre_screw_max_y_mm": -34.0,
+            "intersection_mm3": 7.068583470577039,
+            "M3x10_nominal_centre_screw_clearance_mm": 0.6000000000000014
+          },
+          {
+            "module": "CHEST",
+            "other": "CHEST_OEM_M2_centre_screw_envelope",
+            "M3x12_tip_y_mm": -35.0,
+            "centre_screw_max_y_mm": -34.0,
+            "intersection_mm3": 7.068583470577028,
+            "M3x10_nominal_centre_screw_clearance_mm": 0.6000000000000014
+          }
+        ],
+        "decision": "TipY-35 overlaps the OEM centre-screw envelope endingY-34. No wheel/servo relocation or unverified centre-screw shortening is adopted."
+      }
+    ]
+  },
+  "user_confirmation": {
+    "date": "2026-11-06",
+    "original_message": "동봉된 서보 모터에 장착가능한 부품이 있어. 그러니 진행해.",
+    "supplied_servo_mounting_accessories_present": true,
+    "selected_basis": "Use supplied servo mounting clamps/accessories. Continue without additional A/B question.",
+    "does_not_establish": [
+      "Exact A/B assignment across4 CAD positions",
+      "All4 simultaneous seating/hole/axis fits",
+      "M4 screw/nut specification or quantity",
+      "M3 thin nut/washer/metal sleeve inventory",
+      "Dimensional tolerance or load/torque qualification"
+    ],
+    "physical_slot_fit_pass": false
+  }
+}

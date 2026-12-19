@@ -1,0 +1,29 @@
+mascot v3 dev: 32256 rule rows; selected {'1,inf': 'H1apart', '2,1': 'FIXsplit', '2,2': 'FIXsplit', '2,3': 'FIXsplit', '2,inf': 'FIXsplit', '3,1': 'FIXsplit', '3,2': 'FIXsplit', '3,3': 'FIXsplit', '3,inf': 'FIXsplit', '1,1': 'P0', '1,2': 'P0', '1,3': 'S1'}
+
+## MAIN 1-3 m
+  1 set(s): selected rules ['P0', 'P0', 'S1']; their largest excess 202 s (radio 2, stratum 0, P0)
+  2 set(s): selected rules ['FIXsplit', 'FIXsplit', 'FIXsplit']; their largest excess 44 s (radio 3, stratum 1, FIXsplit)
+  3 set(s): selected rules ['FIXsplit', 'FIXsplit', 'FIXsplit']; their largest excess 157 s (radio 2, stratum 1, FIXsplit)
+  H1 1 set(s) split - none: +73 s [95 % +33, +113], p 0.9995 -> fail (Holm of 6)
+  H1 1 set(s) split - apart: -43 s [95 % -90, -4], p 0.0165 -> fail (Holm of 6)
+  H1 2 set(s) split - none: -91 s [95 % -129, -54], p 0.0000 -> PASS (Holm of 6)
+  H1 2 set(s) split - apart: +31 s [95 % -1, +62], p 0.9720 -> fail (Holm of 6)
+  H1 3 set(s) split - none: -87 s [95 % -127, -45], p 0.0000 -> PASS (Holm of 6)
+  H1 3 set(s) split - apart: +31 s [95 % -6, +70], p 0.9545 -> fail (Holm of 6)
+  H1 condition 2 set(s) radio 2: all apart significantly faster (split - apart +39 s, p 0.0425) -> H1 fails there
+  H1 condition 2 set(s) radio 3: all apart significantly faster (split - apart +41 s, p 0.0370) -> H1 fails there
+  H1 condition 3 set(s) radio 2: all apart significantly faster (split - apart +46 s, p 0.0225) -> H1 fails there
+  H1 condition 3 set(s) radio 3: all apart significantly faster (split - apart +79 s, p 0.0020) -> H1 fails there
+
+## unlimited
+  1 set(s): selected rules ['H1apart']; their largest excess 126 s (radio inf, stratum 0, H1apart)
+  2 set(s): selected rules ['FIXsplit']; their largest excess 35 s (radio inf, stratum 1, FIXsplit)
+  3 set(s): selected rules ['FIXsplit']; their largest excess 116 s (radio inf, stratum 1, FIXsplit)
+  H1 1 set(s) split - none: -14 s [95 % -55, +27], p 0.2420 -> fail (Holm of 6)
+  H1 1 set(s) split - apart: +15 s [95 % -39, +69], p 0.7055 -> fail (Holm of 6)
+  H1 2 set(s) split - none: -134 s [95 % -186, -82], p 0.0000 -> PASS (Holm of 6)
+  H1 2 set(s) split - apart: +90 s [95 % +44, +138], p 1.0000 -> fail (Holm of 6)
+  H1 3 set(s) split - none: -90 s [95 % -135, -43], p 0.0000 -> PASS (Holm of 6)
+  H1 3 set(s) split - apart: +107 s [95 % +59, +158], p 1.0000 -> fail (Holm of 6)
+  H1 condition 2 set(s) radio inf: all apart significantly faster (split - apart +90 s, p 0.0000) -> H1 fails there
+  H1 condition 3 set(s) radio inf: all apart significantly faster (split - apart +107 s, p 0.0000) -> H1 fails there

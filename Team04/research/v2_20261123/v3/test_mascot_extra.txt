@@ -1,0 +1,19 @@
+mascot v3 test: 92160 rows
+
+1 set(s) pooled 1-3 m: learned 1640 s, rule 1639 s (+0.1 %), base 1648 s (-0.5 %), gap closed 88 %; failures {'L2': 9, 'rule': 12, 'L1': 11, 'L0': 10} (learned why {'team idle (objects left)': 23, 'horizon': 7}); carry limit acted in 12/3300 = 0.4 %
+  radio 1 (P0): learned 1669 s, rule 1648 s (+1.3 %), base 1648 s (+1.3 %), gap closed n/a (base within 5 s of the rule); failures {'L2': 3, 'rule': 4, 'L1': 2, 'L0': 4} (learned why {'team idle (objects left)': 8, 'horizon': 1}); carry limit acted in 5/1095 = 0.5 %
+  radio 2 (P0): learned 1653 s, rule 1645 s (+0.5 %), base 1645 s (+0.5 %), gap closed n/a (base within 5 s of the rule); failures {'L0': 3, 'L2': 3, 'rule': 4, 'L1': 1} (learned why {'team idle (objects left)': 7}); carry limit acted in 5/1092 = 0.5 %
+  radio 3 (S1): learned 1597 s, rule 1622 s (-1.6 %), base 1651 s (-3.3 %), gap closed 188 %; failures {'L1': 8, 'L0': 3, 'L2': 3, 'rule': 4} (learned why {'team idle (objects left)': 8, 'horizon': 6}); carry limit acted in 2/1113 = 0.2 %
+  radio inf (H1apart): learned 1561 s, rule 1588 s (-1.7 %), base 1650 s (-5.4 %), gap closed 144 %; failures {'L1': 5, 'rule': 4, 'L0': 1, 'L2': 2} (learned why {'team idle (objects left)': 6, 'horizon': 2}); carry limit acted in 1/1110 = 0.1 %
+
+2 set(s) pooled 1-3 m: learned 1703 s, rule 1622 s (+5.0 %), base 1794 s (-5.1 %), gap closed 53 %; failures {'L0': 6, 'L2': 2, 'rule': 1, 'L1': 1} (learned why {'horizon': 7, 'team idle (objects left)': 2}); carry limit acted in 10/3456 = 0.3 %
+  radio 1 (FIXsplit): learned 1840 s, rule 1763 s (+4.3 %), base 1900 s (-3.2 %), gap closed 44 %; failures {'L0': 2, 'L2': 2} (learned why {'horizon': 2, 'team idle (objects left)': 2}); carry limit acted in 8/1152 = 0.7 %
+  radio 2 (FIXsplit): learned 1675 s, rule 1595 s (+5.1 %), base 1772 s (-5.4 %), gap closed 54 %; failures {'L0': 3, 'rule': 1} (learned why {'horizon': 3, 'team idle (objects left)': 0}); carry limit acted in 1/1152 = 0.1 %
+  radio 3 (FIXsplit): learned 1593 s, rule 1508 s (+5.6 %), base 1710 s (-6.8 %), gap closed 58 %; failures {'L0': 1, 'L1': 1} (learned why {'horizon': 2}); carry limit acted in 1/1152 = 0.1 %
+  radio inf (FIXsplit): learned 1446 s, rule 1426 s (+1.5 %), base 1695 s (-14.7 %), gap closed 92 %; failures {'L2': 1, 'rule': 1} (learned why {'horizon': 1, 'team idle (objects left)': 0}); carry limit acted in 0/1152 = 0.0 %
+
+3 set(s) pooled 1-3 m: learned 1906 s, rule 1851 s (+3.0 %), base 2027 s (-5.9 %), gap closed 68 %; failures {'L0': 11, 'rule': 1} (learned why {'horizon': 11}); carry limit acted in 32/3456 = 0.9 %
+  radio 1 (FIXsplit): learned 2122 s, rule 2063 s (+2.9 %), base 2201 s (-3.6 %), gap closed 57 %; failures {'L0': 6, 'rule': 1} (learned why {'horizon': 6}); carry limit acted in 22/1152 = 1.9 %
+  radio 2 (FIXsplit): learned 1858 s, rule 1812 s (+2.5 %), base 1989 s (-6.6 %), gap closed 74 %; failures {'L0': 3} (learned why {'horizon': 3}); carry limit acted in 7/1152 = 0.6 %
+  radio 3 (FIXsplit): learned 1739 s, rule 1677 s (+3.7 %), base 1890 s (-8.0 %), gap closed 71 %; failures {'L0': 2} (learned why {'horizon': 2}); carry limit acted in 3/1152 = 0.3 %
+  radio inf (FIXsplit): learned 1620 s, rule 1542 s (+5.0 %), base 1851 s (-12.5 %), gap closed 75 %; failures {'L0': 1} (learned why {'horizon': 1}); carry limit acted in 0/1152 = 0.0 %

@@ -1,0 +1,128 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "checks": 30,
+  "failures": 0,
+  "rows": [
+    {
+      "reserve": "HEAD_MOTOR_PLUG_1",
+      "hits": []
+    },
+    {
+      "reserve": "HEAD_MOTOR_PLUG_-1",
+      "hits": []
+    },
+    {
+      "reserve": "CHEST_MOTOR_PLUG_1",
+      "hits": []
+    },
+    {
+      "reserve": "CHEST_MOTOR_PLUG_-1",
+      "hits": []
+    },
+    {
+      "reserve": "ABDOMEN_MOTOR_PLUG_1",
+      "hits": []
+    },
+    {
+      "reserve": "ABDOMEN_MOTOR_PLUG_-1",
+      "hits": []
+    },
+    {
+      "reserve": "HEAD_Pi_USB_PLUG_ACCESS",
+      "hits": []
+    },
+    {
+      "reserve": "HEAD_Pi_USBC_BEND",
+      "hits": []
+    },
+    {
+      "reserve": "HEAD_C1_USB_ADAPTER",
+      "hits": []
+    },
+    {
+      "reserve": "HEAD_BATTERY_XT30_ACCESS",
+      "hits": []
+    },
+    {
+      "reserve": "HEAD_PROTECTION",
+      "hits": []
+    },
+    {
+      "reserve": "HEAD_CSI_ROUTE",
+      "hits": []
+    },
+    {
+      "reserve": "HEAD_CSI_RISE",
+      "hits": []
+    },
+    {
+      "reserve": "CHEST_Pi_USB_PLUG_ACCESS",
+      "hits": []
+    },
+    {
+      "reserve": "CHEST_Pi_USBC_BEND",
+      "hits": []
+    },
+    {
+      "reserve": "CHEST_C1_USB_ADAPTER",
+      "hits": []
+    },
+    {
+      "reserve": "CHEST_BATTERY_XT30_ACCESS",
+      "hits": []
+    },
+    {
+      "reserve": "CHEST_PROTECTION",
+      "hits": []
+    },
+    {
+      "reserve": "CHEST_CSI_ROUTE",
+      "hits": []
+    },
+    {
+      "reserve": "CHEST_CSI_RISE",
+      "hits": []
+    },
+    {
+      "reserve": "ABDOMEN_Pi_USB_PLUG_ACCESS",
+      "hits": []
+    },
+    {
+      "reserve": "ABDOMEN_Pi_USBC_BEND",
+      "hits": []
+    },
+    {
+      "reserve": "ABDOMEN_C1_USB_ADAPTER",
+      "hits": []
+    },
+    {
+      "reserve": "ABDOMEN_BATTERY_XT30_ACCESS",
+      "hits": []
+    },
+    {
+      "reserve": "ABDOMEN_PROTECTION",
+      "hits": []
+    },
+    {
+      "reserve": "ABDOMEN_CSI_ROUTE",
+      "hits": []
+    },
+    {
+      "reserve": "ABDOMEN_CSI_RISE",
+      "hits": []
+    },
+    {
+      "reserve": "HEAD_IMU_HEADER",
+      "hits": []
+    },
+    {
+      "reserve": "CHEST_IMU_HEADER",
+      "hits": []
+    },
+    {
+      "reserve": "ABDOMEN_IMU_HEADER",
+      "hits": []
+    }
+  ],
+  "scope": "Reserved volumes, not actual purchased plug/cable qualification"
+}

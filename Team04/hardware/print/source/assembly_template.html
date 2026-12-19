@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MASCOT 조립 순서</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#E9ECE8; --panel:#FFFFFF; --sunk:#F2F4F1; --ink:#1A1F1D; --ink2:#59625D; --line:#CDD3CE;
+  --part:#9DB0C4; --buy:#5E6A66; --hw:#C9CDD0; --new:#E8912B; --sel:#4F7FB8;
+  --ok:#2E7D4F; --okbg:#E1F0E6; --warn:#A8701A; --warnbg:#F7ECD8; --bad:#BF3F2B; --badbg:#F8E1DC;
+  --sans:"IBM Plex Sans KR","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141716; --panel:#1C201F; --sunk:#232826; --ink:#E4E8E5; --ink2:#9BA49F; --line:#343B38;
+  --part:#7F94AA; --buy:#4A5451; --hw:#A9AFB3; --new:#F2A444; --sel:#8DB4E8;
+  --ok:#62C38F; --okbg:#1D3327; --warn:#E3AB4E; --warnbg:#3A2F1A; --bad:#F07560; --badbg:#3D221D; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#141716; --panel:#1C201F; --sunk:#232826; --ink:#E4E8E5; --ink2:#9BA49F; --line:#343B38;
+  --part:#7F94AA; --buy:#4A5451; --hw:#A9AFB3; --new:#F2A444; --sel:#8DB4E8;
+  --ok:#62C38F; --okbg:#1D3327; --warn:#E3AB4E; --warnbg:#3A2F1A; --bad:#F07560; --badbg:#3D221D; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14.5px;line-height:1.55;margin:0;padding:24px 16px 40px}
+.wrap{max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+header .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--ink2);text-transform:uppercase}
+h1{font-size:26px;font-weight:600;margin:4px 0 6px;text-wrap:balance}
+h2{font-size:16px;font-weight:600;margin:0 0 10px}
+.lead{color:var(--ink2);max-width:76ch;margin:0}
+a{color:var(--sel)}
+code{font-family:var(--mono);font-size:.92em}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{font:inherit;display:flex;align-items:center;gap:10px;padding:9px 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.tabs .t{font-weight:600} .tabs .c{font-family:var(--mono);font-size:12px;color:var(--ink2)}
+button:focus-visible,li[tabindex]:focus-visible{outline:2px solid var(--sel);outline-offset:2px}
+.pill{display:inline-block;font-size:12px;font-weight:500;padding:1px 8px;border-radius:999px;white-space:nowrap}
+.pill.ok{background:var(--okbg);color:var(--ok)} .pill.warn{background:var(--warnbg);color:var(--warn)} .pill.bad{background:var(--badbg);color:var(--bad)}
+.grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px;align-items:start}
+@media (max-width:920px){.grid{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.viewer{padding:0;overflow:hidden;position:sticky;top:12px}
+@media (max-width:920px){.viewer{position:static}}
+.vbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line)}
+.vbar button,.ctl button{font:inherit;font-size:13px;padding:5px 10px;border-radius:6px;border:1px solid var(--line);background:var(--sunk);color:var(--ink);cursor:pointer}
+.vbar button[aria-pressed="true"]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.vbar label{font-size:13px;color:var(--ink2);display:flex;align-items:center;gap:6px;margin-left:auto}
+#stage{position:relative;width:100%;aspect-ratio:4/3;background:var(--sunk);touch-action:none}
+#stage canvas{display:block;width:100%;height:100%}
+.hud{position:absolute;left:12px;top:10px;font-family:var(--mono);font-size:12px;color:var(--ink2);pointer-events:none}
+.tip{position:absolute;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:4px 8px;font-size:12.5px;white-space:nowrap;display:none;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.tip small{display:block;font-family:var(--mono);color:var(--ink2);font-size:11px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px}
+.ctl .n{font-family:var(--mono);font-size:13px;color:var(--ink2);margin:0 4px;font-variant-numeric:tabular-nums}
+.ctl .grow{flex:1}
+.ctl button.primary{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;padding:0 12px 12px;font-size:12.5px;color:var(--ink2)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+ol.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px;counter-reset:s}
+ol.steps li{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:center;padding:6px 8px;border-radius:6px;cursor:pointer;font-size:13.5px}
+ol.steps li:hover{background:var(--sunk)}
+ol.steps li[aria-current="step"]{background:var(--sunk);box-shadow:inset 3px 0 0 var(--new)}
+ol.steps li .k{font-family:var(--mono);font-size:12px;color:var(--ink2);text-align:right}
+ol.steps li.done .k::after{content:" ✓";color:var(--ok)}
+ol.steps li .g{font-size:11.5px;color:var(--ink2)}
+.detail h3{font-size:18px;margin:0 0 6px;font-weight:600}
+.detail .body{color:var(--ink)} .detail .body p,.detail .body ol{margin:6px 0} .detail .body ol{padding-left:20px}
+.detail .body li{margin:3px 0}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:8px}
+th{font-weight:500;color:var(--ink2);text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+.chip{font-family:var(--mono);font-size:11.5px;color:var(--ink2);border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-left:6px;white-space:nowrap}
+.check{margin-top:10px;font-size:13px;color:var(--ink2)}
+.check ul{margin:4px 0 0;padding-left:18px}
+.small{font-size:12.5px;color:var(--ink2);max-width:95ch}
+.totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="eyebrow" id="eyebrow"></div>
+  <h1>출력한 부품으로 로봇 조립하기</h1>
+  <p class="lead">CAD 형상 그대로, 한 단계씩 부품이 제자리로 들어가는 모습을 보여 준다. 하판·구동부·게이트를 먼저 조립하고, 상판은 작업대에서 따로 조립해(위에 떠 있는 모습) 마지막에 내려 아래에서 볼트로 잇는다. <b style="color:var(--new)">주황</b>이 이번 단계에 들어가는 부품이다. 부품이 들어오는 길은 CAD 솔리드로 간섭을 확인한 방향이다.</p>
+<p class="lead"><b>2026-09-27 동봉품 확인:</b> 서보 순정 휠(키트 동봉)·중심 나사·연장선은 키트 것을 사용합니다. 클램프 A/B는 각 2개이며 장착 호환은 미확정입니다. 모터 순정 브래킷의 치수가 확인될 때까지 출력 캡을 유지합니다. <a href="../parts/Included-Accessories-KO.md">동봉품 적용 및 남은 치수 확인</a></p>
+</header>
+
+<div class="tabs" role="group" aria-label="로봇 선택" id="tabs"></div>
+
+<section class="grid">
+  <div class="card viewer">
+    <div class="vbar">
+      <div role="group" aria-label="시점" id="views">
+        <button data-v="iso" aria-pressed="true">비스듬히</button>
+        <button data-v="front">앞</button>
+        <button data-v="side">옆</button>
+        <button data-v="top">위</button>
+        <button data-v="under">아래</button>
+      </div>
+      <label><input type="checkbox" id="ghost"> 남은 부품 흐리게</label>
+    </div>
+    <div id="stage"><div class="hud" id="hud"></div><div class="tip" id="tip"></div></div>
+    <div class="ctl">
+      <button id="prev" aria-label="이전 단계">◀ 이전</button>
+      <button id="replay" aria-label="이 단계 다시 보기">↻ 다시</button>
+      <button id="next" class="primary" aria-label="다음 단계">다음 ▶</button>
+      <span class="n" id="count"></span>
+      <span class="grow"></span>
+      <button id="auto" aria-pressed="false">▶ 처음부터 자동 재생</button>
+    </div>
+    <div class="legend">
+      <span><i style="background:var(--new)"></i>이번 단계</span>
+      <span><i style="background:var(--part)"></i>출력물</span>
+      <span><i style="background:var(--buy)"></i>구매 부품</span>
+      <span><i style="background:var(--hw)"></i>나사·너트·기둥</span>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:18px">
+    <div class="card detail" id="detail"></div>
+    <div class="card"><h2>순서</h2><ol class="steps" id="steps"></ol></div>
+  </div>
+</section>
+
+<section class="card">
+  <h2 id="ttitle">이 로봇에 드는 것</h2>
+  <div class="totals" id="totals"></div>
+</section>
+
+<p class="small" id="method"></p>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+var DATA=/*DATA*/null;
+(function(){
+var D=DATA;
+function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim();}
+function col(v){return new THREE.Color(css(v));}
+function b64(s){var bin=atob(s),n=bin.length,u=new Uint8Array(n);for(var i=0;i<n;i++)u[i]=bin.charCodeAt(i);return u.buffer;}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+document.getElementById("eyebrow").textContent="MASCOT "+D.revision+" · 조립 순서 · 로봇 3종 · STEP "+D.sha.slice(0,8);
+
+/* ---------- scene ---------- */
+var stage=document.getElementById("stage");
+var renderer=new THREE.WebGLRenderer({antialias:true});
+renderer.setPixelRatio(Math.min(2,window.devicePixelRatio||1));
+stage.appendChild(renderer.domElement);
+var scene=new THREE.Scene();
+var camera=new THREE.PerspectiveCamera(30,4/3,1,8000);camera.up.set(0,0,1);
+var controls=new THREE.OrbitControls(camera,renderer.domElement);controls.enableDamping=false;
+controls.addEventListener("change",render);
+var hemi=new THREE.HemisphereLight(0xffffff,0x3a3f3c,0.8);hemi.position.set(0,0,1);scene.add(hemi);
+var sun=new THREE.DirectionalLight(0xffffff,0.6);sun.position.set(-300,-260,420);scene.add(sun);
+var fill=new THREE.DirectionalLight(0xffffff,0.25);fill.position.set(200,300,150);scene.add(fill);
+var floor=new THREE.GridHelper(600,30);floor.rotation.x=Math.PI/2;floor.position.z=-0.5;scene.add(floor);
+
+function resize(){var w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();render();}
+window.addEventListener("resize",resize);
+var raf=0;function render(){if(!raf)raf=requestAnimationFrame(function(){raf=0;renderer.render(scene,camera);});}
+
+/* ---------- per-module build ---------- */
+var built={};
+function build(M){
+  if(built[M.key])return built[M.key];
+  var g=M.geo,V=new Uint16Array(b64(g.verts)),I16=new Uint16Array(b64(g.i16)),I32=new Uint32Array(b64(g.i32));
+  var root=new THREE.Group(),parts={};
+  g.parts.forEach(function(p){
+    var pos=new Float32Array(p.vc*3);
+    for(var i=0;i<p.vc;i++)for(var j=0;j<3;j++)pos[i*3+j]=g.lo[j]+V[(p.vo+i)*3+j]*g.sc[j];
+    var geo=new THREE.BufferGeometry();geo.setAttribute("position",new THREE.BufferAttribute(pos,3));
+    var src=p.w?I32:I16;geo.setIndex(new THREE.BufferAttribute(p.w?new Uint32Array(src.subarray(p.io,p.io+p.ic)):new Uint16Array(src.subarray(p.io,p.io+p.ic)),1));
+    geo=geo.toNonIndexed();geo.computeVertexNormals();geo.computeBoundingBox();
+    var mat=new THREE.MeshStandardMaterial({roughness:0.8,metalness:0.05,transparent:true,opacity:1});
+    var mesh=new THREE.Mesh(geo,mat);mesh.userData.n=p.n;root.add(mesh);
+    parts[p.n]={mesh:mesh,info:M.info[p.n]};
+  });
+  // plan: when each part appears, from where, and which bench group it belongs to
+  var group={},inst={};
+  M.steps.forEach(function(s,si){s.phases.forEach(function(ph,pi){ph.forEach(function(x){
+    if(x.install){inst[x.install]={s:si,p:pi,path:x.path};return;}
+    var P=parts[x.part];P.s=si;P.p=pi;P.path=x.path;P.g=s.group||null;
+  });});});
+  // parts added in a non-group step after a group was started keep group null
+  var B={root:root,parts:parts,inst:inst};built[M.key]=B;return B;
+}
+function stageOf(M,g){return g==="gate"?M.stage_gate:g==="roof"?D.stage_roof:null;}
+function along(path,t){ // waypoints from start to the seat (0,0,0)
+  var pts=path.concat([[0,0,0]]);if(pts.length<2)return[0,0,0];
+  var L=[],tot=0;for(var i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1],pts[i][2]-pts[i-1][2]);L.push(d);tot+=d;}
+  if(tot<1e-9)return[0,0,0];var r=t*tot;
+  for(var k=0;k<L.length;k++){if(r<=L[k]||k===L.length-1){var u=L[k]?Math.min(1,r/L[k]):1;return[0,1,2].map(function(j){return pts[k][j]+(pts[k+1][j]-pts[k][j])*u;});}r-=L[k];}
+}
+
+/* ---------- state ---------- */
+var mi=0,step=0,phase=0,t=1,anim=null,auto=false,view="iso",ghost=false;
+try{var sv=JSON.parse(localStorage.getItem("mascot-assembly")||"{}");if(sv.m!=null&&D.modules[sv.m])mi=sv.m;if(sv.s!=null)step=sv.s;ghost=!!sv.g;}catch(e){}
+document.getElementById("ghost").checked=ghost;
+function save(){try{localStorage.setItem("mascot-assembly",JSON.stringify({m:mi,s:step,g:ghost}));}catch(e){}}
+function mod(){return D.modules[mi];}
+
+var C={};function colors(){C={p:col("--part"),b:col("--buy"),h:col("--hw"),n:col("--new")};scene.background=col("--sunk");
+  floor.material.color=col("--line");floor.material.transparent=true;floor.material.opacity=0.6;}
+
+function pose(){ // place every part for (step, phase, t)
+  var M=mod(),Bm=build(M),s=step,cur=M.steps[s];
+  Object.keys(Bm.parts).forEach(function(n){
+    var P=Bm.parts[n],m=P.mesh,seen=P.s<s||(P.s===s&&P.p<=phase);
+    var off=[0,0,0];
+    if(P.s===s&&P.p===phase)off=along(P.path,t);
+    if(P.g){var I=Bm.inst[P.g],st=stageOf(M,P.g);
+      if(!I||I.s>s||(I.s===s&&I.p>phase))off=[off[0]+st[0],off[1]+st[1],off[2]+st[2]];
+      else if(I.s===s&&I.p===phase){var o=along(I.path,t);off=[off[0]+o[0],off[1]+o[1],off[2]+o[2]];}}
+    m.position.set(off[0],off[1],off[2]);
+    var isNew=P.s===s,bench=cur.group&&P.g!==cur.group&&!isNew;
+    var c=isNew?C.n:C[P.info.c];m.material.color.copy(c);
+    if(seen){m.visible=true;m.material.opacity=bench?0.22:1;m.material.depthWrite=!bench;}
+    else if(ghost){m.visible=true;m.material.opacity=0.08;m.material.depthWrite=false;m.position.set(0,0,0);if(P.g){var I2=Bm.inst[P.g];if(!I2||I2.s>s){var st2=stageOf(M,P.g);m.position.set(st2[0],st2[1],st2[2]);}}}
+    else m.visible=false;
+  });
+  render();
+}
+function ease(x){return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;}
+function play(){ // animate the phases of the current step
+  cancel();var ph=mod().steps[step].phases,n=ph.length;phase=0;t=0;
+  if(reduce){phase=n-1;t=1;pose();return;}
+  var dur=function(i){return ph[i].some(function(x){return x.install;})?1500:950;};
+  var t0=performance.now();
+  function tick(now){var d=dur(phase),u=Math.min(1,(now-t0)/d);t=ease(u);pose();
+    if(u>=1){if(phase<n-1){phase++;t0=now+180;t=0;}else{anim=null;if(auto)autoNext();return;}}
+    anim=requestAnimationFrame(tick);}
+  anim=requestAnimationFrame(tick);
+}
+function cancel(){if(anim)cancelAnimationFrame(anim);anim=null;}
+var autoT=null;
+function autoNext(){autoT=setTimeout(function(){if(!auto)return;if(step<mod().steps.length-1)go(step+1);else setAuto(false);},900);}
+function setAuto(on){auto=on;clearTimeout(autoT);var b=document.getElementById("auto");b.setAttribute("aria-pressed",on);b.textContent=on?"■ 멈춤":"▶ 처음부터 자동 재생";if(on)go(0);}
+
+/* ---------- camera ---------- */
+var DIRS={iso:[-1,-1.1,0.8],front:[-1,0,0.12],side:[0,-1,0.12],top:[0.0001,0,1],under:[-0.35,-0.3,-1]};
+function frame(){
+  var M=mod(),Bm=build(M),box=new THREE.Box3(),s=step;
+  var grp=M.steps[s].group;
+  Object.keys(Bm.parts).forEach(function(n){var P=Bm.parts[n];if(P.s>s||(grp&&P.g!==grp))return;
+    var bb=P.mesh.geometry.boundingBox.clone(),off=[0,0,0];
+    if(P.g){var I=Bm.inst[P.g];if(!I||I.s>=s){var st=stageOf(M,P.g);off=st;}}
+    bb.translate(new THREE.Vector3(off[0],off[1],off[2]));box.union(bb);
+    if(P.s===s&&P.path.length){var q=P.path[0];box.union(bb.clone().translate(new THREE.Vector3(q[0],q[1],q[2])));}});
+  var c=box.getCenter(new THREE.Vector3()),r=box.getSize(new THREE.Vector3()).length()/2||100;
+  var d=new THREE.Vector3().fromArray(DIRS[view]).normalize(),dist=r/Math.sin(camera.fov*Math.PI/360)*0.95;
+  controls.target.copy(c);camera.position.copy(c).addScaledVector(d,dist);camera.near=dist/50;camera.far=dist*20;camera.updateProjectionMatrix();controls.update();
+}
+
+/* ---------- panels ---------- */
+function items(M,s){ // aggregated parts of a step
+  var rows={},B=build(M);
+  Object.keys(B.parts).forEach(function(n){var P=B.parts[n];if(P.s!==s||!P.info.l)return;
+    var k=P.info.c+"|"+P.info.l+"|"+(P.info.pl||"");rows[k]=rows[k]||{c:P.info.c,l:P.info.l,pl:P.info.pl,n:0};rows[k].n++;});
+  return Object.keys(rows).map(function(k){return rows[k];}).sort(function(a,b){return "pbh".indexOf(a.c)-"pbh".indexOf(b.c)||a.l.localeCompare(b.l,"ko");});
+}
+var KIND={p:"출력물",b:"구매 부품",h:"체결 부품"},SW={p:"--part",b:"--buy",h:"--hw"};
+function table(rows){
+  if(!rows.length)return"";
+  return"<table><thead><tr><th>부품</th><th>종류</th><th style='text-align:right'>수량</th></tr></thead><tbody>"+rows.map(function(r){
+    return"<tr><td><span class='sw' style='background:var("+SW[r.c]+")'></span>"+esc(r.l)+(r.pl?"<span class='chip'>"+esc(r.pl)+"판</span>":"")+"</td><td>"+KIND[r.c]+"</td><td class='n'>"+r.n+"</td></tr>";}).join("")+"</tbody></table>";
+}
+function moving(S){var n=0;S.phases.forEach(function(ph){ph.forEach(function(x){if(x.install||(x.path&&x.path.length))n++;});});return n;}
+function detail(){
+  var M=mod(),S=M.steps[step],B=build(M);
+  var K={block:["bad","막힘"],tight:["warn","틈 0 맞춤"],skin:["ok","0.2 mm 이하 스침"]},n={block:0,tight:0,skin:0};
+  S.blocked.forEach(function(b){n[b.kind]++;});
+  var clean=moving(S)-new Set(S.blocked.map(function(b){return b.part;})).size;
+  var chk="<span class='pill ok'>들어오는 길 "+moving(S)+"개 중 "+clean+"개 간섭 없음</span> "+["block","tight","skin"].filter(function(k){return n[k];}).map(function(k){return"<span class='pill "+K[k][0]+"'>"+K[k][1]+" "+n[k]+"</span>";}).join(" ");
+  if(S.blocked.length)chk+="<ul>"+S.blocked.map(function(b){
+      return"<li>"+K[b.kind][1]+": "+esc((B.parts[b.part]||{info:{l:b.part}}).info.l)+" ↔ "+esc((B.parts[b.by]||{info:{l:b.by}}).info.l)+" <code>"+esc(b.part.split("_").slice(1).join("_"))+"</code></li>";}).join("")+"</ul>";
+  if(S.notes&&S.notes.length)chk+=S.notes.map(function(x){return"<p class='small' style='margin:6px 0 0'>"+x+"</p>";}).join("");
+  var where=S.group==="gate"?"작업대 (게이트 서브조립)":S.group==="roof"?"작업대 (상판 서브조립)":"차체";
+  document.getElementById("detail").innerHTML="<div class='small'>"+M.ko+" · "+(step+1)+" / "+M.steps.length+" · "+where+"</div><h3>"+esc(S.title)+"</h3><div class='body'>"+S.text+"</div>"+table(items(M,step))+"<div class='check'>"+chk+"</div>";
+  document.getElementById("count").textContent=(step+1)+" / "+M.steps.length;
+  document.getElementById("prev").disabled=step===0;document.getElementById("next").disabled=step===M.steps.length-1;
+  document.getElementById("hud").textContent=M.ko+" · "+(step+1)+". "+S.title;
+  document.querySelectorAll("#steps li").forEach(function(li,i){li.toggleAttribute("aria-current",false);if(i===step)li.setAttribute("aria-current","step");li.classList.toggle("done",i<step);});
+}
+function stepsList(){
+  var M=mod();
+  document.getElementById("steps").innerHTML=M.steps.map(function(S,i){
+    var g=S.group==="gate"?"게이트 작업대":S.group==="roof"?"상판 작업대":"";
+    return"<li tabindex='0' data-i='"+i+"'><span class='k'>"+(i+1)+"</span><span>"+esc(S.title.replace(/ \(작업대\)$/,""))+"</span><span class='g'>"+g+"</span></li>";}).join("");
+  document.querySelectorAll("#steps li").forEach(function(li){
+    li.onclick=function(){setAuto(false);go(+li.dataset.i);};
+    li.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();li.onclick();}};});
+}
+function totals(){
+  var M=mod(),B=build(M),agg={p:{},b:{},h:{}};
+  Object.keys(B.parts).forEach(function(n){var i=B.parts[n].info;if(!i.l)return;var k=i.l+"|"+(i.pl||"");agg[i.c][k]=agg[i.c][k]||{c:i.c,l:i.l,pl:i.pl,n:0};agg[i.c][k].n++;});
+  document.getElementById("ttitle").textContent=M.ko+" 로봇 한 대에 드는 것";
+  document.getElementById("totals").innerHTML=["p","b","h"].map(function(c){var r=Object.keys(agg[c]).map(function(k){return agg[c][k];}).sort(function(a,b){return (a.pl||"").localeCompare(b.pl||"")||a.l.localeCompare(b.l,"ko");});
+    return"<div><h2>"+KIND[c]+" <span class='chip'>"+r.reduce(function(a,x){return a+x.n;},0)+"개</span></h2>"+table(r)+"</div>";}).join("");
+}
+function tabs(){
+  document.getElementById("tabs").innerHTML=D.modules.map(function(M,i){
+    return"<button data-i='"+i+"' aria-pressed='"+(i===mi)+"'><span class='t'>"+M.ko+"</span><span class='c'>"+M.steps.length+"단계</span></button>";}).join("");
+  document.querySelectorAll("#tabs button").forEach(function(b){b.onclick=function(){setAuto(false);selectModule(+b.dataset.i);};});
+}
+function selectModule(i){
+  mi=i;Object.keys(built).forEach(function(k){scene.remove(built[k].root);});
+  var B=build(mod());scene.add(B.root);if(step>=mod().steps.length)step=0;
+  tabs();stepsList();totals();go(step,true);
+}
+function go(i,instant){step=Math.max(0,Math.min(mod().steps.length-1,i));save();detail();cancel();phase=0;t=0;pose();frame();if(instant){phase=mod().steps[step].phases.length-1;t=1;pose();}else play();}
+
+document.getElementById("prev").onclick=function(){setAuto(false);go(step-1);};
+document.getElementById("next").onclick=function(){setAuto(false);go(step+1);};
+document.getElementById("replay").onclick=function(){setAuto(false);go(step);};
+document.getElementById("auto").onclick=function(){setAuto(!auto);};
+document.getElementById("ghost").onchange=function(e){ghost=e.target.checked;save();pose();};
+document.querySelectorAll("#views button").forEach(function(b){b.onclick=function(){view=b.dataset.v;document.querySelectorAll("#views button").forEach(function(x){x.setAttribute("aria-pressed",x===b);});frame();};});
+document.addEventListener("keydown",function(e){if(e.target.closest&&e.target.closest("input,li"))return;if(e.key==="ArrowRight"){setAuto(false);go(step+1);}if(e.key==="ArrowLeft"){setAuto(false);go(step-1);}});
+
+/* hover label */
+var ray=new THREE.Raycaster(),ptr=new THREE.Vector2(),tip=document.getElementById("tip"),hov=0;
+renderer.domElement.addEventListener("pointermove",function(e){if(hov)return;hov=1;setTimeout(function(){hov=0;},40);
+  var r=renderer.domElement.getBoundingClientRect();ptr.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ptr,camera);
+  var B=built[mod().key],vis=B.root.children.filter(function(m){return m.visible&&m.material.opacity>0.5;});
+  var h=ray.intersectObjects(vis,false)[0];
+  if(!h){tip.style.display="none";return;}
+  var P=B.parts[h.object.userData.n],i=P.info;
+  tip.innerHTML=esc(i.l||{pi4_connector:"Raspberry Pi 4 (커넥터)",camera:"B0176 카메라 (렌즈·FFC)"}[i.r]||h.object.userData.n)+(i.pl?" <span class='chip'>"+esc(i.pl)+"판</span>":"")+"<small>"+esc(h.object.userData.n)+" · "+(P.s+1)+"단계</small>";
+  tip.style.display="block";tip.style.left=Math.min(e.clientX-r.left+14,r.width-tip.offsetWidth-6)+"px";tip.style.top=(e.clientY-r.top+14)+"px";});
+renderer.domElement.addEventListener("pointerleave",function(){tip.style.display="none";});
+
+document.getElementById("method").innerHTML="방법: CAD("+D.revision+", STEP <code>"+D.sha.slice(0,12)+"</code>)의 부품 형상을 그대로 쓰고, 조립 순서는 R36 분리형 차체의 조립 순서(하판·구동·게이트 → 작업대에서 상판 → 상판을 내려 아래에서 볼트)에 R36E 게이트 판/축을 더한 것이다. "
+ +"<b>경로 확인</b>: 각 부품을 들어오는 길을 따라 0.3 mm부터 촘촘히 되돌려 가며, 그때까지 제자리에 있는 부품과 BRep 솔리드가 0.001 mm³ 넘게 겹치는지 계산했다. 방향이 여럿 가능하면 처음으로 막히지 않은 방향을 보여 준다. 겹침이 모두 0.2 mm 이하 두께면 '스침'(출력되지 않는 CAD 잔여 막이나 모서리 닿음), 부품을 사방 0.15 mm 줄이면 통과하면 '틈 0 맞춤'(출력 공차에 따라 다듬기 필요), 그 밖은 '막힘'이다. "
+ +"손·공구가 들어갈 공간은 <code>cad/verification/tool-access.json</code> 등 별도 검사이고, 전선 굽힘·출력 공차·실제 구매품 치수는 확인하지 않았다. 배선은 <a href='../wiring/Wiring-Assembly.html'>배선 조립도</a>에 있다. 생성: <code>print/source/build_assembly.py</code>.";
+
+colors();resize();selectModule(mi);
+if(window.matchMedia){var mq=matchMedia("(prefers-color-scheme: dark)");(mq.addEventListener?mq.addEventListener("change",function(){colors();pose();}):0);}
+})();
+</script>
+</body>
+</html>

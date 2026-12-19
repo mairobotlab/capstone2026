@@ -1,0 +1,86 @@
+# Old revisions (R14..R36, original project, inventories). Local only; they
+# remain in git history before the MASCOT baseline commit.
+archive/
+
+# Research: the fast decision-level simulator, the learner and its judgements are tracked (code, system descriptions,
+# layouts, results, logs, videos, each run's log/args and final checkpoint). Intermediate checkpoints are not.
+research/**/runs/*/ckpt_*.pt
+!research/**/runs/*/ckpt_300.pt
+!research/**/runs/*/ckpt_400.pt
+research/**/runs_*.out
+# Composition heads (option C, head_train.py): a checkpoint every 10 updates; the final one of each run is tracked.
+research/**/runs/*/head_*.pt
+!research/**/runs/*/head_60.pt
+!research/**/runs/*/head_100.pt
+!research/**/runs/*/head_120.pt
+# Baselines (baselines/T/train.py: tf_<update>.pt every 20 updates); the final one per seed is added here once the
+# training budget is fixed.
+research/**/runs/*/tf_*.pt
+
+# Videos (large; user 2026-11-01): kept locally, out of the repository. MuJoCo trial outputs and videos: runs/.
+*.mp4
+
+# Run markers (chains wait on them; they hold nothing): kept locally.
+research/**/logs/*.done
+research/**/logs/*.stop
+research/**/logs/ready_*
+research/**/*.done
+research/**/*.pid
+research/**/runs/*/started
+research/**/runs/*/finished
+
+# Generated results (scenario runs and traces, the replay page): kept locally, out of the repository.
+# (hardware/cad/verification/ stays: the CAD audits, tied to the STEP hash, write there.)
+hardware/docs/
+hardware/parts/research/
+software/simulation/docs/
+software/simulation/results/
+software/simulation/model/traces/
+
+# Trial outputs and videos (README.md: runs/)
+/runs/
+
+# Generated from hardware/cad/MASCOT.step.gz by hardware/cad/source/unpack_step.py
+hardware/cad/MASCOT.step
+hardware/cad/cache/
+
+# colcon workspace output
+software/ros2/build/
+software/ros2/install/
+software/ros2/log/
+
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+
+# Keep curated arrival-fit evidence; downloaded supplier files remain local.
+!hardware/parts/research/
+hardware/parts/research/*
+!hardware/parts/research/20261106/
+hardware/parts/research/20261106/*
+!hardware/parts/research/20261106/*.md
+!hardware/parts/research/20261106/*.json
+
+# Editor settings (local)
+.vscode/
+
+# Final submission build outputs (scripts and markdown specs stay tracked)
+reports/final_1215/.tools/
+reports/final_1215/orig/
+reports/final_1215/out/
+reports/final_1215/work/
+reports/final_1215/**/*.docx
+reports/final_1215/**/*.pdf
+reports/final_1215/**/*.hwp
+reports/final_1215/**/*.pptx
+reports/final_1215/**/*.zip
+reports/final_1215/**/*.jpg
+reports/final_1215/**/*.png
+reports/final_1215/**/*.svg
+reports/final_1215/**/*.HEIC
+
+
+# Keep README sample videos
+!assets/sample_mujoco.mp4
+!assets/sample_fastsim.mp4

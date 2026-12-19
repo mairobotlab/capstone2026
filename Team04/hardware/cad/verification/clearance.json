@@ -1,0 +1,1725 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "physical_test": false,
+  "tight_mm": 0.3,
+  "pairs_under_tight": 219,
+  "rows": [
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_flap",
+      "b": "HEAD_gate_joint_M3x8_csk_35.5_44",
+      "min_gap_mm": 0.028
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_flap",
+      "b": "HEAD_gate_joint_M3x8_csk_35.5_52",
+      "min_gap_mm": 0.028
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_flap",
+      "b": "HEAD_gate_joint_M3x8_csk_-35.5_44",
+      "min_gap_mm": 0.028
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_flap",
+      "b": "HEAD_gate_joint_M3x8_csk_-35.5_52",
+      "min_gap_mm": 0.028
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_flap",
+      "b": "ABDOMEN_gate_joint_M3x8_csk_35.5_44",
+      "min_gap_mm": 0.028
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_flap",
+      "b": "ABDOMEN_gate_joint_M3x8_csk_35.5_52",
+      "min_gap_mm": 0.028
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_flap",
+      "b": "ABDOMEN_gate_joint_M3x8_csk_-35.5_44",
+      "min_gap_mm": 0.028
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_flap",
+      "b": "ABDOMEN_gate_joint_M3x8_csk_-35.5_52",
+      "min_gap_mm": 0.028
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_hook_nut",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.05
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_B0176_M2nut_-10.5_-3",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.05
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_B0176_M2nut_10.5_-3",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.05
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_upper_base",
+      "b": "HEAD_IMU_GY521",
+      "min_gap_mm": 0.05
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_hook_nut",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.05
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_B0176_M2nut_-10.5_-3",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.05
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_B0176_M2nut_10.5_-3",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.05
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_upper_base",
+      "b": "CHEST_IMU_GY521",
+      "min_gap_mm": 0.05
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_B0176_M2nut_-10.5_-3",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.05
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_B0176_M2nut_10.5_-3",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.05
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_upper_base",
+      "b": "ABDOMEN_IMU_GY521",
+      "min_gap_mm": 0.05
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_hook_axle",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.074
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_hook_axle",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.074
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_bearing_bolt_M3x20_-43",
+      "b": "HEAD_lower_R",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_bearing_bolt_M3x20_43",
+      "b": "HEAD_lower_L",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_driver_nut_56.712_-98.59",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_driver_nut_56.712_-55.41",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_driver_nut_93.288_-98.59",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_driver_nut_93.288_-55.41",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_M5_A076B_wheel",
+      "b": "HEAD_direct_hook",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_hook_axle",
+      "b": "HEAD_hook_washer_-31",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_hook_axle",
+      "b": "HEAD_hook_washer_-25.5",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_hook_nut",
+      "b": "HEAD_hook_washer_-31",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_horn_bolt_140",
+      "b": "HEAD_direct_hook",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_horn_bolt_132",
+      "b": "HEAD_direct_hook",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_Pi_side_nut_116.5_92.5",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_Pi_side_nut_116.5_43.5",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_Pi_side_nut_58.5_92.5",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_Pi_side_nut_58.5_43.5",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_lidar_nut_117_-8",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_lidar_nut_117_8",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_lidar_nut_55_-8",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_lidar_nut_55_8",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_hinge",
+      "b": "HEAD_gate_joint_M3x8_csk_35.5_44",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_hinge",
+      "b": "HEAD_gate_joint_nut_35.5_44",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_hinge",
+      "b": "HEAD_gate_joint_M3x8_csk_35.5_52",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_hinge",
+      "b": "HEAD_gate_joint_nut_35.5_52",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_hinge",
+      "b": "HEAD_gate_joint_M3x8_csk_-35.5_44",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_hinge",
+      "b": "HEAD_gate_joint_nut_-35.5_44",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_hinge",
+      "b": "HEAD_gate_joint_M3x8_csk_-35.5_52",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_hinge",
+      "b": "HEAD_gate_joint_nut_-35.5_52",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_driver_nut_56.712_-98.59",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_driver_nut_56.712_-55.41",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_driver_nut_93.288_-98.59",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_driver_nut_93.288_-55.41",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_M5_A076B_wheel",
+      "b": "CHEST_direct_hook",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_hook_axle",
+      "b": "CHEST_hook_washer_-31",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_hook_axle",
+      "b": "CHEST_hook_washer_-25.5",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_hook_nut",
+      "b": "CHEST_hook_washer_-31",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_horn_bolt_140",
+      "b": "CHEST_direct_hook",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_horn_bolt_132",
+      "b": "CHEST_direct_hook",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_catch_washer_L",
+      "b": "CHEST_catch_bolt_M3x12",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_catch_washer_R",
+      "b": "CHEST_catch_bolt_M3x12",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_Pi_side_nut_116.5_92.5",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_Pi_side_nut_116.5_43.5",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_Pi_side_nut_58.5_92.5",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_Pi_side_nut_58.5_43.5",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_lidar_nut_117_-8",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_lidar_nut_117_8",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_lidar_nut_55_-8",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_lidar_nut_55_8",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_driver_nut_56.712_-98.59",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_driver_nut_56.712_-55.41",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_driver_nut_93.288_-98.59",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_driver_nut_93.288_-55.41",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_catch_washer_L",
+      "b": "ABDOMEN_catch_bolt_M3x12",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_catch_washer_R",
+      "b": "ABDOMEN_catch_bolt_M3x12",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_Pi_side_nut_116.5_92.5",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_Pi_side_nut_116.5_43.5",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_Pi_side_nut_58.5_92.5",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_Pi_side_nut_58.5_43.5",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_lidar_nut_117_-8",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_lidar_nut_117_8",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_lidar_nut_55_-8",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_lidar_nut_55_8",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_hinge",
+      "b": "ABDOMEN_gate_joint_M3x8_csk_35.5_44",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_hinge",
+      "b": "ABDOMEN_gate_joint_nut_35.5_44",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_hinge",
+      "b": "ABDOMEN_gate_joint_M3x8_csk_35.5_52",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_hinge",
+      "b": "ABDOMEN_gate_joint_nut_35.5_52",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_hinge",
+      "b": "ABDOMEN_gate_joint_M3x8_csk_-35.5_44",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_hinge",
+      "b": "ABDOMEN_gate_joint_nut_-35.5_44",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_hinge",
+      "b": "ABDOMEN_gate_joint_M3x8_csk_-35.5_52",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_hinge",
+      "b": "ABDOMEN_gate_joint_nut_-35.5_52",
+      "min_gap_mm": 0.1
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_motor_cap_nut_M3_-1_63",
+      "b": "HEAD_lower_R",
+      "min_gap_mm": 0.108
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_motor_cap_nut_M3_-1_87",
+      "b": "HEAD_lower_R",
+      "min_gap_mm": 0.108
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_motor_cap_nut_M3_1_63",
+      "b": "HEAD_lower_L",
+      "min_gap_mm": 0.108
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_motor_cap_nut_M3_1_87",
+      "b": "HEAD_lower_L",
+      "min_gap_mm": 0.108
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_motor_cap_nut_M3_-1_63",
+      "b": "CHEST_lower_R",
+      "min_gap_mm": 0.108
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_motor_cap_nut_M3_-1_87",
+      "b": "CHEST_lower_R",
+      "min_gap_mm": 0.108
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_motor_cap_nut_M3_1_63",
+      "b": "CHEST_lower_L",
+      "min_gap_mm": 0.108
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_motor_cap_nut_M3_1_87",
+      "b": "CHEST_lower_L",
+      "min_gap_mm": 0.108
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_motor_cap_nut_M3_-1_63",
+      "b": "ABDOMEN_lower_R",
+      "min_gap_mm": 0.108
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_motor_cap_nut_M3_-1_87",
+      "b": "ABDOMEN_lower_R",
+      "min_gap_mm": 0.108
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_motor_cap_nut_M3_1_63",
+      "b": "ABDOMEN_lower_L",
+      "min_gap_mm": 0.108
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_motor_cap_nut_M3_1_87",
+      "b": "ABDOMEN_lower_L",
+      "min_gap_mm": 0.108
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_driver_M2p5x12_56.712_-98.59",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_driver_M2p5x12_56.712_-55.41",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_driver_M2p5x12_93.288_-98.59",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_driver_M2p5x12_93.288_-55.41",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_motor_cap_bolt_M3x30_-1_63",
+      "b": "HEAD_lower_R",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_motor_cap_bolt_M3x30_-1_87",
+      "b": "HEAD_lower_R",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_motor_cap_bolt_M3x30_1_63",
+      "b": "HEAD_lower_L",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_motor_cap_bolt_M3x30_1_87",
+      "b": "HEAD_lower_L",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_B0176_M2x10_-10.5_-3",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_B0176_M2x10_-10.5_9.5",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_B0176_M2x10_10.5_-3",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_B0176_M2x10_10.5_9.5",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_Pi_top_M2p5x12_116.5_92.5",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_Pi_top_M2p5x12_116.5_43.5",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_Pi_top_M2p5x12_58.5_92.5",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_Pi_top_M2p5x12_58.5_43.5",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_top_M2p5x12_117_-8",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_top_M2p5x12_117_8",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_top_M2p5x12_55_-8",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_top_M2p5x12_55_8",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_driver_M2p5x12_56.712_-98.59",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_driver_M2p5x12_56.712_-55.41",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_driver_M2p5x12_93.288_-98.59",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_driver_M2p5x12_93.288_-55.41",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_motor_cap_bolt_M3x30_-1_63",
+      "b": "CHEST_lower_R",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_motor_cap_bolt_M3x30_-1_87",
+      "b": "CHEST_lower_R",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_motor_cap_bolt_M3x30_1_63",
+      "b": "CHEST_lower_L",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_motor_cap_bolt_M3x30_1_87",
+      "b": "CHEST_lower_L",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_B0176_M2x10_-10.5_-3",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_B0176_M2x10_-10.5_9.5",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_B0176_M2x10_10.5_-3",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_B0176_M2x10_10.5_9.5",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_Pi_top_M2p5x12_116.5_92.5",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_Pi_top_M2p5x12_116.5_43.5",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_Pi_top_M2p5x12_58.5_92.5",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_Pi_top_M2p5x12_58.5_43.5",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_top_M2p5x12_117_-8",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_top_M2p5x12_117_8",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_top_M2p5x12_55_-8",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_top_M2p5x12_55_8",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_driver_M2p5x12_56.712_-98.59",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_driver_M2p5x12_56.712_-55.41",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_driver_M2p5x12_93.288_-98.59",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_driver_M2p5x12_93.288_-55.41",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_motor_cap_bolt_M3x30_-1_63",
+      "b": "ABDOMEN_lower_R",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_motor_cap_bolt_M3x30_-1_87",
+      "b": "ABDOMEN_lower_R",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_motor_cap_bolt_M3x30_1_63",
+      "b": "ABDOMEN_lower_L",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_motor_cap_bolt_M3x30_1_87",
+      "b": "ABDOMEN_lower_L",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_B0176_M2x10_-10.5_-3",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_B0176_M2x10_-10.5_9.5",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_B0176_M2x10_10.5_-3",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_B0176_M2x10_10.5_9.5",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_Pi_top_M2p5x12_116.5_92.5",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_Pi_top_M2p5x12_116.5_43.5",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_Pi_top_M2p5x12_58.5_92.5",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_Pi_top_M2p5x12_58.5_43.5",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_top_M2p5x12_117_-8",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_top_M2p5x12_117_8",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_top_M2p5x12_55_-8",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_top_M2p5x12_55_8",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.15
+    },
+    {
+      "check": "gate HEAD 0..90 deg",
+      "a": "HEAD_gate_hinge",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.2,
+      "at_deg": 0
+    },
+    {
+      "check": "gate ABDOMEN 0..90 deg",
+      "a": "ABDOMEN_gate_hinge",
+      "b": "ABDOMEN_upper_base",
+      "min_gap_mm": 0.2,
+      "at_deg": 0
+    },
+    {
+      "check": "hook HEAD 0..75 deg",
+      "a": "HEAD_horn_front_washer_140",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.2,
+      "at_deg": 20
+    },
+    {
+      "check": "hook HEAD 0..75 deg",
+      "a": "HEAD_horn_front_washer_132",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.2,
+      "at_deg": 70
+    },
+    {
+      "check": "hook CHEST 0..75 deg",
+      "a": "CHEST_horn_front_washer_140",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.2,
+      "at_deg": 2
+    },
+    {
+      "check": "hook CHEST 0..75 deg",
+      "a": "CHEST_horn_front_washer_132",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.2,
+      "at_deg": 54
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_motor_cap_1",
+      "b": "HEAD_lower_L",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_motor_cap_-1",
+      "b": "HEAD_lower_R",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_GATE_M5_A076B",
+      "b": "HEAD_lower_L",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_mount_bolt_M4x25_-21.38",
+      "b": "HEAD_lower_L",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_gate_mount_bolt_M4x25_10.62",
+      "b": "HEAD_lower_L",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_horn_front_washer_140",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_horn_front_washer_132",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_kit_bolt_M4x25_98.62",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_kit_bolt_M4x25_130.62",
+      "b": "HEAD_upper_base",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_upper_base",
+      "b": "HEAD_gate_hinge",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_motor_cap_1",
+      "b": "CHEST_lower_L",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_motor_cap_-1",
+      "b": "CHEST_lower_R",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_horn_front_washer_140",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_horn_front_washer_132",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_kit_bolt_M4x25_98.62",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_kit_bolt_M4x25_130.62",
+      "b": "CHEST_upper_base",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_motor_cap_1",
+      "b": "ABDOMEN_lower_L",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_motor_cap_-1",
+      "b": "ABDOMEN_lower_R",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_GATE_M5_A076B",
+      "b": "ABDOMEN_lower_L",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_mount_bolt_M4x25_-21.38",
+      "b": "ABDOMEN_lower_L",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_gate_mount_bolt_M4x25_10.62",
+      "b": "ABDOMEN_lower_L",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_upper_base",
+      "b": "ABDOMEN_gate_hinge",
+      "min_gap_mm": 0.2
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_Pi_side_nut_116.5_43.5",
+      "b": "HEAD_lower_L",
+      "min_gap_mm": 0.224
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_Pi_side_nut_58.5_43.5",
+      "b": "HEAD_lower_L",
+      "min_gap_mm": 0.224
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_Pi_side_nut_116.5_43.5",
+      "b": "CHEST_lower_L",
+      "min_gap_mm": 0.224
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_Pi_side_nut_58.5_43.5",
+      "b": "CHEST_lower_L",
+      "min_gap_mm": 0.224
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_Pi_side_nut_116.5_43.5",
+      "b": "ABDOMEN_lower_L",
+      "min_gap_mm": 0.224
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_Pi_side_nut_58.5_43.5",
+      "b": "ABDOMEN_lower_L",
+      "min_gap_mm": 0.224
+    },
+    {
+      "check": "gate HEAD 0..90 deg",
+      "a": "HEAD_gate_horn_bolt_M3x12_-8",
+      "b": "HEAD_GATE_M5_A076B",
+      "min_gap_mm": 0.25,
+      "at_deg": 0
+    },
+    {
+      "check": "gate HEAD 0..90 deg",
+      "a": "HEAD_gate_horn_bolt_M3x12_8",
+      "b": "HEAD_GATE_M5_A076B",
+      "min_gap_mm": 0.25,
+      "at_deg": 0
+    },
+    {
+      "check": "gate HEAD 0..90 deg",
+      "a": "HEAD_gate_hinge",
+      "b": "HEAD_lower_R",
+      "min_gap_mm": 0.25,
+      "at_deg": 0
+    },
+    {
+      "check": "gate ABDOMEN 0..90 deg",
+      "a": "ABDOMEN_gate_horn_bolt_M3x12_-8",
+      "b": "ABDOMEN_GATE_M5_A076B",
+      "min_gap_mm": 0.25,
+      "at_deg": 0
+    },
+    {
+      "check": "gate ABDOMEN 0..90 deg",
+      "a": "ABDOMEN_gate_horn_bolt_M3x12_8",
+      "b": "ABDOMEN_GATE_M5_A076B",
+      "min_gap_mm": 0.25,
+      "at_deg": 0
+    },
+    {
+      "check": "gate ABDOMEN 0..90 deg",
+      "a": "ABDOMEN_gate_hinge",
+      "b": "ABDOMEN_lower_R",
+      "min_gap_mm": 0.25,
+      "at_deg": 0
+    },
+    {
+      "check": "hook HEAD 0..75 deg",
+      "a": "HEAD_direct_hook",
+      "b": "HEAD_hook_sleeve",
+      "min_gap_mm": 0.25,
+      "at_deg": 54
+    },
+    {
+      "check": "hook CHEST 0..75 deg",
+      "a": "CHEST_direct_hook",
+      "b": "CHEST_hook_sleeve",
+      "min_gap_mm": 0.25,
+      "at_deg": 62
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_Pi4_GPIO_REF",
+      "b": "HEAD_Pi_top_M2p5x12_58.5_43.5",
+      "min_gap_mm": 0.25
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_Pi4_POWER_HDMI_REF",
+      "b": "HEAD_Pi_top_M2p5x12_116.5_92.5",
+      "min_gap_mm": 0.25
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_GATE_M5_A076B",
+      "b": "HEAD_gate_horn_bolt_M3x12_-8",
+      "min_gap_mm": 0.25
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_GATE_M5_A076B",
+      "b": "HEAD_gate_horn_bolt_M3x12_8",
+      "min_gap_mm": 0.25
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_hook_sleeve",
+      "b": "HEAD_direct_hook",
+      "min_gap_mm": 0.25
+    },
+    {
+      "check": "static HEAD",
+      "a": "HEAD_lower_R",
+      "b": "HEAD_gate_hinge",
+      "min_gap_mm": 0.25
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_Pi4_GPIO_REF",
+      "b": "CHEST_Pi_top_M2p5x12_58.5_43.5",
+      "min_gap_mm": 0.25
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_Pi4_POWER_HDMI_REF",
+      "b": "CHEST_Pi_top_M2p5x12_116.5_92.5",
+      "min_gap_mm": 0.25
+    },
+    {
+      "check": "static CHEST",
+      "a": "CHEST_hook_sleeve",
+      "b": "CHEST_direct_hook",
+      "min_gap_mm": 0.25
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_Pi4_GPIO_REF",
+      "b": "ABDOMEN_Pi_top_M2p5x12_58.5_43.5",
+      "min_gap_mm": 0.25
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_Pi4_POWER_HDMI_REF",
+      "b": "ABDOMEN_Pi_top_M2p5x12_116.5_92.5",
+      "min_gap_mm": 0.25
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_GATE_M5_A076B",
+      "b": "ABDOMEN_gate_horn_bolt_M3x12_-8",
+      "min_gap_mm": 0.25
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_GATE_M5_A076B",
+      "b": "ABDOMEN_gate_horn_bolt_M3x12_8",
+      "min_gap_mm": 0.25
+    },
+    {
+      "check": "static ABDOMEN",
+      "a": "ABDOMEN_lower_R",
+      "b": "ABDOMEN_gate_hinge",
+      "min_gap_mm": 0.25
+    }
+  ],
+  "hook_capture": [
+    {
+      "hook": "HEAD",
+      "rows": [
+        {
+          "dx_mm": 0.0,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.1,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.2,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.3,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.4,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.5,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.6,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.7,
+          "result": "lead-in",
+          "first_contact_deg": 11,
+          "contact_above_sleeve_centre_deg": 9.6
+        },
+        {
+          "dx_mm": 0.8,
+          "result": "lead-in",
+          "first_contact_deg": 12,
+          "contact_above_sleeve_centre_deg": 14.5
+        },
+        {
+          "dx_mm": 0.9,
+          "result": "lead-in",
+          "first_contact_deg": 13,
+          "contact_above_sleeve_centre_deg": 15.3
+        },
+        {
+          "dx_mm": 1.0,
+          "result": "lead-in",
+          "first_contact_deg": 13,
+          "contact_above_sleeve_centre_deg": 15.2
+        },
+        {
+          "dx_mm": 1.1,
+          "result": "lead-in",
+          "first_contact_deg": 14,
+          "contact_above_sleeve_centre_deg": 15.2
+        },
+        {
+          "dx_mm": 1.2,
+          "result": "lead-in",
+          "first_contact_deg": 15,
+          "contact_above_sleeve_centre_deg": 15.2
+        },
+        {
+          "dx_mm": 1.3,
+          "result": "lead-in",
+          "first_contact_deg": 16,
+          "contact_above_sleeve_centre_deg": 15.1
+        },
+        {
+          "dx_mm": 1.4,
+          "result": "lead-in",
+          "first_contact_deg": 17,
+          "contact_above_sleeve_centre_deg": 15.0
+        },
+        {
+          "dx_mm": 1.5,
+          "result": "lead-in",
+          "first_contact_deg": 17,
+          "contact_above_sleeve_centre_deg": 14.9
+        },
+        {
+          "dx_mm": 1.6,
+          "result": "lead-in",
+          "first_contact_deg": 18,
+          "contact_above_sleeve_centre_deg": 15.7
+        },
+        {
+          "dx_mm": 1.7,
+          "result": "lead-in",
+          "first_contact_deg": 19,
+          "contact_above_sleeve_centre_deg": 20.5
+        },
+        {
+          "dx_mm": 1.8,
+          "result": "lead-in",
+          "first_contact_deg": 20,
+          "contact_above_sleeve_centre_deg": 25.3
+        },
+        {
+          "dx_mm": 1.9,
+          "result": "lead-in",
+          "first_contact_deg": 20,
+          "contact_above_sleeve_centre_deg": 29.6
+        },
+        {
+          "dx_mm": 2.0,
+          "result": "lead-in",
+          "first_contact_deg": 20,
+          "contact_above_sleeve_centre_deg": 32.6
+        },
+        {
+          "dx_mm": 2.1,
+          "result": "lead-in",
+          "first_contact_deg": 21,
+          "contact_above_sleeve_centre_deg": 38.7
+        },
+        {
+          "dx_mm": 2.2,
+          "result": "lead-in",
+          "first_contact_deg": 21,
+          "contact_above_sleeve_centre_deg": 41.3
+        },
+        {
+          "dx_mm": 2.3,
+          "result": "lead-in",
+          "first_contact_deg": 21,
+          "contact_above_sleeve_centre_deg": 43.5
+        },
+        {
+          "dx_mm": 2.4,
+          "result": "stops",
+          "first_contact_deg": 21,
+          "contact_above_sleeve_centre_deg": 45.5
+        },
+        {
+          "dx_mm": 2.5,
+          "result": "stops",
+          "first_contact_deg": 21,
+          "contact_above_sleeve_centre_deg": 47.3
+        },
+        {
+          "dx_mm": 2.6,
+          "result": "stops",
+          "first_contact_deg": 22,
+          "contact_above_sleeve_centre_deg": 55.2
+        },
+        {
+          "dx_mm": 2.7,
+          "result": "stops",
+          "first_contact_deg": 22,
+          "contact_above_sleeve_centre_deg": 57.0
+        },
+        {
+          "dx_mm": 2.8,
+          "result": "stops",
+          "first_contact_deg": 22,
+          "contact_above_sleeve_centre_deg": 58.6
+        },
+        {
+          "dx_mm": 2.9,
+          "result": "stops",
+          "first_contact_deg": 22,
+          "contact_above_sleeve_centre_deg": 60.3
+        },
+        {
+          "dx_mm": 3.0,
+          "result": "stops",
+          "first_contact_deg": 22,
+          "contact_above_sleeve_centre_deg": 61.8
+        }
+      ],
+      "free_to_mm": 0.6,
+      "lead_in_to_mm": 2.3
+    },
+    {
+      "hook": "CHEST",
+      "rows": [
+        {
+          "dx_mm": 0.0,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.1,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.2,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.3,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.4,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.5,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.6,
+          "result": "free",
+          "first_contact_deg": null,
+          "contact_above_sleeve_centre_deg": null
+        },
+        {
+          "dx_mm": 0.7,
+          "result": "lead-in",
+          "first_contact_deg": 11,
+          "contact_above_sleeve_centre_deg": 9.6
+        },
+        {
+          "dx_mm": 0.8,
+          "result": "lead-in",
+          "first_contact_deg": 12,
+          "contact_above_sleeve_centre_deg": 14.5
+        },
+        {
+          "dx_mm": 0.9,
+          "result": "lead-in",
+          "first_contact_deg": 13,
+          "contact_above_sleeve_centre_deg": 15.3
+        },
+        {
+          "dx_mm": 1.0,
+          "result": "lead-in",
+          "first_contact_deg": 13,
+          "contact_above_sleeve_centre_deg": 15.2
+        },
+        {
+          "dx_mm": 1.1,
+          "result": "lead-in",
+          "first_contact_deg": 14,
+          "contact_above_sleeve_centre_deg": 15.2
+        },
+        {
+          "dx_mm": 1.2,
+          "result": "lead-in",
+          "first_contact_deg": 15,
+          "contact_above_sleeve_centre_deg": 15.2
+        },
+        {
+          "dx_mm": 1.3,
+          "result": "lead-in",
+          "first_contact_deg": 16,
+          "contact_above_sleeve_centre_deg": 15.1
+        },
+        {
+          "dx_mm": 1.4,
+          "result": "lead-in",
+          "first_contact_deg": 17,
+          "contact_above_sleeve_centre_deg": 15.0
+        },
+        {
+          "dx_mm": 1.5,
+          "result": "lead-in",
+          "first_contact_deg": 17,
+          "contact_above_sleeve_centre_deg": 14.9
+        },
+        {
+          "dx_mm": 1.6,
+          "result": "lead-in",
+          "first_contact_deg": 18,
+          "contact_above_sleeve_centre_deg": 15.7
+        },
+        {
+          "dx_mm": 1.7,
+          "result": "lead-in",
+          "first_contact_deg": 19,
+          "contact_above_sleeve_centre_deg": 20.5
+        },
+        {
+          "dx_mm": 1.8,
+          "result": "lead-in",
+          "first_contact_deg": 20,
+          "contact_above_sleeve_centre_deg": 25.3
+        },
+        {
+          "dx_mm": 1.9,
+          "result": "lead-in",
+          "first_contact_deg": 20,
+          "contact_above_sleeve_centre_deg": 29.6
+        },
+        {
+          "dx_mm": 2.0,
+          "result": "lead-in",
+          "first_contact_deg": 20,
+          "contact_above_sleeve_centre_deg": 32.6
+        },
+        {
+          "dx_mm": 2.1,
+          "result": "lead-in",
+          "first_contact_deg": 21,
+          "contact_above_sleeve_centre_deg": 38.7
+        },
+        {
+          "dx_mm": 2.2,
+          "result": "lead-in",
+          "first_contact_deg": 21,
+          "contact_above_sleeve_centre_deg": 41.3
+        },
+        {
+          "dx_mm": 2.3,
+          "result": "lead-in",
+          "first_contact_deg": 21,
+          "contact_above_sleeve_centre_deg": 43.5
+        },
+        {
+          "dx_mm": 2.4,
+          "result": "stops",
+          "first_contact_deg": 21,
+          "contact_above_sleeve_centre_deg": 45.5
+        },
+        {
+          "dx_mm": 2.5,
+          "result": "stops",
+          "first_contact_deg": 21,
+          "contact_above_sleeve_centre_deg": 47.3
+        },
+        {
+          "dx_mm": 2.6,
+          "result": "stops",
+          "first_contact_deg": 22,
+          "contact_above_sleeve_centre_deg": 55.2
+        },
+        {
+          "dx_mm": 2.7,
+          "result": "stops",
+          "first_contact_deg": 22,
+          "contact_above_sleeve_centre_deg": 57.0
+        },
+        {
+          "dx_mm": 2.8,
+          "result": "stops",
+          "first_contact_deg": 22,
+          "contact_above_sleeve_centre_deg": 58.6
+        },
+        {
+          "dx_mm": 2.9,
+          "result": "stops",
+          "first_contact_deg": 22,
+          "contact_above_sleeve_centre_deg": 60.3
+        },
+        {
+          "dx_mm": 3.0,
+          "result": "stops",
+          "first_contact_deg": 22,
+          "contact_above_sleeve_centre_deg": 61.8
+        }
+      ],
+      "free_to_mm": 0.6,
+      "lead_in_to_mm": 2.3
+    }
+  ],
+  "note": "Minimum distance between parts that are not in contact by design (gap > 0.0001 mm). Under 0.3 mm an FDM print can close the gap. Moving parts at 2 deg steps."
+}

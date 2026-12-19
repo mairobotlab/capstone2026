@@ -1,0 +1,202 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "trimesh_version": "5.1.0",
+  "scope": "Read-only STL topology checks; no exported file changed. Default result and existing 1e-5 mm vertex matching policy distinguished.",
+  "default_all_pass": false,
+  "in_memory_5dp_merge_all_pass": true,
+  "manufacturing_release": false,
+  "rows": [
+    {
+      "part": "ABDOMEN_gate_flap",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "ABDOMEN_gate_hinge",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "ABDOMEN_lidar_top_plate",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "ABDOMEN_lower_L",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "ABDOMEN_lower_R",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "ABDOMEN_motor_cap_-1",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "ABDOMEN_motor_cap_1",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "ABDOMEN_upper_base",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "CHEST_direct_hook",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "CHEST_lidar_top_plate",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "CHEST_lower_L",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "CHEST_lower_R",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "CHEST_motor_cap_-1",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "CHEST_motor_cap_1",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "CHEST_upper_base",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "HEAD_direct_hook",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "HEAD_gate_flap",
+      "trimesh_default_pass": false,
+      "boundary_edges": 8,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 9.999999974752427e-07,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "HEAD_gate_hinge",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "HEAD_lidar_top_plate",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "HEAD_lower_L",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "HEAD_lower_R",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "HEAD_motor_cap_-1",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "HEAD_motor_cap_1",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    },
+    {
+      "part": "HEAD_upper_base",
+      "trimesh_default_pass": true,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "max_separation_of_vertices_sharing_rounded_5dp_key_mm": 0.0,
+      "in_memory_5dp_vertex_merge_pass": true
+    }
+  ]
+}

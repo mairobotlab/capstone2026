@@ -1,0 +1,85 @@
+# MASCOT robot driver calibration. Applies to every robot; add a section named after one
+# robot's namespace (e.g. /head/robot_driver) to override a single robot.
+# Pins are BCM numbers from hardware/wiring/Wiring-Assembly.html. "left"/"right" are the robot's
+# own sides when driving forward: left = wiring "motor R" (MDD3A M2), right = wiring "motor L" (M1).
+/**/robot_driver:
+  ros__parameters:
+    control_rate: 50.0
+    cmd_timeout: 0.5
+    pwm_frequency: 1000
+
+    # Set at bring-up (software/ros2/README.md, "Bring-up"): a positive wheel_duty must turn that
+    # wheel forward and make its joint_states position increase.
+    left.motor_invert: false
+    right.motor_invert: false
+    left.encoder_invert: false
+    right.encoder_invert: false
+    encoder_counts_per_rev: 1050.0     # 7 PPR x 150:1 assumed; measure: turn a wheel 10 times by hand
+
+    # Servo pulse widths (us) at closed/open. Start near 1500 and step carefully:
+    # the gate and hook hit hard stops.
+    gate.pulse_closed_us: 1500.0       # gate 0 deg (closed)
+    gate.pulse_open_us: 2500.0         # gate 90 deg (open)
+    hook.pulse_locked_us: 1500.0       # hook 0 deg (locked)
+    hook.pulse_open_us: 2333.0         # hook 75 deg (open)
+
+    # GY-521 (MPU-6050), I2C bus 1 (pins 3 SDA, 5 SCL), 3V3 shared with pin 1, GND pin 6.
+    # Tape it flat with the board's X arrow pointing forward (chip axes = base_link axes).
+    imu.enabled: true
+    imu.bus: 1
+    imu.address: 0x68
+    imu.rate: 100.0
+    imu.bias_seconds: 1.0              # robot must stand still for this long after start-up
+
+    # Camera tilt: the CAD value (17 deg) comes from mascot_base. Set camera_pitch_deg here only
+    # from a measurement of this robot's mount.
+    laser_yaw_deg: 0.0                 # C1 zero direction vs base_link x
+
+    # Hook servo potentiometer (HEAD and CHEST): ADS1115 at 0x48 on I2C bus 1 (with the IMU).
+    # The servo's pot wiper and its supply, each through a 10k/10k divider, to AIN0 and AIN1.
+    # Calibrate with the hook free (nothing docked): command 0, read hook/pot_raw, enter it
+    # as at_locked; command 75, enter at_open. Then check (README, "Bring-up"): docking
+    # latches only when the reading, its noise and hook_bound_deg say closed.
+    hook.pot: true
+    hook.pot_at_locked: 0.5
+    hook.pot_at_open: 0.75
+
+    # From `ros2 run mascot_skills calibrate` (README, "Bring-up"), per robot: put these in a
+    # section of their own (/head/robot_driver etc.). Nominal until then.
+    # gyro_scale: 0.0
+    # wheel_radius_left: 0.030
+    # wheel_radius_right: 0.030
+
+/head/robot_driver:
+  ros__parameters:
+    left.motor_invert: false
+    right.motor_invert: true
+    left.encoder_invert: false
+    right.encoder_invert: true
+    gate.pulse_closed_us: 2400.0
+    gate.pulse_open_us: 1500.0
+    hook.pulse_locked_us: 2500.0
+    hook.pulse_open_us: 1500.0
+
+/abdomen/robot_driver:
+  ros__parameters:
+    left.enc_a: 5                     # A: encoder harnesses crossed (left wheel reads on GPIO 5/6)
+    right.enc_a: 16
+    left.motor_invert: false
+    right.motor_invert: true
+    left.encoder_invert: false
+    right.encoder_invert: true
+    gate.pulse_closed_us: 2400.0      # verified on A 2026-12-12
+    gate.pulse_open_us: 1500.0
+
+/chest/robot_driver:
+  ros__parameters:
+    left.enc_a: 5                     # C: encoder harnesses crossed, like A
+    right.enc_a: 16
+    left.motor_invert: false
+    right.motor_invert: false
+    left.encoder_invert: false
+    right.encoder_invert: true
+    imu.enabled: false                # C's MPU-6050 does not answer (holds the I2C bus): 2026-12-12
+    hook.pulse_locked_us: 2500.0      # verified on C 2026-12-13
+    hook.pulse_open_us: 1650.0        # safe open (1500 over-extended)

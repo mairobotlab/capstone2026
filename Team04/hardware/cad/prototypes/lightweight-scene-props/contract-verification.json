@@ -1,0 +1,899 @@
+{
+  "generator_sha256": "17ea5b519c36716220515d6bf87a31b9354efa71d63526daf057919d40d38b4a",
+  "source_files_sha256": {
+    "software/simulation/source/mascot_sim.py": "7778d25a7a36b7a54070227e4973db59b50f6cc294d5f71362dc7aaa93739ab9",
+    "software/ros2/src/mascot_perception/mascot_perception/boxes.py": "b32202fd517a93a59d7754edea22dda63b4b73d88e412cfa4c583fb715b938a7",
+    "software/ros2/src/mascot_skills/mascot_skills/load.py": "6bd522c17fc458d22ba35fa2039666771216e6c79c50ebb4d0bf7e5ef7515ec4",
+    "software/ros2/src/mascot_skills/mascot_skills/unload.py": "37c598df9e800bf6dcce8174a1fb56c47dfe1a927eba20bf8b68ad76f8073204",
+    "software/simulation/docs/Box-Spec-KO.md": "d0788deed2a72091e03c9e3da31871c579918fff23d96b22db8f2bba8a8de258",
+    "hardware/cad/source/audit_r36.py": "2efae698db89affb332d76bab36be148884c22d027aa3007e075758ea9f77b95",
+    "hardware/cad/prototypes/arrival-fit-candidate/model-index.json": "91ede71fe9521a4c843d312ddea3fc5f481665b3cf9794f74bfa9de27f2b001e",
+    "hardware/cad/prototypes/arrival-fit-candidate/combined-verification.json": "14cfe35fbf77fb7221fbb6da9bae4101a3719b08c252a55b2778de1835d458d5",
+    "hardware/cad/prototypes/arrival-fit-candidate/baseline-cache-provenance.json": "6c46e1667fe1b1161b0672793802af66b9c139e290c4a47d7b785867838847d2",
+    "hardware/cad/prototypes/arrival-fit-candidate/manifest.json": "5ef95e19559193ce622bd8aa0c47e5231125293bb69eb8e33586bfab09fa0a65",
+    "hardware/cad/prototypes/arrival-fit-candidate/MASCOT_ARRIVAL_CANDIDATE.step.gz": "1984f3c44d6a018b04cdaaf4b452405093b820a3dc8076f605d6b80a55b2097e",
+    "hardware/cad/prototypes/lightweight-scene-props/manifest.json": "580ed6e3bcf83a7a68432968e15cb88ec09a79df5c56c4a4a66367f5dc39e882",
+    "hardware/cad/cache/HEAD_gate_OEM_centre_screw.brep": "d9a6070e2baba59629b77cbeb1e483d4789ae56c561e4636fbdc72d7fb9b6fe0",
+    "hardware/cad/cache/HEAD_gate_OEM_wheel.brep": "1242da985c92d5d685ef7ab3955d95b7bc903ccad0602db04f1fa984e46a4910",
+    "hardware/cad/cache/HEAD_gate_horn_bolt_M3x12_-8.brep": "42de4fd590485e8d31236ac79e774179d7f3966db9f5f1fa59168b45f8179bb4",
+    "hardware/cad/cache/HEAD_gate_horn_thin_nut_-8.brep": "287cd7de88de878980c756ef26950fb4d41f5751f9a8d6df84a68652eba5bdb6",
+    "hardware/cad/cache/HEAD_gate_horn_bolt_M3x12_8.brep": "c165d0c62a95565d8626e5b44fce5d6d36221e1b2d3e7fa94439bd45fc9921c7",
+    "hardware/cad/cache/HEAD_gate_horn_thin_nut_8.brep": "c3da95bd2234452fed09962c153fabcb1e22bb184e9a4804added5da4fb62047",
+    "hardware/cad/cache/HEAD_gate_flap.brep": "0dcdd7a525d972f1aed2174a84760c6b3a351bc22ac58860499bf93c2c526183",
+    "hardware/cad/cache/HEAD_gate_hinge.brep": "33a2a3ff1752d1890498b4a23edd338dbfd7ecc05da137c6426875c33a43c58a",
+    "hardware/cad/cache/HEAD_gate_joint_M3x8_csk_35.5_44.brep": "233925f54d57424ab4e08d1caf17e8e3777c1ab5f75021480a6873c2daff6b4d",
+    "hardware/cad/cache/HEAD_gate_joint_nut_35.5_44.brep": "3fc6b3ac350e4add98a0cbcef8fb6dc99be67183429d78c7aaca930bef3b35b4",
+    "hardware/cad/cache/HEAD_gate_joint_M3x8_csk_35.5_52.brep": "580b97aa6061c7488259d9b7760651669f73b46171d5b8f12f67918bfa6bedbb",
+    "hardware/cad/cache/HEAD_gate_joint_nut_35.5_52.brep": "b7af3d4dbd770720687bf1a5780437972c9da62612d7dd65c8aee061de561faf",
+    "hardware/cad/cache/HEAD_gate_joint_M3x8_csk_-35.5_44.brep": "d8ee702bf0399f4ab3aa5c05b167f5c7512d7a58897597b16c6681c450681184",
+    "hardware/cad/cache/HEAD_gate_joint_nut_-35.5_44.brep": "6716cab72eb04eb7e6ae96f817050e4f0ae8e7689f7bc645db4374ad9651509e",
+    "hardware/cad/cache/HEAD_gate_joint_M3x8_csk_-35.5_52.brep": "24774bcd536c8e6e1310a63ceb9738a247c742b4fb2d9aa918aaf1c3b2c5546e",
+    "hardware/cad/cache/HEAD_gate_joint_nut_-35.5_52.brep": "e7a63cdf8682674a282c12c0b94bfcd6c26936b76a93554e8482de2ae3b3204c",
+    "hardware/cad/cache/ABDOMEN_gate_OEM_centre_screw.brep": "e38fb32f72c7478a4d2f481d782ac3f0a6888602f320e84ce93bfca034388169",
+    "hardware/cad/cache/ABDOMEN_gate_OEM_wheel.brep": "3f2be40720c9d29acd18721a999ea3ee719e62483b97f5d3553b12787aa7b252",
+    "hardware/cad/cache/ABDOMEN_gate_horn_bolt_M3x12_-8.brep": "9f9e38c588f01175692c555e456c8082fb0ad0cecf07546be28a56ce6f95cad4",
+    "hardware/cad/cache/ABDOMEN_gate_horn_thin_nut_-8.brep": "d35a2e846e2fd1d9b35b4af19d64e6fc5a8dc8cc6e5da0963c0e414c0a6c6b21",
+    "hardware/cad/cache/ABDOMEN_gate_horn_bolt_M3x12_8.brep": "743ddc9ef05b00b00df8c8b8561a170bbf210a850d02be415e31ad088128caed",
+    "hardware/cad/cache/ABDOMEN_gate_horn_thin_nut_8.brep": "116f605b239ab624608f8e2246ede433bd0445ce2fe3aa4addcf47b6be3a43d3",
+    "hardware/cad/cache/ABDOMEN_gate_flap.brep": "b12df77f07607db3ba1e77148ffd1897c9ea1e31118aef7cbe371c900bfff2bc",
+    "hardware/cad/cache/ABDOMEN_gate_hinge.brep": "40a7bd0bb2900bbce720136c1b9ed26eaae04ea84edece75ec7456a719bca314",
+    "hardware/cad/cache/ABDOMEN_gate_joint_M3x8_csk_35.5_44.brep": "237f6de673244de49241aae118cea580503cd90bd19e5565e40d47f72ad462f9",
+    "hardware/cad/cache/ABDOMEN_gate_joint_nut_35.5_44.brep": "d3f47ba263febf4d1d4213fe655bc92e3b4e959cb0f5593a282d41dc49f3db1f",
+    "hardware/cad/cache/ABDOMEN_gate_joint_M3x8_csk_35.5_52.brep": "37d623dae774f7d440f8d3798c6ca82e35127f9f4d61eb9fdfe18b5cc3799c30",
+    "hardware/cad/cache/ABDOMEN_gate_joint_nut_35.5_52.brep": "a71bd28198b275f6e97b0668dcd1b909d38cf0e6442c2c20dba3ab0fab35cb9a",
+    "hardware/cad/cache/ABDOMEN_gate_joint_M3x8_csk_-35.5_44.brep": "3954e6d5678ea96081973b6908482643be19317c85d31e398fef6ae2bea512f6",
+    "hardware/cad/cache/ABDOMEN_gate_joint_nut_-35.5_44.brep": "f314bc0146b59b87d5710943b93b15acd6eea406372106b00594771d7da44fd5",
+    "hardware/cad/cache/ABDOMEN_gate_joint_M3x8_csk_-35.5_52.brep": "eae5dd20d733f98b8ec5cd13f7eb890a493359934f483a152cac9638f7bebba7",
+    "hardware/cad/cache/ABDOMEN_gate_joint_nut_-35.5_52.brep": "962634f9e059b2a270984be12f3d45b074a042677f77495d0ec7d251f68fe936",
+    "hardware/cad/source/build_lightweight_scene_props.py": "34c9ca9175ff886f94afedf300083d51f16e91e59b28eeb8a95e1cd747655650",
+    "hardware/cad/source/cadlib.py": "c2f7ca3f78e049b4b476e7d1b9c07c217901a920d01ab5cb84fd0abb59c1f66f",
+    "hardware/cad/prototypes/lightweight-scene-props/brep/cargo_tier1_assembled.brep": "7145e16bb9272c8cbb606270bdcde5a44fba0bb45082db660ac8f73b83d8f639",
+    "hardware/cad/prototypes/lightweight-scene-props/brep/cargo_tier2_assembled.brep": "04970c20f5b7b030a3c5431c2c974f033cfd833b961aef1059b626ee9906f00f",
+    "hardware/cad/prototypes/lightweight-scene-props/brep/cargo_tier3_assembled.brep": "87a20191e871bec549071a5e263ea47c306a58b80b742b57894c8c2ea846ff6d",
+    "hardware/cad/prototypes/lightweight-scene-props/brep/landmark_assembled.brep": "8e717422729f446a15bd866033f316312f80121da25134bab1d2f34248b1b925"
+  },
+  "candidate_step_sha256": "d3d4154abb01fe05ee852e191a2fef83c608b6d9613e0a5d48fcaf763e18a6cf",
+  "source_config_literal_reads": {
+    "BOX_SIZES_m": {
+      "1": [
+        0.11,
+        0.05,
+        0.05
+      ],
+      "2": [
+        0.215,
+        0.05,
+        0.05
+      ],
+      "3": [
+        0.32,
+        0.05,
+        0.05
+      ]
+    },
+    "TOWER_SIZE_m": [
+      0.05,
+      0.05,
+      0.15
+    ],
+    "PALETTE_RGBA": {
+      "tier1": [
+        0.8,
+        0.08,
+        0.08,
+        1
+      ],
+      "tier2": [
+        0.95,
+        0.8,
+        0.08,
+        1
+      ],
+      "tier3": [
+        0.08,
+        0.25,
+        0.8,
+        1
+      ],
+      "tower": [
+        0.1,
+        0.55,
+        0.2,
+        1
+      ]
+    },
+    "perception_lengths_m": {
+      "tier1": 0.11,
+      "tier2": 0.215,
+      "tier3": 0.32,
+      "tower": 0.15
+    },
+    "perception_width_m": 0.05,
+    "load_skill_lengths_m": {
+      "1": 0.11,
+      "2": 0.215,
+      "3": 0.32
+    }
+  },
+  "property_checks": [
+    {
+      "name": "cargo_tier1",
+      "tier": 1,
+      "outer_dimensions_mm": [
+        50.0,
+        50.0,
+        110.0
+      ],
+      "color": "red",
+      "assembled_material_valid_single_solid": true,
+      "outside_envelope_mm3": 0.0,
+      "outer_skin_probe_thickness_mm": 0.01,
+      "missing_required_outer_skin_mm3": 0.0,
+      "declared_base_recess_exceptions_mm": [],
+      "measured_mass_g": null,
+      "maximum_qualified_mass_g": null,
+      "lying_envelope_for_robot_check_mm": [
+        110.0,
+        50,
+        50
+      ]
+    },
+    {
+      "name": "cargo_tier2",
+      "tier": 2,
+      "outer_dimensions_mm": [
+        50.0,
+        50.0,
+        215.0
+      ],
+      "color": "yellow",
+      "assembled_material_valid_single_solid": true,
+      "outside_envelope_mm3": 0.0,
+      "outer_skin_probe_thickness_mm": 0.01,
+      "missing_required_outer_skin_mm3": 0.0,
+      "declared_base_recess_exceptions_mm": [],
+      "measured_mass_g": null,
+      "maximum_qualified_mass_g": null,
+      "lying_envelope_for_robot_check_mm": [
+        215.0,
+        50,
+        50
+      ]
+    },
+    {
+      "name": "cargo_tier3",
+      "tier": 3,
+      "outer_dimensions_mm": [
+        50.0,
+        50.0,
+        320.0
+      ],
+      "color": "blue",
+      "assembled_material_valid_single_solid": true,
+      "outside_envelope_mm3": 0.0,
+      "outer_skin_probe_thickness_mm": 0.01,
+      "missing_required_outer_skin_mm3": 0.0,
+      "declared_base_recess_exceptions_mm": [],
+      "measured_mass_g": null,
+      "maximum_qualified_mass_g": null,
+      "lying_envelope_for_robot_check_mm": [
+        320.0,
+        50,
+        50
+      ]
+    },
+    {
+      "name": "landmark",
+      "tier": null,
+      "outer_dimensions_mm": [
+        50.0,
+        50.0,
+        150.0
+      ],
+      "color": "green",
+      "assembled_material_valid_single_solid": true,
+      "outside_envelope_mm3": 0.0,
+      "outer_skin_probe_thickness_mm": 0.01,
+      "missing_required_outer_skin_mm3": 0.0,
+      "declared_base_recess_exceptions_mm": [
+        [
+          5,
+          5,
+          0,
+          17,
+          17,
+          1
+        ],
+        [
+          5,
+          33,
+          0,
+          17,
+          45,
+          1
+        ],
+        [
+          33,
+          5,
+          0,
+          45,
+          17,
+          1
+        ],
+        [
+          33,
+          33,
+          0,
+          45,
+          45,
+          1
+        ]
+      ],
+      "measured_mass_g": null,
+      "maximum_qualified_mass_g": null,
+      "lying_envelope_for_robot_check_mm": null
+    }
+  ],
+  "robot_configuration_checks": [
+    {
+      "configuration": "H-C-A",
+      "closed_gate_inner_x_mm": {
+        "HEAD": 43.0,
+        "ABDOMEN": 428.5
+      },
+      "available_length_mm": 385.5,
+      "aligned_capacity_cases": [
+        {
+          "tiers": [
+            1
+          ],
+          "filled_conservative_span_mm": 110.0,
+          "nominal_length_margin_mm": 275.5,
+          "length_capacity_accepts": true,
+          "static_closed_pose_accepts": true,
+          "physical_intersections": [],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 413,
+          "exact_geometry_candidates": [],
+          "clear": true
+        },
+        {
+          "tiers": [
+            2
+          ],
+          "filled_conservative_span_mm": 215.0,
+          "nominal_length_margin_mm": 170.5,
+          "length_capacity_accepts": true,
+          "static_closed_pose_accepts": true,
+          "physical_intersections": [],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 413,
+          "exact_geometry_candidates": [],
+          "clear": true
+        },
+        {
+          "tiers": [
+            3
+          ],
+          "filled_conservative_span_mm": 320.0,
+          "nominal_length_margin_mm": 65.5,
+          "length_capacity_accepts": true,
+          "static_closed_pose_accepts": true,
+          "physical_intersections": [],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 413,
+          "exact_geometry_candidates": [],
+          "clear": true
+        },
+        {
+          "tiers": [
+            1,
+            1
+          ],
+          "filled_conservative_span_mm": 220.0,
+          "nominal_length_margin_mm": 165.5,
+          "length_capacity_accepts": true,
+          "static_closed_pose_accepts": true,
+          "physical_intersections": [],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 413,
+          "exact_geometry_candidates": [],
+          "clear": true
+        },
+        {
+          "tiers": [
+            1,
+            1,
+            1
+          ],
+          "filled_conservative_span_mm": 330.0,
+          "nominal_length_margin_mm": 55.5,
+          "length_capacity_accepts": true,
+          "static_closed_pose_accepts": true,
+          "physical_intersections": [],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 413,
+          "exact_geometry_candidates": [],
+          "clear": true
+        },
+        {
+          "tiers": [
+            2,
+            1
+          ],
+          "filled_conservative_span_mm": 325.0,
+          "nominal_length_margin_mm": 60.5,
+          "length_capacity_accepts": true,
+          "static_closed_pose_accepts": true,
+          "physical_intersections": [],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 413,
+          "exact_geometry_candidates": [],
+          "clear": true
+        },
+        {
+          "tiers": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "filled_conservative_span_mm": 440.0,
+          "nominal_length_margin_mm": -54.5,
+          "length_capacity_accepts": false,
+          "static_closed_pose_accepts": false,
+          "physical_intersections": [
+            {
+              "part": "HEAD_gate_flap",
+              "volume_mm3": 3150.0000199999995
+            },
+            {
+              "part": "HEAD_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            },
+            {
+              "part": "ABDOMEN_gate_flap",
+              "volume_mm3": 6450.0
+            },
+            {
+              "part": "ABDOMEN_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            }
+          ],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 413,
+          "exact_geometry_candidates": [
+            "HEAD_gate_flap",
+            "HEAD_gate_hinge",
+            "ABDOMEN_gate_flap",
+            "ABDOMEN_gate_hinge"
+          ],
+          "clear": false
+        },
+        {
+          "tiers": [
+            2,
+            2
+          ],
+          "filled_conservative_span_mm": 430.0,
+          "nominal_length_margin_mm": -44.5,
+          "length_capacity_accepts": false,
+          "static_closed_pose_accepts": false,
+          "physical_intersections": [
+            {
+              "part": "HEAD_gate_flap",
+              "volume_mm3": 3150.0000199999995
+            },
+            {
+              "part": "HEAD_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            },
+            {
+              "part": "ABDOMEN_gate_flap",
+              "volume_mm3": 6450.0
+            },
+            {
+              "part": "ABDOMEN_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            }
+          ],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 413,
+          "exact_geometry_candidates": [
+            "HEAD_gate_flap",
+            "HEAD_gate_hinge",
+            "ABDOMEN_gate_flap",
+            "ABDOMEN_gate_hinge"
+          ],
+          "clear": false
+        },
+        {
+          "tiers": [
+            2,
+            1,
+            1
+          ],
+          "filled_conservative_span_mm": 435.0,
+          "nominal_length_margin_mm": -49.5,
+          "length_capacity_accepts": false,
+          "static_closed_pose_accepts": false,
+          "physical_intersections": [
+            {
+              "part": "HEAD_gate_flap",
+              "volume_mm3": 3150.0000199999995
+            },
+            {
+              "part": "HEAD_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            },
+            {
+              "part": "ABDOMEN_gate_flap",
+              "volume_mm3": 6450.0
+            },
+            {
+              "part": "ABDOMEN_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            }
+          ],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 413,
+          "exact_geometry_candidates": [
+            "HEAD_gate_flap",
+            "HEAD_gate_hinge",
+            "ABDOMEN_gate_flap",
+            "ABDOMEN_gate_hinge"
+          ],
+          "clear": false
+        },
+        {
+          "tiers": [
+            3,
+            1
+          ],
+          "filled_conservative_span_mm": 430.0,
+          "nominal_length_margin_mm": -44.5,
+          "length_capacity_accepts": false,
+          "static_closed_pose_accepts": false,
+          "physical_intersections": [
+            {
+              "part": "HEAD_gate_flap",
+              "volume_mm3": 3150.0000199999995
+            },
+            {
+              "part": "HEAD_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            },
+            {
+              "part": "ABDOMEN_gate_flap",
+              "volume_mm3": 6450.0
+            },
+            {
+              "part": "ABDOMEN_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            }
+          ],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 413,
+          "exact_geometry_candidates": [
+            "HEAD_gate_flap",
+            "HEAD_gate_hinge",
+            "ABDOMEN_gate_flap",
+            "ABDOMEN_gate_hinge"
+          ],
+          "clear": false
+        }
+      ],
+      "continuous_x_translation_envelope_mm": [
+        -320.0,
+        -25.0,
+        0.0,
+        748.5,
+        25.0,
+        50.0
+      ],
+      "legacy_gate_omitted_corridor": {
+        "physical_intersections": [],
+        "design_reserve_intersections": [],
+        "unresolved_surface_contacts": [],
+        "broad_phase_part_count": 381,
+        "exact_geometry_candidates": [],
+        "clear": true
+      },
+      "actual_gates_fully_open_static_corridor": {
+        "physical_intersections": [],
+        "design_reserve_intersections": [],
+        "unresolved_surface_contacts": [],
+        "broad_phase_part_count": 413,
+        "exact_geometry_candidates": [
+          "HEAD_gate_hinge",
+          "ABDOMEN_gate_hinge"
+        ],
+        "clear": true
+      },
+      "open_pose_deg": {
+        "HEAD": 90,
+        "ABDOMEN": -90
+      }
+    },
+    {
+      "configuration": "H-A",
+      "closed_gate_inner_x_mm": {
+        "HEAD": 43.0,
+        "ABDOMEN": 278.5
+      },
+      "available_length_mm": 235.5,
+      "aligned_capacity_cases": [
+        {
+          "tiers": [
+            1
+          ],
+          "filled_conservative_span_mm": 110.0,
+          "nominal_length_margin_mm": 125.5,
+          "length_capacity_accepts": true,
+          "static_closed_pose_accepts": true,
+          "physical_intersections": [],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 284,
+          "exact_geometry_candidates": [],
+          "clear": true
+        },
+        {
+          "tiers": [
+            2
+          ],
+          "filled_conservative_span_mm": 215.0,
+          "nominal_length_margin_mm": 20.5,
+          "length_capacity_accepts": true,
+          "static_closed_pose_accepts": true,
+          "physical_intersections": [],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 284,
+          "exact_geometry_candidates": [],
+          "clear": true
+        },
+        {
+          "tiers": [
+            3
+          ],
+          "filled_conservative_span_mm": 320.0,
+          "nominal_length_margin_mm": -84.5,
+          "length_capacity_accepts": false,
+          "static_closed_pose_accepts": false,
+          "physical_intersections": [
+            {
+              "part": "HEAD_gate_flap",
+              "volume_mm3": 3150.0000199999995
+            },
+            {
+              "part": "HEAD_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            },
+            {
+              "part": "ABDOMEN_gate_flap",
+              "volume_mm3": 6450.0
+            },
+            {
+              "part": "ABDOMEN_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            }
+          ],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 284,
+          "exact_geometry_candidates": [
+            "HEAD_gate_flap",
+            "HEAD_gate_hinge",
+            "ABDOMEN_gate_flap",
+            "ABDOMEN_gate_hinge"
+          ],
+          "clear": false
+        },
+        {
+          "tiers": [
+            1,
+            1
+          ],
+          "filled_conservative_span_mm": 220.0,
+          "nominal_length_margin_mm": 15.5,
+          "length_capacity_accepts": true,
+          "static_closed_pose_accepts": true,
+          "physical_intersections": [],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 284,
+          "exact_geometry_candidates": [],
+          "clear": true
+        },
+        {
+          "tiers": [
+            1,
+            1,
+            1
+          ],
+          "filled_conservative_span_mm": 330.0,
+          "nominal_length_margin_mm": -94.5,
+          "length_capacity_accepts": false,
+          "static_closed_pose_accepts": false,
+          "physical_intersections": [
+            {
+              "part": "HEAD_gate_flap",
+              "volume_mm3": 3150.0000199999995
+            },
+            {
+              "part": "HEAD_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            },
+            {
+              "part": "ABDOMEN_gate_flap",
+              "volume_mm3": 6450.0
+            },
+            {
+              "part": "ABDOMEN_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            }
+          ],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 284,
+          "exact_geometry_candidates": [
+            "HEAD_gate_flap",
+            "HEAD_gate_hinge",
+            "ABDOMEN_gate_flap",
+            "ABDOMEN_gate_hinge"
+          ],
+          "clear": false
+        },
+        {
+          "tiers": [
+            2,
+            1
+          ],
+          "filled_conservative_span_mm": 325.0,
+          "nominal_length_margin_mm": -89.5,
+          "length_capacity_accepts": false,
+          "static_closed_pose_accepts": false,
+          "physical_intersections": [
+            {
+              "part": "HEAD_gate_flap",
+              "volume_mm3": 3150.0000199999995
+            },
+            {
+              "part": "HEAD_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            },
+            {
+              "part": "ABDOMEN_gate_flap",
+              "volume_mm3": 6450.0
+            },
+            {
+              "part": "ABDOMEN_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            }
+          ],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 284,
+          "exact_geometry_candidates": [
+            "HEAD_gate_flap",
+            "HEAD_gate_hinge",
+            "ABDOMEN_gate_flap",
+            "ABDOMEN_gate_hinge"
+          ],
+          "clear": false
+        },
+        {
+          "tiers": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "filled_conservative_span_mm": 440.0,
+          "nominal_length_margin_mm": -204.5,
+          "length_capacity_accepts": false,
+          "static_closed_pose_accepts": false,
+          "physical_intersections": [
+            {
+              "part": "HEAD_gate_flap",
+              "volume_mm3": 3150.0000199999995
+            },
+            {
+              "part": "HEAD_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            },
+            {
+              "part": "ABDOMEN_gate_flap",
+              "volume_mm3": 6450.0
+            },
+            {
+              "part": "ABDOMEN_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            }
+          ],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 284,
+          "exact_geometry_candidates": [
+            "HEAD_gate_flap",
+            "HEAD_gate_hinge",
+            "ABDOMEN_gate_flap",
+            "ABDOMEN_gate_hinge"
+          ],
+          "clear": false
+        },
+        {
+          "tiers": [
+            2,
+            2
+          ],
+          "filled_conservative_span_mm": 430.0,
+          "nominal_length_margin_mm": -194.5,
+          "length_capacity_accepts": false,
+          "static_closed_pose_accepts": false,
+          "physical_intersections": [
+            {
+              "part": "HEAD_gate_flap",
+              "volume_mm3": 3150.0000199999995
+            },
+            {
+              "part": "HEAD_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            },
+            {
+              "part": "ABDOMEN_gate_flap",
+              "volume_mm3": 6450.0
+            },
+            {
+              "part": "ABDOMEN_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            }
+          ],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 284,
+          "exact_geometry_candidates": [
+            "HEAD_gate_flap",
+            "HEAD_gate_hinge",
+            "ABDOMEN_gate_flap",
+            "ABDOMEN_gate_hinge"
+          ],
+          "clear": false
+        },
+        {
+          "tiers": [
+            2,
+            1,
+            1
+          ],
+          "filled_conservative_span_mm": 435.0,
+          "nominal_length_margin_mm": -199.5,
+          "length_capacity_accepts": false,
+          "static_closed_pose_accepts": false,
+          "physical_intersections": [
+            {
+              "part": "HEAD_gate_flap",
+              "volume_mm3": 3150.0000199999995
+            },
+            {
+              "part": "HEAD_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            },
+            {
+              "part": "ABDOMEN_gate_flap",
+              "volume_mm3": 6450.0
+            },
+            {
+              "part": "ABDOMEN_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            }
+          ],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 284,
+          "exact_geometry_candidates": [
+            "HEAD_gate_flap",
+            "HEAD_gate_hinge",
+            "ABDOMEN_gate_flap",
+            "ABDOMEN_gate_hinge"
+          ],
+          "clear": false
+        },
+        {
+          "tiers": [
+            3,
+            1
+          ],
+          "filled_conservative_span_mm": 430.0,
+          "nominal_length_margin_mm": -194.5,
+          "length_capacity_accepts": false,
+          "static_closed_pose_accepts": false,
+          "physical_intersections": [
+            {
+              "part": "HEAD_gate_flap",
+              "volume_mm3": 3150.0000199999995
+            },
+            {
+              "part": "HEAD_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            },
+            {
+              "part": "ABDOMEN_gate_flap",
+              "volume_mm3": 6450.0
+            },
+            {
+              "part": "ABDOMEN_gate_hinge",
+              "volume_mm3": 2499.9999999999995
+            }
+          ],
+          "design_reserve_intersections": [],
+          "unresolved_surface_contacts": [],
+          "broad_phase_part_count": 284,
+          "exact_geometry_candidates": [
+            "HEAD_gate_flap",
+            "HEAD_gate_hinge",
+            "ABDOMEN_gate_flap",
+            "ABDOMEN_gate_hinge"
+          ],
+          "clear": false
+        }
+      ],
+      "continuous_x_translation_envelope_mm": [
+        -320.0,
+        -25.0,
+        0.0,
+        598.5,
+        25.0,
+        50.0
+      ],
+      "legacy_gate_omitted_corridor": {
+        "physical_intersections": [],
+        "design_reserve_intersections": [],
+        "unresolved_surface_contacts": [],
+        "broad_phase_part_count": 252,
+        "exact_geometry_candidates": [],
+        "clear": true
+      },
+      "actual_gates_fully_open_static_corridor": {
+        "physical_intersections": [],
+        "design_reserve_intersections": [],
+        "unresolved_surface_contacts": [],
+        "broad_phase_part_count": 284,
+        "exact_geometry_candidates": [
+          "HEAD_gate_hinge",
+          "ABDOMEN_gate_hinge"
+        ],
+        "clear": true
+      },
+      "open_pose_deg": {
+        "HEAD": 90,
+        "ABDOMEN": -90
+      }
+    }
+  ],
+  "pass_nominal_prop_and_aligned_static_contract": true,
+  "physical_fit_pass": false,
+  "manufacturing_release": false,
+  "measured_mass_g": null,
+  "maximum_qualified_cargo_mass_g": null,
+  "scope": "Exact outer dimensions/colors versus current simulation, perception and load-skill literals; hash-bound current CAD aligned filled-box envelopes and static fully-open gate corridor. Straight x translation is covered by the filled sweep at fixed Y and Z; yaw, tilt, deformation, friction and dynamics are not covered.",
+  "limitations": [
+    "Tier is one rigid object with length110/215/320, not stacked110mm blocks. Printing seams must retain the prescribed assembled exterior.",
+    "No initial upright tipping, gate-opening transition, impact, pushing force, friction, payload or load-retention test was performed.",
+    "Standing box/tower scan-plane coverage is unknown for actual C1 units; nominal camera geometry and colours do not certify real detection.",
+    "Tower is a fixed object in simulation; actual adhesion, sliding and tipping stability are unqualified.",
+    "Unknown measured mass is null, not zero. Simulation mass distributions are not hardware payload ratings.",
+    "The legacy cargo audit used110/220/330mm lengths. Its result was not substituted for these actual110/215/320mm checks."
+  ]
+}

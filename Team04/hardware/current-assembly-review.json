@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-06",
+  "phase": "awaiting_physical_fit_results",
+  "robot_revision": "EASY-ASSEMBLY-R2",
+  "robot_printed_parts": 22,
+  "initial_trial_parts": 7,
+  "candidate_step_sha256": "5b12dcd5cf4273ea7480f287e5c96474a3532a40c3382dc6e038445c16c1d24a",
+  "sliced": false,
+  "printer_job_sent": false,
+  "manufacturing_release": false,
+  "physical_fit_pass": false,
+  "final_qualified": false,
+  "files": {
+    "robot_CAD_manifest": {
+      "path": "hardware/cad/prototypes/easy-assembly-r2/manifest.json",
+      "sha256": "a0b99b8d4e3b2d130017c9a66c5f2f537234f8199ceb237a2d5019c2db1462ad"
+    },
+    "robot_print_manifest": {
+      "path": "hardware/cad/prototypes/easy-assembly-r2/print-manifest.json",
+      "sha256": "78c3039ce08c0e99d6a234197b9a8901cf66e84ccf5507dd82d22c0e470914a1"
+    },
+    "robot_review_archive": {
+      "path": "hardware/print/MASCOT_EASY_ASSEMBLY_R2_REVIEW.zip",
+      "sha256": "7508a2ef00ee689ac6168271adae368d07fd8706e58a20b96f3ddc6d5dbdc4a2"
+    },
+    "motor_column_trial_archive": {
+      "path": "hardware/print/easy-assembly-trials/MASCOT_EASY_ASSEMBLY_TRIALS_7.zip",
+      "sha256": "f71d85339abe644cb29f4792e63aed88dc1901b8b20c26d3204faee66e102372"
+    },
+    "motor_column_trial_manifest": {
+      "path": "hardware/print/easy-assembly-trials/manifest.json",
+      "sha256": "62c4124014bf152955470f5564625700529959261e7d2e646d42760296e76ff3"
+    },
+    "R2_trial_compatibility": {
+      "path": "hardware/print/easy-assembly-trials/r2-compatibility.json",
+      "sha256": "c1306a7afe6d9645573b8ae95c18115e4565b5c3fc08c7b3a95ba8632c2f44b2"
+    },
+    "assembly_next_actions": {
+      "path": "hardware/parts/assembly-next-actions.json",
+      "sha256": "d82de62f3feeae703c4bab1bf956f1132726b627e4141dffc3373203828ff042"
+    }
+  },
+  "confirmed_by_user": [
+    "A076-B servos4",
+    "Supplied servo mounting accessories available; use those accessories",
+    "FIT0064 male/female columns",
+    "At least30 ordinary M3 nuts"
+  ],
+  "not_confirmed": [
+    "A/B per-position alignment and actual dimensions",
+    "All structural fastener head and thread fit",
+    "Physical printed fit and clamp preload",
+    "Strength, power system and robot operation"
+  ],
+  "superseded_for_current_robot": [
+    "hardware/print/MASCOT_arrival_fit_latest.zip",
+    "hardware/print/arrival-fit-trials/"
+  ],
+  "generator_sha256": "b3130c7200ed2b9a3e46eadd801bdd1c91de944a01a5f9239d05d1aa123d4eca"
+}

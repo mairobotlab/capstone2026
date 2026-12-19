@@ -1,0 +1,189 @@
+% Korean version of mascot.tex, sentence by sentence, for checking the content. Not for submission.
+% Every change in mascot.tex is made here in the same step. Builds with Tectonic (XeTeX) only.
+\documentclass[conference]{IEEEtran}
+\usepackage{fontspec}
+\setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold, ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
+\usepackage{kotex}
+% Korean fonts installed on this computer (the TeX bundle carries none).
+\setmainhangulfont{Noto Serif CJK KR}
+\setsanshangulfont{Noto Sans CJK KR}
+\usepackage{booktabs}
+\usepackage{amssymb}
+\usepackage[numbers]{natbib}
+\usepackage[bookmarks=true]{hyperref}
+
+\begin{document}
+
+\title{MASCOT\\다중 에이전트 탐색, 결합 및 물체 운반}
+
+\author{심사용 익명본. 한국어 확인용}
+
+\maketitle
+
+\begin{abstract}
+넓은 영역에서 물체를 찾아 운반하는 임무에서 하나의 큰 로봇은 적재량이 크지만 탐색하는 속도가 느리다.
+여러 대의 작은 로봇은 더 빠르게 탐색하지만 각 로봇의 적재량이 작다.
+큰 로봇의 수를 늘리면 비용이 커지고, 작은 로봇의 수를 늘려도 각 로봇의 적재량은 늘지 않는다.
+본 논문은 모듈들이 도킹하여 하나의 큰 로봇을 이루고 다시 분리할 수 있는 모듈형 로봇 시스템 MASCOT(Multi-Agent Search, Coalescence and Object Transport)을 제안한다.
+시스템은 세 개의 모듈로 이루어진 세트들로 구성되며, 각 모듈은 독립적으로 이동하고 감지한다.
+과제는 부분 관측 가능 환경에서 길이가 다른 1단, 2단, 3단 상자를 찾아 목표 랜드마크까지 최소 시간에 운반하는 것이다.
+모듈 하나로는 상자를 운반할 수 없다.
+도킹한 두 개 또는 세 개의 모듈이 상자를 적재하여 운반하며, 가장 긴 3단 상자는 세 개의 모듈이 도킹해야 운반할 수 있다.
+모듈은 도킹 상태이거나 통신 범위 안에 있을 때에만 정보를 교환한다.
+따라서 임무에는 어디를 탐색할 것인가, 어느 상자를 운반할 것인가, 언제 도킹하고 분리할 것인가의 세 가지 결정이 필요하다.
+세 결정은 모두 임무 시간을 최소화하도록 규칙 기반 기준 정책에 대한 몬테카를로 롤아웃 기반 근사 정책 개선으로 학습하며, 학습된 정책은 각 모듈이 자신의 관측에 따라 행동하는 분산형 정책이다.
+학습된 정책을 여덟 가지 규칙 기반 전략과 비교한다.
+이 전략들은 표준적인 탐색 및 할당 규칙을 공유하고 도킹과 분리의 규칙만 서로 다르며, 학습 환경에서 매개변수를 조정한 적응형 규칙을 포함한다.
+1세트에서 3세트까지의 시뮬레이션에서, 세 번의 학습 실행을 평균한 학습된 정책은 여덟 전략 각각보다 평균 임무 시간이 3에서 16\,\% 짧았다.
+또한 가장 불리한 설정에서도 그 설정의 최선 전략과의 차이가 여덟 전략 모두보다 작았다.
+\end{abstract}
+
+\IEEEpeerreviewmaketitle
+
+\section{서론}
+\label{sec:intro}
+
+통신이 제한된 넓은 영역에서 물체를 찾아 지정된 장소까지 운반하는 임무는 행성 표면의 시료 회수 [Gu 외 2018, Stückler 외 2016], 재난 현장의 잔해 제거 [Asama 2021], 벌채한 숲의 원목 반출 [La Hera 외 2024] 등에서 요구되며, 이러한 현장에서는 통신이 지연되거나 끊긴다 [Arm 외 2023, Nagatani 외 2013, Zimbelman과 Keefe 2018].
+이 임무에서 큰 로봇 한 대는 적재량이 크지만 한 번에 한 곳만 탐색하고, 작은 로봇 여러 대는 여러 곳을 동시에 탐색하지만 [Burgard 외 2005] 각 로봇의 적재량이 작아 크거나 무거운 물체를 한 대로 운반할 수 없다 [Tuci 외 2018].
+큰 로봇의 수를 늘리면 비용이 커지고, 작은 로봇의 수를 늘려도 각 로봇의 적재량은 늘지 않는다.
+
+물리적으로 도킹하고 분리할 수 있는 로봇은 분리하여 탐색하고 도킹하여 운반할 수 있으므로 이 절충(trade-off)을 완화한다.
+연결하여 물체를 옮기는 s-bot [Groß 외 2006, Nouyan 외 2009]과 Swarmanoid [Dorigo 외 2013], 도킹하면 적재 하중이 늘어나는 D1 [Direct Drive Technology 2025]이 그러한 로봇이다.
+이러한 로봇 시스템은 임무 중에 어디를 탐색할 것인가(탐색), 적재와 전달 같은 스킬을 어느 물체에 언제 사용할 것인가(스킬의 사용), 어느 로봇들이 언제 도킹하고 분리할 것인가(로봇의 구성)의 세 가지를 결정해야 한다.
+통신 범위가 제한되면 분리한 로봇은 다른 로봇이 발견한 것과 다른 로봇의 위치를 알 수 없고, 어느 선택이 임무를 빨리 마치는지는 아직 발견하지 못한 물체에 달려 있으므로, 세 결정은 로봇이 관측한 상황에 따라 내려져야 한다.
+
+세 결정은 각각 따로 학습된 바 있다 [Tan 외 2024, Nazari 외 2018, Kool 외 2019, Paul 외 2023, Boehme와 Hollinger 2026, Bezerra 외 2025].
+그러나 선행연구는 세 결정 중 많아야 둘을 학습하거나 [Liu 외 2017, Bezerra 외 2025], 셋 모두를 계획 [Omidshafiei 외 2015], 언어 모델 [Li 외 2026] 또는 사전에 정의된 규칙 [Nouyan 외 2009, Dorigo 외 2013]으로 정한다.
+우리가 아는 한, 미지의 환경에서 어디를 탐색할지, 발견한 물체 중 어느 것을 운반하고 언제 전달할지, 로봇이 언제 물리적으로 도킹하고 분리할지의 세 결정 모두를, 짧은 통신 범위 안에 있거나 도킹한 동안에만 정보를 교환하는 분산형 로봇에 대해 학습한 연구는 없다.
+
+본 논문은 모듈형 로봇 시스템 MASCOT을 제시한다.
+MASCOT은 서로 다른 세 모듈 Head(H), Chest(C), Abdomen(A)으로 이루어진 세트들로 구성되며, 각 모듈은 독립적으로 이동하고 감지한다.
+운반할 물체는 길이가 다른 1단, 2단, 3단 상자이며, 모듈 하나로는 운반할 수 없다.
+도킹한 모듈들이 이루는 적재 공간은 모듈의 수에 따라 길어져, H와 A가 도킹하면 1단과 2단 상자를, 세 모듈이 모두 도킹하면 3단 상자까지 운반한다.
+모듈은 도킹 상태이거나 통신 범위 안에 있을 때에만 정보를 교환한다.
+로봇 시스템마다 구성과 사양이 다르고 임무마다 운반할 물체가 다르므로, 본 논문은 시스템이 제공하는 구성과 스킬 위에서 세 결정을 내리는 결정 정책을 학습한다.
+정책은 규칙 기반 기준 정책에 대한 몬테카를로 롤아웃 기반 근사 정책 개선 [Lagoudakis와 Parr 2003, Ross와 Bagnell 2014, Bhattacharya 외 2020]으로 임무 시간을 최소화하도록 학습하며, 각 모듈이 자신의 관측에 따라 행동하는 분산형 정책이다.
+
+본 논문의 기여는 다음과 같다.
+\begin{itemize}
+\item 모듈이 독립적으로 탐색하고 도킹하여 상자를 운반하는 모듈형 로봇 시스템 MASCOT을 제시하고, 그 임무를 부분 관측 가능성과 제한된 통신 범위 아래의 세 결정으로 정식화한다.
+\item 세 결정을 모두 학습하여, 각 모듈이 자신의 관측에 따라 행동하는 분산형 결정 정책을 얻는다.
+\item 세트 수, 통신 범위, 상자 길이 분포를 바꾼 21개 설정의 시뮬레이션에서, 모든 세트가 항상 분리하는 전략은 분리하지 않는 전략보다 탐색 시간을 34에서 55\,\% 줄이지만 9개 설정에서는 임무 시간이 더 길고, 세 번의 학습 실행을 평균한 학습된 정책은 여덟 가지 규칙 기반 전략 각각보다 평균 임무 시간이 3에서 16\,\% 짧으며 가장 불리한 설정에서의 손실도 가장 작음을 보인다.
+\end{itemize}
+
+\ref{sec:related}절은 관련 연구, \ref{sec:system}절은 로봇 시스템과 문제 정의, \ref{sec:learning}절은 결정 정책의 학습, \ref{sec:setup}절은 실험 설정, \ref{sec:results}절은 결과, \ref{sec:limitations}절은 한계를 다루고, \ref{sec:conclusion}절에서 결론을 맺는다.
+
+\section{관련 연구}
+\label{sec:related}
+
+\textbf{물리적으로 도킹하는 로봇.}
+이동 로봇 사이의 물리적 연결은 주로 견인력과 이동 능력을 높이는 데 쓰였다.
+연결된 s-bot은 한 대가 움직일 수 없는 물체를 바닥에서 끌거나 밀어 옮기고 [Mondada 외 2005, Groß 외 2006, Nouyan 외 2009], Swarmanoid에서는 여러 대의 foot-bot이 물체를 쥔 hand-bot을 싣고 이동한다 [Dorigo 외 2013].
+도킹이 적재 하중을 늘리는 플랫폼도 있으며 [Direct Drive Technology 2025, Zhang 외 2025], D1의 정격 적재 하중은 두 유닛이 도킹하면 30\,kg에서 80\,kg으로 늘어난다.
+서로 다른 종류의 모듈이 도킹하는 시스템으로는 세 종류의 로봇을 결합하는 SYMBRION과 REPLICATOR [Kernbach 외 2011], 이동 모듈을 적재 모듈에 도킹시키는 STORM [Feng 외 2024]이 있다.
+D1, SYMBRION과 REPLICATOR, STORM에서는 유닛 하나 또는 전용 적재 모듈이 이미 짐을 실을 수 있다.
+MASCOT에서는 모듈 하나로는 상자를 운반할 수 없고, 적재 공간은 서로 다른 종류의 모듈이 도킹해야 생기며, 도킹한 모듈의 수가 실을 수 있는 상자의 길이를 정한다.
+도킹과 분리의 시점은 s-bot과 Swarmanoid에서는 사전에 정의된 규칙이 [Nouyan 외 2009, O'Grady 외 2010a, O'Grady 외 2010b, Dorigo 외 2013], D1에서는 조작자의 명령이 정한다 [Direct Drive Technology 2025].
+
+\textbf{세 결정에 관한 연구.}
+탐색에서는 로봇을 알려진 공간과 미지 공간의 경계로 보내는 프런티어 기반 방법이 널리 쓰이며 [Yamauchi 1997, Burgard 외 2005], 통신 범위가 제한된 경우를 위해 정해 둔 지점에서의 랑데부, 중계 역할, 주기적 연결이 설계되었다 [Roy와 Dudek 2001, de Hoog 외 2009, Hollinger와 Singh 2012, Banfi 외 2018].
+학습된 탐색 정책은 대개 완전한 통신이나 공유 지도를 가정하며 [Yu 외 2022], IR2는 간헐적 연결 아래에서 동료를 찾아가는 행동을 학습하였다 [Tan 외 2024].
+어느 물체를 싣고 언제 전달할지는 적재 용량이 있는 과업 할당으로 연구되었다.
+경매와 합의에 의한 할당 [Gerkey와 Matarić 2002, Choi 외 2009]과 가장 가까운 물건을 배정하는 규칙 [Ma 외 2017]이 설계되었고, 학습된 정책은 적재 용량과 복귀 시점 [Nazari 외 2018, Kool 외 2019], 통신 범위가 제한된 분산 결정 [Paul 외 2023]을 다루지만 과업이 미리 알려져 있다고 가정한다.
+로봇의 구성은 구성원이 같은 위치에 있고 재구성이 즉시 이루어지는 팀 [Boehme와 Hollinger 2026]과 물리적 결합이 없는 연합 [Bezerra 외 2025]에 대해 학습되었으며, Boehme와 Hollinger는 운반 용량과 과업 위치의 불확실성을 향후 과제로 들었다.
+세 결정을 모두 정한 연구는 정책 탐색 [Omidshafiei 외 2015], 사전에 정의된 규칙 [Nouyan 외 2009, Dorigo 외 2013], 언어 모델 [Li 외 2026]을 사용하였고, 학습된 분산형 정책은 알려진 장소 중 어디를 탐색하고 발견한 대상 중 무엇을 운반할지의 두 결정까지 다루었다 [Liu 외 2017].
+가장 가까운 연구들이 세 결정을 각각 어떻게 정하는지는 부록~\ref{app:prior}의 표~\ref{tab:prior}에 정리하였다.
+
+\textbf{롤아웃 기반 정책 개선.}
+롤아웃은 각 행동을 택한 뒤 기준 정책을 시뮬레이션으로 이어 가고 그 결과로 행동을 평가한다 [Tesauro와 Galperin 1996, Bertsekas와 Tsitsiklis 1996].
+그 추정값을 분류기나 회귀 모델로 근사하는 방법은 롤아웃 기반 근사 정책 반복 [Lagoudakis와 Parr 2003, Fern 외 2006]과 AggreVaTe [Ross와 Bagnell 2014]로 알려져 있고, 다중 로봇 팀의 결정에도 적용되었다 [Bhattacharya 외 2020, Bhattacharya 외 2024].
+롤아웃의 비용 개선 성질은 정확한 평가를 가정하므로 [Bertsekas 2021], 근사를 사용하는 본 논문에서는 개선 여부를 실험으로 확인한다.
+
+\section{로봇 시스템과 문제 정의}
+\label{sec:system}
+
+\section{결정 정책의 학습}
+\label{sec:learning}
+
+\subsection{세 결정과 기준 정책}
+
+\subsection{롤아웃에 의한 행동 평가}
+
+\subsection{회귀와 개선된 정책}
+
+\section{실험 설정}
+\label{sec:setup}
+
+\subsection{시뮬레이터}
+
+\subsection{설정과 환경}
+
+\subsection{비교 대상}
+
+\subsection{지표와 분석}
+
+\section{결과}
+\label{sec:results}
+
+\subsection{분리의 효과}
+
+\subsection{규칙 기반 전략과의 비교}
+
+\subsection{물리 시뮬레이션에서의 검증}
+
+\subsection{두 번째 로봇 시스템으로의 확장}
+
+\section{한계}
+\label{sec:limitations}
+
+\section{결론}
+\label{sec:conclusion}
+
+\appendices
+
+\section{선행연구 비교표}
+\label{app:prior}
+
+\begin{table*}[t]
+\caption{가장 가까운 선행연구와 본 연구가 세 결정을 정하는 방법. L은 학습, P는 계획 또는 정책 탐색, R은 사전에 정의된 규칙이다. 괄호는 제한된 형태(알려진 장소 중에서 고르거나 암묵적)를 뜻한다. $\sim$은 부분적으로 해당함을 뜻한다.}
+\label{tab:prior}
+\centering
+\footnotesize
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & IR2 & Liu 외 & Teamformer & Bezerra 외 & Omidshafiei 외 & s-bot & \textbf{본 연구} \\
+ & {\scriptsize Tan 외 2024} & {\scriptsize 2017} & {\scriptsize Boehme와 Hollinger 2026} & {\scriptsize 2025} & {\scriptsize 2015} & {\scriptsize Nouyan 외 2009} & \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{각 결정을 정하는 방법}} \\
+어디를 탐색할 것인가 & L & (L) & $\times$ & (L) & (P) & R & L \\
+어느 물체를 운반할 것인가 & $\times$ & L & R & L & P & $\times$ & L \\
+언제 도킹하고 분리할 것인가 & $\times$ & $\times$ & L & L & P & R & L \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{문제 설정}} \\
+물체를 로봇 자신의 감지로 발견한다 & 해당 없음 & $\sim$ & $\times$ & \checkmark & $\sim$ & \checkmark & \checkmark \\
+통신 범위가 제한된다 & \checkmark & \checkmark & $\sim$ & \checkmark & \checkmark & \checkmark & \checkmark \\
+물체를 운반한다 & $\times$ & \checkmark & $\times$ & $\times$ & \checkmark & \checkmark & \checkmark \\
+도킹이 물리적이며 시간이 든다 & $\times$ & $\times$ & $\times$ & $\times$ & $\sim$ & \checkmark & \checkmark \\
+\midrule
+\multicolumn{8}{@{}l}{\textit{평가}} \\
+실제 로봇 실험 & \checkmark & \checkmark & \checkmark & $\times$ & $\times$ & \checkmark & $\times$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{로봇 시스템과 스킬의 매개변수}
+\label{app:system}
+
+\section{규칙 기반 기준 정책과 여덟 가지 전략}
+\label{app:rules}
+
+\section{학습의 세부 사항}
+\label{app:learning}
+
+\section{실험의 세부 사항}
+\label{app:setup}
+
+\section{추가 결과}
+\label{app:results}
+
+\end{document}

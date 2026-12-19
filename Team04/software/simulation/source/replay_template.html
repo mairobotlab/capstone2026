@@ -1,0 +1,262 @@
+<title>MASCOT 시뮬레이션 재생</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#E9ECE8; --panel:#FFFFFF; --sunk:#F2F4F1; --ink:#1A1F1D; --ink2:#59625D; --line:#CDD3CE;
+  --floor:#D9DCD6; --grid:#BFC5BF; --robot:#9DB0C4; --gate:#D08A38; --hook:#4E9A62; --box:#C49A62; --sel:#4F7FB8;
+  --ok:#2E7D4F; --okbg:#E1F0E6; --warn:#A8701A; --warnbg:#F7ECD8; --bad:#BF3F2B; --badbg:#F8E1DC; --na:#6B7280; --nabg:#ECEEF0;
+  --sans:"IBM Plex Sans KR","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141716; --panel:#1C201F; --sunk:#232826; --ink:#E4E8E5; --ink2:#9BA49F; --line:#343B38;
+  --floor:#2A2F2D; --grid:#3A413E; --robot:#7F94AA; --gate:#E0A04E; --hook:#62B97A; --box:#C9A06A; --sel:#8DB4E8;
+  --ok:#62C38F; --okbg:#1D3327; --warn:#E3AB4E; --warnbg:#3A2F1A; --bad:#F07560; --badbg:#3D221D; --na:#9AA3AE; --nabg:#262B30; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#141716; --panel:#1C201F; --sunk:#232826; --ink:#E4E8E5; --ink2:#9BA49F; --line:#343B38;
+  --floor:#2A2F2D; --grid:#3A413E; --robot:#7F94AA; --gate:#E0A04E; --hook:#62B97A; --box:#C9A06A; --sel:#8DB4E8;
+  --ok:#62C38F; --okbg:#1D3327; --warn:#E3AB4E; --warnbg:#3A2F1A; --bad:#F07560; --badbg:#3D221D; --na:#9AA3AE; --nabg:#262B30; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:14.5px;line-height:1.55;margin:0;padding:24px 16px 40px}
+.wrap{max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--ink2);text-transform:uppercase}
+h1{font-size:26px;font-weight:600;margin:4px 0 6px;text-wrap:balance}
+h2{font-size:16px;font-weight:600;margin:0 0 10px}
+h3{font-size:14px;font-weight:600;margin:0 0 4px}
+p{margin:0}
+.lead{color:var(--ink2);max-width:74ch}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.verdicts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.v{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--panel);display:flex;flex-direction:column;gap:4px}
+.v .k{font-size:13px;color:var(--ink2)}
+.v .d{font-size:13px}
+.pill{display:inline-block;font-size:12px;font-weight:500;padding:1px 8px;border-radius:999px;white-space:nowrap;width:max-content}
+.ok{background:var(--okbg);color:var(--ok)}.warn{background:var(--warnbg);color:var(--warn)}.bad{background:var(--badbg);color:var(--bad)}.na{background:var(--nabg);color:var(--na)}
+.grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:start}
+@media (max-width:900px){.grid{grid-template-columns:1fr}}
+.viewer{padding:0;overflow:hidden}
+#stage{position:relative;width:100%;aspect-ratio:16/10;max-width:100%;background:var(--sunk);touch-action:none}
+#stage canvas{display:block;width:100%;height:100%}
+.hud{position:absolute;left:12px;top:10px;font-family:var(--mono);font-size:12px;color:var(--ink2);pointer-events:none}
+.ctl{display:grid;grid-template-columns:auto 1fr auto auto;gap:10px;align-items:center;padding:12px;border-top:1px solid var(--line)}
+.ctl input[type=range]{width:100%;accent-color:var(--gate)}
+button{font:inherit;font-size:13px;padding:5px 10px;border-radius:6px;border:1px solid var(--line);background:var(--sunk);color:var(--ink);cursor:pointer}
+button[aria-pressed="true"]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+button:focus-visible{outline:2px solid var(--sel);outline-offset:2px}
+.t{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums;min-width:9ch;text-align:right}
+.list{display:flex;flex-direction:column;gap:6px}
+.list button{text-align:left;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.group{font-size:12px;color:var(--ink2);margin:10px 0 2px;letter-spacing:.04em}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13px;margin-top:10px}
+.kv dt{color:var(--ink2)} .kv dd{margin:0;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;font-size:12.5px;width:100%}
+th{font-weight:500;color:var(--ink2);text-align:left;padding:5px 7px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:5px 7px;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+td.c{text-align:center;font-family:var(--mono);font-weight:500}
+.small{font-size:12.5px;color:var(--ink2);max-width:90ch}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--ink2);margin-top:8px}
+</style>
+<div class="wrap">
+<header>
+  <div class="eyebrow">MASCOT R36E · MuJoCo 3.14 · 메커니즘 시뮬레이션 · 2026-09-26</div>
+  <h1>넘어뜨리기 · 적재 · 도킹 — 시뮬레이션 재생</h1>
+  <p class="lead">R36E CAD(R36B + 로봇마다 IMU, 카메라 17°, 서포트 없는 출력용 판+축 게이트) 형상, 부품별 질량·관성, N20 12V 모터와 A076-B 서보 규격으로 만든 MuJoCo 모델이다. 도킹은 봉·슬롯·후크·캐치의 실제 접촉으로 풀었고, 적재·운반 장면만 결합한 모듈을 용접으로 고정했다. 마찰은 측정값이 없어 범위로 바꿔 가며 돌렸다.</p>
+</header>
+
+<section class="verdicts" id="verdicts"></section>
+
+<section class="grid">
+  <div class="card viewer">
+    <div id="stage"><div class="hud" id="hud"></div></div>
+    <div class="ctl">
+      <button id="play" aria-label="재생">▶ 재생</button>
+      <input type="range" id="scrub" min="0" max="1000" value="0" aria-label="시간">
+      <span class="t" id="time">0.00 s</span>
+      <button id="speed" aria-label="재생 속도">1×</button>
+    </div>
+    <div class="ctl" style="grid-template-columns:auto auto 1fr;border-top:0;padding-top:0">
+      <label style="font-size:13px;color:var(--ink2);display:flex;gap:6px;align-items:center"><input type="checkbox" id="xray" checked> 로봇 반투명 (통로 안 박스 보기)</label>
+    </div>
+  </div>
+  <div class="card">
+    <h2>장면</h2>
+    <div class="list" id="list"></div>
+    <dl class="kv" id="kv"></dl>
+  </div>
+</section>
+
+<section class="card">
+  <h2>도킹 — 뒤 모듈이 옆으로 어긋나고 비틀린 채 다가와 봉·슬롯에 끼고 후크가 잠김</h2>
+  <p class="small">앞 모듈은 바퀴 엔코더로 제자리를 지킨다. 잠긴 뒤 전진·후진, 360° 제자리 회전, 양쪽 전력으로 서로 당기기·밀기를 차례로 한다. <b>유지</b>는 캐치가 후크 발톱 안(피벗에서 25.5 mm 이내, 발톱 중심선에서 15° 이내)에 남는 것이다. <b>접힘</b>은 두 모듈의 앞뒤 기울기 차이다.</p>
+  <div class="tw" id="docktable"></div>
+</section>
+
+<section class="card">
+  <h2>깔때기 — 누운 박스를 옆으로 어긋나고(dy) 비틀린(yaw) 채 두고 게이트를 연 결합 로봇으로 밀고 들어감</h2>
+  <p class="small"><b>O</b> 똑바로 들어감, <b>s</b> 비스듬히 들어감(통로 안), <b>X</b> 옆으로 돌아 밀림 또는 막힘. 칸 안의 네 글자는 yaw 0 / 20 / 40 / 60°.</p>
+  <div class="tw" id="funneltable"></div>
+</section>
+
+<section class="card">
+  <h2>넘어뜨리기 → 적재 — 게이트 연 채 세운 박스를 쓰러뜨리고 그대로 지나가 싣기</h2>
+  <div class="tw" id="tiploadtable"></div>
+</section>
+
+<section class="card">
+  <h2>넘어뜨리기 — 머리 단독, 게이트를 연 채 세운 박스를 향해 직진</h2>
+  <p class="small">칸마다 결과. <b>T</b> 넘어져 바닥에 누움, <b>P</b> 넘어지지 않고 밀림, <b>R</b> 로봇 위로 넘어짐. 게이트를 열면 처음 닿는 곳은 열린 게이트 끝(높이 약 60 mm)이다.</p>
+  <div class="tw" id="tiptable"></div>
+</section>
+
+<section class="card">
+  <h2>적재·운반 — 앞 게이트 열고 박스 위로 지나가며 뒤 게이트로 모은 뒤 닫고, 0.3 m 전진 후 90° 제자리 회전</h2>
+  <div class="tw" id="loadtable"></div>
+</section>
+
+<p class="small">방법: 시간 간격 0.5 ms, implicitfast 적분, 타원 마찰 원뿔. 판정은 시뮬레이션의 실제 위치로 순서를 진행해서 본 메커니즘 검증이며 카메라·라이다 인식은 포함하지 않는다. 입력값 출처는 docs/Sim-Inputs-KO.md.</p>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script type="application/json" id="simdata">/*DATA*/</script>
+<script>
+(function(){
+var D=JSON.parse(document.getElementById("simdata").textContent),EV=D.evidence;
+function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim();}
+function col(v){return new THREE.Color(css(v));}
+function b64(s,T){var bin=atob(s),n=bin.length,u=new Uint8Array(n);for(var i=0;i<n;i++)u[i]=bin.charCodeAt(i);return new T(u.buffer);}
+var OUT={TIPPED:["T","ok"],PUSHED:["P","warn"],STALLED:["S","warn"],TIPPED_ONTO_ROBOT:["R","bad"]};
+
+/* ----- verdicts from evidence ----- */
+(function(){
+  var el=document.getElementById("verdicts"),items=[];
+  if(EV.static){var s=EV.static.rows;items.push(["정지 하중","ok","확인",
+    "바퀴 분담 "+s.map(function(r){return Math.round(r.wheel_share*100)+"%";}).join(" · ")+" (손 계산 96~98 %), 앞 스키드로 "+Math.abs(s[0].pitch_deg).toFixed(2)+"° 기욺"]);}
+  if(EV.drive){var dr=EV.drive.rows,st=dr[0],tr=dr[dr.length-1];items.push(["주행·제자리 회전","ok","확인",
+    "직진 "+st.speed_m_s.toFixed(2)+" m/s, 3대 결합 제자리 회전 "+Math.abs(tr.yaw_rate_deg_s)+"°/s"]);}
+  if(EV.dock){var r=EV.dock.rows,dk=r.filter(function(x){return x.docked;}).length,held=r.filter(function(x){return x.held_all;}).length,rd=EV["dock-round"];
+    items.push(["후크 도킹",dk===r.length&&held===r.length?"ok":"warn",dk===r.length?"도킹 확인":"일부 실패",dk+"/"+r.length+" 도킹 (8 mm·6° 어긋나 출발), 운반·회전·당기기 뒤 유지 "+held+"/"+r.length+(rd?". 이전 원형 소켓은 "+rd.rows.filter(function(x){return x.docked;}).length+"/"+rd.rows.length:"")]);}
+  if(EV.tip){var r=EV.tip.rows.filter(function(x){return x.gate_deg===90;}),t1=r.filter(function(x){return x.tier===1&&x.outcome==="TIPPED";}).length,
+    all=r.filter(function(x){return x.outcome==="TIPPED";}).length,back=r.filter(function(x){return x.outcome==="TIPPED_ONTO_ROBOT";}).length;
+    items.push(["박스 넘어뜨리기 (게이트 열림)","warn","조건부",all+"/"+r.length+" 넘어뜨림, 로봇 위로 넘어짐 "+back+"건. 1단은 바닥 마찰 0.6에서만 넘어짐 ("+t1+"/32)"]);}
+  if(EV["funnel-cad"]){var r=EV["funnel-cad"].rows,ok=r.filter(function(x){return x.status==="CAPTURED";}).length,sk=r.filter(function(x){return x.status==="CAPTURED_SKEWED";}).length,
+    c0=EV["funnel-current"]?EV["funnel-current"].rows.filter(function(x){return /CAPTURED/.test(x.status);}).length:null;
+    items.push(["깔때기 +35 mm","warn","개선",(ok+sk)+"/"+r.length+" 통로로 들어감"+(c0!==null?" (기존 "+c0+"/48)":"")+". 크게 비틀린 긴 박스는 로봇이 박스 축에 맞춰 접근해야 함"]);}
+  if(EV.tipload){var r=EV.tipload.rows,ok=r.filter(function(x){return x.ok;}).length;
+    items.push(["넘어뜨리기 → 적재",ok===r.length?"ok":"warn",ok+"/"+r.length,"세운 박스를 쓰러뜨리고 지나가며 싣고 게이트 닫은 뒤 운반·회전까지"]);}
+  if(EV.load){var r=EV.load.rows,ok=r.filter(function(x){return x.collected&&x.front_gate_closed&&x.retained_after_carry_and_spin;}).length;
+    items.push(["적재·운반·회전",ok===r.length?"ok":"warn",ok===r.length?"확인":"일부 실패",ok+"/"+r.length+" 경우에서 모으고, 게이트 닫고, 운반·90° 회전 뒤에도 유지"]);}
+  items.forEach(function(it){var d=document.createElement("div");d.className="v";
+    d.innerHTML='<div class="k">'+it[0]+'</div><span class="pill '+it[1]+'">'+it[2]+'</span><div class="d">'+it[3]+'</div>';el.appendChild(d);});
+})();
+
+/* ----- tables ----- */
+(function(){
+  if(EV.tip){var r=EV.tip.rows.filter(function(x){return x.gate_deg===90;}),ms=[0.05,0.1,0.2,0.4],h='<table><thead><tr><th>박스</th><th>속도 (듀티)</th><th>바닥 마찰</th>'+ms.map(function(m){return"<th>"+(m*1000)+" g</th>";}).join("")+'</tr></thead><tbody>';
+    [1,2,3].forEach(function(t){[0.5,1.0].forEach(function(du){[0.2,0.3,0.4,0.6].forEach(function(mu){
+      h+='<tr><td>'+t+'단</td><td>'+(du===0.5?"저속 0.5":"전속 1.0")+'</td><td>'+mu+'</td>';
+      ms.forEach(function(m){var x=r.filter(function(q){return q.tier===t&&q.duty===du&&q.mu_box_floor===mu&&q.box_mass_kg===m;})[0];
+        var o=x?OUT[x.outcome]:["–","na"];h+='<td class="c"><span class="pill '+o[1]+'">'+o[0]+'</span></td>';});
+      h+='</tr>';});});});
+    document.getElementById("tiptable").innerHTML=h+'</tbody></table>';}
+  if(EV.load){var r=EV.load.rows,h='<table><thead><tr><th>결합</th><th>박스</th><th>바닥 마찰</th><th>박스 무게</th><th>모음</th><th>게이트 닫힘</th><th>운반·회전 후 유지</th><th>90° 회전 시간</th></tr></thead><tbody>';
+    r.forEach(function(x){function p(b){return'<span class="pill '+(b?"ok":"bad")+'">'+(b?"예":"아니오")+'</span>';}
+      h+='<tr><td>'+(x.config==="two"?"2대":"3대")+'</td><td>'+x.boxes.map(function(b){return b+"단";}).join(" + ")+'</td><td>'+x.mu_box_floor+'</td><td>'+Math.round(x.box_mass_kg*1000)+' g</td><td>'+p(x.collected)+'</td><td>'+p(x.front_gate_closed)+'</td><td>'+p(x.retained_after_carry_and_spin)+'</td><td>'+x.spin_time_s.toFixed(2)+' s</td></tr>';});
+    document.getElementById("loadtable").innerHTML=h+'</tbody></table>';}
+  function yn(b){return'<span class="pill '+(b?"ok":"bad")+'">'+(b?"예":"아니오")+'</span>';}
+  var MN={HEAD:"머리",CHEST:"가슴",ABDOMEN:"배"};
+  if(EV.dock){var r=EV.dock.rows,h='<table><thead><tr><th>이음부</th><th>출발 어긋남</th><th>도킹</th><th>끝 오차 (틈·옆·비틀림)</th><th>유지 (전 단계)</th><th>최대 접힘</th><th>후크 최대 열림</th><th>후크 서보 최대</th></tr></thead><tbody>';
+    r.forEach(function(x){var ph=x.retention||[];function mx(k){return ph.length?Math.max.apply(null,ph.map(function(p){return p[k];})):0;}
+      h+='<tr><td>'+MN[x.lead]+'+'+MN[x.follower]+'</td><td>'+x.start_dy_mm+' mm · '+x.start_yaw_deg+'°</td><td>'+yn(x.docked)+(x.hook_retries?' (후크 재시도 '+x.hook_retries+')':'')+'</td><td>'+x.final_gap_mm.toFixed(2)+' · '+x.final_offset_mm.toFixed(2)+' mm · '+x.final_twist_deg.toFixed(2)+'°</td><td>'+yn(x.held_all)+'</td><td>'+(ph.length?mx("max_fold_deg").toFixed(1)+'°':'–')+'</td><td>'+(ph.length?(-Math.min.apply(null,ph.map(function(p){return p.min_hook_deg;}))).toFixed(1)+'°':'–')+'</td><td>'+(ph.length?mx("max_hook_servo_Nm").toFixed(3)+' N·m':'–')+'</td></tr>';});
+    document.getElementById("docktable").innerHTML=h+'</tbody></table>';}
+  var FK=[["funnel-current","기존 30 mm"],["funnel-ext40","시험 +40 mm"],["funnel-cad","CAD +35 mm"]].filter(function(k){return EV[k[0]];});
+  if(FK.length){var AB={CAPTURED:["O","ok"],CAPTURED_SKEWED:["s","warn"],JAMMED:["X","bad"],PUSHED_AHEAD:["X","bad"],TIMEOUT:["X","bad"]};
+    var h='<table><thead><tr><th>박스</th><th>dy</th>'+FK.map(function(k){return"<th>"+k[1]+"</th>";}).join("")+'</tr></thead><tbody>';
+    [["two",1],["two",2],["three",3]].forEach(function(ct){[0,15,30,45].forEach(function(dy){h+='<tr><td>'+ct[1]+'단 · '+(ct[0]==="two"?"2대":"3대")+'</td><td>'+dy+' mm</td>';
+      FK.forEach(function(k){h+='<td class="c">'+[0,20,40,60].map(function(y){var x=EV[k[0]].rows.filter(function(q){return q.config===ct[0]&&q.tier===ct[1]&&q.dy_mm===dy&&q.yaw_deg===y;})[0];var a=x?AB[x.status]:["–","na"];return'<span class="pill '+a[1]+'">'+a[0]+'</span>';}).join(" ")+'</td>';});
+      h+='</tr>';});});
+    document.getElementById("funneltable").innerHTML=h+'</tbody></table>';}
+  if(EV.tipload){var r=EV.tipload.rows,h='<table><thead><tr><th>결합</th><th>박스</th><th>바닥 마찰</th><th>박스 무게</th><th>세운 박스 비틀림</th><th>넘어짐</th><th>통로로 들어감</th><th>게이트 닫힘</th><th>운반·회전 후 유지</th></tr></thead><tbody>';
+    r.forEach(function(x){h+='<tr><td>'+(x.config==="two"?"2대":"3대")+'</td><td>'+x.tier+'단</td><td>'+x.mu_box_floor+'</td><td>'+Math.round(x.box_mass_kg*1000)+' g</td><td>'+x.box_yaw_deg+'°</td><td>'+yn(x.tipped)+'</td><td>'+yn(x.entered_passage)+'</td><td>'+yn(x.front_gate_closed)+'</td><td>'+yn(x.retained_after_carry_and_spin)+'</td></tr>';});
+    document.getElementById("tiploadtable").innerHTML=h+'</tbody></table>';}
+})();
+
+/* ----- scene ----- */
+var stage=document.getElementById("stage");
+var renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(2,window.devicePixelRatio||1));stage.appendChild(renderer.domElement);
+var scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,16/10,0.01,50);camera.up.set(0,0,1);
+var controls=new THREE.OrbitControls(camera,renderer.domElement);controls.addEventListener("change",render);
+var hemi=new THREE.HemisphereLight(0xffffff,0x444444,0.75);hemi.position.set(0,0,1);scene.add(hemi);
+var sun=new THREE.DirectionalLight(0xffffff,0.6);sun.position.set(1,-1.5,2.5);scene.add(sun);
+var floorMat=new THREE.MeshBasicMaterial(),floor=new THREE.Mesh(new THREE.PlaneGeometry(6,6),floorMat);floor.position.z=-0.0005;scene.add(floor);
+var gp=[];for(var g=-3;g<=3.0001;g+=0.05){gp.push(g,-3,0,g,3,0,-3,g,0,3,g,0);}
+var gg=new THREE.BufferGeometry();gg.setAttribute("position",new THREE.Float32BufferAttribute(gp,3));var gridMat=new THREE.LineBasicMaterial();scene.add(new THREE.LineSegments(gg,gridMat));
+var geoCache={};
+function meshGeo(tag){if(geoCache[tag])return geoCache[tag];var m=D.meshes[tag];if(!m)return null;var g=new THREE.BufferGeometry();
+  g.setAttribute("position",new THREE.BufferAttribute(b64(m.v,Float32Array),3));g.setIndex(new THREE.BufferAttribute(b64(m.i,Uint32Array),1));g.computeVertexNormals();return geoCache[tag]=g;}
+var mats={robot:new THREE.MeshStandardMaterial({roughness:.8}),gate:new THREE.MeshStandardMaterial({roughness:.7}),hook:new THREE.MeshStandardMaterial({roughness:.7}),
+  wheel:new THREE.MeshStandardMaterial({color:0x222222,roughness:.9}),box:new THREE.MeshStandardMaterial({roughness:.95})};
+function theme(){scene.background=col("--sunk");floorMat.color=col("--floor");gridMat.color=col("--grid");mats.robot.color=col("--robot");mats.gate.color=col("--gate");mats.hook.color=col("--hook");mats.box.color=col("--box");render();}
+var cur=null,objs=[],t0=0,playing=false,speed=1,frameIdx=0;
+function load(name){
+  objs.forEach(function(o){scene.remove(o);});objs=[];var tr=D.traces[name];cur=tr;cur.name=name;
+  tr.bodies.forEach(function(b){var o;
+    if(/^box/.test(b)){var s=tr.box_sizes[b],sz=tr.box_upright?[s[1],s[2],s[0]]:[s[0],s[1],s[2]];o=new THREE.Mesh(new THREE.BoxGeometry(sz[0],sz[1],sz[2]),mats.box);}
+    else{var tag=/_(gate|hook|wheel_L|wheel_R)$/.test(b)?b:b+"_chassis",g=meshGeo(tag);if(!g){o=new THREE.Object3D();}
+      else o=new THREE.Mesh(g,/_gate$/.test(b)?mats.gate:/_hook$/.test(b)?mats.hook:/_wheel_/.test(b)?mats.wheel:mats.robot);}
+    scene.add(o);objs.push(o);});
+  frameIdx=0;follow=null;document.getElementById("scrub").value=0;apply(0);frame(true);info();
+  document.querySelectorAll("#list button").forEach(function(x){x.setAttribute("aria-pressed",String(x.dataset.n===name));});
+}
+var follow=null;
+function apply(i){var f=cur.frames[i];if(!f)return;objs.forEach(function(o,k){var p=f[k+1];o.position.set(p[0],p[1],p[2]);o.quaternion.set(p[4],p[5],p[6],p[3]);});
+  /* keep the robot in view: move camera and target with the robot bodies' centre */
+  var c=new THREE.Vector3(),n=0;cur.bodies.forEach(function(b,k){if(!/^box/.test(b)&&!/_(gate|hook|wheel_L|wheel_R)$/.test(b)){c.add(objs[k].position);n++;}});
+  if(n){c.divideScalar(n);c.z=0.04;if(follow){var dlt=c.clone().sub(follow);camera.position.add(dlt);controls.target.add(dlt);controls.update();}follow=c;}
+  document.getElementById("time").textContent=f[0].toFixed(2)+" s";render();}
+function frame(reset){var c=follow||new THREE.Vector3();controls.target.set(c.x-0.1,c.y,0.04);
+  if(reset)camera.position.set(c.x+0.45,c.y-0.7,0.45);controls.update();}
+var SC={tip:"넘어뜨리기",tipload:"넘어뜨리기 → 적재",funnel:"깔때기",load:"적재·운반",dock:"도킹"};
+function info(){var t=cur,kv=[["장면",SC[t.scenario]],["결합",t.config==="single"?"머리 단독":t.config==="two"?"2대 (머리+배)":t.config==="three"?"3대":t.config]];
+  if(t.scenario==="dock"){kv.push(["출발 어긋남",t.dy_mm+" mm · "+t.yaw_deg+"°"],["도킹",t.docked?"예":"아니오"],["유지",t.held_all?"예":"아니오"]);}
+  else if(t.scenario==="funnel"){kv.push(["박스",t.tier+"단 누움"],["어긋남",t.dy_mm+" mm · "+t.yaw_deg+"°"],["결과",t.status]);}
+  else if(t.scenario==="tipload"){kv.push(["박스",t.tier+"단 세움 · 비틀림 "+t.box_yaw_deg+"°"],["결과",t.ok?"성공":"실패"]);}
+  else if(t.scenario==="tip"){kv.push(["박스",t.tier+"단 세움"],["게이트",t.gate_deg===90?"열림":"닫힘"],["결과",t.outcome],["속도",t.duty===0.5?"저속 (듀티 0.5)":"전속 (듀티 1.0)"]);}
+  else kv.push(["박스",t.boxes.map(function(b){return b+"단";}).join(" + ")]);
+  if(t.scenario!=="dock")kv.push(["바닥 마찰",t.mu_box_floor],["박스 무게",Math.round(t.box_mass_kg*1000)+" g"]);
+  kv.push(["길이",t.frames[t.frames.length-1][0].toFixed(1)+" s"]);
+  document.getElementById("kv").innerHTML=kv.map(function(p){return"<dt>"+p[0]+"</dt><dd>"+p[1]+"</dd>";}).join("");
+  document.getElementById("hud").textContent=t.name;}
+function render(){renderer.render(scene,camera);}
+function resize(){var w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();render();}
+/* list */
+(function(){var el=document.getElementById("list"),names=Object.keys(D.traces);
+  [["dock","도킹"],["tipload","넘어뜨리기 → 적재"],["funnel","깔때기"],["tip","넘어뜨리기"],["load","적재·운반"]].forEach(function(gr){var h=document.createElement("div");h.className="group";h.textContent=gr[1];el.appendChild(h);
+    names.filter(function(n){return D.traces[n].scenario===gr[0];}).forEach(function(n){var t=D.traces[n],b=document.createElement("button");b.dataset.n=n;
+      var MN={HEAD:"머리",CHEST:"가슴",ABDOMEN:"배"},label,pill="";
+      if(gr[0]==="tip"){label=t.tier+"단 · 게이트 "+(t.gate_deg===90?"열림":"닫힘")+" · 마찰 "+t.mu_box_floor+" · "+(t.duty===0.5?"저속":"전속");pill='<span class="pill '+OUT[t.outcome][1]+'">'+OUT[t.outcome][0]+'</span>';}
+      else if(gr[0]==="dock"){label=t.config.split("+").map(function(x){return MN[x];}).join("+")+" · "+t.dy_mm+" mm · "+t.yaw_deg+"°";pill='<span class="pill '+(t.held_all?"ok":"bad")+'">'+(t.held_all?"유지":"실패")+'</span>';}
+      else if(gr[0]==="funnel"){label=t.tier+"단 · dy "+t.dy_mm+" · yaw "+t.yaw_deg+"°";var a={CAPTURED:["O","ok"],CAPTURED_SKEWED:["s","warn"]}[t.status]||["X","bad"];pill='<span class="pill '+a[1]+'">'+a[0]+'</span>';}
+      else if(gr[0]==="tipload"){label=(t.config==="two"?"2대":"3대")+" · "+t.tier+"단 · 마찰 "+t.mu_box_floor+" · 비틀림 "+t.box_yaw_deg+"°";pill='<span class="pill '+(t.ok?"ok":"bad")+'">'+(t.ok?"성공":"실패")+'</span>';}
+      else label=(t.config==="two"?"2대":"3대")+" · "+t.boxes.map(function(x){return x+"단";}).join("+")+" · 마찰 "+t.mu_box_floor+" · "+Math.round(t.box_mass_kg*1000)+" g";
+      b.innerHTML="<span>"+label+"</span>"+pill;b.addEventListener("click",function(){stop();load(n);});el.appendChild(b);});});
+})();
+var scrub=document.getElementById("scrub"),playBtn=document.getElementById("play");
+scrub.addEventListener("input",function(){stop();frameIdx=Math.round(scrub.value/1000*(cur.frames.length-1));apply(frameIdx);});
+function stop(){playing=false;playBtn.textContent="▶ 재생";}
+playBtn.addEventListener("click",function(){if(playing){stop();return;}
+  if(frameIdx>=cur.frames.length-1)frameIdx=0;playing=true;playBtn.textContent="❚❚ 멈춤";var start=performance.now(),tStart=cur.frames[frameIdx][0];
+  (function tick(now){if(!playing)return;var t=tStart+(now-start)/1000*speed,i=frameIdx;
+    while(i<cur.frames.length-1&&cur.frames[i+1][0]<=t)i++;frameIdx=i;apply(i);scrub.value=Math.round(i/(cur.frames.length-1)*1000);
+    if(i>=cur.frames.length-1){stop();return;}requestAnimationFrame(tick);})(start);});
+function xray(){var on=document.getElementById("xray").checked;[mats.robot,mats.gate,mats.hook].forEach(function(m){m.transparent=on;m.opacity=on?0.32:1;m.depthWrite=!on;m.needsUpdate=true;});render();}
+document.getElementById("xray").addEventListener("change",xray);
+document.getElementById("speed").addEventListener("click",function(e){speed=speed===1?0.25:speed===0.25?2:1;e.target.textContent=speed+"×";});
+if(window.ResizeObserver)new ResizeObserver(resize).observe(stage);else window.addEventListener("resize",resize);
+if(window.matchMedia)window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change",theme);
+new MutationObserver(theme).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+theme();xray();var first=Object.keys(D.traces).filter(function(n){return D.traces[n].scenario==="tipload";})[0]||Object.keys(D.traces)[0];if(first)load(first);resize();
+})();
+</script>

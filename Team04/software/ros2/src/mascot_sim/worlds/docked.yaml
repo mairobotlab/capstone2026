@@ -1,0 +1,11 @@
+# MASCOT simulation world: the three robots already docked in a train (pitch 150 mm,
+# hooks closed), one lying box of each tier ahead of the head.
+robots:
+  head:    {x: 0.0,   y: 0.0, heading_deg: 0}
+  chest:   {x: -0.15, y: 0.0, heading_deg: 0}
+  abdomen: {x: -0.30, y: 0.0, heading_deg: 0}
+boxes:
+  - {tier: 1, x: 0.35, y: 0.0, heading_deg: 0, upright: false, mass: 0.1}
+physics:
+  mu_box_floor: 0.5
+arena: {half_size: 2.0, wall_height: 0.3}

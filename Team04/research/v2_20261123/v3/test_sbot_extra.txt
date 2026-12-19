@@ -1,0 +1,13 @@
+sbot v3 test: 58368 rows
+
+1 set(s) pooled 1-3 m: learned 1677 s, rule 1700 s (-1.4 %), base 2334 s (-28.2 %), gap closed 104 %; failures {'L0': 2} (learned why {'horizon': 2}); carry limit acted in 0/3456 = 0.0 %
+  radio 1 (H1apart): learned 1799 s, rule 1835 s (-2.0 %), base 2334 s (-22.9 %), gap closed 107 %; failures {'L0': 1} (learned why {'horizon': 1}); carry limit acted in 0/1152 = 0.0 %
+  radio 2 (H1apart): learned 1644 s, rule 1650 s (-0.4 %), base 2334 s (-29.6 %), gap closed 101 %; failures {'L0': 1} (learned why {'horizon': 1}); carry limit acted in 0/1152 = 0.0 %
+  radio 3 (K2): learned 1587 s, rule 1616 s (-1.8 %), base 2334 s (-32.0 %), gap closed 104 %; failures {} (learned why {}); carry limit acted in 0/1152 = 0.0 %
+  radio inf (H1apart): learned 1625 s, rule 1640 s (-0.9 %), base 2334 s (-30.4 %), gap closed 102 %; failures {'L2': 1, 'L1': 2} (learned why {'team idle (objects left)': 1, 'horizon': 2}); carry limit acted in 0/1152 = 0.0 %
+
+2 set(s) pooled 1-3 m: learned 1928 s, rule 2034 s (-5.2 %), base 2960 s (-34.9 %), gap closed 111 %; failures {'L1': 1, 'L0': 1, 'L2': 1} (learned why {'horizon': 3}); carry limit acted in 0/3456 = 0.0 %
+  radio 1 (H1apart): learned 2093 s, rule 2293 s (-8.7 %), base 3136 s (-33.2 %), gap closed 124 %; failures {'L1': 1, 'L0': 1} (learned why {'horizon': 2}); carry limit acted in 0/1152 = 0.0 %
+  radio 2 (H1apart): learned 1867 s, rule 1946 s (-4.1 %), base 2936 s (-36.4 %), gap closed 108 %; failures {'L2': 1} (learned why {'horizon': 1}); carry limit acted in 0/1152 = 0.0 %
+  radio 3 (H1apart): learned 1825 s, rule 1863 s (-2.0 %), base 2808 s (-35.0 %), gap closed 104 %; failures {} (learned why {}); carry limit acted in 0/1152 = 0.0 %
+  radio inf (H1apart): learned 2022 s, rule 1777 s (+13.8 %), base 2783 s (-27.3 %), gap closed 76 %; failures {'L0': 8} (learned why {'horizon': 8}); carry limit acted in 0/1152 = 0.0 %

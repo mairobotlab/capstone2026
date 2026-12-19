@@ -1,0 +1,20 @@
+# One robot's MASCOT nodes at power-up. Installed by setup_pi.sh as mascot-robot.service, configured via /etc/mascot/robot.env:
+#   MODE=bench   -> mascot_robot sensors_bench.launch.py (LiDAR + Camera + perception + web UI on port 8080; no motors needed)
+#   MODE=mission -> mascot_skills robot_mission.launch.py (full robot hardware + train_agent + skills + mission + web UI)
+[Unit]
+Description=MASCOT robot nodes
+After=network-online.target chrony.service
+Wants=network-online.target
+
+[Service]
+User=@USER@
+WorkingDirectory=/tmp
+EnvironmentFile=/etc/mascot/robot.env
+ExecStart=/bin/bash -c 'source /opt/ros/${ROS_DISTRO:-humble}/setup.bash && source @WS@/install/setup.bash && if [ "${MODE:-mission}" = "bench" ]; then exec ros2 launch mascot_robot sensors_bench.launch.py robot:=${ROBOT} gpio:=${GPIO:-fake} imu:=${IMU:-true} lidar:=${LIDAR:-true} lidar_proxy:=${LIDAR_PROXY:-false} perception:=${PERCEPTION:-true} web:=${WEB:-true} web_port:=${WEB_PORT:-8080} web_robots:=${WEB_ROBOTS:-auto}; else exec ros2 launch mascot_skills robot_mission.launch.py robot:=${ROBOT} gpio:=${GPIO:-lgpio} imu:=${IMU:-true} hook_pot:=${HOOK_POT:-false} no_imu:=${NO_IMU:-} hold_at_ready:=${HOLD_AT_READY:-true} lidar:=${LIDAR:-true} lidar_proxy:=${LIDAR_PROXY:-false} lidar_proxy_sources:=${LIDAR_PROXY_SOURCES:-/chest/scan,/abdomen/scan} lidar_proxy_dx:=${LIDAR_PROXY_DX:--0.15,-0.30} nominal_camera_info:=${NOMINAL_CAMERA_INFO:-true} m2:=${M2:-false} planned:=${PLANNED:-auto} sets:=${SETS:-0} mission_on:=${MISSION_ON:-head} web:=${WEB:-true} web_port:=${WEB_PORT:-8080}; fi'
+KillSignal=SIGINT
+TimeoutStopSec=10
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

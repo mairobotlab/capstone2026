@@ -1,0 +1,865 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-06",
+  "units": "mm unless field suffix says otherwise",
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "status": "supplier_documents_reviewed; OEM_bracket_and_MF_columns_confirmed; mixed_Pi4_Pi5_reported; critical_interface_dimensions_pending",
+  "manufacturing_release": false,
+  "instructions": "null = unmeasured, never zero or pass. Record range from repeated readings, instrument accuracy, sample ID and evidence. Do not copy nominal CAD values into measured fields. See Arrival-Fit-Review-KO.md for M01–M14 datums.",
+  "confirmed_by_user": {
+    "lidar_quantity": 3,
+    "raspberry_pi_quantity": 3,
+    "motor_fastening_failure_modules": [
+      "HEAD",
+      "CHEST",
+      "ABDOMEN"
+    ],
+    "UBEC_quantity": 0,
+    "UBEC_purchase_planned": true,
+    "unlisted_standalone_inventory": false,
+    "inventory_scope": "Only order-list items and actual bundled accessories; no other separately held parts. Bundled accessory dimensions/quantities require source verification.",
+    "FIT0064_end_types": [
+      "male",
+      "female"
+    ],
+    "FIT0064_end_type_evidence": "User visually confirms one protruding screw and one threaded hole on 2026-11-06; individual sample dimensions remain unmeasured.",
+    "raspberry_pi_models_reported": [
+      "4",
+      "5"
+    ],
+    "raspberry_pi_model_counts_and_module_assignments": null,
+    "raspberry_pi_model_evidence": "User reports probably two Pi5 and one Pi4 on 2026-11-06; counts tentative, module assignment unknown. Heat sink/fan used; exact cooling products unknown.",
+    "lidar_exact_model": "SLAMTEC RPLIDAR C1",
+    "lidar_model_confirmation": "All three C1, user confirmed 2026-11-06",
+    "raspberry_pi_counts_reported_tentative": {
+      "5": 2,
+      "4": 1
+    },
+    "raspberry_pi_counts_confirmed": false,
+    "Pi_heat_sink_fan_used": true,
+    "Pi_cooling_product_models": null,
+    "camera_attachment_method": "tape",
+    "camera_attachment_evidence": "User 2026-11-06: camera will be attached with tape; screw-hole fit is not required for this choice.",
+    "cargo_and_landmarks_3d_printed": true,
+    "cargo_design_priority": "lightweight hollow 1/2/3 tier boxes; actual mass not reported",
+    "actual_servo_model_confirmed": "M5Stack A076-B",
+    "actual_servo_quantity_confirmed": 4,
+    "motor_bundled_M3_compatible_nuts_minimum_beyond_FIT0064": 10,
+    "servo_and_motor_nut_confirmation_evidence": "User confirmed on 2026-11-06: actual servos are A076-B, four units; at least ten M3-compatible motor-bundled nuts are present in addition to the twenty FIT0064 nuts. Exact total count, across-flats, thickness and printed-pocket fit are not measured."
+  },
+  "instrument": {
+    "model": null,
+    "resolution_mm": null,
+    "accuracy_mm": null,
+    "zero_checked": null,
+    "operator": null,
+    "available": false,
+    "availability_evidence": "User reports no measuring tools on 2026-11-06"
+  },
+  "printer": {
+    "model": null,
+    "material_brand_type": null,
+    "nozzle_mm": null,
+    "layer_height_mm": null,
+    "wall_count": null,
+    "infill_percent": null,
+    "slicer_version": null,
+    "scale_xyz": null,
+    "xy_compensation_mm": null,
+    "hole_compensation_mm": null,
+    "support_settings": null,
+    "printed_file_or_hash": null,
+    "user_description": "엔더슨 80만원 짜리 모델",
+    "model_identification_status": "unresolved; do not infer Ender brand/model from name or price",
+    "material_selection_status": "User requests best-suited filament; no material/product selected yet",
+    "trial_material_candidate": "Unfilled PETG; conditional on identified printer and exact filament profile; not final material qualification"
+  },
+  "white_bracket_origin": "Waveshare motor bundled OEM bracket (user confirmed 2026-11-06)",
+  "motor_samples": [
+    {
+      "sample_id": "M1",
+      "assigned_module_side": null,
+      "evidence": null,
+      "measured": {
+        "bracket_hole_pitch_M02": null,
+        "bracket_hole_diameters_M03": null,
+        "bracket_ear_thicknesses_M03": null,
+        "bracket_head_seat_diameter_depth_M03": null,
+        "bracket_outer_width_depth_height_M04": null,
+        "bracket_inner_width_height_M04": null,
+        "foot_plane_to_axle_center_M05": null,
+        "gearbox_front_to_hole_line_M06": null,
+        "bolt_thread_diameter_M07": null,
+        "bolt_underhead_length_M07": null,
+        "bolt_head_diameter_height_M07": null,
+        "nut_af_thickness_M07": null,
+        "gearbox_width_height_length_M09": null,
+        "shaft_diameter_Dflat_length_M10": null,
+        "front_boss_diameter_length_M10": null,
+        "gearbox_front_to_encoder_end_M11": null,
+        "encoder_pcb_width_height_M11": null,
+        "plugged_connector_envelope_M12": null,
+        "pigtail_length_M12": null,
+        "wheel_hub_width_bore_depth_M14": null,
+        "installed_wheel_min_clearance_M14": null,
+        "shaft_engagement_M14": null
+      }
+    },
+    {
+      "sample_id": "M2",
+      "assigned_module_side": null,
+      "evidence": null,
+      "measured": {
+        "bracket_hole_pitch_M02": null,
+        "bracket_hole_diameters_M03": null,
+        "bracket_ear_thicknesses_M03": null,
+        "bracket_head_seat_diameter_depth_M03": null,
+        "bracket_outer_width_depth_height_M04": null,
+        "bracket_inner_width_height_M04": null,
+        "foot_plane_to_axle_center_M05": null,
+        "gearbox_front_to_hole_line_M06": null,
+        "bolt_thread_diameter_M07": null,
+        "bolt_underhead_length_M07": null,
+        "bolt_head_diameter_height_M07": null,
+        "nut_af_thickness_M07": null,
+        "gearbox_width_height_length_M09": null,
+        "shaft_diameter_Dflat_length_M10": null,
+        "front_boss_diameter_length_M10": null,
+        "gearbox_front_to_encoder_end_M11": null,
+        "encoder_pcb_width_height_M11": null,
+        "plugged_connector_envelope_M12": null,
+        "pigtail_length_M12": null,
+        "wheel_hub_width_bore_depth_M14": null,
+        "installed_wheel_min_clearance_M14": null,
+        "shaft_engagement_M14": null
+      }
+    },
+    {
+      "sample_id": "M3",
+      "assigned_module_side": null,
+      "evidence": null,
+      "measured": {
+        "bracket_hole_pitch_M02": null,
+        "bracket_hole_diameters_M03": null,
+        "bracket_ear_thicknesses_M03": null,
+        "bracket_head_seat_diameter_depth_M03": null,
+        "bracket_outer_width_depth_height_M04": null,
+        "bracket_inner_width_height_M04": null,
+        "foot_plane_to_axle_center_M05": null,
+        "gearbox_front_to_hole_line_M06": null,
+        "bolt_thread_diameter_M07": null,
+        "bolt_underhead_length_M07": null,
+        "bolt_head_diameter_height_M07": null,
+        "nut_af_thickness_M07": null,
+        "gearbox_width_height_length_M09": null,
+        "shaft_diameter_Dflat_length_M10": null,
+        "front_boss_diameter_length_M10": null,
+        "gearbox_front_to_encoder_end_M11": null,
+        "encoder_pcb_width_height_M11": null,
+        "plugged_connector_envelope_M12": null,
+        "pigtail_length_M12": null,
+        "wheel_hub_width_bore_depth_M14": null,
+        "installed_wheel_min_clearance_M14": null,
+        "shaft_engagement_M14": null
+      }
+    },
+    {
+      "sample_id": "M4",
+      "assigned_module_side": null,
+      "evidence": null,
+      "measured": {
+        "bracket_hole_pitch_M02": null,
+        "bracket_hole_diameters_M03": null,
+        "bracket_ear_thicknesses_M03": null,
+        "bracket_head_seat_diameter_depth_M03": null,
+        "bracket_outer_width_depth_height_M04": null,
+        "bracket_inner_width_height_M04": null,
+        "foot_plane_to_axle_center_M05": null,
+        "gearbox_front_to_hole_line_M06": null,
+        "bolt_thread_diameter_M07": null,
+        "bolt_underhead_length_M07": null,
+        "bolt_head_diameter_height_M07": null,
+        "nut_af_thickness_M07": null,
+        "gearbox_width_height_length_M09": null,
+        "shaft_diameter_Dflat_length_M10": null,
+        "front_boss_diameter_length_M10": null,
+        "gearbox_front_to_encoder_end_M11": null,
+        "encoder_pcb_width_height_M11": null,
+        "plugged_connector_envelope_M12": null,
+        "pigtail_length_M12": null,
+        "wheel_hub_width_bore_depth_M14": null,
+        "installed_wheel_min_clearance_M14": null,
+        "shaft_engagement_M14": null
+      }
+    },
+    {
+      "sample_id": "M5",
+      "assigned_module_side": null,
+      "evidence": null,
+      "measured": {
+        "bracket_hole_pitch_M02": null,
+        "bracket_hole_diameters_M03": null,
+        "bracket_ear_thicknesses_M03": null,
+        "bracket_head_seat_diameter_depth_M03": null,
+        "bracket_outer_width_depth_height_M04": null,
+        "bracket_inner_width_height_M04": null,
+        "foot_plane_to_axle_center_M05": null,
+        "gearbox_front_to_hole_line_M06": null,
+        "bolt_thread_diameter_M07": null,
+        "bolt_underhead_length_M07": null,
+        "bolt_head_diameter_height_M07": null,
+        "nut_af_thickness_M07": null,
+        "gearbox_width_height_length_M09": null,
+        "shaft_diameter_Dflat_length_M10": null,
+        "front_boss_diameter_length_M10": null,
+        "gearbox_front_to_encoder_end_M11": null,
+        "encoder_pcb_width_height_M11": null,
+        "plugged_connector_envelope_M12": null,
+        "pigtail_length_M12": null,
+        "wheel_hub_width_bore_depth_M14": null,
+        "installed_wheel_min_clearance_M14": null,
+        "shaft_engagement_M14": null
+      }
+    },
+    {
+      "sample_id": "M6",
+      "assigned_module_side": null,
+      "evidence": null,
+      "measured": {
+        "bracket_hole_pitch_M02": null,
+        "bracket_hole_diameters_M03": null,
+        "bracket_ear_thicknesses_M03": null,
+        "bracket_head_seat_diameter_depth_M03": null,
+        "bracket_outer_width_depth_height_M04": null,
+        "bracket_inner_width_height_M04": null,
+        "foot_plane_to_axle_center_M05": null,
+        "gearbox_front_to_hole_line_M06": null,
+        "bolt_thread_diameter_M07": null,
+        "bolt_underhead_length_M07": null,
+        "bolt_head_diameter_height_M07": null,
+        "nut_af_thickness_M07": null,
+        "gearbox_width_height_length_M09": null,
+        "shaft_diameter_Dflat_length_M10": null,
+        "front_boss_diameter_length_M10": null,
+        "gearbox_front_to_encoder_end_M11": null,
+        "encoder_pcb_width_height_M11": null,
+        "plugged_connector_envelope_M12": null,
+        "pigtail_length_M12": null,
+        "wheel_hub_width_bore_depth_M14": null,
+        "installed_wheel_min_clearance_M14": null,
+        "shaft_engagement_M14": null
+      }
+    }
+  ],
+  "printed_mount_samples": [
+    {
+      "sample_id": "HEAD-L",
+      "evidence": null,
+      "measured": {
+        "lower_hole_pitch_M08": null,
+        "lower_hole_diameters_M08": null,
+        "lower_seating_height_M08": null,
+        "printed_cap_outer_size_M13": null,
+        "printed_cap_hole_pitch_M13": null,
+        "printed_cap_hole_diameters_M13": null
+      }
+    },
+    {
+      "sample_id": "HEAD-R",
+      "evidence": null,
+      "measured": {
+        "lower_hole_pitch_M08": null,
+        "lower_hole_diameters_M08": null,
+        "lower_seating_height_M08": null,
+        "printed_cap_outer_size_M13": null,
+        "printed_cap_hole_pitch_M13": null,
+        "printed_cap_hole_diameters_M13": null
+      }
+    },
+    {
+      "sample_id": "CHEST-L",
+      "evidence": null,
+      "measured": {
+        "lower_hole_pitch_M08": null,
+        "lower_hole_diameters_M08": null,
+        "lower_seating_height_M08": null,
+        "printed_cap_outer_size_M13": null,
+        "printed_cap_hole_pitch_M13": null,
+        "printed_cap_hole_diameters_M13": null
+      }
+    },
+    {
+      "sample_id": "CHEST-R",
+      "evidence": null,
+      "measured": {
+        "lower_hole_pitch_M08": null,
+        "lower_hole_diameters_M08": null,
+        "lower_seating_height_M08": null,
+        "printed_cap_outer_size_M13": null,
+        "printed_cap_hole_pitch_M13": null,
+        "printed_cap_hole_diameters_M13": null
+      }
+    },
+    {
+      "sample_id": "ABDOMEN-L",
+      "evidence": null,
+      "measured": {
+        "lower_hole_pitch_M08": null,
+        "lower_hole_diameters_M08": null,
+        "lower_seating_height_M08": null,
+        "printed_cap_outer_size_M13": null,
+        "printed_cap_hole_pitch_M13": null,
+        "printed_cap_hole_diameters_M13": null
+      }
+    },
+    {
+      "sample_id": "ABDOMEN-R",
+      "evidence": null,
+      "measured": {
+        "lower_hole_pitch_M08": null,
+        "lower_hole_diameters_M08": null,
+        "lower_seating_height_M08": null,
+        "printed_cap_outer_size_M13": null,
+        "printed_cap_hole_pitch_M13": null,
+        "printed_cap_hole_diameters_M13": null
+      }
+    }
+  ],
+  "component_samples": [
+    {
+      "sample_id": "FIT0064-1",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-2",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-3",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-4",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-5",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-6",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-7",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-8",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-9",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-10",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-11",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-12",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-13",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-14",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-15",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-16",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-17",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "FIT0064-18",
+      "evidence": null,
+      "measured": {
+        "end_types": null,
+        "shoulder_length": null,
+        "hex_af": null,
+        "male_thread_length": null,
+        "female_usable_depth_each_end": null
+      }
+    },
+    {
+      "sample_id": "A076B_servo-1",
+      "evidence": null,
+      "measured": {
+        "clamp_type": null,
+        "mount_hole_pitch_diameter": null,
+        "ear_thickness": null,
+        "mount_plane_to_axle_center": null,
+        "axle_lateral_offset": null,
+        "plugged_envelope": null,
+        "wheel_thickness_hub_protrusion": null,
+        "wheel_hole_pitch_diameter": null,
+        "assigned_mount": null
+      }
+    },
+    {
+      "sample_id": "A076B_servo-2",
+      "evidence": null,
+      "measured": {
+        "clamp_type": null,
+        "mount_hole_pitch_diameter": null,
+        "ear_thickness": null,
+        "mount_plane_to_axle_center": null,
+        "axle_lateral_offset": null,
+        "plugged_envelope": null,
+        "wheel_thickness_hub_protrusion": null,
+        "wheel_hole_pitch_diameter": null,
+        "assigned_mount": null
+      }
+    },
+    {
+      "sample_id": "A076B_servo-3",
+      "evidence": null,
+      "measured": {
+        "clamp_type": null,
+        "mount_hole_pitch_diameter": null,
+        "ear_thickness": null,
+        "mount_plane_to_axle_center": null,
+        "axle_lateral_offset": null,
+        "plugged_envelope": null,
+        "wheel_thickness_hub_protrusion": null,
+        "wheel_hole_pitch_diameter": null,
+        "assigned_mount": null
+      }
+    },
+    {
+      "sample_id": "A076B_servo-4",
+      "evidence": null,
+      "measured": {
+        "clamp_type": null,
+        "mount_hole_pitch_diameter": null,
+        "ear_thickness": null,
+        "mount_plane_to_axle_center": null,
+        "axle_lateral_offset": null,
+        "plugged_envelope": null,
+        "wheel_thickness_hub_protrusion": null,
+        "wheel_hole_pitch_diameter": null,
+        "assigned_mount": null
+      }
+    },
+    {
+      "sample_id": "Pi-1",
+      "evidence": null,
+      "measured": {
+        "exact_model_revision": null,
+        "board_hole_pattern": null,
+        "cooler_envelope": null,
+        "plugged_cables_envelope": null,
+        "screw_head_clearance": null
+      }
+    },
+    {
+      "sample_id": "Pi-2",
+      "evidence": null,
+      "measured": {
+        "exact_model_revision": null,
+        "board_hole_pattern": null,
+        "cooler_envelope": null,
+        "plugged_cables_envelope": null,
+        "screw_head_clearance": null
+      }
+    },
+    {
+      "sample_id": "Pi-3",
+      "evidence": null,
+      "measured": {
+        "exact_model_revision": null,
+        "board_hole_pattern": null,
+        "cooler_envelope": null,
+        "plugged_cables_envelope": null,
+        "screw_head_clearance": null
+      }
+    },
+    {
+      "sample_id": "lidar-1",
+      "evidence": null,
+      "measured": {
+        "exact_model_revision": null,
+        "base_fixing_method": null,
+        "mount_holes_and_allowed_depth": null,
+        "adhesive_type_thickness_if_used": null,
+        "plugged_cable_adapter_envelope": null
+      }
+    },
+    {
+      "sample_id": "lidar-2",
+      "evidence": null,
+      "measured": {
+        "exact_model_revision": null,
+        "base_fixing_method": null,
+        "mount_holes_and_allowed_depth": null,
+        "adhesive_type_thickness_if_used": null,
+        "plugged_cable_adapter_envelope": null
+      }
+    },
+    {
+      "sample_id": "lidar-3",
+      "evidence": null,
+      "measured": {
+        "exact_model_revision": null,
+        "base_fixing_method": null,
+        "mount_holes_and_allowed_depth": null,
+        "adhesive_type_thickness_if_used": null,
+        "plugged_cable_adapter_envelope": null
+      }
+    },
+    {
+      "sample_id": "MDD3A-1",
+      "evidence": null,
+      "measured": {
+        "board_revision": null,
+        "hole_pattern_diameter": null,
+        "underside_protrusion": null,
+        "terminal_and_wired_envelope": null
+      }
+    },
+    {
+      "sample_id": "MDD3A-2",
+      "evidence": null,
+      "measured": {
+        "board_revision": null,
+        "hole_pattern_diameter": null,
+        "underside_protrusion": null,
+        "terminal_and_wired_envelope": null
+      }
+    },
+    {
+      "sample_id": "MDD3A-3",
+      "evidence": null,
+      "measured": {
+        "board_revision": null,
+        "hole_pattern_diameter": null,
+        "underside_protrusion": null,
+        "terminal_and_wired_envelope": null
+      }
+    },
+    {
+      "sample_id": "B0176-1",
+      "evidence": null,
+      "measured": {
+        "board_size": null,
+        "hole_pattern_diameter": null,
+        "lens_envelope": null,
+        "plugged_FFC_envelope": null
+      }
+    },
+    {
+      "sample_id": "B0176-2",
+      "evidence": null,
+      "measured": {
+        "board_size": null,
+        "hole_pattern_diameter": null,
+        "lens_envelope": null,
+        "plugged_FFC_envelope": null
+      }
+    },
+    {
+      "sample_id": "B0176-3",
+      "evidence": null,
+      "measured": {
+        "board_size": null,
+        "hole_pattern_diameter": null,
+        "lens_envelope": null,
+        "plugged_FFC_envelope": null
+      }
+    },
+    {
+      "sample_id": "VEGA650-1",
+      "evidence": null,
+      "measured": {
+        "wrapped_size": null,
+        "wire_exit_envelope": null,
+        "XT30_balance_alarm_connected_envelope": null
+      }
+    },
+    {
+      "sample_id": "VEGA650-2",
+      "evidence": null,
+      "measured": {
+        "wrapped_size": null,
+        "wire_exit_envelope": null,
+        "XT30_balance_alarm_connected_envelope": null
+      }
+    },
+    {
+      "sample_id": "VEGA650-3",
+      "evidence": null,
+      "measured": {
+        "wrapped_size": null,
+        "wire_exit_envelope": null,
+        "XT30_balance_alarm_connected_envelope": null
+      }
+    },
+    {
+      "sample_id": "GY521-1",
+      "evidence": null,
+      "measured": {
+        "board_size": null,
+        "header_direction_height": null,
+        "tape_total_thickness": null
+      }
+    },
+    {
+      "sample_id": "GY521-2",
+      "evidence": null,
+      "measured": {
+        "board_size": null,
+        "header_direction_height": null,
+        "tape_total_thickness": null
+      }
+    },
+    {
+      "sample_id": "GY521-3",
+      "evidence": null,
+      "measured": {
+        "board_size": null,
+        "header_direction_height": null,
+        "tape_total_thickness": null
+      }
+    },
+    {
+      "sample_id": "BX100-1",
+      "evidence": null,
+      "measured": {
+        "body_size": null,
+        "plugged_envelope": null,
+        "fixing_method": null
+      }
+    },
+    {
+      "sample_id": "BX100-2",
+      "evidence": null,
+      "measured": {
+        "body_size": null,
+        "plugged_envelope": null,
+        "fixing_method": null
+      }
+    },
+    {
+      "sample_id": "BX100-3",
+      "evidence": null,
+      "measured": {
+        "body_size": null,
+        "plugged_envelope": null,
+        "fixing_method": null
+      }
+    },
+    {
+      "sample_id": "power_and_remaining_harness-1",
+      "evidence": null,
+      "measured": {
+        "UBEC_model_quantity_envelope": null,
+        "capacitor_marking_quantity_insulated_envelope": null,
+        "fuse_holder_quantity_envelope": null,
+        "Pi_power_harness": null,
+        "RGB_LED_envelope": null,
+        "ADS1115_quantity_envelope": null,
+        "resistor_assembly_envelope": null,
+        "cable_tie_head_size": null,
+        "actual_fastener_inventory": null
+      }
+    }
+  ],
+  "operating_requirements": {
+    "cargo_max_dimensions_mm": null,
+    "cargo_max_mass_g": null,
+    "floor_material": null,
+    "maximum_threshold_mm": null,
+    "maximum_slope_deg": null,
+    "target_speed_m_s": null,
+    "continuous_runtime_min": null,
+    "repeat_cycle_target": null,
+    "cargo_design_envelopes_mm": {
+      "tier1": [
+        50,
+        50,
+        110
+      ],
+      "tier2": [
+        50,
+        50,
+        215
+      ],
+      "tier3": [
+        50,
+        50,
+        320
+      ]
+    },
+    "landmark_design_envelope_mm": [
+      50,
+      50,
+      150
+    ],
+    "geometry_source": "software/simulation/docs/Box-Spec-KO.md; software/simulation/source/mascot_sim.py; software/ros2/src/mascot_perception/mascot_perception/boxes.py",
+    "cargo_design_envelopes_are_measured": false,
+    "cargo_priority": "Lightweight 3D-printed hollow bodies; not an established maximum supported mass"
+  },
+  "physical_test_results": [],
+  "available_test_artifacts": {
+    "column_interface_coupons": "../print/fit-coupons/README.md",
+    "status": "Digital geometry checked prototypes; no physical test performed",
+    "C1_screw_mount": "../cad/prototypes/c1-screw-mount/README.md",
+    "motor_can_clamp": "../cad/prototypes/motor-can-clamp-p1/README.md",
+    "male_female_column_joint": "../cad/prototypes/mf-column-joint/README.md",
+    "pi4_pi5_layout": "../cad/prototypes/pi45-common-layout/README.md",
+    "six_part_trial_pack": "../print/arrival-fit-trials/MASCOT_fit_trials_6_parts.zip",
+    "camera_tape_mount": "../cad/prototypes/camera-tape-mount/README.md",
+    "latest_robot_prints": "../cad/prototypes/arrival-fit-tape-camera/README.md",
+    "lightweight_scene_props": "../cad/prototypes/lightweight-scene-props/README.md"
+  },
+  "workflow_preferences": {
+    "source": "User steering 2026-11-06",
+    "priority": "Modify CAD for purchased component assembly and robot operation.",
+    "printer_identification_is_CAD_prerequisite": false,
+    "cooler_identification_is_CAD_prerequisite": false,
+    "physical_qualification_still_required": true
+  }
+}

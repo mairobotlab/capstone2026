@@ -1,0 +1,45 @@
+# MASCOT development environment (PC): MuJoCo simulation, ROS 2 Humble (RoboStack), vision, CAD scripts.
+#
+#   conda env create -f environment.yml
+#   conda activate mascot
+#
+# The robots' Raspberry Pis do not use conda: Ubuntu 22.04 + apt ROS 2 Humble (software/ros2/README.md).
+# Do not source /opt/ros/humble inside this environment.
+name: mascot
+channels:
+  - robostack-staging
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  # ROS 2: only what MASCOT uses (ros-humble-desktop would add PCL, whose VTK clashes with the CAD tools')
+  - ros-humble-ros-base
+  - ros-humble-rviz2
+  - ros-humble-rqt-image-view
+  - ros-humble-rqt-reconfigure         # live parameter tuning
+  - ros-humble-rqt-robot-steering
+  - ros-humble-rqt-graph
+  - ros-humble-teleop-twist-keyboard
+  - ros-humble-vision-msgs             # detections (mascot_perception)
+  - colcon-common-extensions
+  - numpy=2
+  - opencv=4.13
+  - pyyaml
+  - pytest<9                 # pytest 9 breaks Humble's launch_testing plugin (robots: 6.2)
+  - setuptools<80           # colcon --symlink-install needs 'setup.py develop' (robots: 59.6)
+  # rebuilding simulation assets, collision-fidelity check, CAD scripts
+  - scipy=1.17
+  - trimesh=5.1
+  - networkx=3.6
+  - rtree=1.4
+  - shapely=2.1
+  - matplotlib-base=3.11
+  - pillow=12
+  - pip
+  - pip:
+      - mujoco==3.14.0
+      - warp-lang==1.18.0      # the sim bridge's camera model on the GPU (mascot_sim.camera_gpu; without CUDA: the CPU's)
+      - coacd==1.0.14
+      - cadquery-ocp==8.0.1.0.0
+variables:
+  MUJOCO_GL: egl        # GPU rendering. Without EGL: conda env config vars set MUJOCO_GL=osmesa PYOPENGL_PLATFORM=osmesa -n mascot

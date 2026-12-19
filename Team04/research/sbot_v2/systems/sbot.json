@@ -1,0 +1,65 @@
+{
+  "name": "sbot",
+  "notes": "s-bot (Swarm-bots project) at decision level, one set = three identical robots. Physical values are hardware measurements read in the primary literature (research_notes/MASCOT s-bot 구현 조사/2_sbot_parameters.md; row ids in 'sources'). v2 P7 (11-23, V2_LOG_KO.md 10): the robots are one module type R (sbot_env names them M{k}:R1, R2, R3 in chain order); a unit type is R times the robots connected (R, RR, RRR), with the values the v1 description gave its one-, two- and three-robot units (H/C/A, HC/CA/HA, HCA). The capacity key 'passage_m' is an interface name: here it counts robots (pulling strength), and 'slot' = 1 says a group pulls one object at a time.",
+  "calibrated": false,
+  "module_types": {"R": {"camera": true}},
+  "compositions": {"3": ["RRR"], "2+1": ["RR", "R"], "1+1+1": ["R", "R", "R"]},
+  "units": {
+    "R":   {"modules": 1, "medium": "ground", "radius_m": 0.10, "length_m": 0.12, "capacity": {"passage_m": 1, "slot": 1}},
+    "RR":  {"modules": 2, "medium": "ground", "radius_m": 0.15, "length_m": 0.27, "capacity": {"passage_m": 2, "slot": 1}},
+    "RRR": {"modules": 3, "medium": "ground", "radius_m": 0.20, "length_m": 0.42, "capacity": {"passage_m": 3, "slot": 1}}
+  },
+  "motion": {
+    "limits": {"v_max": 0.155, "a_max": 1.0, "w_max": 2.03, "dw_max": 10.0},
+    "run_kc": {"1": [1.0, 0.0], "2": [1.0, 0.0], "3": [1.0, 0.0]},
+    "turn_kc": {"1": [1.0, 0.0], "2": [1.0, 0.0], "3": [1.0, 0.0]},
+    "max_run_m": null,
+    "stand_s": 0.0
+  },
+  "transport": {
+    "frac": {"1": {"1": 0.375, "2": 0.54, "3": 0.50},
+             "2": {"2": 0.62, "3": 0.61},
+             "3": {"3": 0.53}},
+    "note": "share of the free speed while a group of n robots pulls an object of the class (class -> n -> share)"
+  },
+  "couplings": [
+    {"lead": "R", "follow": "R", "result": "RR"},
+    {"lead": "RR", "follow": "R", "result": "RRR"}, {"lead": "R", "follow": "RR", "result": "RRR"}
+  ],
+  "couple": {"range_m": 0.7, "join_s": 20.7, "success": 0.975, "stage_m": 0.35, "approach_moves": [],
+             "retry_s": 30.0, "form_cooldown_s": 60.0, "form_model": "primitive", "form_plan": true, "spot_exclusive": true},
+  "decouple": {"duration_s": 1.75,
+               "splits": {"RR": [["R", "R"]], "RRR": [["RR", "R"]]}},
+  "object_classes": {"1": {"requires": {"passage_m": 1, "slot": 1}, "length_m": 0.2},
+                     "2": {"requires": {"passage_m": 2, "slot": 1}, "length_m": 0.2},
+                     "3": {"requires": {"passage_m": 3, "slot": 1}, "length_m": 0.2}},
+  "footprints": {"goal_m": 0.2, "upright_m": 0.2},
+  "acquire": {"standoff_m": 0.5, "duration_s": 34.9, "success": 0.975, "geometry": "radial", "faces": 8},
+  "release": {"ring": false, "standoff_m": 0.3, "duration_s": 1.75, "success": 1.0, "backing": false},
+  "sensing": {"camera_range_m": 0.29, "class_range_m": {"1": 0.37, "2": 0.7, "3": 0.37, "goal": 4.0}, "camera_fov_deg": 360.0, "p_detect": 1.0, "explore_min_cells": 1, "p_shade": 0.0, "shade_arc_deg": 0.0,
+              "look_s": 0.0, "record_sigma_m": 0.03, "lidar_range_m": 0.15, "lidar_period_s": 1.0,
+              "inspect_standoff_m": 0.3, "model": "sbot"},
+  "communication": {"range_m": 1.0, "align_sigma_m": 0.03, "intra_unit": "wired"},
+  "pitch_m": 0.15,
+  "decision_s": 4.5,
+  "decision_s_by_kind": {"DECOUPLE": 0.5, "COUPLE": 0.5, "WAIT": 4.5, "FORM": 0.5},
+  "sources": {
+    "v_max": "cross-check: the speed unit is 0.28 cm/s (IDSIA-21-03; sbot.h in Christensen thesis; ARGoS 2 real wrapper 40 units = 0.112 m/s), so 15.5 cm/s is command 55. B4 [PDF]: 232 cm in 15 s (Gross et al. ICRA 2006 p. 2561), 387 cm in 25 s (Gross, Mondada, Dorigo ICRA 2006 p. 1320); the transport controller's setting, hardware maximum 30 cm/s (B1)",
+    "a_max": "not reported; chosen so that 15 s of driving gives 2.31 m",
+    "w_max": "B3 [PDF, derived]: 97.6 deg/s on the spot at 13 cm/s (Nouyan et al. 2008 p. 4), scaled to 15.5 cm/s",
+    "radius_m, length_m, pitch_m": "A1 [PDF]: diameter 12 cm; spacing of connected robots not reported (footprint approximation)",
+    "couple.join_s": "C3 [PDF]: one s-bot connects to a teammate from 50 cm, 60 of 60, mean 17.9, 26.4, 17.9 s by approach angle (T-RO 2006 pp. 1123-1124); mean of the three",
+    "couple.success, acquire.success": "C5 [PDF]: 199 connections succeeded, 5 failed (T-RO 2006 p. 1124)",
+    "couple.range_m": "H1 [PDF]: a red (connected) robot is seen up to 70-90 cm depending on the robot (T-RO 2006 p. 1121); the lower end",
+    "sensing.class_range_m, camera_range_m, p_detect, explore_min_cells": "H1, H2, H4 [PDF]: red up to 70-90 cm, blue, green, yellow up to 35-60 cm (35-50 cm for blue in T-RO), at most four colours (T-RO 2006 p. 1121, TEVC 2009 pp. 699, 700). Red at the lower end 0.7 m; green and yellow 0.37 m, inside the reported range, so that (with camera_range_m 0.29) every looked cell is within 0.29 + 0.07 (half a cell diagonal) <= 0.37 m: an object in a looked cell is always seen (p_detect 1: a coloured LED within range, seen at every tick). camera_range_m 0.29 m is the range at which floor counts as looked: a look from a 0.5 m block centre covers the whole block (corner cell centres 0.283 m). explore_min_cells 1: a block with one unlooked cell is worth a visit, since an object fits in one cell and B has no long-range sensor that would find it otherwise (MASCOT offers blocks with 6 or more: its lidar registers boxes at 3 m). Task design (ours): class 2 red as in TEVC 2009 (the 800 g prey that needs two robots), classes 1 and 3 green and yellow. The goal is a light source, as the target zone of the s-bot transport experiments (ICRA 2006 p. 2562, TAAS 2006): seen up to about 400 cm (O'Grady et al. 2010 pp. 441-442 [PDF]; TR 2009-011 p. 6: 4 m). camera_range_m is the range at which floor counts as looked at: the shortest object range",
+    "acquire.duration_s, standoff_m": "C1 [PDF]: one s-bot connects to the prey from 50 cm, 160 of 160, mean 34.9 s (T-RO 2006 p. 1122)",
+    "decouple.splits": "v2 P7: a chain of three splits into the front two + the robot at its end (the end robot opens its gripper: one opening; sim.Env cuts the member list, kept in chain order, by position), a pair into two; v1 (review 11-19): H-C-A only into H-A + C, one gripper opening whatever the connection tree",
+    "couplings": "v2 P7: any two robots connect (R + R), a robot joins a pair at either end (RR + R: the robot grips the pair's end; R + RR: the pair's front robot grips the robot); one connection each, as v1's HA + C, HC + A, CA + H",
+    "decouple.duration_s, release.duration_s": "No measured duration in 41 papers and theses (D1). From the public s-bot control interface of ARGoS 2 (hoelzl/argos2 6f29e91, common/control_interface/sbot/ci_sbot_gripper_actuator.cpp lines 30-35): aperture open 1.0 rad, object gripped 0.30 rad, object released 0.35 rad, maximum aperture speed 0.4 rad/s, so gripped to fully open takes (1.0 - 0.30) / 0.4 = 1.75 s [derived]. The project simulator gives a jaw speed of 1 rad/s (IDSIA-21-03 p. with GripperModule.cpp table), i.e. 0.7 s. The slower is used. Frame count on the published videos (research_notes, 3_gripper_timing_from_video.md; 38 videos): the opening itself is not resolved in any of them; the closing's main travel takes 0.40 s (2 cases, time base unknown); from the detach decision (LED change) to 3 cm apart 12.7 s (3 real-time cases, 9.0-16.9 s), mostly that controller's waiting (8.4-15.3 s); the ring is let go within 0.2-0.5 s after the LED change [inferred]. 1.75 s is kept; stage S5 tests 0.5 s and 12.7 s",
+    "transport.frac class 2": "E4, F3, F4 [PDF, plot]: 813 g object, ground G0, 15 s trials, medians about 145 cm (2 robots) and 142 cm (3 robots) of 232 cm (ICRA 2006 p. 2561 Fig. 3); a chain of two reaches 210 cm (91 %)",
+    "transport.frac class 3": "[PDF, plot, read on the rendered page] ICRA 2006 (six pre-attached robots) p. 1321 Fig. 6, 2000 g object, strategy S0 (the blind robots removed): with NB = 3 the three remaining robots alone move it about 207 cm of the 387 cm bound in 25 s (0.53); with NB = 4 two robots alone about 10 cm (cannot). Not row F6 of the parameter report (six robots, Fig. 9)",
+    "transport.frac class 1": "NO hardware value for a lighter object on ground G0 (the lightest s-toy is 700 g). Nearest and used: the 813 g object on the high-grip ground G1, where one s-bot moves it: medians about 87, 125, 117 cm of 232 cm for 1, 2, 3 robots (ICRA 2006 p. 2561 Fig. 3, grey boxes) [PDF, plot]. OPEN: another ground than classes 2 and 3",
+    "sensing.lidar_range_m": "H6 [PDF]: infrared proximity up to 15 cm (T-RO 2006 p. 1119); the s-bot has no range scanner",
+    "decision_s, retry_s, form_cooldown_s, align_sigma_m, record_sigma_m, p_detect": "mission layer (ours, as for MASCOT), not s-bot facts"
+  }
+}

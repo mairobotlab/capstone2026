@@ -1,0 +1,17 @@
+
+1 set(s), radio unlimited, env seed 0: time s (ok; carry_beyond for L0)
+world  seed                H1none           H1split                L0             named
+    0  710006         1165.0 (ok)       1244.0 (ok)    1165.0 (ok; 0)       1126.0 (ok)
+    1  710007         1516.0 (ok)       1474.0 (ok)    1569.0 (ok; 0)       1679.0 (ok)
+video world (1 set(s)): li 0, seed 710006 (L0 1165.0 s, the lower median of 2)
+
+2 set(s), radio unlimited, env seed 0: time s (ok; carry_beyond for L0)
+world  seed                H1none           H1split                L0             named
+    0  720006         1450.0 (ok)       1326.0 (ok)    1182.0 (ok; 0)       1105.0 (ok)
+    1  720007         1730.0 (ok)       1622.0 (ok)    1677.0 (ok; 0)       1397.0 (ok)
+video world (2 set(s)): li 0, seed 720006 (L0 1182.0 s, the lower median of 2)
+
+3 set(s), radio unlimited, env seed 0: time s (ok; carry_beyond for L0)
+world  seed                H1none           H1split                L0             named
+    0  730006         1591.0 (ok)       1506.0 (ok)    1189.0 (ok; 0)       1269.0 (ok)
+video world (3 set(s)): li 0, seed 730006 (L0 1189.0 s, the lower median of 1)

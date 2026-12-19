@@ -1,0 +1,3 @@
+Running scope as unit: mascot-v3diag.scope
+33 horizon failures re-run; reproduced 33
+Counter({('L2', 'carried to the end'): 19, ('L2', 'other'): 6, ('L0', 'other'): 3, ('G1', 'other'): 2, ('G0', 'other'): 1, ('G2', 'other'): 1, ('L1', 'other'): 1})

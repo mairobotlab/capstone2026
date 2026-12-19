@@ -1,0 +1,3140 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "rows": [
+    {
+      "lead": "HEAD",
+      "follow": "CHEST",
+      "gap": 0,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 92.79121052125573,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 92.2859313492582,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 92.12197756236021,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 92.6205599475624,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 92.11434470265746,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 91.95008496461544,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 92.79121052125573,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 92.2859313492582,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 92.12197756236021,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "CHEST",
+      "gap": 10,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 102.70934110391323,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 102.25308369433168,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 102.10513576701223,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 102.55519550466471,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 102.09824925041565,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 101.95007663067253,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 102.70934110391323,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 102.25308369433168,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 102.10513576701223,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "CHEST",
+      "gap": 20,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 112.64194933505013,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 112.22608041360083,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 112.09129649531225,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 112.5014138800042,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 112.08502353124614,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 111.95006978559682,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 112.64194933505013,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 112.22608041360083,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 112.09129649531225,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "CHEST",
+      "gap": 40,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 132.53757486086727,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 132.1843149734491,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 132.06990099943286,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 132.4181563268421,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 132.06457700685675,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 131.95005920802006,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 132.53757486086727,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 132.1843149734491,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 132.06990099943286,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "CHEST",
+      "gap": 60,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 152.46051538021246,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 152.15351828005817,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 152.05413098630368,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 152.35671342280915,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 152.04950674040347,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 151.9500514149304,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 152.46051538021246,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 152.15351828005817,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 152.05413098630368,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "CHEST",
+      "gap": 80,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 172.4013014742058,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 172.12987284315292,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 172.04202611571392,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 172.3095125783832,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 172.03793912971636,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 171.9500454347134,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 172.4013014742058,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 172.12987284315292,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 172.04202611571392,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "CHEST",
+      "gap": 100,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 192.35438323573496,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 192.11114784155552,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 192.03244192062965,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 192.2721199888325,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 192.02878039502306,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 191.950040700699,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 192.35438323573496,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 192.11114784155552,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 192.03244192062965,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "CHEST",
+      "gap": 150,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 242.27094078737548,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 242.07786583039763,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 242.01541014984974,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 242.20563190190273,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 242.0125048422085,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 241.95003228972712,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 242.27094078737548,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 242.07786583039763,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 242.01541014984974,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "CHEST",
+      "gap": 250,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 342.177159889435,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 342.0404846286474,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 341.99628470204175,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 342.13092249166834,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 341.99422875247467,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 341.9500228469067,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 342.177159889435,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 342.0404846286474,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 341.99628470204175,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "ABDOMEN",
+      "gap": 0,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 92.79121052125573,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 92.2859313492582,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 92.12197756236021,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 92.6205599475624,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 92.11434470265746,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 91.95008496461544,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 92.79121052125573,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 92.2859313492582,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 92.12197756236021,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "ABDOMEN",
+      "gap": 10,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 102.70934110391323,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 102.25308369433168,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 102.10513576701223,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 102.55519550466471,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 102.09824925041565,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 101.95007663067253,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 102.70934110391323,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 102.25308369433168,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 102.10513576701223,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "ABDOMEN",
+      "gap": 20,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 112.64194933505013,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 112.22608041360083,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 112.09129649531225,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 112.5014138800042,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 112.08502353124614,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 111.95006978559682,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 112.64194933505013,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 112.22608041360083,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 112.09129649531225,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "ABDOMEN",
+      "gap": 40,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 132.53757486086727,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 132.1843149734491,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 132.06990099943286,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 132.4181563268421,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 132.06457700685675,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 131.95005920802006,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 132.53757486086727,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 132.1843149734491,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 132.06990099943286,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "ABDOMEN",
+      "gap": 60,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 152.46051538021246,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 152.15351828005817,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 152.05413098630368,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 152.35671342280915,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 152.04950674040347,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 151.9500514149304,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 152.46051538021246,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 152.15351828005817,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 152.05413098630368,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "ABDOMEN",
+      "gap": 80,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 172.4013014742058,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 172.12987284315292,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 172.04202611571392,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 172.3095125783832,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 172.03793912971636,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 171.9500454347134,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 172.4013014742058,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 172.12987284315292,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 172.04202611571392,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "ABDOMEN",
+      "gap": 100,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 192.35438323573496,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 192.11114784155552,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 192.03244192062965,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 192.2721199888325,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 192.02878039502306,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 191.950040700699,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 192.35438323573496,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 192.11114784155552,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 192.03244192062965,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "ABDOMEN",
+      "gap": 150,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 242.27094078737548,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 242.07786583039763,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 242.01541014984974,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 242.20563190190273,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 242.0125048422085,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 241.95003228972712,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 242.27094078737548,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 242.07786583039763,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 242.01541014984974,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "HEAD",
+      "follow": "ABDOMEN",
+      "gap": 250,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            66.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 342.177159889435,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 342.0404846286474,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 341.99628470204175,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 342.13092249166834,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 341.99422875247467,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 341.9500228469067,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 342.177159889435,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 342.0404846286474,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            66.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 341.99628470204175,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "CHEST",
+      "follow": "ABDOMEN",
+      "gap": 0,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            216.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 92.79121052125572,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 92.2859313492582,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 92.12197756236021,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 92.62055994756238,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 92.11434470265746,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 91.95008496461544,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 92.79121052125572,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 92.2859313492582,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 92.12197756236021,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "CHEST",
+      "follow": "ABDOMEN",
+      "gap": 10,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            216.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 102.70934110391322,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 102.25308369433168,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 102.10513576701221,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 102.5551955046647,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 102.09824925041563,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 101.95007663067251,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 102.70934110391322,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 102.25308369433168,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 102.10513576701221,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "CHEST",
+      "follow": "ABDOMEN",
+      "gap": 20,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            216.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 112.64194933505011,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 112.22608041360083,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 112.09129649531224,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 112.50141388000418,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 112.08502353124612,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 111.95006978559682,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 112.64194933505011,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 112.22608041360083,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 112.09129649531224,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "CHEST",
+      "follow": "ABDOMEN",
+      "gap": 40,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            216.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 132.53757486086727,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 132.1843149734491,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 132.06990099943286,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 132.4181563268421,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 132.06457700685675,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 131.95005920802006,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 132.53757486086727,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 132.1843149734491,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 132.06990099943286,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "CHEST",
+      "follow": "ABDOMEN",
+      "gap": 60,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            216.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 152.46051538021246,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 152.15351828005817,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 152.05413098630368,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 152.35671342280915,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 152.04950674040347,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 151.9500514149304,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 152.46051538021246,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 152.15351828005817,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 152.05413098630368,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "CHEST",
+      "follow": "ABDOMEN",
+      "gap": 80,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            216.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 172.4013014742058,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 172.12987284315292,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 172.04202611571392,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 172.3095125783832,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 172.03793912971636,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 171.9500454347134,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 172.4013014742058,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 172.12987284315292,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 172.04202611571392,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "CHEST",
+      "follow": "ABDOMEN",
+      "gap": 100,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            216.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 192.35438323573496,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 192.11114784155552,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 192.03244192062965,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 192.2721199888325,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 192.02878039502306,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 191.950040700699,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 192.35438323573496,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 192.11114784155552,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 192.03244192062965,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "CHEST",
+      "follow": "ABDOMEN",
+      "gap": 150,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            216.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 242.27094078737548,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 242.07786583039763,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 242.01541014984974,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 242.20563190190273,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 242.0125048422085,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 241.95003228972712,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 242.27094078737548,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 242.07786583039763,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 242.01541014984974,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "lead": "CHEST",
+      "follow": "ABDOMEN",
+      "gap": 250,
+      "visible": 9,
+      "points": [
+        {
+          "target": [
+            216.05,
+            28.375,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 342.177159889435,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 342.0404846286474,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            28.375,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 341.99628470204175,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 342.13092249166834,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 341.99422875247467,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            34,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 341.9500228469067,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            68.875
+          ],
+          "blocked": [],
+          "distance_mm": 342.177159889435,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            74.5
+          ],
+          "blocked": [],
+          "distance_mm": 342.0404846286474,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        },
+        {
+          "target": [
+            216.05,
+            39.625,
+            80.125
+          ],
+          "blocked": [],
+          "distance_mm": 341.99628470204175,
+          "in_focus_range": true,
+          "in_fov": true,
+          "visible": true
+        }
+      ]
+    }
+  ],
+  "qualified_continuous_docking": false,
+  "nominal_full_tag_visible_all_gaps": true,
+  "reason": "Inset tag face66.05/34/74.5, common front camera8/34/80 pitch17. Geometry only; optical datum, pixels, exposure and detector performance unqualified."
+}

@@ -1,0 +1,21 @@
+{
+  "1set_710000_H1none": "exec",
+  "1set_710001_H1none": "exec",
+  "1set_710001_L0": "exec",
+  "1set_710004_H1split": "decision",
+  "2set_720002_H1split": "exec",
+  "2set_720000_H1none": "exec",
+  "2set_720003_named": "exec",
+  "2set_720003_H1split": "exec",
+  "2set_720004_named": "exec",
+  "2set_720004_H1none": "exec",
+  "2set_720005_L0": "exec",
+  "2set_720005_named": "exec",
+  "3set_730003_L0": "exec",
+  "3set_730000_L0": "exec",
+  "2set_720005_H1none": "exec",
+  "3set_730001_L0": "decision",
+  "3set_730001_named": "decision",
+  "3set_730001_H1split": "decision",
+  "3set_730001_H1none": "decision"
+}

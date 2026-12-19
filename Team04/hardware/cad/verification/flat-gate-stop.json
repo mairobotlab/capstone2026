@@ -1,0 +1,165 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "physical_test": false,
+  "rows": [
+    {
+      "angle_deg": 0,
+      "hits": [],
+      "pass_": true
+    },
+    {
+      "angle_deg": 30,
+      "hits": [],
+      "pass_": true
+    },
+    {
+      "angle_deg": 60,
+      "hits": [],
+      "pass_": true
+    },
+    {
+      "angle_deg": 75,
+      "hits": [],
+      "pass_": true
+    },
+    {
+      "angle_deg": 85,
+      "hits": [],
+      "pass_": true
+    },
+    {
+      "angle_deg": 89,
+      "hits": [],
+      "pass_": true
+    },
+    {
+      "angle_deg": 89.9,
+      "hits": [],
+      "pass_": true
+    },
+    {
+      "angle_deg": 90,
+      "hits": [],
+      "pass_": true
+    },
+    {
+      "angle_deg": 90.1,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 0.39962139439154354
+        }
+      ],
+      "pass_": true
+    },
+    {
+      "angle_deg": 90.5,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 1.994349344870468
+        }
+      ],
+      "pass_": true
+    },
+    {
+      "angle_deg": 91,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 3.9794856093453466
+        }
+      ],
+      "pass_": true
+    },
+    {
+      "angle_deg": 95,
+      "hits": [
+        {
+          "part": "HEAD_lower_R",
+          "volume_mm3": 19.564176896159783
+        },
+        {
+          "part": "HEAD_upper_base",
+          "volume_mm3": 89.43326701573744
+        }
+      ],
+      "pass_": true
+    }
+  ],
+  "inward_stop": [
+    {
+      "module": "HEAD",
+      "inward_deg": 0.5,
+      "hits": [],
+      "pass_": true
+    },
+    {
+      "module": "HEAD",
+      "inward_deg": 1,
+      "hits": [],
+      "pass_": true
+    },
+    {
+      "module": "HEAD",
+      "inward_deg": 2,
+      "hits": [
+        {
+          "part": "HEAD_upper_base",
+          "volume_mm3": 0.6643050588941218
+        }
+      ],
+      "pass_": true
+    },
+    {
+      "module": "HEAD",
+      "inward_deg": 3,
+      "hits": [
+        {
+          "part": "HEAD_upper_base",
+          "volume_mm3": 12.949255846129319
+        }
+      ],
+      "pass_": true
+    },
+    {
+      "module": "ABDOMEN",
+      "inward_deg": 0.5,
+      "hits": [],
+      "pass_": true
+    },
+    {
+      "module": "ABDOMEN",
+      "inward_deg": 1,
+      "hits": [],
+      "pass_": true
+    },
+    {
+      "module": "ABDOMEN",
+      "inward_deg": 2,
+      "hits": [
+        {
+          "part": "ABDOMEN_upper_base",
+          "volume_mm3": 0.66430505889352
+        }
+      ],
+      "pass_": true
+    },
+    {
+      "module": "ABDOMEN",
+      "inward_deg": 3,
+      "hits": [
+        {
+          "part": "ABDOMEN_upper_base",
+          "volume_mm3": 12.949255846130027
+        }
+      ],
+      "pass_": true
+    }
+  ],
+  "checks": 20,
+  "pass_": true,
+  "contact_height_approx_mm": 60,
+  "return_removed": true,
+  "tipping_qualified": false
+}

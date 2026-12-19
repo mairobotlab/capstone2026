@@ -1,0 +1,53 @@
+sbot v3 test: 58368 rows; selected rules (dev) {'1,inf': 'H1apart', '2,1': 'H1apart', '2,2': 'H1apart', '2,3': 'H1apart', '2,inf': 'H1apart', '1,1': 'H1apart', '1,2': 'H1apart', '1,3': 'K2'}
+
+##### MAIN: 1, 2, 3 m; goal not reachable left out, paired
+  H2/H3 1 set(s) [1.0, 2.0, 3.0]: max excess learned 133 s, selected rule 149 s, difference -17 s [-17; 95 % -165, +110], p(one-sided) 0.4151 (L0 +180, L1 +20, L2 -145; G +18)
+  H2/H3 2 set(s) [1.0, 2.0, 3.0]: max excess learned 130 s, selected rule 120 s, difference +9 s [-2; 95 % -121, +121], p(one-sided) 0.4830 (L0 +143, L1 +141, L2 -130; G +119)
+  H3 Holm (sets 1, 2): 1 set(s) fail, 2 set(s) fail
+  H1 1 set(s) split - none: -399 s [95 % -452, -345], p 0.0000 -> PASS (Holm of 4)
+  H1 1 set(s) split - apart: +223 s [95 % +184, +262], p 1.0000 -> fail (Holm of 4)
+  H1 2 set(s) split - none: -375 s [95 % -419, -331], p 0.0000 -> PASS (Holm of 4)
+  H1 2 set(s) split - apart: +551 s [95 % +505, +598], p 1.0000 -> fail (Holm of 4)
+  H1 condition 1 set(s) radio 1: all apart significantly faster (split - apart +138 s, p 0.0000) -> H1 fails there
+  H1 condition 1 set(s) radio 2: all apart significantly faster (split - apart +271 s, p 0.0000) -> H1 fails there
+  H1 condition 1 set(s) radio 3: all apart significantly faster (split - apart +260 s, p 0.0000) -> H1 fails there
+  H1 condition 2 set(s) radio 1: all apart significantly faster (split - apart +477 s, p 0.0000) -> H1 fails there
+  H1 condition 2 set(s) radio 2: all apart significantly faster (split - apart +598 s, p 0.0000) -> H1 fails there
+  H1 condition 2 set(s) radio 3: all apart significantly faster (split - apart +578 s, p 0.0000) -> H1 fails there
+
+##### MAIN: 1, 2, 3 m; sensitivity: counted as failures
+  H2/H3 1 set(s) [1.0, 2.0, 3.0]: max excess learned 133 s, selected rule 149 s, difference -17 s [-17; 95 % -165, +110], p(one-sided) 0.4151 (L0 +180, L1 +20, L2 -145; G +18)
+  H2/H3 2 set(s) [1.0, 2.0, 3.0]: max excess learned 130 s, selected rule 120 s, difference +9 s [-2; 95 % -121, +121], p(one-sided) 0.4830 (L0 +143, L1 +141, L2 -130; G +119)
+  H3 Holm (sets 1, 2): 1 set(s) fail, 2 set(s) fail
+  H1 1 set(s) split - none: -399 s [95 % -452, -345], p 0.0000 -> PASS (Holm of 4)
+  H1 1 set(s) split - apart: +223 s [95 % +184, +262], p 1.0000 -> fail (Holm of 4)
+  H1 2 set(s) split - none: -375 s [95 % -419, -331], p 0.0000 -> PASS (Holm of 4)
+  H1 2 set(s) split - apart: +551 s [95 % +505, +598], p 1.0000 -> fail (Holm of 4)
+  H1 condition 1 set(s) radio 1: all apart significantly faster (split - apart +138 s, p 0.0000) -> H1 fails there
+  H1 condition 1 set(s) radio 2: all apart significantly faster (split - apart +271 s, p 0.0000) -> H1 fails there
+  H1 condition 1 set(s) radio 3: all apart significantly faster (split - apart +260 s, p 0.0000) -> H1 fails there
+  H1 condition 2 set(s) radio 1: all apart significantly faster (split - apart +477 s, p 0.0000) -> H1 fails there
+  H1 condition 2 set(s) radio 2: all apart significantly faster (split - apart +598 s, p 0.0000) -> H1 fails there
+  H1 condition 2 set(s) radio 3: all apart significantly faster (split - apart +578 s, p 0.0000) -> H1 fails there
+
+##### REPORTED: unlimited; goal not reachable left out, paired
+  H2/H3 1 set(s) [inf]: max excess learned 146 s, selected rule 111 s, difference +35 s [+28; 95 % -121, +176], p(one-sided) 0.6536 (L0 +71, L1 -6, L2 +38; G -45)
+  H2/H3 2 set(s) [inf]: max excess learned 411 s, selected rule 19 s, difference +392 s [+401; 95 % +271, +522], p(one-sided) 1.0000 (L0 +1111, L1 +219, L2 -34; G +398)
+  H3 Holm (sets 1, 2): 1 set(s) fail, 2 set(s) fail
+  H1 1 set(s) split - none: -424 s [95 % -484, -365], p 0.0000 -> PASS (Holm of 4)
+  H1 1 set(s) split - apart: +271 s [95 % +215, +327], p 1.0000 -> fail (Holm of 4)
+  H1 2 set(s) split - none: -398 s [95 % -465, -332], p 0.0000 -> PASS (Holm of 4)
+  H1 2 set(s) split - apart: +608 s [95 % +550, +666], p 1.0000 -> fail (Holm of 4)
+  H1 condition 1 set(s) radio inf: all apart significantly faster (split - apart +271 s, p 0.0000) -> H1 fails there
+  H1 condition 2 set(s) radio inf: all apart significantly faster (split - apart +608 s, p 0.0000) -> H1 fails there
+
+##### REPORTED: unlimited; sensitivity: counted as failures
+  H2/H3 1 set(s) [inf]: max excess learned 146 s, selected rule 111 s, difference +35 s [+28; 95 % -121, +176], p(one-sided) 0.6536 (L0 +71, L1 -6, L2 +38; G -45)
+  H2/H3 2 set(s) [inf]: max excess learned 411 s, selected rule 19 s, difference +392 s [+401; 95 % +271, +522], p(one-sided) 1.0000 (L0 +1111, L1 +219, L2 -34; G +398)
+  H3 Holm (sets 1, 2): 1 set(s) fail, 2 set(s) fail
+  H1 1 set(s) split - none: -424 s [95 % -484, -365], p 0.0000 -> PASS (Holm of 4)
+  H1 1 set(s) split - apart: +271 s [95 % +215, +327], p 1.0000 -> fail (Holm of 4)
+  H1 2 set(s) split - none: -398 s [95 % -465, -332], p 0.0000 -> PASS (Holm of 4)
+  H1 2 set(s) split - apart: +608 s [95 % +550, +666], p 1.0000 -> fail (Holm of 4)
+  H1 condition 1 set(s) radio inf: all apart significantly faster (split - apart +271 s, p 0.0000) -> H1 fails there
+  H1 condition 2 set(s) radio inf: all apart significantly faster (split - apart +608 s, p 0.0000) -> H1 fails there

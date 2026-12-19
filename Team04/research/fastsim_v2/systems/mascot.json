@@ -1,0 +1,293 @@
+{
+ "name": "mascot",
+ "notes": "MASCOT 2 sets x (H, C, A). Motion: mission2d MuJoCo fit (MOTION, NAV_TURN) with train.LIMITS 0.5 m/s (the fit predates 0.5 m/s: UNCALIBRATED at that speed). Skill times/successes are placeholders until G3 calibration against the detailed event simulator. Lidar (3 m, 360 deg, every 2 s) registers boxes and the tower as unidentified records; the camera names them (INSPECT views from another side each try). Navigation as the production Navigator: runs of at most 0.6 m, each followed by a stand (scan 0.02 s + look 0.65 s). LoadBox room (plan.facing): a corridor along the approach (unit width + margin, from the train's back + 0.25 m back-up to the box's far end + 0.17 m) clear of walls and furniture, approach within 15 deg of a face normal.",
+ "calibrated": false,
+ "module_types": {
+  "H": {
+   "camera": true
+  },
+  "C": {
+   "camera": true
+  },
+  "A": {
+   "camera": true
+  }
+ },
+ "compositions": {
+  "HCA": ["HCA"],
+  "HA+C": ["HA", "C"],
+  "H+C+A": ["H", "C", "A"]
+ },
+ "compositions_note": "v2 P7 (11-23, V2_LOG_KO.md 10): the set's compositions (name -> unit types), most docked first; planned.py reads them (form_of, the choices, the redock rule)",
+ "units": {
+  "H": {
+   "modules": 1,
+   "medium": "ground",
+   "radius_m": 0.15,
+   "length_m": 0.15,
+   "capacity": {
+    "passage_m": 0.0
+   }
+  },
+  "C": {
+   "modules": 1,
+   "medium": "ground",
+   "radius_m": 0.15,
+   "length_m": 0.15,
+   "capacity": {
+    "passage_m": 0.0
+   }
+  },
+  "A": {
+   "modules": 1,
+   "medium": "ground",
+   "radius_m": 0.15,
+   "length_m": 0.15,
+   "capacity": {
+    "passage_m": 0.0
+   }
+  },
+  "HC": {
+   "modules": 2,
+   "medium": "ground",
+   "radius_m": 0.2,
+   "length_m": 0.3,
+   "capacity": {
+    "passage_m": 0.0
+   }
+  },
+  "CA": {
+   "modules": 2,
+   "medium": "ground",
+   "radius_m": 0.2,
+   "length_m": 0.3,
+   "capacity": {
+    "passage_m": 0.0
+   }
+  },
+  "HA": {
+   "modules": 2,
+   "medium": "ground",
+   "radius_m": 0.2,
+   "length_m": 0.3,
+   "capacity": {
+    "passage_m": 0.2355
+   }
+  },
+  "HCA": {
+   "modules": 3,
+   "medium": "ground",
+   "radius_m": 0.26,
+   "length_m": 0.45,
+   "capacity": {
+    "passage_m": 0.3855
+   }
+  }
+ },
+ "motion": {
+  "limits": {
+   "v_max": 0.5,
+   "a_max": 0.3,
+   "w_max": 1.0,
+   "dw_max": 1.0
+  },
+  "run_kc": {
+   "1": [
+    0.986,
+    1.52
+   ],
+   "2": [
+    1.028,
+    1.86
+   ],
+   "3": [
+    0.987,
+    1.56
+   ]
+  },
+  "turn_kc": {
+   "1": [
+    1.042,
+    1.71
+   ],
+   "2": [
+    1.23,
+    1.27
+   ],
+   "3": [
+    1.858,
+    0.77
+   ]
+  },
+  "max_run_m": 0.6,
+  "stand_s": 0.67
+ },
+ "couplings": [
+  {
+   "lead": "H",
+   "follow": "C",
+   "result": "HC"
+  },
+  {
+   "lead": "H",
+   "follow": "A",
+   "result": "HA"
+  },
+  {
+   "lead": "C",
+   "follow": "A",
+   "result": "CA"
+  },
+  {
+   "lead": "H",
+   "follow": "CA",
+   "result": "HCA"
+  },
+  {
+   "lead": "HC",
+   "follow": "A",
+   "result": "HCA"
+  }
+ ],
+ "couple": {
+  "range_m": 1.0,
+  "join_s": 18.3,
+  "success": 0.99,
+  "stage_m": 0.4,
+  "approach_moves": [
+   [
+    "turn",
+    0.1
+   ],
+   [
+    "run",
+    0.13
+   ],
+   [
+    "turn",
+    0.1
+   ],
+   [
+    "run",
+    0.1
+   ]
+  ],
+  "retry_s": 30.0,
+  "form_cooldown_s": 60.0,
+    "form_model": "primitive",
+    "form_plan": true,
+  "spot_exclusive": true
+ },
+ "decouple": {
+  "duration_s": 11.0,
+  "splits": {
+   "HC": [
+    [
+     "H",
+     "C"
+    ]
+   ],
+   "CA": [
+    [
+     "C",
+     "A"
+    ]
+   ],
+   "HA": [
+    [
+     "H",
+     "A"
+    ]
+   ],
+   "HCA": [
+    [
+     "H",
+     "CA"
+    ],
+    [
+     "HC",
+     "A"
+    ]
+   ]
+  }
+ },
+ "object_classes": {
+  "1": {
+   "requires": {
+    "passage_m": 0.11
+   },
+   "length_m": 0.11
+  },
+  "2": {
+   "requires": {
+    "passage_m": 0.215
+   },
+   "length_m": 0.215
+  },
+  "3": {
+   "requires": {
+    "passage_m": 0.32
+   },
+   "length_m": 0.32
+  }
+ },
+ "acquire": {
+  "standoff_m": 0.6,
+  "duration_s": 29.5,
+  "success": 0.87,
+  "geometry": "drive_over",
+  "behind_m": 0.25,
+  "beyond_extra_m": 0.17,
+  "width_m": 0.34,
+  "face_limit_deg": 15.0,
+  "faces": 4,
+  "align_s": {
+   "3": 21.4,
+   "2": 12.6
+  }
+ },
+ "release": {
+  "ring": true,
+  "ring_note": "the goal's room: deliveries back in along free bearings and laid lines block those near them (ring.py, B0's mission.tower_room geometry); used where a layout carries 'ring'",
+  "standoff_m": 0.5,
+  "duration_s": 13.3,
+  "success": 0.95,
+  "backing": true
+ },
+ "sensing": {
+  "camera_range_m": 1.0,
+  "camera_fov_deg": 48.0,
+  "p_detect": 0.95,
+  "p_shade": 0.15,
+  "shade_arc_deg": 120.0,
+  "look_s": 1.4,
+  "record_sigma_m": 0.015,
+  "lidar_range_m": 3.0,
+  "lidar_period_s": 2.0,
+  "inspect_standoff_m": 0.6
+ },
+ "communication": {
+  "range_m": 1.0,
+  "align_sigma_m": 0.03,
+  "intra_unit": "wired"
+ },
+ "pitch_m": 0.15,
+ "decision_s": 4.5,
+ "calibration_notes": [
+  "10-21 G3-lite vs B0 2D (MuJoCo-timed) bl1 worlds5cal 101-120, instrumented clock (~/mascot_work/scriptopt/2d/diag/timing*.py): decision_s = B0 PLAN_S 4.5 s per decision; acquire 29.5 s + look 1.4 s = B0 LoadBox 29.2 (HCA) - 30.4 (HA) s per attempt, success 0.87 (B0 0.863 HCA, 0.886 HA, 58 trials); release 13.3 s (B0 Unload 12.8-13.6 s), backing (rear to the tower).",
+  "10-21 couple = B0 m2.dock: the follower travels to its staging pose (front STAGE 0.40 m behind the leader's rear, on its axis and heading), last approach (turn, run to RUN_UP+0.10, turn, run up), Dock 16 s + (gap 0.17-0.10)/0.03 = 18.3 s; success 0.99 (B0 d3 bl1: 135/135 docks OK)",
+  "10-21 decision_s 4.5 s (B0 PLAN_S: path planning, localization, perception) for options that plan a path; 0.5 s for DECOUPLE, COUPLE, WAIT (no path; B0 runs its split/regroup docks inside one decision)",
+  "10-21 acquire.align_s (s per load attempt: B0's line-up manoeuvres on a face line, which the decision-level path model lacks; trace world 101 m1 box 6: 5 turns 5.7 rad + 3 runs 0.74 m, 41 s) fitted on worlds 101-110 only: HCA 21.4 s (m1 25.8 s/174 attempts, d3 4.6 s/45), HA 12.6 s (125). Held-out 111-120 residual: HCA m1 22.6, HCA d3 15.3, HA 8.4 s. Known limit: B0's overhead is larger right after the unit's own inspection (back-off) than when it comes from afar.",
+  "10-21 tried align_s split by start distance (<= 1 m vs farther): rejected, the fit gives far = -33 s (regrouped HCA approaches start near the box in both simulators, yet B0's overhead there is small: B0 chooses its merge spot for the box that follows, so the merged train starts lined up). Kept one constant per unit size; regrouped-HCA loads are over-costed by +7 to +17 s per attempt (fit/held-out).",
+  "10-22 couple.retry_s 30 s: after a refusal or no answer the same two units (as they are) do not ask again for 30 s (protocol; a learner's 2 s refuse/request loops otherwise dominated its samples: base_no3 v1 collapsed).",
+  "form_cooldown_s 60: behaviour rule (not calibrated): after a reconfiguration the set does not reconfigure again for 60 s (prevents thrashing; the composition head decides at contacts)",
+  "spot_exclusive: behaviour rule (not calibrated): one unit at a time aligns/acquires/inspects a given box or unloads at the tower; a second arrival waits (interference between units was free before)",
+  "RENDEZVOUS to a module already in radio contact costs the WAIT decision time (0.5 s): no path planning (the 4.5 s came from B0 planning a path to a remembered position)"
+ ],
+ "decision_s_by_kind": {
+  "DECOUPLE": 0.5,
+  "COUPLE": 0.5,
+  "WAIT": 0.5,
+  "FORM": 0.5
+ }
+}

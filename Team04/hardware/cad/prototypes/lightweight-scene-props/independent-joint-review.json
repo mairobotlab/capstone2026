@@ -1,0 +1,491 @@
+{
+  "reviewer": "independent electronics_sources agent",
+  "source_generator": "hardware/cad/source/build_lightweight_scene_props.py",
+  "source_generator_sha256": "9eaeecd7823b212cee52599e8da394cb6724dae9e6abbb9f1473d0934d7e8b8d",
+  "source_manifest_sha256": "7886ed32381f8eb4ad7d9db9c9b2ddf74866751ef7cb585af9920b09c661d29f",
+  "all_source_and_manifest_artifact_hashes_match": true,
+  "preview_sha256": "79ee33fadac8dde1e68ad3ac5011c09cae479ef93b38e99bdbb7452aba1ef4b7",
+  "final_preview_visually_inspected": true,
+  "insertion_offsets_above_nominal_mm": [
+    0,
+    0.1,
+    1,
+    5,
+    9,
+    10,
+    12
+  ],
+  "intersection_tolerance_mm3": 1e-05,
+  "props": [
+    {
+      "name": "cargo_tier1",
+      "tested_parts": [
+        {
+          "part": "male",
+          "brep": "brep/cargo_tier1_male.brep",
+          "brep_sha256": "68ca61238b41308ca945533bfccec1ec76f564496517f4b4b376ab5bc4cc8a7a",
+          "valid": true,
+          "material_solids": 1,
+          "boundary_shells": 1,
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            65.0
+          ]
+        },
+        {
+          "part": "female",
+          "brep": "brep/cargo_tier1_female.brep",
+          "brep_sha256": "135a89a5acb16efbf7722d40ab93a0022ad9c10c8f76fa1e783a517dc1a04c02",
+          "valid": true,
+          "material_solids": 1,
+          "boundary_shells": 1,
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            55.0
+          ]
+        }
+      ],
+      "assembled_bounds_mm": [
+        0.0,
+        -6.735557395310443e-15,
+        0.0,
+        50.0,
+        50.0,
+        110.0
+      ],
+      "assembled_valid": true,
+      "assembled_material_solids": 1,
+      "assembled_boundary_shells": 2,
+      "measured_minimum_guide_gap_mm": 0.19999999999998863,
+      "insertion_samples": [
+        {
+          "offset_z_mm": 0,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 0.1,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 1,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 5,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 9,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 10,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 12,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cargo_tier2",
+      "tested_parts": [
+        {
+          "part": "male",
+          "brep": "brep/cargo_tier2_male.brep",
+          "brep_sha256": "84d2b59c547c3f00589f0e7e454356544309405166b88e5d1f7471d617c52b59",
+          "valid": true,
+          "material_solids": 1,
+          "boundary_shells": 1,
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            117.5
+          ]
+        },
+        {
+          "part": "female",
+          "brep": "brep/cargo_tier2_female.brep",
+          "brep_sha256": "fed062cac134b788eea548ba884c27199aa78e63e86e2d69a5e4f8035fa25b80",
+          "valid": true,
+          "material_solids": 1,
+          "boundary_shells": 1,
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            107.5
+          ]
+        }
+      ],
+      "assembled_bounds_mm": [
+        0.0,
+        -1.3164953090834047e-14,
+        0.0,
+        50.0,
+        50.0,
+        215.0
+      ],
+      "assembled_valid": true,
+      "assembled_material_solids": 1,
+      "assembled_boundary_shells": 2,
+      "measured_minimum_guide_gap_mm": 0.19999999999998153,
+      "insertion_samples": [
+        {
+          "offset_z_mm": 0,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 0.1,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 1,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 5,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 9,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 10,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 12,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cargo_tier3",
+      "tested_parts": [
+        {
+          "part": "male",
+          "brep": "brep/cargo_tier3_male.brep",
+          "brep_sha256": "cbb9730de02b79101d601d35e1ffc78208f363fac1582ff6dd7ec35a021086d6",
+          "valid": true,
+          "material_solids": 1,
+          "boundary_shells": 1,
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            170.0
+          ]
+        },
+        {
+          "part": "female",
+          "brep": "brep/cargo_tier3_female.brep",
+          "brep_sha256": "d741febf02978dfa31808fca7bb886c39d984c80029d7a31fa9d41bec9d9e499",
+          "valid": true,
+          "material_solids": 1,
+          "boundary_shells": 1,
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            160.0
+          ]
+        }
+      ],
+      "assembled_bounds_mm": [
+        0.0,
+        -1.9594348786357652e-14,
+        0.0,
+        50.0,
+        50.0,
+        320.0
+      ],
+      "assembled_valid": true,
+      "assembled_material_solids": 1,
+      "assembled_boundary_shells": 2,
+      "measured_minimum_guide_gap_mm": 0.19999999999997442,
+      "insertion_samples": [
+        {
+          "offset_z_mm": 0,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 0.1,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 1,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 5,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 9,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 10,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 12,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "landmark",
+      "tested_parts": [
+        {
+          "part": "male",
+          "brep": "brep/landmark_male.brep",
+          "brep_sha256": "75d7e5ae8ed5eecc178ba47d62c221cd7663bd3ddfeaa4a6be856ba335cbf124",
+          "valid": true,
+          "material_solids": 1,
+          "boundary_shells": 1,
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            85.0
+          ]
+        },
+        {
+          "part": "female",
+          "brep": "brep/landmark_female.brep",
+          "brep_sha256": "534b5c2226187fb0988693b4738d7380594a36fce9a073df9a2dbab601230996",
+          "valid": true,
+          "material_solids": 1,
+          "boundary_shells": 1,
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            75.0
+          ]
+        }
+      ],
+      "assembled_bounds_mm": [
+        0.0,
+        -9.184850993605149e-15,
+        0.0,
+        50.0,
+        50.0,
+        150.0
+      ],
+      "assembled_valid": true,
+      "assembled_material_solids": 1,
+      "assembled_boundary_shells": 2,
+      "measured_minimum_guide_gap_mm": 0.19999999999998863,
+      "insertion_samples": [
+        {
+          "offset_z_mm": 0,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 0.1,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 1,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 5,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 9,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 10,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "offset_z_mm": 12,
+          "male_vs_female_common_volume_mm3": 0.0,
+          "four_EVA_pads_vs_female_common_volume_mm3": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ],
+  "manufacturing_release": false,
+  "physical_fit_pass": false,
+  "scope": "Read-only independent BREP inspection and seven sampled female insertion positions with four nominal1mm EVA pads; no full STEP re-import or CAD regeneration. Samples are not a continuous-motion or manufacturing-tolerance qualification. Prior source/readme review found no material geometry defect.",
+  "remaining": [
+    "Real print tolerances and 0.2mm per-side guide fit",
+    "EVA1mm in1mm gap: compression, sliding friction and early adhesion unqualified",
+    "Landmark1mm tape in1mm recess is nominally flush; compressed tape may fail to contact floor",
+    "Thin-wall impact, load, long-part stability and actual robot interaction unqualified"
+  ],
+  "passed_nominal_geometry_checks": true
+}

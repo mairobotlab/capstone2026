@@ -1,0 +1,22 @@
+digraph G {
+  graph [rankdir=TB, fontname="Noto Sans CJK KR", nodesep=0.3, ranksep=0.42, pad=0.25];
+  node  [fontname="Noto Sans CJK KR", fontsize=10.5, shape=box, style="rounded,filled", fillcolor=white, color="#555555", margin="0.16,0.07"];
+  edge  [color="#777777", arrowsize=0.7];
+
+  mission [label="mascot_mission  (임무)\nmission_node · plan(격자 경로계획) · navigate · localize · grid\nm2(분리/합체) · mission2d/sim2d(2D 세계) · trials/judge · preflight", fillcolor="#eaf2fb", color="#7a9cc6"];
+  skills  [label="mascot_skills  (스킬)\ntrain_agent · load_server · unload_server\ndock_server(Dock/Undock) · calibrate", fillcolor="#eef7ea", color="#86b37a"];
+  percep  [label="mascot_perception  (인식)\nobjects_node · boxes(색 검출) · tags(AprilTag)\ncamera(FloorCamera) · scan(라이다 후보)", fillcolor="#eef7ea", color="#86b37a"];
+  base    [label="mascot_base  (공통)\ncontrol(바퀴·자이로 루프) · odometry · ros_io(RobotIO, every, rgb_of) · robot(형상 상수)", fillcolor="#f3f3f3"];
+  robot   [label="mascot_robot  (실물)\nrobot_driver · scan_adapter\nlaunch · calibration/<robot>.yaml", fillcolor="#f7f0fb", color="#a07ac0"];
+  sim     [label="mascot_sim + simulation/  (시뮬레이션)\nsim_bridge(MuJoCo) · trials 실행기\nworldgen · 실물 오차 모델", fillcolor="#fff4e0", color="#c9a35e"];
+  iface   [label="mascot_interfaces\nmsg: TrainPlan · TrainStatus · Objects · SkillCode\naction: LoadBox · Unload · Dock · Undock", shape=note, fillcolor="#fafafa"];
+
+  mission -> skills [label=" 액션 호출", fontsize=9, fontname="Noto Sans CJK KR"];
+  mission -> percep [label=" Objects", fontsize=9, fontname="Noto Sans CJK KR"];
+  skills  -> percep;
+  skills  -> base;  percep -> base;  mission -> base;
+  robot   -> base;  sim -> base;
+  { rank=same; robot; sim; }
+  iface -> mission [style=dotted, arrowhead=none]; 
+  { rank=same; mission; iface; }
+}

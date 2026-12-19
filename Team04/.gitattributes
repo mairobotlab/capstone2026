@@ -1,0 +1,7 @@
+MASCOT/** -text
+*.step binary
+*.stl binary
+*.3mf binary
+*.gz binary
+*.png binary
+*.pdf binary

@@ -1,0 +1,29 @@
+# Load a box through the front module's gate; a standing box is tipped over first (the same camera alignment). Served
+# on the docked train's front module: /<members[0]>/load_box. Before: the train stands facing the box within about 1 m
+# (the mission layer's navigation brings it there); the skill finds the box with its own camera and aligns itself, and
+# closes the gate once its camera no longer sees the box.
+string[] members                          # the docked train, head first
+uint32 object_id                          # the box in /<members[0]>/objects (0: unknown)
+geometry_msgs/PointStamped position       # where the box is, roughly (map or <robot>/odom: the skill converts it via TF)
+int8 tier                                 # 1..3: the colour it looks for
+bool standing                             # standing: tip it over, then load
+bool tip_only                             # a standing box: tip it over, back off, look, and stop (code OK, not loaded):
+                                          # the caller plans the way to it lying (next to furniture the skill's blind
+                                          # line-up with a box fallen askew has no room)
+float32 aboard_m                          # the passage the boxes already aboard take (m; nothing sees inside, the caller
+                                          # adds them up): with any, the front gate is closed for every run backwards (a
+                                          # box aboard stays on the floor as the train backs, and would leave by the open
+                                          # gate) and opened again after
+---
+bool loaded
+uint8 code                                # SkillCode
+string outcome                            # loaded, or why not
+int32 attempts
+float32 passage_used_mm                   # the passage this box takes (its length): nothing sees inside the
+                                          # passage, the caller adds its loads up
+geometry_msgs/PoseStamped box             # not loaded: where the skill's camera last saw the box (<members[0]>/odom;
+                                          # lying: its axis as the yaw, either way along; standing: its faces' normal,
+                                          # orientation all 0 unseen; position.z 1 standing, 0 lying), stamp 0 when it
+                                          # never saw it
+---
+string phase                              # approach | align | tip | load | close

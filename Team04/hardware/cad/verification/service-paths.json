@@ -1,0 +1,1034 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "checks": 150,
+  "failures": 0,
+  "rows": [
+    {
+      "operation": "battery_up",
+      "module": "HEAD",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "HEAD",
+      "delta": 0.5,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "HEAD",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "HEAD",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "HEAD",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "HEAD",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "HEAD",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "HEAD",
+      "delta": 100,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_PCB_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_USB_STACKS_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_ETHERNET_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_GPIO_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_POWER_HDMI_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_PCB_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_USB_STACKS_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_ETHERNET_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_GPIO_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_POWER_HDMI_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_PCB_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_USB_STACKS_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_ETHERNET_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_GPIO_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_POWER_HDMI_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_PCB_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_USB_STACKS_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_ETHERNET_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_GPIO_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_POWER_HDMI_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_PCB_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_USB_STACKS_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_ETHERNET_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_GPIO_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_POWER_HDMI_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_PCB_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_USB_STACKS_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_ETHERNET_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_GPIO_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "HEAD",
+      "part": "HEAD_Pi4_POWER_HDMI_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "HEAD",
+      "part": "HEAD_MDD3A_OEM",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "HEAD",
+      "part": "HEAD_MDD3A_OEM",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "HEAD",
+      "part": "HEAD_MDD3A_OEM",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "HEAD",
+      "part": "HEAD_MDD3A_OEM",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "HEAD",
+      "part": "HEAD_MDD3A_OEM",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "HEAD",
+      "part": "HEAD_MDD3A_OEM",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "HEAD",
+      "part": "HEAD_C1_BODY_OEM",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "HEAD",
+      "part": "HEAD_C1_BODY_OEM",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "HEAD",
+      "part": "HEAD_C1_BODY_OEM",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "HEAD",
+      "part": "HEAD_C1_BODY_OEM",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "HEAD",
+      "part": "HEAD_C1_BODY_OEM",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "HEAD",
+      "part": "HEAD_C1_BODY_OEM",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "CHEST",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "CHEST",
+      "delta": 0.5,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "CHEST",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "CHEST",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "CHEST",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "CHEST",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "CHEST",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "CHEST",
+      "delta": 100,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_PCB_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_USB_STACKS_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_ETHERNET_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_GPIO_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_POWER_HDMI_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_PCB_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_USB_STACKS_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_ETHERNET_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_GPIO_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_POWER_HDMI_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_PCB_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_USB_STACKS_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_ETHERNET_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_GPIO_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_POWER_HDMI_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_PCB_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_USB_STACKS_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_ETHERNET_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_GPIO_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_POWER_HDMI_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_PCB_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_USB_STACKS_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_ETHERNET_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_GPIO_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_POWER_HDMI_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_PCB_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_USB_STACKS_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_ETHERNET_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_GPIO_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "CHEST",
+      "part": "CHEST_Pi4_POWER_HDMI_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "CHEST",
+      "part": "CHEST_MDD3A_OEM",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "CHEST",
+      "part": "CHEST_MDD3A_OEM",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "CHEST",
+      "part": "CHEST_MDD3A_OEM",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "CHEST",
+      "part": "CHEST_MDD3A_OEM",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "CHEST",
+      "part": "CHEST_MDD3A_OEM",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "CHEST",
+      "part": "CHEST_MDD3A_OEM",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "CHEST",
+      "part": "CHEST_C1_BODY_OEM",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "CHEST",
+      "part": "CHEST_C1_BODY_OEM",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "CHEST",
+      "part": "CHEST_C1_BODY_OEM",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "CHEST",
+      "part": "CHEST_C1_BODY_OEM",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "CHEST",
+      "part": "CHEST_C1_BODY_OEM",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "CHEST",
+      "part": "CHEST_C1_BODY_OEM",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "ABDOMEN",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "ABDOMEN",
+      "delta": 0.5,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "ABDOMEN",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "ABDOMEN",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "ABDOMEN",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "ABDOMEN",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "ABDOMEN",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "battery_up",
+      "module": "ABDOMEN",
+      "delta": 100,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_PCB_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_USB_STACKS_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_ETHERNET_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_GPIO_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_POWER_HDMI_REF",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_PCB_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_USB_STACKS_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_ETHERNET_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_GPIO_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_POWER_HDMI_REF",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_PCB_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_USB_STACKS_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_ETHERNET_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_GPIO_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_POWER_HDMI_REF",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_PCB_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_USB_STACKS_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_ETHERNET_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_GPIO_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_POWER_HDMI_REF",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_PCB_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_USB_STACKS_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_ETHERNET_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_GPIO_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_POWER_HDMI_REF",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_PCB_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_USB_STACKS_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_ETHERNET_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_GPIO_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "pi4_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_Pi4_POWER_HDMI_REF",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_MDD3A_OEM",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_MDD3A_OEM",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_MDD3A_OEM",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_MDD3A_OEM",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_MDD3A_OEM",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "motor_driver_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_MDD3A_OEM",
+      "delta": 60,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_C1_BODY_OEM",
+      "delta": 0,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_C1_BODY_OEM",
+      "delta": 2,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_C1_BODY_OEM",
+      "delta": 5,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_C1_BODY_OEM",
+      "delta": 15,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_C1_BODY_OEM",
+      "delta": 30,
+      "hits": []
+    },
+    {
+      "operation": "lidar_up",
+      "module": "ABDOMEN",
+      "part": "ABDOMEN_C1_BODY_OEM",
+      "delta": 60,
+      "hits": []
+    }
+  ],
+  "preconditions": "UNDOCK before board service (a neighbouring locked hook obstructed driver removal in the docked trial). Battery strap/lead removed; selected board fasteners/leads disconnected. Other local hardware remains."
+}

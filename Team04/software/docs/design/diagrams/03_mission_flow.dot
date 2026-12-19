@@ -1,0 +1,30 @@
+digraph G {
+  graph [rankdir=TB, fontname="Noto Sans CJK KR", nodesep=0.3, ranksep=0.32, pad=0.25, compound=true];
+  node  [fontname="Noto Sans CJK KR", fontsize=10.5, shape=box, style="rounded,filled", fillcolor=white, color="#555555", margin="0.14,0.06"];
+  edge  [fontname="Noto Sans CJK KR", fontsize=9, color="#666666", arrowsize=0.7];
+
+  subgraph cluster_m1 {
+    label="M1 — 3대 합체(H-C-A) 고정"; style="rounded,filled"; fillcolor="#f4f8fd"; color="#7a9cc6";
+    s1  [label="시작: 도킹된 H-C-A, READY", fillcolor="#eaf2fb"];
+    ex  [label="탐색: 미확인 바닥(frontier) 훑기\n라이다 후보 물체에 다가가 카메라로 확인"];
+    q1  [label="상자 발견?\n(단수·위치·서 있음)", shape=diamond, style=filled, fillcolor="#fffbe6", margin="0.05,0.03"];
+    ap  [label="접근 계획 (정렬 위치)\n없으면: 지도 키운 뒤 재시도 · 최후: 넘어뜨리기만"];
+    lb  [label="LoadBox: 정렬 → 밀어 넘어뜨림 → 다시 정렬\n→ 넘어가며 통로에 싣기 → 앞 게이트 닫기"];
+    dl  [label="배달: 타워 쪽으로 후진 정렬\nUnload: 게이트 열고 전진 → 상자를 타워 0.5 m 안에"];
+    q2  [label="모두 배달?", shape=diamond, style=filled, fillcolor="#fffbe6", margin="0.05,0.03"];
+    end1[label="종료", fillcolor="#eaf2fb"];
+    s1 -> ex -> q1; q1 -> ex [label=" 아니오"]; q1 -> ap [label=" 예"]; ap -> lb -> dl -> q2;
+    q2 -> ex [label=" 아니오"]; q2 -> end1 [label=" 예"];
+  }
+
+  subgraph cluster_m2 {
+    label="M2 — 분리·합체 (D3 전략)"; style="rounded,filled"; fillcolor="#fbf8f2"; color="#c9a35e";
+    s2  [label="시작: H-C-A → 분리\nUndock ×2, A가 H 뒤에 Dock"];
+    car [label="운반조 H-A (2대)\n1·2단 상자 싣기·배달"];
+    sc  [label="정찰병 C (1대)\n탐색·카메라 식별"];
+    q3  [label="3단 상자?\n(H-A 통로에 안 들어감)", shape=diamond, style=filled, fillcolor="#fffbe6", margin="0.05,0.03"];
+    mg  [label="합체 (3단 상자 근처, C는 미리 대기):\nH|A 분리 → A는 축 위 뒤에서 대기, C가 옆에서 H 뒤 Dock\n→ A가 곧게 H-C 뒤 Dock = H-C-A"];
+    l3  [label="H-C-A로 3단 상자 싣기·배달"];
+    s2 -> car; s2 -> sc; car -> q3; sc -> q3 [style=dashed, label=" 발견 공유"]; q3 -> car [label=" 아니오"]; q3 -> mg [label=" 예"]; mg -> l3;
+  }
+}

@@ -1,0 +1,13 @@
+# CHEST's own calibration, read by mascot_robot/launch/robot.launch.py and mascot_skills/launch/robot_mission.launch.py.
+# Nominal values until measured at bring-up (software/ros2/README.md, "Bring-up calibration"); keep one file per robot.
+gyro_scale: 0.0                  # the gyro reads (1 + this) x the true rate: ros2 run mascot_skills calibrate ... what:=gyro
+wheel_radius_left: 0.030         # m, as they roll on the floor: ... what:=wheels
+wheel_radius_right: 0.030
+imu_rest_deg: [0.818, 0.0]       # the accelerometer's pitch and roll standing on a flat floor: printed by what:=gyro
+laser_yaw_deg: 180.0             # C1 triangle arrow faces forward (camera direction); sllidar puts C1 0 deg at +180 deg -> +180 aligns front to 0 deg
+mount_rpy_deg: [0.0, 0.0, -13.3] # camera yaw calibrated against docked HEAD tag 2026-12-13
+tag_xyz: [-0.03163, -0.02960, 0.0745]  # real-robot H extra rear tag position in HEAD base_link (2026-12-13)
+camera_sensor_mode: '1640:1232'  # Sony IMX219 full-FOV 2x2 binned sensor mode (CHEST Pi 5 CAM1)
+camera_orientation: 180          # IMX219 mounted upside down (verified 2026-12-13)
+camera_nominal_info: 'imx219_nominal_1280x960.yaml'
+camera_info_url: ''              # the camera's intrinsics (camera_calibration): file:///home/mascot/calibration/chest_camera.yaml

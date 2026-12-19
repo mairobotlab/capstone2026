@@ -1,0 +1,59 @@
+mascot v3 test: 92160 rows; selected rules (dev) {'1,inf': 'H1apart', '2,1': 'FIXsplit', '2,2': 'FIXsplit', '2,3': 'FIXsplit', '2,inf': 'FIXsplit', '3,1': 'FIXsplit', '3,2': 'FIXsplit', '3,3': 'FIXsplit', '3,inf': 'FIXsplit', '1,1': 'P0', '1,2': 'P0', '1,3': 'S1'}
+
+##### MAIN: 1, 2, 3 m; goal not reachable left out, paired
+  H2/H3 1 set(s) [1.0, 2.0, 3.0]: max excess learned 192 s, selected rule 193 s, difference -1 s [-22; 95 % -124, +35], p(one-sided) 0.3055 (L0 +26, L1 -17, L2 +92; G -14)
+  H2/H3 2 set(s) [1.0, 2.0, 3.0]: max excess learned 160 s, selected rule 57 s, difference +104 s [+103; 95 % +25, +172], p(one-sided) 0.9938 (L0 +175, L1 +93, L2 +116; G +199)
+  H2/H3 3 set(s) [1.0, 2.0, 3.0]: max excess learned 169 s, selected rule 117 s, difference +52 s [+51; 95 % -25, +129], p(one-sided) 0.9077 (L0 +246, L1 -11, L2 +7; G +120)
+  H2 Holm (sets 1, 2, 3): 1 set(s) fail, 2 set(s) fail, 3 set(s) fail
+  H1 1 set(s) split - none: +63 s [95 % +23, +103], p 0.9986 -> fail (Holm of 6)
+  H1 1 set(s) split - apart: -2 s [95 % -32, +27], p 0.4411 -> fail (Holm of 6)
+  H1 2 set(s) split - none: -69 s [95 % -95, -43], p 0.0000 -> PASS (Holm of 6)
+  H1 2 set(s) split - apart: +4 s [95 % -20, +27], p 0.6185 -> fail (Holm of 6)
+  H1 3 set(s) split - none: -65 s [95 % -96, -37], p 0.0000 -> PASS (Holm of 6)
+  H1 3 set(s) split - apart: +54 s [95 % +26, +82], p 1.0000 -> fail (Holm of 6)
+  H1 condition 2 set(s) radio 3: all apart significantly faster (split - apart +48 s, p 0.0079) -> H1 fails there
+  H1 condition 3 set(s) radio 2: all apart significantly faster (split - apart +65 s, p 0.0001) -> H1 fails there
+  H1 condition 3 set(s) radio 3: all apart significantly faster (split - apart +79 s, p 0.0001) -> H1 fails there
+
+##### MAIN: 1, 2, 3 m; sensitivity: counted as failures
+  H2/H3 1 set(s) [1.0, 2.0, 3.0]: max excess learned 323 s, selected rule 284 s, difference +40 s [+53; 95 % -71, +233], p(one-sided) 0.7641 (L0 -1, L1 -117, L2 +307; G -46)
+  H2/H3 2 set(s) [1.0, 2.0, 3.0]: max excess learned 160 s, selected rule 57 s, difference +104 s [+103; 95 % +25, +172], p(one-sided) 0.9938 (L0 +175, L1 +93, L2 +116; G +199)
+  H2/H3 3 set(s) [1.0, 2.0, 3.0]: max excess learned 169 s, selected rule 117 s, difference +52 s [+51; 95 % -25, +129], p(one-sided) 0.9077 (L0 +246, L1 -11, L2 +7; G +120)
+  H2 Holm (sets 1, 2, 3): 1 set(s) fail, 2 set(s) fail, 3 set(s) fail
+  H1 1 set(s) split - none: +50 s [95 % -7, +103], p 0.9579 -> fail (Holm of 6)
+  H1 1 set(s) split - apart: -2 s [95 % -33, +28], p 0.4492 -> fail (Holm of 6)
+  H1 2 set(s) split - none: -69 s [95 % -95, -43], p 0.0000 -> PASS (Holm of 6)
+  H1 2 set(s) split - apart: +4 s [95 % -20, +27], p 0.6185 -> fail (Holm of 6)
+  H1 3 set(s) split - none: -65 s [95 % -96, -37], p 0.0000 -> PASS (Holm of 6)
+  H1 3 set(s) split - apart: +54 s [95 % +26, +82], p 1.0000 -> fail (Holm of 6)
+  H1 condition 2 set(s) radio 3: all apart significantly faster (split - apart +48 s, p 0.0079) -> H1 fails there
+  H1 condition 3 set(s) radio 2: all apart significantly faster (split - apart +65 s, p 0.0001) -> H1 fails there
+  H1 condition 3 set(s) radio 3: all apart significantly faster (split - apart +79 s, p 0.0001) -> H1 fails there
+
+##### REPORTED: unlimited; goal not reachable left out, paired
+  H2/H3 1 set(s) [inf]: max excess learned 84 s, selected rule 105 s, difference -21 s [-22; 95 % -167, +81], p(one-sided) 0.3956 (L0 +161, L1 -97, L2 -46; G -18)
+  H2/H3 2 set(s) [inf]: max excess learned 63 s, selected rule 18 s, difference +45 s [+44; 95 % -56, +116], p(one-sided) 0.8420 (L0 +81, L1 +44, L2 +47; G +80)
+  H2/H3 3 set(s) [inf]: max excess learned 181 s, selected rule 113 s, difference +68 s [+82; 95 % -26, +187], p(one-sided) 0.9340 (L0 +140, L1 +134, L2 -25; G +146)
+  H2 Holm (sets 1, 2, 3): 1 set(s) fail, 2 set(s) fail, 3 set(s) fail
+  H1 1 set(s) split - none: -41 s [95 % -82, -1], p 0.0230 -> fail (Holm of 6)
+  H1 1 set(s) split - apart: +23 s [95 % -18, +64], p 0.8605 -> fail (Holm of 6)
+  H1 2 set(s) split - none: -117 s [95 % -149, -83], p 0.0000 -> PASS (Holm of 6)
+  H1 2 set(s) split - apart: +81 s [95 % +48, +118], p 1.0000 -> fail (Holm of 6)
+  H1 3 set(s) split - none: -99 s [95 % -136, -63], p 0.0000 -> PASS (Holm of 6)
+  H1 3 set(s) split - apart: +128 s [95 % +92, +167], p 1.0000 -> fail (Holm of 6)
+  H1 condition 2 set(s) radio inf: all apart significantly faster (split - apart +81 s, p 0.0000) -> H1 fails there
+  H1 condition 3 set(s) radio inf: all apart significantly faster (split - apart +128 s, p 0.0000) -> H1 fails there
+
+##### REPORTED: unlimited; sensitivity: counted as failures
+  H2/H3 1 set(s) [inf]: max excess learned 136 s, selected rule 115 s, difference +21 s [+11; 95 % -188, +167], p(one-sided) 0.5918 (L0 +288, L1 -5, L2 +76; G -26)
+  H2/H3 2 set(s) [inf]: max excess learned 63 s, selected rule 18 s, difference +45 s [+44; 95 % -56, +116], p(one-sided) 0.8420 (L0 +81, L1 +44, L2 +47; G +80)
+  H2/H3 3 set(s) [inf]: max excess learned 181 s, selected rule 113 s, difference +68 s [+82; 95 % -26, +187], p(one-sided) 0.9340 (L0 +140, L1 +134, L2 -25; G +146)
+  H2 Holm (sets 1, 2, 3): 1 set(s) fail, 2 set(s) fail, 3 set(s) fail
+  H1 1 set(s) split - none: -65 s [95 % -119, -17], p 0.0041 -> PASS (Holm of 6)
+  H1 1 set(s) split - apart: -14 s [95 % -70, +38], p 0.3113 -> fail (Holm of 6)
+  H1 2 set(s) split - none: -117 s [95 % -149, -83], p 0.0000 -> PASS (Holm of 6)
+  H1 2 set(s) split - apart: +81 s [95 % +48, +118], p 1.0000 -> fail (Holm of 6)
+  H1 3 set(s) split - none: -99 s [95 % -136, -63], p 0.0000 -> PASS (Holm of 6)
+  H1 3 set(s) split - apart: +128 s [95 % +92, +167], p 1.0000 -> fail (Holm of 6)
+  H1 condition 2 set(s) radio inf: all apart significantly faster (split - apart +81 s, p 0.0000) -> H1 fails there
+  H1 condition 3 set(s) radio inf: all apart significantly faster (split - apart +128 s, p 0.0000) -> H1 fails there

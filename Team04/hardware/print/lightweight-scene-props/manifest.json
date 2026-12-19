@@ -1,0 +1,49 @@
+{
+  "manufacturing_release": false,
+  "files": [
+    {
+      "file": "CARGO_TIER1-1-layout.png",
+      "sha256": "222a67bc25a8918a9b7aaf5dfaf5b67de8ad5fdeffe51387c672fe8a82b15d34"
+    },
+    {
+      "file": "CARGO_TIER2-1-layout.png",
+      "sha256": "27f94a56e2efca4fcd53833e2a2a83646baeee3734e186e4701a029bdf6a9bce"
+    },
+    {
+      "file": "CARGO_TIER3-1-layout.png",
+      "sha256": "edb47709a8cb1ed1143f613374e06849b9719f173e8d6b601ca396ec18e5a6c5"
+    },
+    {
+      "file": "LANDMARK-1-layout.png",
+      "sha256": "51f11c4e0fbf5e51c6ebf934449e935401ba17e75a25c79c7e9d20ae40ebc701"
+    },
+    {
+      "file": "MASCOT_ARRIVAL_CARGO_TIER1_1_220mm.3mf",
+      "sha256": "28705d99a984fadbba86ba887ab5882c0c4165f462c079c9a9b702bf8a2b25a4"
+    },
+    {
+      "file": "MASCOT_ARRIVAL_CARGO_TIER2_1_220mm.3mf",
+      "sha256": "e1183313f27acdd6fa3f2ae11fc5e35a42f3f5dfe4e129cbc75efaf51f8e319c"
+    },
+    {
+      "file": "MASCOT_ARRIVAL_CARGO_TIER3_1_220mm.3mf",
+      "sha256": "9e4745792ed9cce6c1797c19d9a8cab2e5b5e7eac9b77461c9a4f7e5e5b1460d"
+    },
+    {
+      "file": "MASCOT_ARRIVAL_LANDMARK_1_220mm.3mf",
+      "sha256": "90814258cc780cc8f40921b065ae7001aba9ae303fc599161f8c7ea4d53ef980"
+    },
+    {
+      "file": "Print-Preview.html",
+      "sha256": "679285a61ac6b8876cf6c12e9a45b792b7d87d9c6ae6f6a2e4b86a47ff072ae8"
+    },
+    {
+      "file": "README.md",
+      "sha256": "03175eede1e24404517d98fc3bce2400d52a931e09ecb9927f290b51f6a3766b"
+    },
+    {
+      "file": "layout-checks.json",
+      "sha256": "155143d2a93ad743bffee75e008a1a2c634d8b7397311b95ef3070824269abfa"
+    }
+  ]
+}

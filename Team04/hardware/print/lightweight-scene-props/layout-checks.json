@@ -1,0 +1,959 @@
+{
+  "manufacturing_release": false,
+  "physical_fit_pass": false,
+  "sliced": false,
+  "source_manifest_sha256": "580ed6e3bcf83a7a68432968e15cb88ec09a79df5c56c4a4a66367f5dc39e882",
+  "generator_sha256": "abc59240111d356b00c89cbd5e64282d9a3253e2c1384b52e1e86b55d86a9f2a",
+  "layout_helper_sha256": "c5d0a5c65bde71b1157a65a9de14d62ed3373a9c874fd66f4f60f05edd22ba26",
+  "parts": 11,
+  "plates": [
+    {
+      "module": "CARGO_TIER1",
+      "plate": 1,
+      "file": "MASCOT_ARRIVAL_CARGO_TIER1_1_220mm.3mf",
+      "sha256": "28705d99a984fadbba86ba887ab5882c0c4165f462c079c9a9b702bf8a2b25a4",
+      "preview": "CARGO_TIER1-1-layout.png",
+      "parts": 4,
+      "passed": true,
+      "rows": [
+        {
+          "name": "cargo_tier1_male_1",
+          "source_stl": "/home/leesg17/Github/MASCOT/hardware/cad/prototypes/lightweight-scene-props/stl/cargo_tier1_male_open_up.stl",
+          "source_stl_sha256": "b9f75c5705e483256b023b70e0e8877b30efdb226e5df951b75806f2d5292ba2",
+          "already_oriented": true,
+          "base_orientation_policy": "Closed end (open sleeve: plain end) on bed; opening or collar up; source orientation retained.",
+          "source_mesh_repaired": false,
+          "source_geometry_changed": true,
+          "base_rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "translation_mm": [
+            56.0,
+            56.0,
+            0.0
+          ],
+          "scale": 1,
+          "bounds_mm": [
+            [
+              56.0,
+              56.0,
+              0.0
+            ],
+            [
+              106.0,
+              106.0,
+              65.0
+            ]
+          ],
+          "readback_exact": true,
+          "topology": {
+            "exact_vertex_merge_only": true,
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_boundary_components": 1,
+            "component_signed_volumes_mm3": [
+              18461.487674288317
+            ],
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "signed_volume_mm3": 18461.48767428842,
+            "triangles": 124
+          },
+          "input_mesh_status": {
+            "status": "single_closed_boundary",
+            "mesh_defect_preserved": false
+          }
+        },
+        {
+          "name": "cargo_tier1_female_1",
+          "source_stl": "/home/leesg17/Github/MASCOT/hardware/cad/prototypes/lightweight-scene-props/stl/cargo_tier1_female_open_up.stl",
+          "source_stl_sha256": "e03a3a66e66f26bd018b5cd38a9eb0dd74ddee4fa00cdb81be6ad072b6cd2817",
+          "already_oriented": true,
+          "base_orientation_policy": "Closed end (open sleeve: plain end) on bed; opening or collar up; source orientation retained.",
+          "source_mesh_repaired": false,
+          "source_geometry_changed": true,
+          "base_rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "translation_mm": [
+            114.0,
+            56.0,
+            0.0
+          ],
+          "scale": 1,
+          "bounds_mm": [
+            [
+              114.0,
+              56.0,
+              0.0
+            ],
+            [
+              164.0,
+              106.0,
+              55.0
+            ]
+          ],
+          "readback_exact": true,
+          "topology": {
+            "exact_vertex_merge_only": true,
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_boundary_components": 1,
+            "component_signed_volumes_mm3": [
+              15602.11625985716
+            ],
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "signed_volume_mm3": 15602.116259857197,
+            "triangles": 28
+          },
+          "input_mesh_status": {
+            "status": "single_closed_boundary",
+            "mesh_defect_preserved": false
+          }
+        },
+        {
+          "name": "cargo_tier1_male_2",
+          "source_stl": "/home/leesg17/Github/MASCOT/hardware/cad/prototypes/lightweight-scene-props/stl/cargo_tier1_male_open_up.stl",
+          "source_stl_sha256": "b9f75c5705e483256b023b70e0e8877b30efdb226e5df951b75806f2d5292ba2",
+          "already_oriented": true,
+          "base_orientation_policy": "Closed end (open sleeve: plain end) on bed; opening or collar up; source orientation retained.",
+          "source_mesh_repaired": false,
+          "source_geometry_changed": true,
+          "base_rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "translation_mm": [
+            56.0,
+            114.0,
+            0.0
+          ],
+          "scale": 1,
+          "bounds_mm": [
+            [
+              56.0,
+              114.0,
+              0.0
+            ],
+            [
+              106.0,
+              164.0,
+              65.0
+            ]
+          ],
+          "readback_exact": true,
+          "topology": {
+            "exact_vertex_merge_only": true,
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_boundary_components": 1,
+            "component_signed_volumes_mm3": [
+              18461.487674288317
+            ],
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "signed_volume_mm3": 18461.487674288426,
+            "triangles": 124
+          },
+          "input_mesh_status": {
+            "status": "single_closed_boundary",
+            "mesh_defect_preserved": false
+          }
+        },
+        {
+          "name": "cargo_tier1_female_2",
+          "source_stl": "/home/leesg17/Github/MASCOT/hardware/cad/prototypes/lightweight-scene-props/stl/cargo_tier1_female_open_up.stl",
+          "source_stl_sha256": "e03a3a66e66f26bd018b5cd38a9eb0dd74ddee4fa00cdb81be6ad072b6cd2817",
+          "already_oriented": true,
+          "base_orientation_policy": "Closed end (open sleeve: plain end) on bed; opening or collar up; source orientation retained.",
+          "source_mesh_repaired": false,
+          "source_geometry_changed": true,
+          "base_rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "translation_mm": [
+            114.0,
+            114.0,
+            0.0
+          ],
+          "scale": 1,
+          "bounds_mm": [
+            [
+              114.0,
+              114.0,
+              0.0
+            ],
+            [
+              164.0,
+              164.0,
+              55.0
+            ]
+          ],
+          "readback_exact": true,
+          "topology": {
+            "exact_vertex_merge_only": true,
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_boundary_components": 1,
+            "component_signed_volumes_mm3": [
+              15602.11625985716
+            ],
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "signed_volume_mm3": 15602.116259857265,
+            "triangles": 28
+          },
+          "input_mesh_status": {
+            "status": "single_closed_boundary",
+            "mesh_defect_preserved": false
+          }
+        }
+      ],
+      "required_filament_colour": "red",
+      "assembled_outer_dimensions_mm": [
+        50,
+        50,
+        110.0
+      ]
+    },
+    {
+      "module": "CARGO_TIER2",
+      "plate": 1,
+      "file": "MASCOT_ARRIVAL_CARGO_TIER2_1_220mm.3mf",
+      "sha256": "e1183313f27acdd6fa3f2ae11fc5e35a42f3f5dfe4e129cbc75efaf51f8e319c",
+      "preview": "CARGO_TIER2-1-layout.png",
+      "parts": 2,
+      "passed": true,
+      "rows": [
+        {
+          "name": "cargo_tier2_male",
+          "source_stl": "/home/leesg17/Github/MASCOT/hardware/cad/prototypes/lightweight-scene-props/stl/cargo_tier2_male_open_up.stl",
+          "source_stl_sha256": "ba865dd9613621f4a45c793c96ad0f0aacf8cb3ea1bfa3e738edfcfced9b0176",
+          "already_oriented": true,
+          "base_orientation_policy": "Closed end (open sleeve: plain end) on bed; opening or collar up; source orientation retained.",
+          "source_mesh_repaired": false,
+          "source_geometry_changed": true,
+          "base_rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "translation_mm": [
+            56.0,
+            85.0,
+            0.0
+          ],
+          "scale": 1,
+          "bounds_mm": [
+            [
+              56.0,
+              85.0,
+              0.0
+            ],
+            [
+              106.0,
+              135.0,
+              117.5
+            ]
+          ],
+          "readback_exact": true,
+          "topology": {
+            "exact_vertex_merge_only": true,
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_boundary_components": 1,
+            "component_signed_volumes_mm3": [
+              30759.090951450187
+            ],
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "signed_volume_mm3": 30759.09095145007,
+            "triangles": 124
+          },
+          "input_mesh_status": {
+            "status": "single_closed_boundary",
+            "mesh_defect_preserved": false
+          }
+        },
+        {
+          "name": "cargo_tier2_female",
+          "source_stl": "/home/leesg17/Github/MASCOT/hardware/cad/prototypes/lightweight-scene-props/stl/cargo_tier2_female_open_up.stl",
+          "source_stl_sha256": "13cfcdf95f19adf804b8b77713486aca6a6bd27b80e5c8e8116264f2488505f3",
+          "already_oriented": true,
+          "base_orientation_policy": "Closed end (open sleeve: plain end) on bed; opening or collar up; source orientation retained.",
+          "source_mesh_repaired": false,
+          "source_geometry_changed": true,
+          "base_rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "translation_mm": [
+            114.0,
+            85.0,
+            0.0
+          ],
+          "scale": 1,
+          "bounds_mm": [
+            [
+              114.0,
+              85.0,
+              0.0
+            ],
+            [
+              164.0,
+              135.0,
+              107.5
+            ]
+          ],
+          "readback_exact": true,
+          "topology": {
+            "exact_vertex_merge_only": true,
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_boundary_components": 1,
+            "component_signed_volumes_mm3": [
+              27899.720311351586
+            ],
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "signed_volume_mm3": 27899.72031135177,
+            "triangles": 28
+          },
+          "input_mesh_status": {
+            "status": "single_closed_boundary",
+            "mesh_defect_preserved": false
+          }
+        }
+      ],
+      "required_filament_colour": "yellow",
+      "assembled_outer_dimensions_mm": [
+        50,
+        50,
+        215.0
+      ]
+    },
+    {
+      "module": "CARGO_TIER3",
+      "plate": 1,
+      "file": "MASCOT_ARRIVAL_CARGO_TIER3_1_220mm.3mf",
+      "sha256": "9e4745792ed9cce6c1797c19d9a8cab2e5b5e7eac9b77461c9a4f7e5e5b1460d",
+      "preview": "CARGO_TIER3-1-layout.png",
+      "parts": 3,
+      "passed": true,
+      "rows": [
+        {
+          "name": "cargo_tier3_bottom",
+          "source_stl": "/home/leesg17/Github/MASCOT/hardware/cad/prototypes/lightweight-scene-props/stl/cargo_tier3_bottom_open_up.stl",
+          "source_stl_sha256": "daf6594645aa601dcc8c37e0359e6a77c2fc4cc8c6644c49346825c324428054",
+          "already_oriented": true,
+          "base_orientation_policy": "Closed end (open sleeve: plain end) on bed; opening or collar up; source orientation retained.",
+          "source_mesh_repaired": false,
+          "source_geometry_changed": true,
+          "base_rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "translation_mm": [
+            56.0,
+            56.0,
+            0.0
+          ],
+          "scale": 1,
+          "bounds_mm": [
+            [
+              56.0,
+              56.0,
+              0.0
+            ],
+            [
+              106.0,
+              106.0,
+              120.0
+            ]
+          ],
+          "readback_exact": true,
+          "topology": {
+            "exact_vertex_merge_only": true,
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_boundary_components": 1,
+            "component_signed_volumes_mm3": [
+              31344.69114437841
+            ],
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "signed_volume_mm3": 31344.691144378274,
+            "triangles": 124
+          },
+          "input_mesh_status": {
+            "status": "single_closed_boundary",
+            "mesh_defect_preserved": false
+          }
+        },
+        {
+          "name": "cargo_tier3_middle",
+          "source_stl": "/home/leesg17/Github/MASCOT/hardware/cad/prototypes/lightweight-scene-props/stl/cargo_tier3_middle_open_up.stl",
+          "source_stl_sha256": "7a19d59be07ad1d724924165618c478e214b4d87e938bbefa38f04099da69762",
+          "already_oriented": true,
+          "base_orientation_policy": "Closed end (open sleeve: plain end) on bed; opening or collar up; source orientation retained.",
+          "source_mesh_repaired": false,
+          "source_geometry_changed": true,
+          "base_rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "translation_mm": [
+            114.0,
+            56.0,
+            0.0
+          ],
+          "scale": 1,
+          "bounds_mm": [
+            [
+              114.0,
+              56.0,
+              0.0
+            ],
+            [
+              164.0,
+              106.0,
+              110.0
+            ]
+          ],
+          "readback_exact": true,
+          "topology": {
+            "exact_vertex_merge_only": true,
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_boundary_components": 1,
+            "component_signed_volumes_mm3": [
+              26283.378357230842
+            ],
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "signed_volume_mm3": 26283.378357230842,
+            "triangles": 128
+          },
+          "input_mesh_status": {
+            "status": "single_closed_boundary",
+            "mesh_defect_preserved": false
+          }
+        },
+        {
+          "name": "cargo_tier3_top",
+          "source_stl": "/home/leesg17/Github/MASCOT/hardware/cad/prototypes/lightweight-scene-props/stl/cargo_tier3_top_open_up.stl",
+          "source_stl_sha256": "b4d708bb0ba34d7e0ca9159ccae4f6abfcbc2039c1d02890235aed98df492fed",
+          "already_oriented": true,
+          "base_orientation_policy": "Closed end (open sleeve: plain end) on bed; opening or collar up; source orientation retained.",
+          "source_mesh_repaired": false,
+          "source_geometry_changed": true,
+          "base_rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "translation_mm": [
+            56.0,
+            114.0,
+            0.0
+          ],
+          "scale": 1,
+          "bounds_mm": [
+            [
+              56.0,
+              114.0,
+              0.0
+            ],
+            [
+              106.0,
+              164.0,
+              110.0
+            ]
+          ],
+          "readback_exact": true,
+          "topology": {
+            "exact_vertex_merge_only": true,
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_boundary_components": 1,
+            "component_signed_volumes_mm3": [
+              28485.32050428
+            ],
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "signed_volume_mm3": 28485.320504280175,
+            "triangles": 28
+          },
+          "input_mesh_status": {
+            "status": "single_closed_boundary",
+            "mesh_defect_preserved": false
+          }
+        }
+      ],
+      "required_filament_colour": "blue",
+      "assembled_outer_dimensions_mm": [
+        50,
+        50,
+        320.0
+      ]
+    },
+    {
+      "module": "LANDMARK",
+      "plate": 1,
+      "file": "MASCOT_ARRIVAL_LANDMARK_1_220mm.3mf",
+      "sha256": "90814258cc780cc8f40921b065ae7001aba9ae303fc599161f8c7ea4d53ef980",
+      "preview": "LANDMARK-1-layout.png",
+      "parts": 2,
+      "passed": true,
+      "rows": [
+        {
+          "name": "landmark_male",
+          "source_stl": "/home/leesg17/Github/MASCOT/hardware/cad/prototypes/lightweight-scene-props/stl/landmark_male_open_up.stl",
+          "source_stl_sha256": "1fda11efd3a798a05596bdcd7a2d25869baa8379e47d69314d29a2ddcc383c01",
+          "already_oriented": true,
+          "base_orientation_policy": "Closed end (open sleeve: plain end) on bed; opening or collar up; source orientation retained.",
+          "source_mesh_repaired": false,
+          "source_geometry_changed": true,
+          "base_rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "translation_mm": [
+            56.0,
+            85.0,
+            0.0
+          ],
+          "scale": 1,
+          "bounds_mm": [
+            [
+              56.0,
+              85.0,
+              0.0
+            ],
+            [
+              106.0,
+              135.0,
+              85.0
+            ]
+          ],
+          "readback_exact": true,
+          "topology": {
+            "exact_vertex_merge_only": true,
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_boundary_components": 1,
+            "component_signed_volumes_mm3": [
+              25289.20045881633
+            ],
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "signed_volume_mm3": 25289.200458816234,
+            "triangles": 188
+          },
+          "input_mesh_status": {
+            "status": "single_closed_boundary",
+            "mesh_defect_preserved": false
+          }
+        },
+        {
+          "name": "landmark_female",
+          "source_stl": "/home/leesg17/Github/MASCOT/hardware/cad/prototypes/lightweight-scene-props/stl/landmark_female_open_up.stl",
+          "source_stl_sha256": "8a57c5833c4ff2954fa4ba3b4e1f53d52d87921ee05565050ddae1505d8cf044",
+          "already_oriented": true,
+          "base_orientation_policy": "Closed end (open sleeve: plain end) on bed; opening or collar up; source orientation retained.",
+          "source_mesh_repaired": false,
+          "source_geometry_changed": true,
+          "base_rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "rotation_matrix": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "translation_mm": [
+            114.0,
+            85.0,
+            0.0
+          ],
+          "scale": 1,
+          "bounds_mm": [
+            [
+              114.0,
+              85.0,
+              0.0
+            ],
+            [
+              164.0,
+              135.0,
+              75.0
+            ]
+          ],
+          "readback_exact": true,
+          "topology": {
+            "exact_vertex_merge_only": true,
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_boundary_components": 1,
+            "component_signed_volumes_mm3": [
+              20286.917803283624
+            ],
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "signed_volume_mm3": 20286.91780328375,
+            "triangles": 28
+          },
+          "input_mesh_status": {
+            "status": "single_closed_boundary",
+            "mesh_defect_preserved": false
+          }
+        }
+      ],
+      "required_filament_colour": "green",
+      "assembled_outer_dimensions_mm": [
+        50,
+        50,
+        150.0
+      ]
+    }
+  ],
+  "scale": 1,
+  "plate_size_mm": [
+    220,
+    220
+  ],
+  "maximum_model_height_mm": 120.0,
+  "minimum_part_gap_mm": 8,
+  "printer_profile": null,
+  "supports_generated": false,
+  "brim_generated": false,
+  "colour_note": "3MF display colours are preview colours, not filament assignments. Each two-part plate must use its specified physical colour."
+}

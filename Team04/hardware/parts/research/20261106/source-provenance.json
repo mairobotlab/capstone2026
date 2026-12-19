@@ -1,0 +1,535 @@
+{
+  "review_date": "2026-11-06",
+  "scope": "Public supplier evidence. Retained local files verified by SHA-256; web-only and temporary-file records explicitly separate. Downloaded raw documents are ignored; URLs/hashes are retained. Not physical fit verification.",
+  "verified_local_files": 68,
+  "files": [
+    {
+      "source_url": "https://bucket-download.slamtec.com/9fd56b14eb46b11ffb38d861db4a7771c70e3095/SLAMTEC_rplidar_datasheet_C1_v1.2_en.pdf",
+      "sha256": "4827193c17d8f1718719163fca90a37885bb9b102145330a4d57a36badde5dab",
+      "local_path": "c1/C1-datasheet-v1.2-en.pdf",
+      "sha256_verified": true
+    },
+    {
+      "source_url": "https://bucket-download.slamtec.com/d8f3a6cc7e9bfebf07669172d1122043f8a12dc4/SLAMTEC_rplidarkit_usermanual_C1_v1.2_en.pdf",
+      "sha256": "0553bafbd0ce886f5bc2329ce60f0b8b04f767ecd5f91b0270833c8745b285bf",
+      "local_path": "c1/C1-kit-usermanual-current.pdf",
+      "sha256_verified": true
+    },
+    {
+      "source_url": "https://bucket-download.slamtec.com/362a11cf1df29d7cd2b3657972fd98307f2a7a9d/C1M1_appearance_V2_20230926.3d_model.stp",
+      "sha256": "0c5ec21a35b08a1b2c81cf18ba3ecefc72aedadc655b1108f80a2d5affc34568",
+      "local_path": "c1/C1-official.stp",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "002a18805f8d3364f85ad6f56beccf2e415d0031c4ad5bd8c58961093226f786",
+      "bytes": 205476,
+      "url": "https://cdn.arducam.com/wp-content/uploads/2019/10/B0176-Instruction-Manual.pdf",
+      "local_path": "electronics/B0176-Instruction-Manual.pdf",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "50e119122351c16f4000e00778a3a44f6cc9e3dea0f4d4eca9e0e346733dc8aa",
+      "bytes": 42973,
+      "url": "https://www.devicemart.co.kr/data/editor/goods/1/2019/09/12231992_16304795550510.JPG",
+      "local_path": "electronics/B0176-image-1.JPG",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "ee000da1ab6dfd97859cc8ee94d529f84574fc4993ccfa5839d3143076ea6752",
+      "bytes": 48771,
+      "url": "https://www.devicemart.co.kr/data/editor/goods/1/2019/09/12231992_16304795585389.JPG",
+      "local_path": "electronics/B0176-image-2.JPG",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "3951eabe17f10ada7acdd94fbf993d169524a4f292cdd61dad52c38f4ccc62d2",
+      "bytes": 47304,
+      "url": "https://www.devicemart.co.kr/data/editor/goods/1/2019/09/12231992_16304795602474.JPG",
+      "local_path": "electronics/B0176-image-3.JPG",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "cb166a940c780c975c84396e7dc99b1740620aabd6e15db65aeb7f9f5207029e",
+      "bytes": 56300,
+      "url": "https://www.devicemart.co.kr/data/editor/goods/1/2019/09/12231992_16304795632707.JPG",
+      "local_path": "electronics/B0176-image-4.JPG",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "c37a5faeeeabbe61c43dee43b8da6a74aeb98a120c929b45b15e17831198f482",
+      "bytes": 53415,
+      "url": "https://www.devicemart.co.kr/data/editor/goods/1/2019/09/12231992_15675843317116.jpg",
+      "local_path": "electronics/B0176-image-5.jpg",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "acc7e300f45043bf5ac9bf09879eab73859985918283ead726cffb48cb299ae1",
+      "bytes": 158393,
+      "kind": "derived-local-audit-or-render",
+      "local_path": "electronics/B0176-manual-p1.png",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "6bd62a4898deb8fb39bf380a655414015ac0397fd0826161056c93bd5548b16a",
+      "bytes": 7092,
+      "url": "https://docs.keyestudio.com/projects/KS0170/en/latest/docs/KS0170.html",
+      "local_path": "electronics/KS0170-manufacturer.html",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "8c6e803c1f16e17a49708cc78f418b46fb967cd5fe58b20cdc61aae1b15cdabe",
+      "bytes": 919817,
+      "url": "https://www.devicemart.co.kr/data/editor/goods/1/2024/08/15526292_17242932894090.png",
+      "local_path": "electronics/KS0170-product.png",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "dcb52cca3ecb08925660510c434ecef05d79d0228e9c18482f21578aacd22807",
+      "bytes": 9369566,
+      "kind": "derived-local-audit-or-render",
+      "local_path": "electronics/MDD3A-CAD/MDD3A.IGS",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "698ffb3b632f2c8896fc429416b8189eab2c3d119d4c280a7a75b8ff766ebb71",
+      "bytes": 5436126,
+      "kind": "derived-local-audit-or-render",
+      "local_path": "electronics/MDD3A-CAD/MDD3A.STEP",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "1bc3ad993bb3bfd2001c34c03b4e24b6a99f8fdf2de744dcc60a97237e0f68a0",
+      "bytes": 1919751,
+      "url": "https://docs.google.com/document/d/1ax3gSo0srTzoSr2bo8ETLym0OqrYjlk_JCZK4kxtfXg/export?format=pdf",
+      "local_path": "electronics/MDD3A-Datasheet.pdf",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "b4aefe80217e52d2b7e0f3cd7c1a6c8f77238d821c9002e55e781c751666982e",
+      "bytes": 212662,
+      "kind": "derived-local-audit-or-render",
+      "local_path": "electronics/MDD3A-datasheet-p3.png",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "a5bad0bb02169f53493c3bdcc0c240e1f566b43c80b5be99759faa5be3dac8da",
+      "bytes": 2167,
+      "kind": "derived-local-audit-or-render",
+      "local_path": "electronics/MDD3A-step-check.json",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "50062f844a1fc586a870afd6c51baf8f0356abba2b1fd7c5bfffe1706aa6c6d1",
+      "bytes": 354213,
+      "kind": "derived-local-audit-or-render",
+      "local_path": "electronics/SK-SAMXON-p1.png",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "a0e6dade27bf65c8ae5e22e062b0c89f1965e518492508717d8665ed6f042b3d",
+      "bytes": 253793,
+      "url": "https://www.es.co.th/Schemetic/PDF/SK-SAMXON.PDF",
+      "local_path": "electronics/SK-SAMXON.pdf",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "2ebd9ac4e74862d33c0ad97a04ee054ad013a0cea3de073d584d188b8fdd841a",
+      "bytes": 6987,
+      "url": "https://www.devicemart.co.kr/goods/view_contents?no=12231992&setMode=pc&zoom=1",
+      "local_path": "electronics/devicemart-B0176-detail.html",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "6081f44a050b7eb2231dde06ef684157b4a18c3d603932c49265b0b306582cc8",
+      "bytes": 529896,
+      "url": "https://www.devicemart.co.kr/goods/view?no=12231992",
+      "local_path": "electronics/devicemart-B0176.html",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "bb645c88795265cd9b49aa731ee0bda5a8551b7f8efbb17781be67a69b7155a5",
+      "bytes": 590489,
+      "url": "https://www.devicemart.co.kr/goods/search?search_text=BX100",
+      "local_path": "electronics/devicemart-BX100-search.html",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "1e5c0e14a3d0e3db3c20ca6717fcc63257a1b43c74d8178b78793bea4154d633",
+      "bytes": 706387,
+      "url": "https://www.devicemart.co.kr/goods/brand?category_code=00050001&code=2652&display_style=list&iframe=&page=6&popup=&setMode=mobile&sort=review",
+      "local_path": "electronics/devicemart-KS0170-brand.html",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "ed5e9150b8aee5ad47e809f624227662e8ce1a39d95dd46b5da0c1a19ab741be",
+      "bytes": 2184,
+      "url": "https://www.devicemart.co.kr/goods/view_contents?no=15526292&setMode=pc&zoom=1",
+      "local_path": "electronics/devicemart-KS0170-detail.html",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "7cb11ba8aab7292c7c44354bab29897ba4a7c49aca55eb513384806639d200cd",
+      "bytes": 590493,
+      "url": "https://www.devicemart.co.kr/goods/search?search_text=KS0170",
+      "local_path": "electronics/devicemart-KS0170-search.html",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "20a81f86d960b29e40e13dabf45e2c02a99c948c7329197eeabf3c4af4ea69b0",
+      "bytes": 530423,
+      "url": "https://www.devicemart.co.kr/goods/view?no=15526292",
+      "local_path": "electronics/devicemart-KS0170.html",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "26f934a8d38d29a49db2737bea50d36a5197a10a32bb6172907e53f29bcb1778",
+      "bytes": 1741367,
+      "url": "https://www.devicemart.co.kr/goods/download?id=13179309&rank=2",
+      "local_path": "electronics/devicemart-MDD3A-CAD.zip",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "ad77d08a123d2a6edd9a26bb10da3279be7d454b153653f305a4837e6d55aea1",
+      "bytes": 1137428,
+      "url": "https://www.devicemart.co.kr/goods/download?id=13179309&rank=1",
+      "local_path": "electronics/devicemart-MDD3A-Datasheet.pdf",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "cbaa1e4f6a5a229880523cfda702fbe180445d974333d7fd60ab356010315562",
+      "bytes": 5206,
+      "url": "https://www.devicemart.co.kr/goods/view_contents?no=13179309&setMode=pc&zoom=1",
+      "local_path": "electronics/devicemart-MDD3A-detail.html",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "8bfe575f48d5231cae871151b49b27479f1d2f8eba054b7b4a94cf9b451e70f6",
+      "bytes": 551356,
+      "url": "https://www.devicemart.co.kr/goods/view?no=13179309",
+      "local_path": "electronics/devicemart-MDD3A.html",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "08eb3e501bdc41329dc299361dba27a9835f1fb9dbdd0f806ba637fcecc7f9cd",
+      "bytes": 1829573,
+      "url": "https://www.pololu.com/file/0J1708/pololu-wheel-dimensions.pdf",
+      "local_path": "electronics/pololu-wheel-dimensions.pdf",
+      "sha256_verified": true
+    },
+    {
+      "sha256": "1f4043161ee52885ab8baf0b24fb714c4cc1a9340a701f60ed4f89680390eaa0",
+      "bytes": 225536,
+      "kind": "derived-local-audit-or-render",
+      "local_path": "electronics/pololu1420-drawing-p3.png",
+      "sha256_verified": true
+    },
+    {
+      "kind": "derived-local-audit-script",
+      "sha256": "ab2b181f44ec474240e56067e90bbd984aaa15b6d8fa3c6e18fa61f27f204371",
+      "bytes": 1494,
+      "local_path": "electronics/check_mdd3a_step.py",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://www.waveshare.net/photo/accessories/DCGM-N20-12V-EN-200RPM/DCGM-N20-12V-EN-200RPM-details-size.jpg",
+      "retrieved": "2026-11-06",
+      "sha256": "4d7c7ec238314bde07be8a728a119563b8e8fa9b1c3dd2d15effc6171a71c658",
+      "bytes": 54144,
+      "local_path": "motor/motor-size.jpg",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://www.waveshare.net/photo/accessories/DCGM-N20-12V-EN-200RPM/DCGM-N20-12V-EN-200RPM-details-pack.jpg",
+      "retrieved": "2026-11-06",
+      "sha256": "65cd53f08837de895de40a06010ded98f9dc078dcbf25e2d751b5d42252ccf54",
+      "bytes": 56345,
+      "local_path": "motor/motor-package.jpg",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://www.waveshare.net/w/upload/d/d3/DCGM-N20-12V-EN-200RPM-3D.zip",
+      "retrieved": "2026-11-06",
+      "sha256": "a37c88524a7664108b73102400bfaadacb61de1298debe0d4f19acf50639f1cd",
+      "bytes": 1247631,
+      "archive_entries": [
+        "DCGM-N20-12V-EN-200RPM/",
+        "DCGM-N20-12V-EN-200RPM/GM12-N20-BBR-298-10D.STEP"
+      ],
+      "local_path": "motor/motor-3D.zip",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://www.waveshare.net/w/upload/a/a2/DCGM-N20-PDF-2D.zip",
+      "retrieved": "2026-11-06",
+      "sha256": "a3c241f874fd8d79650858eec753f53c35af6b1f21fcd3a8c7e0d9c89cf44fef",
+      "bytes": 109183,
+      "archive_entries": [
+        "DCGM-N20-PDF-2D/",
+        "DCGM-N20-PDF-2D/DCGM-N20-12V-EN-200RPM.pdf"
+      ],
+      "local_path": "motor/motor-PDF.zip",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://www.waveshare.net/w/upload/1/16/DCGM-N20-DXF-2D.zip",
+      "retrieved": "2026-11-06",
+      "sha256": "c80e171afa77f4b3fa00009dfe2a5540d441749b3148585089c3e06806f329c7",
+      "bytes": 61689,
+      "archive_entries": [
+        "DCGM-N20-DXF-2D/",
+        "DCGM-N20-DXF-2D/DCGM-N20-12V-EN-200RPM.dxf"
+      ],
+      "local_path": "motor/motor-DXF.zip",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://www.waveshare.net/shop/DCGM-N20-12V-EN-200RPM.htm",
+      "retrieved": "2026-11-06",
+      "sha256": "130ee3cb6dfdb15649fc7944354b4c7e4178a58a1fe38103710f89fa93d1b019",
+      "local_path": "motor/product-page.html",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-mechanical-drawing.pdf",
+      "sha256": "a5c88057563016631ebca26666fd672614fc9aaa1c59128a541612c7798e9809",
+      "local_path": "pi-mixed/pi4-mechanical.pdf",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://datasheets.raspberrypi.com/rpi5/raspberry-pi-5-mechanical-drawing.pdf",
+      "sha256": "5dd680d6c1f5e7aa9c7b020695e315d04aac862df82ff01d4e9041cd0668d7f2",
+      "local_path": "pi-mixed/pi5-mechanical.pdf",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://datasheets.raspberrypi.com/cooling/raspberry-pi-active-cooler-mechanical-drawing.pdf",
+      "sha256": "3cc3bccc4b58d0690c2b18251cffc3863091305c32fd5d198f152722ba2bd09f",
+      "local_path": "pi-mixed/active-cooler-mechanical.pdf",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://docs.arducam.com/cameras-for-raspberry-pi/motorized-focus-camera/",
+      "sha256": "54316a9167b149a742c815f3556da3c5c49d6cf72a5b5c0fbba87dc5a4618d0a",
+      "local_path": "pi-mixed/arducam-motorized-focus.html",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://pip.raspberrypi.com/documents/RP-008347-DS-1-raspberry-pi-5-mechanical-drawing.pdf",
+      "sha256": "5dd680d6c1f5e7aa9c7b020695e315d04aac862df82ff01d4e9041cd0668d7f2",
+      "local_path": "pi-mixed/pi5-mechanical-current.pdf",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://docs.arducam.com/Raspberry-Pi-Camera/Motorized-Focus-Camera/Quick-Start-Guide/OV5647-Motorized-Focus-Camera/",
+      "sha256": "45bf469119fc8c96f84b61dfde42b12fcf9ddae706d1f8f5519abf42419e63cc",
+      "local_path": "pi-mixed/arducam-b0176-pi5-guide.html",
+      "sha256_verified": true
+    },
+    {
+      "kind": "derived-render-or-cad-index-extract",
+      "sha256": "8f9cb7828bfaaca44a745c72686b90c3234bea7d9582694efb9d8408272c6415",
+      "local_path": "pi-mixed/existing-pi-cad-reference.json",
+      "sha256_verified": true
+    },
+    {
+      "kind": "derived-render-or-cad-index-extract",
+      "sha256": "7f00755401b41289b001ef5b0ca088b46c16884418c7a102f80117e1820e133e",
+      "local_path": "pi-mixed/active-cooler-mechanical.png",
+      "sha256_verified": true
+    },
+    {
+      "kind": "derived-render-or-cad-index-extract",
+      "sha256": "81dedea8d8efdd0d88d36084910053e814806ac3ed705ae5f462e7da3f56262f",
+      "local_path": "pi-mixed/pi4-mechanical.png",
+      "sha256_verified": true
+    },
+    {
+      "kind": "derived-render-or-cad-index-extract",
+      "sha256": "b17a2964233060566c9f2b8a0d9e7acda462ee8b1f4e021008a5c65d60528590",
+      "local_path": "pi-mixed/pi5-mechanical.png",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://prusa3d.com/downloads/press/prusament-portfolio-november-2025.pdf",
+      "sha256": "6106078373a1d67952366edded894cfc207aee3b7cb61f0e61f54b808a3951fd",
+      "retrieved": "2026-11-06",
+      "pdf_pages_reviewed": [
+        4,
+        29,
+        56,
+        62,
+        98
+      ],
+      "note": "Manufacturer portfolio linked by prusament.com/materials; original reviewed in temporary storage to avoid storing the 28.4 MB full catalog in the repository.",
+      "local_path": null,
+      "sha256_verified": false,
+      "verification_scope": "Web/temporary-file evidence recorded by researcher; no retained local file for this manifest entry."
+    },
+    {
+      "url": "https://help.prusa3d.com/filament-material-guide",
+      "retrieved": "2026-11-06",
+      "local_path": null,
+      "sha256_verified": false,
+      "verification_scope": "Web/temporary-file evidence recorded by researcher; no retained local file for this manifest entry."
+    },
+    {
+      "url": "https://help.prusa3d.com/article/polyamide-nylon_167188",
+      "retrieved": "2026-11-06",
+      "local_path": null,
+      "sha256_verified": false,
+      "verification_scope": "Web/temporary-file evidence recorded by researcher; no retained local file for this manifest entry."
+    },
+    {
+      "url": "https://a.mpcdn.io/kydex/2021/07/KYDEX_Technical_Brief_218_Explanation_of_Creep_versus_HDT.pdf",
+      "retrieved": "2026-11-06",
+      "publisher": "SEKISUI Polymer Innovations",
+      "document": "TB-218, 2019",
+      "local_path": null,
+      "sha256_verified": false,
+      "verification_scope": "Web/temporary-file evidence recorded by researcher; no retained local file for this manifest entry."
+    },
+    {
+      "url": "https://help.prusa3d.com/article/petg_2059",
+      "retrieved": "2026-11-06",
+      "method": "web browser text inspection",
+      "scope": "PETG material characteristics, bridging/support limitations; not a machine-specific slicing profile",
+      "local_path": null,
+      "sha256_verified": false,
+      "verification_scope": "Web/temporary-file evidence recorded by researcher; no retained local file for this manifest entry."
+    },
+    {
+      "url": "https://www.dfrobot.com/product-210.html",
+      "retrieved": "2026-11-06",
+      "sha256": "d4aa9ed99481d37a3822e23e229899ea95b0bd2ab10dac87fa216e11f81db009",
+      "local_path": "servo-standoff/fit0064.html",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://www.dfrobot.com.cn/goods-403.html",
+      "retrieved": "2026-11-06",
+      "sha256": "93262eaab9f33bb9b10ecfee19289fb44e84fa197f30bc6b2792f61188a87a96",
+      "local_path": "servo-standoff/fit0064-cn.html",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://www.devicemart.co.kr/goods/view?no=15775915",
+      "retrieved": "2026-11-06",
+      "sha256": "e6bd11806238b02899713acf3c5400e760c9fad9c038af4b358c1b2bbd35b656",
+      "local_path": "servo-standoff/devicemart-servo.html",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://www.devicemart.co.kr/goods/view_contents?no=15775915&setMode=pc&zoom=1",
+      "retrieved": "2026-11-06",
+      "sha256": "5fad180ed66c5713ac3bb49bb28dbc4ebfeaa9d553a02baf5198af81d5ca7398",
+      "local_path": "servo-standoff/devicemart-servo-details.html",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://www.devicemart.co.kr/goods/view_contents?no=16057152&setMode=pc&zoom=1",
+      "retrieved": "2026-11-06",
+      "sha256": "fb909e1c10dd55b8a376830b24a2164b27e76864f23d736cca05c94e210f7220",
+      "local_path": "servo-standoff/devicemart-fit0064-details.html",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1165/A076-B-package.jpg",
+      "retrieved": "2026-11-06",
+      "sha256": "18ad6d03569ae843990d08b94dc7fac63f79dbc36b6d071c655242bf8fd54dca",
+      "local_path": "servo-standoff/A076-B-package.jpg",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1165/A076-servo-kit.pdf",
+      "retrieved": "2026-11-06",
+      "sha256": "629965bc37940c9ff0896d36559b79fff110093bb1de9ddb0b67410c0e6621c1",
+      "local_path": "servo-standoff/A076-servo-kit-current.pdf",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://www.devicemart.co.kr/data/editor/goods/1/2025/07/15775915_17531517857456.jpg",
+      "retrieved": "2026-11-06",
+      "sha256": "0b4f8edd2ad03a660d908b37caaa9db4f674370006752fad972c61091cbe7fbd",
+      "local_path": "servo-standoff/devicemart-servo-details.jpg",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://dfimg.dfrobot.com/enshop/image/data/FIT0064/FIT0064_Main_01.jpg",
+      "retrieved": "2026-11-06",
+      "sha256": "c1fec0f06c3f80214d48b70e746ef8a2edf06403b16a4304ce8fd3df93848a5a",
+      "local_path": "servo-standoff/FIT0064_Main_01.jpg",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://dfimg.dfrobot.com/enshop/image/data/FIT0064/FIT0064_Detail_05.jpg",
+      "retrieved": "2026-11-06",
+      "sha256": "836116be2149f8e0cf6f7aa7e68d3a51d03cdd887fc34ee621dfbe14623de23e",
+      "local_path": "servo-standoff/FIT0064_Detail_05.jpg",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://dfimg.dfrobot.com/enshop/image/data/FIT0064/FIT0064_Detail_06.jpg",
+      "retrieved": "2026-11-06",
+      "sha256": "f0b3572d36ead8586b5430a4eb789252f4c3512b5a7a129f716a9038febf7481",
+      "local_path": "servo-standoff/FIT0064_Detail_06.jpg",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://dfimg.dfrobot.com/enshop/image/data/FIT0064/FIT0064_Detail_07.jpg",
+      "retrieved": "2026-11-06",
+      "sha256": "aa8739db46e4ee948b2f070b899b5016d78d60ce258170a9826aeb412265e713",
+      "local_path": "servo-standoff/FIT0064_Detail_07.jpg",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://dfimg.dfrobot.com/enshop/image/data/FIT0064/IMG_1597.jpg",
+      "retrieved": "2026-11-06",
+      "sha256": "55523b7d507ae2a85b8f44dd6e1c4688c6cd2708ee0f10dea5ceb2b9935783a8",
+      "local_path": "servo-standoff/IMG_1597.jpg",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://static-cdn.m5stack.com/resource/docs/products/accessory/servo_kit/servo_kit_180_01.webp",
+      "retrieved": "2026-11-06",
+      "sha256": "42e3a307f9e30412401c8bebe44ab62fabbe38c344219fbb566246823b95eb30",
+      "local_path": "servo-standoff/servo_kit_180_01.webp",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://static-cdn.m5stack.com/resource/docs/products/accessory/servo_kit/servo_kit_180_02.webp",
+      "retrieved": "2026-11-06",
+      "sha256": "97ee8b611058f04a5b1b09526a4ad69238ab523213cbcd1ddd2051814efdadb2",
+      "local_path": "servo-standoff/servo_kit_180_02.webp",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://static-cdn.m5stack.com/resource/docs/products/accessory/servo_kit/servo_kit_180_03.webp",
+      "retrieved": "2026-11-06",
+      "sha256": "bbd838f2948ccabd5a0f8f53d033cfe1964a23cf3a04c8a85e86327e38dfeccb",
+      "local_path": "servo-standoff/servo_kit_180_03.webp",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://static-cdn.m5stack.com/resource/docs/products/accessory/servo_kit/servo_kit_180_04.webp",
+      "retrieved": "2026-11-06",
+      "sha256": "65deaf25cb55cf712c0db2e4aed4b908c780c2dc10971a07662f2e032b8965c7",
+      "local_path": "servo-standoff/servo_kit_180_04.webp",
+      "sha256_verified": true
+    },
+    {
+      "url": "https://static-cdn.m5stack.com/resource/docs/products/accessory/servo_kit/servo_kit_180_07.webp",
+      "retrieved": "2026-11-06",
+      "sha256": "f51ebb46418705cf20459927667959b0f4a73261536c9d9d85150c542abc2587",
+      "local_path": "servo-standoff/servo_kit_180_07.webp",
+      "sha256_verified": true
+    },
+    {
+      "derived_from": "../../A076-servo-kit.pdf",
+      "operation": "pdftoppm -png -scale-to 1800",
+      "sha256": "0598267544beb6284bb16f80cde3bc71c9fba7dd2af222cf608c1dcbb135bf9b",
+      "local_path": "servo-standoff/A076-servo-kit-1.png",
+      "sha256_verified": true
+    }
+  ]
+}

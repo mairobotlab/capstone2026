@@ -1,0 +1,12 @@
+# ABDOMEN's own calibration, read by mascot_robot/launch/robot.launch.py and mascot_skills/launch/robot_mission.launch.py.
+# Nominal values until measured at bring-up (software/ros2/README.md, "Bring-up calibration"); keep one file per robot.
+gyro_scale: -0.0117              # measured 2026-12-13 (board tilt 8.8 deg)
+wheel_radius_left: 0.030         # m, as they roll on the floor: ... what:=wheels
+wheel_radius_right: 0.030
+imu_rest_deg: [-5.666, -6.709]   # measured 2026-12-13 on flat floor
+laser_yaw_deg: 180.0             # C1 triangle arrow faces forward (camera direction); sllidar puts C1 0 deg at +180 deg -> +180 aligns front to 0 deg
+mount_rpy_deg: [0.0, 0.0, 0.0]   # the camera's mount against the CAD (roll, pitch, yaw): README, "Camera mount"
+camera_sensor_mode: '1296:972'   # OV5647 full-FOV 2x2 binned sensor mode
+camera_nominal_info: 'ov5647_nominal_1280x960.yaml'
+camera_focus: 360                # B0176 VCM calibrated 2026-12-13 (sharpness 317.0)
+camera_info_url: ''              # the camera's intrinsics (camera_calibration): file:///home/mascot/calibration/abdomen_camera.yaml

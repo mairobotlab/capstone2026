@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>MASCOT Live Console</title>
+<style>
+  :root {
+    --bg: #0f131a; --card: #181f2a; --card2: #202938; --border: #2c384b;
+    --text: #e8eef7; --muted: #8fa1ba; --accent: #38bdf8;
+    --ok: #22c55e; --warn: #f59e0b; --danger: #ef4444;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         background: var(--bg); color: var(--text); font-size: 14px; }
+  header { position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center;
+           gap: 8px; padding: 10px 12px; background: #121822ee; border-bottom: 1px solid var(--border);
+           backdrop-filter: blur(8px); }
+  .brand { font-weight: 800; letter-spacing: 0.04em; font-size: 15px; display: flex; align-items: center; gap: 6px; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--danger); display: inline-block; }
+  .dot.ok { background: var(--ok); box-shadow: 0 0 8px var(--ok); }
+  .pills { display: flex; gap: 4px; flex-wrap: wrap; }
+  .pill { border: 1px solid var(--border); background: var(--card2); color: var(--muted);
+          padding: 5px 10px; border-radius: 999px; font-weight: 600; cursor: pointer; font-size: 12px; }
+  .pill.active { background: var(--accent); color: #08121d; border-color: var(--accent); }
+  .pill .mini { display: inline-block; width: 6px; height: 6px; border-radius: 50%; margin-right: 4px; background: #55637a; }
+  .pill .mini.on { background: var(--ok); }
+  .spacer { flex: 1; }
+  .estop { background: var(--danger); color: #fff; border: none; border-radius: 8px; padding: 8px 14px;
+           font-weight: 800; font-size: 13px; cursor: pointer; letter-spacing: 0.04em; }
+  .estop.active { animation: pulse 0.9s infinite; outline: 2px solid #fff; }
+  .resume { background: var(--ok); color: #07190e; border: none; border-radius: 8px; padding: 8px 12px;
+            font-weight: 700; font-size: 12px; cursor: pointer; display: none; }
+  @keyframes pulse { 50% { opacity: 0.6; } }
+
+  main { max-width: 1360px; margin: 0 auto; padding: 10px; display: grid; gap: 10px;
+         grid-template-columns: 1fr; }
+  @media (min-width: 900px) {
+    main { grid-template-columns: 1.15fr 1fr; }
+    .full { grid-column: 1 / -1; }
+  }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 10px; }
+  .card-hd { display: flex; align-items: center; justify-content: space-between; gap: 8px;
+             margin-bottom: 8px; font-weight: 700; font-size: 13px; color: var(--muted); }
+  .card-hd strong { color: var(--text); }
+  .cam-wrap { position: relative; width: 100%; aspect-ratio: 4 / 3; background: #0b0e14;
+              border-radius: 8px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+  .cam-wrap img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .canvas-wrap { position: relative; width: 100%; aspect-ratio: 4 / 3; background: #0b0e14; border-radius: 8px; overflow: hidden; }
+  canvas { width: 100%; height: 100%; display: block; }
+
+  .row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .btn { background: var(--card2); color: var(--text); border: 1px solid var(--border); border-radius: 8px;
+         padding: 7px 11px; font-weight: 600; font-size: 12px; cursor: pointer; user-select: none; }
+  .btn.primary { background: var(--accent); color: #07121e; border-color: var(--accent); }
+  .btn.warn { background: var(--warn); color: #1f1402; border-color: var(--warn); }
+  .btn.ok { background: var(--ok); color: #07190e; border-color: var(--ok); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .badge { font-size: 11px; padding: 2px 7px; border-radius: 999px; background: var(--card2);
+           border: 1px solid var(--border); color: var(--muted); font-family: ui-monospace, monospace; }
+  .badge.ok { color: var(--ok); border-color: #166534; }
+  .badge.warn { color: var(--warn); border-color: #92400e; }
+  .badge.err { color: var(--danger); border-color: #991b1b; }
+
+  .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 6px; }
+  .m { background: var(--card2); border-radius: 8px; padding: 7px 9px; }
+  .m .k { font-size: 11px; color: var(--muted); }
+  .m .v { font-size: 14px; font-weight: 700; font-family: ui-monospace, monospace; margin-top: 2px; }
+
+  .ctrl-grid { display: grid; grid-template-columns: 1fr; gap: 12px; align-items: center; }
+  @media (min-width: 560px) { .ctrl-grid { grid-template-columns: 200px 1fr; } }
+  .joy-box { width: 190px; height: 190px; margin: 0 auto; position: relative; touch-action: none;
+             background: radial-gradient(circle, #1f2a3a 0%, #111722 70%); border: 2px solid var(--border);
+             border-radius: 50%; user-select: none; }
+  .joy-box.locked { opacity: 0.4; }
+  .joy-knob { width: 58px; height: 58px; border-radius: 50%; background: var(--accent);
+              position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+              box-shadow: 0 0 18px #38bdf866; pointer-events: none; }
+  .dpad { display: grid; grid-template-columns: repeat(3, 54px); grid-template-rows: repeat(3, 46px);
+          gap: 5px; justify-content: center; margin-top: 6px; }
+  .dpad button { border-radius: 8px; border: 1px solid var(--border); background: var(--card2); color: var(--text);
+                 font-weight: 800; font-size: 16px; touch-action: none; user-select: none; cursor: pointer; }
+  .dpad button:active { background: var(--accent); color: #07121e; }
+  .slider-row { display: flex; align-items: center; gap: 8px; margin: 6px 0; font-size: 12px; color: var(--muted); }
+  .slider-row input[type=range] { flex: 1; }
+  .log { max-height: 160px; overflow-y: auto; font-family: ui-monospace, monospace; font-size: 11px;
+         background: #0b0e14; border-radius: 8px; padding: 8px; color: #cbd5e1; white-space: pre-wrap; }
+  .toast { position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); background: #1e293b;
+           border: 1px solid var(--accent); color: #fff; padding: 8px 14px; border-radius: 8px;
+           font-size: 12px; display: none; z-index: 40; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span id="connDot" class="dot"></span> MASCOT</div>
+  <div id="robotPills" class="pills"></div>
+  <div class="spacer"></div>
+  <span id="modeBadge" class="badge">MONITOR</span>
+  <button id="resumeBtn" class="resume" onclick="doResume()">RESUME</button>
+  <button id="estopBtn" class="estop" onclick="doEstop()">E-STOP</button>
+</header>
+
+<main>
+  <!-- Camera panel -->
+  <section class="card">
+    <div class="card-hd">
+      <div><strong>Camera</strong> <span id="camMeta" class="badge">--</span></div>
+      <div class="row">
+        <button id="overlayBtn" class="btn primary" onclick="toggleOverlay()">Overlay: ON</button>
+        <button id="enableCamBtn" class="btn" style="display:none" onclick="enableRemoteCam()">Stream Remote</button>
+      </div>
+    </div>
+    <div class="cam-wrap">
+      <img id="camImg" alt="Camera stream">
+    </div>
+    <div id="focusRow" class="slider-row" style="display:none">
+      <span>Focus (B0176)</span>
+      <input id="focusSlider" type="range" min="0" max="1023" step="10" value="512" onchange="setFocus(this.value)" oninput="document.getElementById('focusVal').textContent=this.value">
+      <span id="focusVal" class="badge">512</span>
+    </div>
+  </section>
+
+  <!-- LiDAR / Map panel -->
+  <section class="card">
+    <div class="card-hd">
+      <div><strong>LiDAR &amp; Objects</strong> <span id="scanMeta" class="badge">--</span></div>
+      <div class="row">
+        <button id="viewLidarBtn" class="btn primary" onclick="setCanvasMode('lidar')">LiDAR</button>
+        <button id="viewMapBtn" class="btn" onclick="setCanvasMode('map')">Map</button>
+        <button class="btn" onclick="cycleRange()"><span id="rangeLbl">2.5m</span></button>
+      </div>
+    </div>
+    <div class="canvas-wrap">
+      <canvas id="radar" width="640" height="480"></canvas>
+    </div>
+    <div class="row" style="margin-top:6px">
+      <span class="badge" id="qFront">F: --</span>
+      <span class="badge" id="qLeft">L: --</span>
+      <span class="badge" id="qRight">R: --</span>
+      <span class="badge" id="qRear">B: --</span>
+      <span class="badge" id="objCount">Obj: 0</span>
+    </div>
+  </section>
+
+  <!-- Telemetry panel -->
+  <section class="card">
+    <div class="card-hd">
+      <strong>Telemetry &amp; Health</strong>
+      <span id="readyBadge" class="badge">NOT READY</span>
+    </div>
+    <div class="metrics">
+      <div class="m"><div class="k">Odom (x, y)</div><div class="v" id="mOdom">--</div></div>
+      <div class="m"><div class="k">Yaw / Speed</div><div class="v" id="mYaw">--</div></div>
+      <div class="m"><div class="k">IMU Pitch/Roll</div><div class="v" id="mImu">--</div></div>
+      <div class="m"><div class="k">Hook / Gate</div><div class="v" id="mJoints">--</div></div>
+      <div class="m"><div class="k">Rates (Hz)</div><div class="v" id="mRates">--</div></div>
+      <div class="m"><div class="k">Drive Cmd</div><div class="v" id="mCmd">0.00 / 0.00</div></div>
+    </div>
+  </section>
+
+  <!-- Manual Control & Actuators panel -->
+  <section class="card">
+    <div class="card-hd">
+      <strong>Manual Control (Dead-Man Hold)</strong>
+      <div class="row">
+        <button id="btnMonitor" class="btn primary" onclick="switchMode('monitor')">Monitor</button>
+        <button id="btnManual" class="btn warn" onclick="switchMode('manual')">Manual</button>
+      </div>
+    </div>
+    <div class="row" style="margin-bottom:8px">
+      <span style="color:var(--muted);font-size:12px">Target:</span>
+      <div id="targetPills" class="pills"></div>
+    </div>
+    <div class="ctrl-grid">
+      <div>
+        <div id="joyBox" class="joy-box locked"><div id="joyKnob" class="joy-knob"></div></div>
+        <div style="text-align:center;font-size:11px;color:var(--muted);margin-top:4px">Touch &amp; hold · Keys WASD · Space = E-STOP</div>
+      </div>
+      <div>
+        <div class="dpad">
+          <div></div><button data-v="1" data-w="0">▲</button><div></div>
+          <button data-v="0" data-w="1">◄</button><button onclick="sendStop()">■</button><button data-v="0" data-w="-1">►</button>
+          <div></div><button data-v="-1" data-w="0">▼</button><div></div>
+        </div>
+        <div class="slider-row">
+          <span>V cap</span>
+          <input id="vCap" type="range" min="0.04" max="0.30" step="0.02" value="0.12" onchange="syncCaps()">
+          <span id="vCapLbl" class="badge">0.12 m/s</span>
+        </div>
+        <div class="slider-row">
+          <span>W cap</span>
+          <input id="wCap" type="range" min="0.10" max="1.00" step="0.05" value="0.50" onchange="syncCaps()">
+          <span id="wCapLbl" class="badge">0.50 r/s</span>
+        </div>
+        <div class="row" style="margin-top:8px">
+          <button id="gateClose" class="btn" onclick="servoCmd('gate', 0)">Gate 0°</button>
+          <button id="gateOpen" class="btn" onclick="servoCmd('gate', 90)">Gate 90°</button>
+          <button id="hookLock" class="btn" onclick="servoCmd('hook', 0)">Hook 0°</button>
+          <button id="hookOpen" class="btn" onclick="servoCmd('hook', 75)">Hook 75°</button>
+        </div>
+        <div class="row" style="margin-top:8px;padding-top:8px;border-top:1px solid var(--border);flex-wrap:wrap;gap:6px">
+          <span style="color:var(--muted);font-size:11px;width:100%">Quick All-Robot Servos (no tab switch):</span>
+          <button class="btn" onclick="servoRobotCmd('head','gate',90)">H Gate Open</button>
+          <button class="btn" onclick="servoRobotCmd('head','gate',0)">H Gate Close</button>
+          <button class="btn" onclick="servoRobotCmd('chest','hook',75)">C Hook Open</button>
+          <button class="btn" onclick="servoRobotCmd('chest','hook',0)">C Hook Lock</button>
+          <button class="btn" onclick="servoRobotCmd('abdomen','gate',90)">A Gate Open</button>
+          <button class="btn" onclick="servoRobotCmd('abdomen','gate',0)">A Gate Close</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Event log panel -->
+  <section class="card full">
+    <div class="card-hd">
+      <strong>Mission &amp; Events</strong>
+      <div class="row" style="flex-wrap:wrap;gap:6px">
+        <button class="btn ok" onclick="startMission()">Start Mission</button>
+        <button class="btn primary" onclick="dockCmd('dock','chest','abdomen')">Dock A→C</button>
+        <button class="btn" onclick="dockCmd('undock','chest','abdomen')">Undock A|C</button>
+        <button class="btn primary" onclick="dockCmd('dock','head','chest')">Dock C→H</button>
+        <button class="btn" onclick="doEstop()">Stop Mission</button>
+        <button class="btn" onclick="doResume()">Resume Train</button>
+      </div>
+    </div>
+    <div id="eventLog" class="log">Waiting for events...</div>
+  </section>
+</main>
+<div id="toast" class="toast"></div>
+
+<script>
+let state = null;
+let activeRobot = null;
+let overlayOn = true;
+let canvasMode = 'lidar';
+const rangeSteps = [1.5, 2.5, 4.0, 6.0];
+let rangeIdx = 1;
+let joyActive = false, joyV = 0, joyW = 0;
+let keysDown = new Set();
+let dpadCmd = null;
+let mapImg = new Image(), lastMapFetch = 0;
+
+function toast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.style.display = 'block';
+  clearTimeout(window._tt);
+  window._tt = setTimeout(() => el.style.display = 'none', 2200);
+}
+
+async function api(url, body) {
+  const opts = body !== undefined
+    ? { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body) }
+    : {};
+  const r = await fetch(url, opts);
+  return await r.json();
+}
+
+function updateStreamSrc() {
+  if (!activeRobot) return;
+  const img = document.getElementById('camImg');
+  const want = `/stream/${activeRobot}.mjpg?overlay=${overlayOn ? 1 : 0}&fps=6&width=640&quality=65&t=${Date.now()}`;
+  img.src = want;
+}
+
+function selectRobot(r) {
+  if (activeRobot === r) return;
+  activeRobot = r;
+  updateStreamSrc();
+  pollState();
+}
+
+function toggleOverlay() {
+  overlayOn = !overlayOn;
+  const b = document.getElementById('overlayBtn');
+  b.textContent = `Overlay: ${overlayOn ? 'ON' : 'OFF'}`;
+  b.className = overlayOn ? 'btn primary' : 'btn';
+  updateStreamSrc();
+}
+
+async function enableRemoteCam() {
+  if (!activeRobot) return;
+  await api('/api/camera/enable', { robot: activeRobot });
+  toast(`Subscribed to /${activeRobot}/camera/image_raw`);
+  updateStreamSrc();
+}
+
+function setCanvasMode(m) {
+  canvasMode = m;
+  document.getElementById('viewLidarBtn').className = m === 'lidar' ? 'btn primary' : 'btn';
+  document.getElementById('viewMapBtn').className = m === 'map' ? 'btn primary' : 'btn';
+}
+
+function cycleRange() {
+  rangeIdx = (rangeIdx + 1) % rangeSteps.length;
+  document.getElementById('rangeLbl').textContent = rangeSteps[rangeIdx].toFixed(1) + 'm';
+}
+
+async function doEstop() {
+  joyActive = false; dpadCmd = null; keysDown.clear();
+  await api('/api/estop', {});
+  toast('E-STOP ENGAGED');
+  pollState();
+}
+
+async function doResume() {
+  await api('/api/resume', {});
+  toast('E-STOP cleared & /train/resume sent');
+  pollState();
+}
+
+async function switchMode(m) {
+  const res = await api('/api/mode', { mode: m, v_cap: +vCap.value, w_cap: +wCap.value });
+  if (!res.ok) toast(res.detail || 'Rejected');
+  else toast(`Mode: ${m.toUpperCase()}`);
+  pollState();
+}
+
+async function selectTarget(t) {
+  const res = await api('/api/mode', { target: t });
+  if (res.ok) pollState();
+}
+
+async function syncCaps() {
+  document.getElementById('vCapLbl').textContent = (+vCap.value).toFixed(2) + ' m/s';
+  document.getElementById('wCapLbl').textContent = (+wCap.value).toFixed(2) + ' r/s';
+  await api('/api/mode', { v_cap: +vCap.value, w_cap: +wCap.value });
+}
+
+async function servoCmd(kind, deg) {
+  if (!activeRobot) return;
+  const res = await api('/api/servo', { robot: activeRobot, kind, deg });
+  toast(res.ok ? `${activeRobot} ${kind} -> ${deg}°` : (res.detail || 'Error'));
+}
+
+async function servoRobotCmd(robot, kind, deg) {
+  const res = await api('/api/servo', { robot, kind, deg });
+  toast(res.ok ? `${robot.toUpperCase()} ${kind} -> ${deg}°` : (res.detail || 'Error'));
+}
+
+async function setFocus(val) {
+  const res = await api('/api/focus', { value: +val });
+  toast(res.ok ? `Focus set: ${val}` : (res.detail || 'Focus error'));
+}
+
+async function startMission() {
+  const res = await api('/api/mission/start', {});
+  toast(res.detail || (res.ok ? 'Started' : 'Failed'));
+}
+
+async function dockCmd(kind, leader, follower) {
+  const res = await api('/api/dock', { kind, leader, follower });
+  toast(res.detail || (res.ok ? 'Started' : 'Failed'));
+}
+
+function sendStop() {
+  joyActive = false; dpadCmd = null; keysDown.clear();
+  if (state && state.mode === 'manual') api('/api/drive', { v: 0, w: 0 });
+}
+
+// --- Virtual Joystick (pointer events for iOS/Android/Desktop) ---
+const joyBox = document.getElementById('joyBox');
+const joyKnob = document.getElementById('joyKnob');
+function setJoyFromEvent(e) {
+  const rect = joyBox.getBoundingClientRect();
+  const cx = rect.left + rect.width / 2, cy = rect.top + rect.height / 2;
+  const maxR = rect.width * 0.36;
+  let dx = e.clientX - cx, dy = e.clientY - cy;
+  const dist = Math.hypot(dx, dy);
+  if (dist > maxR) { dx *= maxR / dist; dy *= maxR / dist; }
+  joyKnob.style.transform = `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px))`;
+  joyV = -dy / maxR;
+  joyW = -dx / maxR;
+}
+function resetJoy() {
+  joyActive = false; joyV = 0; joyW = 0;
+  joyKnob.style.transform = 'translate(-50%, -50%)';
+  if (state && state.mode === 'manual') api('/api/drive', { v: 0, w: 0 });
+}
+joyBox.addEventListener('pointerdown', e => {
+  if (!state || state.mode !== 'manual' || state.estop) { toast('Switch to MANUAL first'); return; }
+  joyBox.setPointerCapture(e.pointerId);
+  joyActive = true;
+  setJoyFromEvent(e);
+});
+joyBox.addEventListener('pointermove', e => { if (joyActive) setJoyFromEvent(e); });
+joyBox.addEventListener('pointerup', resetJoy);
+joyBox.addEventListener('pointercancel', resetJoy);
+
+// D-pad buttons (hold-to-drive)
+document.querySelectorAll('.dpad button[data-v]').forEach(btn => {
+  const start = e => {
+    e.preventDefault();
+    if (!state || state.mode !== 'manual' || state.estop) { toast('Switch to MANUAL first'); return; }
+    dpadCmd = { v: +btn.dataset.v, w: +btn.dataset.w };
+  };
+  const end = () => { dpadCmd = null; if (state && state.mode === 'manual') api('/api/drive', { v: 0, w: 0 }); };
+  btn.addEventListener('pointerdown', start);
+  btn.addEventListener('pointerup', end);
+  btn.addEventListener('pointerleave', end);
+  btn.addEventListener('pointercancel', end);
+});
+
+// Keyboard WASD + Space E-STOP
+window.addEventListener('keydown', e => {
+  if (e.code === 'Space') { e.preventDefault(); doEstop(); return; }
+  if (['KeyW','KeyA','KeyS','KeyD','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.code)) {
+    if (state && state.mode === 'manual' && !state.estop) { e.preventDefault(); keysDown.add(e.code); }
+  }
+});
+window.addEventListener('keyup', e => {
+  if (keysDown.delete(e.code) && keysDown.size === 0 && state && state.mode === 'manual') {
+    api('/api/drive', { v: 0, w: 0 });
+  }
+});
+window.addEventListener('blur', sendStop);
+document.addEventListener('visibilitychange', () => { if (document.hidden) sendStop(); });
+
+// 10 Hz Dead-Man Drive Heartbeat
+setInterval(() => {
+  if (!state || state.mode !== 'manual' || state.estop) return;
+  let nv = 0, nw = 0;
+  if (joyActive) { nv = joyV; nw = joyW; }
+  else if (dpadCmd) { nv = dpadCmd.v; nw = dpadCmd.w; }
+  else if (keysDown.size > 0) {
+    if (keysDown.has('KeyW') || keysDown.has('ArrowUp')) nv += 1;
+    if (keysDown.has('KeyS') || keysDown.has('ArrowDown')) nv -= 1;
+    if (keysDown.has('KeyA') || keysDown.has('ArrowLeft')) nw += 1;
+    if (keysDown.has('KeyD') || keysDown.has('ArrowRight')) nw -= 1;
+  } else return;
+  const v = nv * (+vCap.value), w = nw * (+wCap.value);
+  api('/api/drive', { v, w, target: state.manual_target }).catch(() => {});
+}, 100);
+
+// --- LiDAR & Map Canvas Rendering ---
+function drawCanvas() {
+  const c = document.getElementById('radar');
+  const ctx = c.getContext('2d');
+  const W = c.width, H = c.height;
+  ctx.fillStyle = '#0b0e14';
+  ctx.fillRect(0, 0, W, H);
+  if (!state) return;
+
+  if (canvasMode === 'map') {
+    if (Date.now() - lastMapFetch > 1200 && state.mission && state.mission.map_meta) {
+      lastMapFetch = Date.now();
+      mapImg.src = '/api/map.png?t=' + lastMapFetch;
+    }
+    if (mapImg.complete && mapImg.naturalWidth > 0) {
+      const s = Math.min(W / mapImg.naturalWidth, H / mapImg.naturalHeight);
+      const dw = mapImg.naturalWidth * s, dh = mapImg.naturalHeight * s;
+      ctx.imageSmoothingEnabled = false;
+      ctx.drawImage(mapImg, (W - dw) / 2, (H - dh) / 2, dw, dh);
+    } else {
+      ctx.fillStyle = '#8fa1ba'; ctx.font = '16px sans-serif'; ctx.textAlign = 'center';
+      ctx.fillText('No /mission/map published yet (starts with Mission node)', W / 2, H / 2);
+    }
+    return;
+  }
+
+  // LiDAR polar view (+x UP, +y LEFT — robot-centric intuitive view)
+  const cx = W / 2, cy = H / 2;
+  const maxR = rangeSteps[rangeIdx];
+  const pxPerM = Math.min(W, H) * 0.45 / maxR;
+
+  // Range rings
+  ctx.strokeStyle = '#1e293b'; ctx.lineWidth = 1;
+  ctx.fillStyle = '#64748b'; ctx.font = '11px monospace'; ctx.textAlign = 'left';
+  for (let r = 0.5; r <= maxR + 0.01; r += (maxR <= 2.5 ? 0.5 : 1.0)) {
+    ctx.beginPath(); ctx.arc(cx, cy, r * pxPerM, 0, Math.PI * 2); ctx.stroke();
+    ctx.fillText(r.toFixed(1) + 'm', cx + 4, cy - r * pxPerM + 12);
+  }
+  // Crosshair axes
+  ctx.beginPath();
+  ctx.moveTo(cx, 12); ctx.lineTo(cx, H - 12);
+  ctx.moveTo(12, cy); ctx.lineTo(W - 12, cy);
+  ctx.stroke();
+
+  // Robot footprint & front arrow
+  ctx.fillStyle = '#38bdf833'; ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 2;
+  const rw = 0.21 * pxPerM, rl = 0.15 * pxPerM;
+  ctx.fillRect(cx - rw / 2, cy - rl / 2, rw, rl);
+  ctx.strokeRect(cx - rw / 2, cy - rl / 2, rw, rl);
+  ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx, cy - Math.max(18, rl * 0.9)); ctx.stroke();
+
+  // LiDAR points: robot frame (x forward -> canvas -y, y left -> canvas -x)
+  ctx.fillStyle = '#38bdf8';
+  for (const [x, y] of (state.scan_xy || [])) {
+    const px = cx - y * pxPerM;
+    const py = cy - x * pxPerM;
+    if (px >= 0 && px <= W && py >= 0 && py <= H) ctx.fillRect(px - 2, py - 2, 4, 4);
+  }
+
+  // Detected Objects (in odom frame; transform into robot frame using current odom)
+  const rState = state.fleet[activeRobot];
+  if (rState && state.active_objects) {
+    const ox = rState.odom.x, oy = rState.odom.y, yaw = rState.odom.yaw_deg * Math.PI / 180;
+    const cY = Math.cos(yaw), sY = Math.sin(yaw);
+    const tierCol = {1: '#ef4444', 2: '#facc15', 3: '#3b82f6', 0: '#22c55e'};
+    for (const o of state.active_objects) {
+      const dx = o.x - ox, dy = o.y - oy;
+      const rx = cY * dx + sY * dy, ry = -sY * dx + cY * dy;
+      const px = cx - ry * pxPerM, py = cy - rx * pxPerM;
+      const col = o.kind === 'tower' ? '#22c55e' : (o.kind === 'box' ? (tierCol[o.tier] || '#fff') : '#94a3b8');
+      ctx.fillStyle = col;
+      ctx.beginPath(); ctx.arc(px, py, 6, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#e8eef7'; ctx.font = '11px monospace';
+      ctx.fillText(o.kind === 'box' ? `T${o.tier}${o.standing ? 'S' : 'L'}` : o.kind.slice(0, 3), px + 8, py + 4);
+    }
+  }
+}
+
+async function pollState() {
+  try {
+    const url = activeRobot ? `/api/state?robot=${activeRobot}` : '/api/state';
+    const d = await api(url);
+    state = d;
+    if (!activeRobot) { activeRobot = d.default_robot; updateStreamSrc(); }
+    document.getElementById('connDot').className = 'dot ok';
+
+    // Robot selector pills
+    const pills = document.getElementById('robotPills');
+    pills.innerHTML = d.robots.map(r => {
+      const on = d.fleet[r] && d.fleet[r].online;
+      return `<button class="pill ${r === activeRobot ? 'active' : ''}" onclick="selectRobot('${r}')">` +
+             `<span class="mini ${on ? 'on' : ''}"></span>${r.toUpperCase()}</button>`;
+    }).join('');
+
+    // Target selector pills
+    const tPills = document.getElementById('targetPills');
+    const pairs = [['hc','H+C',['head','chest']], ['ca','C+A',['chest','abdomen']], ['ha','H+A',['head','abdomen']]]
+      .filter(([, , rs]) => rs.every(r => d.robots.includes(r)))
+      .map(([id, lbl]) => [id, lbl]);
+    const targets = [
+      ...d.robots.map(r => [r, r.toUpperCase()]),
+      ...pairs,
+      ...(d.robots.length > 1 ? [['train', 'TRAIN (3)']] : []),
+    ];
+    tPills.innerHTML = targets.map(([id, lbl]) =>
+      `<button class="pill ${id === d.manual_target ? 'active' : ''}" onclick="selectTarget('${id}')">${lbl}</button>`
+    ).join('');
+
+    // Header mode & E-STOP
+    const mb = document.getElementById('modeBadge');
+    mb.textContent = d.estop ? 'E-STOP' : d.mode.toUpperCase();
+    mb.className = 'badge ' + (d.estop ? 'err' : (d.mode === 'manual' ? 'warn' : 'ok'));
+    document.getElementById('estopBtn').className = d.estop ? 'estop active' : 'estop';
+    document.getElementById('resumeBtn').style.display = d.estop ? 'inline-block' : 'none';
+    document.getElementById('btnMonitor').className = d.mode === 'monitor' ? 'btn primary' : 'btn';
+    document.getElementById('btnManual').className = d.mode === 'manual' ? 'btn warn' : 'btn';
+    document.getElementById('joyBox').className = (d.mode === 'manual' && !d.estop) ? 'joy-box' : 'joy-box locked';
+
+    const rs = d.fleet[activeRobot];
+    if (rs) {
+      document.getElementById('camMeta').textContent =
+        `${rs.rates.camera || 0} Hz · ${rs.camera.width}x${rs.camera.height} ${rs.camera.calibrated ? 'CAL' : 'NOM'}`;
+      document.getElementById('enableCamBtn').style.display = rs.camera_subscribed ? 'none' : 'inline-block';
+      document.getElementById('scanMeta').textContent = `${rs.rates.scan || 0} Hz · ${rs.scan_summary.valid_pct ?? '--'}%`;
+      const fmtM = v => v == null ? '--' : v.toFixed(2) + 'm';
+      document.getElementById('qFront').textContent = 'F: ' + fmtM(rs.scan_summary.front_m);
+      document.getElementById('qLeft').textContent = 'L: ' + fmtM(rs.scan_summary.left_m);
+      document.getElementById('qRight').textContent = 'R: ' + fmtM(rs.scan_summary.right_m);
+      document.getElementById('qRear').textContent = 'B: ' + fmtM(rs.scan_summary.rear_m);
+      document.getElementById('objCount').textContent = `Obj: ${rs.objects.length}`;
+
+      const rb = document.getElementById('readyBadge');
+      rb.textContent = rs.ready ? 'READY' : (rs.online ? 'ONLINE' : 'OFFLINE');
+      rb.className = 'badge ' + (rs.ready ? 'ok' : (rs.online ? 'warn' : 'err'));
+
+      document.getElementById('mOdom').textContent = `${rs.odom.x.toFixed(2)}, ${rs.odom.y.toFixed(2)} m`;
+      document.getElementById('mYaw').textContent = `${rs.odom.yaw_deg.toFixed(1)}° · ${rs.odom.v.toFixed(2)}m/s`;
+      document.getElementById('mImu').textContent = `${rs.imu.pitch_deg.toFixed(1)}° / ${rs.imu.roll_deg.toFixed(1)}°`;
+      const hk = rs.hook_measured_deg != null ? `${rs.hook_measured_deg}°` : (rs.joints.hook_deg != null ? `${rs.joints.hook_deg}°` : '--');
+      const gt = rs.joints.gate_deg != null ? `${rs.joints.gate_deg}°` : '--';
+      document.getElementById('mJoints').textContent = `H:${hk} G:${gt}`;
+      document.getElementById('mRates').textContent = `L:${rs.rates.scan} C:${rs.rates.camera} I:${rs.rates.imu}`;
+      document.getElementById('mCmd').textContent = `${d.cmd.v.toFixed(2)} m/s · ${d.cmd.w.toFixed(2)} r/s`;
+
+      document.getElementById('gateClose').disabled = !rs.has_gate;
+      document.getElementById('gateOpen').disabled = !rs.has_gate;
+      document.getElementById('hookLock').disabled = !rs.has_hook;
+      document.getElementById('hookOpen').disabled = !rs.has_hook;
+    }
+
+    document.getElementById('focusRow').style.display = d.focus && d.focus.available ? 'flex' : 'none';
+    const ev = d.mission && d.mission.events ? d.mission.events : [];
+    document.getElementById('eventLog').textContent = ev.length ? ev.slice(-15).reverse().join('\n') : 'No mission events yet.';
+    drawCanvas();
+  } catch (e) {
+    document.getElementById('connDot').className = 'dot';
+  }
+}
+
+setInterval(pollState, 250);
+pollState();
+</script>
+</body>
+</html>

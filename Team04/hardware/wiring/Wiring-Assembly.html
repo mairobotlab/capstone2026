@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MASCOT R36D 배선 조립도</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --paper:#F3F2EC; --ink:#1D2428; --ink2:#4E585E; --line:#CBCCC3; --panel:#FFFFFF; --sunk:#ECEBE3;
+  --v11:#B0442A; --v6:#7B3FA0; --v5:#C08A0C; --gnd:#2B2F31; --sig:#2767A8; --enc:#2C8A57; --data:#6B747B;
+  --warn:#B3382A; --warnbg:#F8E3DE; --ok:#2C8A57; --okbg:#E2F0E6; --note:#8A6A10; --notebg:#FBF1D6;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace; --sans:"IBM Plex Sans KR","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#16191B; --ink:#E7E5DC; --ink2:#AAB2B6; --line:#394044; --panel:#202528; --sunk:#2A3033;
+  --v11:#E3825F; --v6:#C08BE3; --v5:#E6B540; --gnd:#C9CED0; --sig:#72AEE6; --enc:#6FCB98; --data:#A2AAB0;
+  --warn:#EE8575; --warnbg:#3D201C; --ok:#6FCB98; --okbg:#1C3326; --note:#E6C66A; --notebg:#3A3017;
+}}
+:root[data-theme="dark"]{
+  --paper:#16191B; --ink:#E7E5DC; --ink2:#AAB2B6; --line:#394044; --panel:#202528; --sunk:#2A3033;
+  --v11:#E3825F; --v6:#C08BE3; --v5:#E6B540; --gnd:#C9CED0; --sig:#72AEE6; --enc:#6FCB98; --data:#A2AAB0;
+  --warn:#EE8575; --warnbg:#3D201C; --ok:#6FCB98; --okbg:#1C3326; --note:#E6C66A; --notebg:#3A3017;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.55;padding-inline:16px;padding-block:20px 56px}
+.wrap{max-width:1240px;margin:0 auto;display:grid;gap:22px}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+h1{font-size:23px;font-weight:600;margin:4px 0 0;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:16px;font-weight:600;margin:0 0 10px;text-wrap:balance}
+p{margin:6px 0}
+.lead{color:var(--ink2);max-width:78ch}
+.banner{border:1px solid var(--line);border-left:4px solid var(--note);background:var(--notebg);padding:12px 14px;border-radius:6px;max-width:100%}
+.banner b{color:var(--ink)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tabs button{font:inherit;font-weight:500;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:7px 14px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.tabs button:focus-visible{outline:2px solid var(--sig);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12px;color:var(--ink2)}
+.legend i{display:inline-block;width:22px;border-top:4px solid;vertical-align:middle;margin-right:6px}
+.grid2{display:grid;grid-template-columns:1fr;gap:18px;align-items:start}
+@media (max-width:980px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;min-width:0}
+.svgbox{overflow-x:auto}
+.svgbox svg{display:block;width:100%;max-width:900px;margin:0 auto;height:auto;min-width:600px;font-family:var(--mono)}
+table{border-collapse:collapse;width:100%;font-size:12.5px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;color:var(--ink2);font-weight:500;background:var(--sunk)}
+td.m{font-family:var(--mono);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto}
+.chip{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.grp td{background:var(--sunk);font-weight:600;font-size:12px}
+ol.steps{margin:0;padding-left:0;list-style:none;counter-reset:s;display:grid;gap:10px}
+ol.steps>li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+ol.steps>li::before{content:counter(s);font-family:var(--mono);font-weight:500;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-size:13px}
+ol.steps h3{margin:0 0 4px;font-size:14.5px;font-weight:600}
+ol.steps ul{margin:4px 0 0;padding-left:18px}
+ol.steps li li{margin:2px 0}
+.chk{color:var(--ok);font-weight:600}
+.no{color:var(--warn);font-weight:600}
+.cols3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.small{font-size:12px;color:var(--ink2)}
+code,.mono{font-family:var(--mono);font-size:12px}
+.pinsvg svg{min-width:760px;max-width:1000px}
+.hide-mod{display:none}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">MASCOT R36D · 로봇 1대 배선 · 2026-09-25</div>
+  <h1>배선 조립도 — 무엇을 어디에 꽂는지, 순서대로</h1>
+  <p class="lead">위에서 내려다본 실제 부품 위치(R36D CAD 좌표) 위에 모든 선을 그렸다. 탭으로 머리·가슴·배를 바꾸면 그 로봇에 없는 서보와 선이 사라진다. 아래 표와 핀 지도, 조립 순서는 같은 데이터에서 만들어진다.</p>
+</header>
+
+<div class="banner"><b>전원은 로봇당 UBEC 1개다.</b> 구동 모터를 12 V용(Waveshare N20 12V 200 rpm 엔코더)으로 바꿨으므로 MDD3A가 퓨즈 뒤에서 배터리 11.1 V(만충 12.6 V)를 직접 받는다. UBEC 하나는 5 V로 Pi와 서보(A076-B)를 먹인다. 두 번째 UBEC 자리는 CAD에서 지웠다. 상태 LED 1개가 Pi GPIO 세 핀에 붙는다. 이전 UBEC 2개(6 V 모터용) 배선도는 쓰지 않는다.</div>
+
+<div class="tabs" role="group" aria-label="로봇 선택">
+  <button id="t-head" data-mod="head" aria-pressed="true">머리 · 서보 2</button>
+  <button id="t-chest" data-mod="chest" aria-pressed="false">가슴 · 후크 서보만</button>
+  <button id="t-abd" data-mod="abd" aria-pressed="false">배 · 게이트 서보만</button>
+</div>
+
+<div class="legend">
+  <span><i style="border-color:var(--v11)"></i>11.1 V 배터리 · 모터</span>
+  <span><i style="border-color:var(--v5)"></i>5 V (UBEC) · Pi · 서보</span>
+  <span><i style="border-color:var(--sig)"></i>신호 3.3 V</span>
+  <span><i style="border-color:var(--enc)"></i>엔코더</span>
+  <span><i style="border-color:var(--data);border-top-style:dashed"></i>USB · 카메라</span>
+</div>
+
+<section class="grid2">
+  <div class="card">
+    <h2>위에서 본 배치와 선 경로</h2>
+    <div class="svgbox"><svg id="map" viewBox="0 0 900 1010" role="img" aria-label="R36D 위에서 본 배선 배치"></svg></div>
+    <p class="small">점선 부품은 하판(지붕 아래)에 있다. 하판의 모터·게이트 서보 선은 지붕 아래로 앞쪽까지 와서 <b>지붕 앞쪽 통과 구멍</b>으로 올라온다. 좌우를 건너는 선은 태그 시선 통로를 피해 <b>x 60 앞</b>에서 건너거나, x 100 뒤에서는 지붕에 바짝 붙여 건넌다. 경로는 예시이며 연결 관계가 기준이다.</p>
+  </div>
+  <div class="card">
+    <h2>연결표</h2>
+    <div class="tw"><table id="conn"><thead><tr><th>#</th><th>출발</th><th>도착</th><th>커넥터 · 가공</th><th style="white-space:nowrap">길이 mm</th></tr></thead><tbody></tbody></table></div>
+    <p class="small">길이는 경로 길이 ×1.15 + 여유 30 mm를 10 mm 단위로 올린 값이다. 실물에 대보고 자른다.</p>
+  </div>
+</section>
+
+<section class="card pinsvg">
+  <h2>Raspberry Pi 40핀 헤더 — 위에서 본 그대로</h2>
+  <div class="svgbox"><svg id="pins" viewBox="0 0 1000 300" role="img" aria-label="Pi GPIO 핀 지도"></svg></div>
+  <p class="small">로봇 앞쪽이 왼쪽, 뒤쪽(후크 쪽)이 오른쪽이다. <b>핀 1은 헤더의 뒤쪽 끝, 안쪽 줄</b>이다. 짝수 핀 줄이 통로 쪽 가장자리다. 회색 핀은 쓰지 않는다. <span class="no">5 V 핀 2·4에는 아무것도 꽂지 않는다.</span></p>
+</section>
+
+<section>
+  <h2>조립 순서</h2>
+  <ol class="steps" id="steps"></ol>
+</section>
+
+<section class="cols3">
+  <div class="card"><h2>배선용으로 살 것 · 3대분</h2><ul id="buy" style="margin:0;padding-left:18px"></ul></div>
+  <div class="card"><h2>전원 넣기 전 점검</h2><ul id="precheck" style="margin:0;padding-left:18px"></ul></div>
+  <div class="card"><h2>하지 말 것</h2><ul id="donts" style="margin:0;padding-left:18px"></ul></div>
+</section>
+</div>
+
+<script>
+(function(){
+var NS="http://www.w3.org/2000/svg";
+function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e;}
+function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim();}
+/* robot local coords (mm): x front 0 -> rear 170, y +left. SVG: x right, y up */
+var S=4.2, OX=46, OY=26;
+function X(x){return OX+(x+8)*S;} function Y(y){return OY+(116-y)*S;}
+/* parts from R36D model-index (HEAD local). lower=true -> on lower rail under roof */
+var PARTS=[
+ {id:"frame",b:[0,-103,170,103],cls:"frame"},
+ {id:"pi",b:[35,40,120,96],t:"Raspberry Pi 4",c:"#2C8A57"},
+ {id:"usba",b:[32,60,54,95],t:"USB-A",c:"#6B747B",small:1},
+ {id:"hdr",b:[61,41,113,48],t:"",c:"#1D2428",small:1},
+ {id:"mdd",b:[13.7,-63.1,55.3,-14.9],t:"MDD3A",c:"#2767A8"},
+ {id:"ubA",b:[126,-23,143,27],t:"UBEC\n5V",c:"#C08A0C"},
+ {id:"bat",b:[6.5,-100.5,63.5,-68.5],t:"배터리 3S 650",c:"#B0442A"},
+ {id:"mL",b:[67.5,62,82.5,105],t:"모터 L",c:"#2C8A57",lower:1},
+ {id:"mR",b:[67.5,-105,82.5,-62],t:"모터 R",c:"#2C8A57",lower:1},
+ {id:"wL",b:[45,97,105,108],t:"",c:"#555",lower:1},
+ {id:"wR",b:[45,-108,105,-97],t:"",c:"#555",lower:1},
+ {id:"gsH",b:[11.1,62.2,51.1,88.9],t:"게이트 서보",c:"#7B3FA0",lower:1,mods:["head"]},
+ {id:"gsA",b:[109.6,62.2,149.6,88.9],t:"게이트 서보",c:"#7B3FA0",lower:1,mods:["abd"]},
+ {id:"hs",b:[106.6,-71.9,146.6,-45.2],t:"후크 서보",c:"#7B3FA0",mods:["head","chest"]},
+ {id:"cam",b:[13.3,21.5,23.1,46.5],t:"카메라",c:"#6B747B",small:1},
+ {id:"plate",b:[51,-27.5,121,27.5],t:"",c:"#888",dash:1},
+ {id:"adp",b:[60,-55,85,-32],t:"C1 USB\n어댑터",c:"#6B747B",small:1},
+ {id:"led",b:[6,-16,16,-6],t:"LED",c:"#C08A0C",small:1},
+ {id:"imuH",b:[120,44,141.2,60.4],t:"IMU",c:"#C0392B",small:1,mods:["head","chest"]},
+ {id:"imuA",b:[36,16,57.2,32.4],t:"IMU",c:"#C0392B",small:1,mods:["abd"]}
+];
+var HOLES=[[10,42,50,94],[18,-50,52,-42]];
+/* wires: local polylines. mods = applicable modules */
+var W=[
+ {id:"P1",cls:"v11",pts:[[78,-72],[92,-72],[104,-72]],from:"배터리 XT30",to:"Y 분기점 (퓨즈 7.5 A 뒤)",how:"XT30 수 피그테일 + 인라인 퓨즈 · 납땜 Y",fuse:[90,-72]},
+ {id:"P2",cls:"v11",pts:[[104,-72],[92,-60],[57,-58]],from:"Y 분기점",to:"MDD3A VB+ / VB−",how:"페룰 → 나사 단자 · 배터리 전압 그대로"},
+ {id:"P3",cls:"v11",pts:[[104,-72],[120,-40],[132,-23]],from:"Y 분기점",to:"UBEC 입력",how:"UBEC 입력선에 납땜 · 열수축"},
+ {id:"P4",cls:"v5",pts:[[134,27],[134,100],[109,100],[109,96]],from:"UBEC 출력 (5 V)",to:"Pi USB-C 전원 포트",how:"JR 플러그 잘라 5 V 분기 · USB-C 수 피그테일에 납땜"},
+ {id:"P5",cls:"v5",pts:[[138,27],[152,20],[152,-40],[140,-45]],from:"5 V 분기",to:"후크 서보 V·G",how:"서보 연장선 끝 잘라 V·G 납땜",mods:["head","chest"]},
+ {id:"P6",cls:"v5",pts:[[128,27],[128,14],[60,14],[46,20],[46,50],[40,62],[36,70]],from:"5 V 분기",to:"게이트 서보 V·G",how:"서보 연장선 끝 잘라 V·G 납땜",mods:["head"]},
+ {id:"P6a",cls:"v5",pts:[[128,27],[128,14],[60,14],[46,20],[46,50],[40,62],[80,58],[120,66],[128,70]],from:"5 V 분기",to:"게이트 서보 V·G",how:"서보 연장선 끝 잘라 V·G 납땜",mods:["abd"]},
+ {id:"S1",cls:"sig",pts:[[44,-15],[48,20],[48,38],[98,44]],from:"MDD3A 신호핀 M1A M1B GND M2A M2B",to:"Pi 핀 11 · 13 · 20 · 15 · 16",how:"듀폰 암-암 점퍼 5가닥"},
+ {id:"E1",cls:"enc",pts:[[75,62],[42,64],[42,60],[62,52],[76,44]],from:"모터 L 엔코더 4선 (VCC·GND·A·B)",to:"Pi 핀 1 · 9 · 29 · 31",how:"동봉 낱선 케이블 먼 쪽 · 듀폰 암 4개"},
+ {id:"M1",cls:"v11",pts:[[75,62],[42,64],[40,58],[50,20],[50,-10],[40,-15]],from:"모터 L 전원 2선",to:"MDD3A M1A / M1B",how:"동봉 낱선 케이블 먼 쪽 · 페룰 → 나사 단자"},
+ {id:"E2",cls:"enc",pts:[[75,-62],[36,-60],[36,-46],[52,-20],[52,30],[82,44]],from:"모터 R 엔코더 4선 (VCC·GND·A·B)",to:"Pi 핀 17 · 14 · 36 · 37",how:"동봉 낱선 케이블 먼 쪽 · 듀폰 암 4개"},
+ {id:"M2",cls:"v11",pts:[[75,-62],[36,-60],[36,-46],[30,-46],[28,-40]],from:"모터 R 전원 2선",to:"MDD3A M2A / M2B",how:"동봉 낱선 케이블 먼 쪽 · 페룰 → 나사 단자"},
+ {id:"S7",cls:"sig",pts:[[108,-45],[104,-20],[104,30],[71,44]],from:"후크 S",to:"Pi 핀 33 (GPIO13)",how:"서보 연장선 S에 듀폰 암",mods:["head","chest"]},
+ {id:"S6",cls:"sig",pts:[[40,62],[46,52],[73,42]],from:"게이트 S",to:"Pi 핀 32 (GPIO12)",how:"서보 연장선 S에 듀폰 암",mods:["head"]},
+ {id:"S6a",cls:"sig",pts:[[128,68],[120,64],[80,56],[73,42]],from:"게이트 S",to:"Pi 핀 32 (GPIO12)",how:"서보 연장선 S에 듀폰 암",mods:["abd"]},
+ {id:"L1",cls:"data",pts:[[87,-24],[80,-34]],from:"C1 출고 케이블 (상판 슬롯)",to:"USB 어댑터",how:"출고품 그대로 · 자르지 않음"},
+ {id:"L2",cls:"data",pts:[[61,-40],[48,-40],[40,20],[40,70],[43,76]],from:"USB 어댑터",to:"Pi USB-A",how:"동봉 USB 케이블"},
+ {id:"V1",cls:"data",pts:[[23,34],[30,34],[30,98],[75,98],[75,90]],from:"카메라 B0176",to:"Pi CAMERA(CSI)",how:"15핀 FFC 200 mm"},
+ {id:"D1",cls:"sig",pts:[[11,-6],[11,10],[28,14],[28,36],[58,38],[100,44]],from:"상태 LED R·G·B·GND",to:"Pi 핀 12 · 18 · 22 · 25",how:"듀폰 암-암 4가닥 (LED 모듈 핀 표시대로)"},
+ {id:"I1",cls:"data",pts:[[124,45],[118,45],[112,44]],from:"IMU GY-521 VCC·GND·SCL·SDA",to:"Pi 핀 1 · 6 · 5 · 3",how:"듀폰 암-암 4가닥 · VCC는 L 엔코더 VCC와 1→2 분기로 핀 1 공유",mods:["head","chest"]},
+ {id:"I1a",cls:"data",pts:[[46,32],[60,38],[112,44]],from:"IMU GY-521 VCC·GND·SCL·SDA",to:"Pi 핀 1 · 6 · 5 · 3",how:"듀폰 암-암 4가닥 · VCC는 L 엔코더 VCC와 1→2 분기로 핀 1 공유",mods:["abd"]}
+];
+var PINS={1:["3V3","L 엔코더+ · IMU VCC","enc"],3:["GPIO2","IMU SDA","data"],5:["GPIO3","IMU SCL","data"],6:["GND","IMU GND","gnd"],9:["GND","L 엔코더 GND","enc"],29:["GPIO5","L 엔코더 A","enc"],31:["GPIO6","L 엔코더 B","enc"],
+ 17:["3V3","R 엔코더+","enc"],14:["GND","R 엔코더 GND","enc"],36:["GPIO16","R 엔코더 A","enc"],37:["GPIO26","R 엔코더 B","enc"],
+ 11:["GPIO17","MDD3A M1A","sig"],13:["GPIO27","MDD3A M1B","sig"],15:["GPIO22","MDD3A M2A","sig"],16:["GPIO23","MDD3A M2B","sig"],20:["GND","MDD3A GND","gnd"],
+ 32:["GPIO12","게이트 S","sig",["head","abd"]],33:["GPIO13","후크 S","sig",["head","chest"]],
+ 12:["GPIO18","LED R","sig"],18:["GPIO24","LED G","sig"],22:["GPIO25","LED B","sig"],25:["GND","LED GND","gnd"],
+ 2:["5V","사용 금지","no"],4:["5V","사용 금지","no"]};
+var mod="head";
+function on(o){return !o.mods||o.mods.indexOf(mod)>=0;}
+function len(p){var s=0;for(var i=1;i<p.length;i++)s+=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);return Math.ceil((s*1.15+30)/10)*10;}
+function colorOf(cls){return css({v11:"--v11",v6:"--v6",v5:"--v5",sig:"--sig",enc:"--enc",data:"--data",gnd:"--gnd"}[cls]||"--ink");}
+function drawMap(){
+ var svg=document.getElementById("map");while(svg.firstChild)svg.removeChild(svg.firstChild);
+ var ink=css("--ink"),ink2=css("--ink2"),line=css("--line"),warn=css("--warn"),panel=css("--panel"),sunk=css("--sunk");
+ svg.appendChild(el("text",{x:X(-6),y:Y(0),fill:ink2,"font-size":12,transform:"rotate(-90 "+X(-6)+" "+Y(0)+")","text-anchor":"middle"},"← 앞 (입구 · 카메라)"));
+ svg.appendChild(el("text",{x:X(176),y:Y(0),fill:ink2,"font-size":12,transform:"rotate(90 "+X(176)+" "+Y(0)+")","text-anchor":"middle"},"뒤 (도킹) →"));
+ svg.appendChild(el("text",{x:X(85),y:Y(112),fill:ink2,"font-size":11,"text-anchor":"middle"},"왼쪽 (+y)"));
+ svg.appendChild(el("text",{x:X(85),y:Y(-112)+8,fill:ink2,"font-size":11,"text-anchor":"middle"},"오른쪽 (−y)"));
+ /* tag channel */
+ var pat=el("pattern",{id:"hatch",width:6,height:6,patternUnits:"userSpaceOnUse",patternTransform:"rotate(45)"});pat.appendChild(el("rect",{width:3,height:6,fill:warn,opacity:.28}));
+ var defs=el("defs",{});defs.appendChild(pat);svg.appendChild(defs);
+ PARTS.forEach(function(p){ if(!on(p))return; var b=p.b;
+  if(p.cls==="frame"){svg.appendChild(el("rect",{x:X(b[0]),y:Y(b[3]),width:(b[2]-b[0])*S,height:(b[3]-b[1])*S,rx:10,fill:sunk,stroke:line,"stroke-width":1.5}));return;}
+ });
+ svg.appendChild(el("rect",{x:X(66),y:Y(40),width:104*S,height:12*S,fill:"url(#hatch)",stroke:warn,"stroke-width":1,"stroke-dasharray":"4 3"}));
+ svg.appendChild(el("text",{x:X(150),y:Y(34)+4,fill:warn,"font-size":10,"text-anchor":"middle"},"태그 시선 통로 · 위로 선 올리지 않기"));
+ HOLES.forEach(function(h){svg.appendChild(el("rect",{x:X(h[0]),y:Y(h[3]),width:(h[2]-h[0])*S,height:(h[3]-h[1])*S,fill:"none",stroke:ink2,"stroke-width":1.2,"stroke-dasharray":"5 3",rx:3}));});
+ svg.appendChild(el("text",{x:X(30),y:Y(95)-4,fill:ink2,"font-size":10,"text-anchor":"middle"},"지붕 통과 구멍"));
+ svg.appendChild(el("text",{x:X(35),y:Y(-50)+13,fill:ink2,"font-size":10,"text-anchor":"middle"},"지붕 통과 구멍"));
+ svg.appendChild(el("circle",{cx:X(86),cy:Y(0),r:27.8*S,fill:"none",stroke:ink2,"stroke-width":1.2}));
+ svg.appendChild(el("text",{x:X(86),y:Y(6),fill:ink2,"font-size":11,"text-anchor":"middle"},"RPLIDAR C1"));
+ svg.appendChild(el("text",{x:X(86),y:Y(-4),fill:ink2,"font-size":9.5,"text-anchor":"middle"},"케이블 슬롯 −y 방향"));
+ PARTS.forEach(function(p){ if(!on(p)||p.cls==="frame")return; var b=p.b;
+  var r=el("rect",{x:X(b[0]),y:Y(b[3]),width:(b[2]-b[0])*S,height:(b[3]-b[1])*S,rx:4,fill:p.c,"fill-opacity":p.lower?0.06:0.16,stroke:p.c,"stroke-width":1.4});
+  if(p.lower||p.dash)r.setAttribute("stroke-dasharray","5 3"); svg.appendChild(r);
+  if(p.t){var lines=p.t.split("\n");lines.forEach(function(t,i){svg.appendChild(el("text",{x:X((b[0]+b[2])/2),y:Y((b[1]+b[3])/2)+4+(i-(lines.length-1)/2)*13,fill:ink,"font-size":p.small?10:11.5,"text-anchor":"middle","font-weight":500},t+(p.lower&&i===lines.length-1?" (하판)":"")));});}
+ });
+ /* header pins 1 marker */
+ svg.appendChild(el("circle",{cx:X(112.9),cy:Y(43.6),r:4,fill:css("--warn")}));
+ svg.appendChild(el("text",{x:X(112.9)+7,y:Y(43.6)-6,fill:ink,"font-size":10},"핀 1"));
+ svg.appendChild(el("text",{x:X(87),y:Y(52),fill:ink,"font-size":10,"text-anchor":"middle"},"GPIO 헤더"));
+ svg.appendChild(el("text",{x:X(109),y:Y(96)-6,fill:ink,"font-size":10,"text-anchor":"middle"},"USB-C"));
+ W.forEach(function(w){ if(!on(w))return;
+  var pts=w.pts.map(function(p){return X(p[0])+","+Y(p[1]);}).join(" ");
+  var g=el("g",{});
+  g.appendChild(el("polyline",{points:pts,fill:"none",stroke:panel,"stroke-width":6,"stroke-linejoin":"round","stroke-linecap":"round"}));
+  var pl=el("polyline",{points:pts,fill:"none",stroke:colorOf(w.cls),"stroke-width":w.cls==="v11"||w.cls==="v5"||w.cls==="v6"?3.4:2.2,"stroke-linejoin":"round","stroke-linecap":"round"});
+  if(w.cls==="data")pl.setAttribute("stroke-dasharray","7 4");
+  g.appendChild(pl);
+  var a=w.pts[0],z=w.pts[w.pts.length-1];
+  g.appendChild(el("circle",{cx:X(z[0]),cy:Y(z[1]),r:3.4,fill:colorOf(w.cls)}));
+  var mid=w.pts[Math.floor((w.pts.length-1)/2)],mid2=w.pts[Math.floor((w.pts.length-1)/2)+1];
+  var mx=(X(mid[0])+X(mid2[0]))/2,my=(Y(mid[1])+Y(mid2[1]))/2;
+  g.appendChild(el("rect",{x:mx-13,y:my-8,width:26,height:15,rx:3,fill:panel,stroke:colorOf(w.cls)}));
+  g.appendChild(el("text",{x:mx,y:my+3.5,fill:ink,"font-size":9.5,"text-anchor":"middle"},w.id.replace(/a$/,"")));
+  if(w.fuse){g.appendChild(el("rect",{x:X(w.fuse[0])-9,y:Y(w.fuse[1])-6,width:18,height:12,rx:2,fill:css("--notebg"),stroke:css("--v11")}));g.appendChild(el("text",{x:X(w.fuse[0]),y:Y(w.fuse[1])-9,fill:ink,"font-size":9,"text-anchor":"middle"},"퓨즈"));}
+  svg.appendChild(g);
+ });
+}
+function drawTable(){
+ var tb=document.querySelector("#conn tbody");tb.innerHTML="";
+ var groups=[["전원 11.1 V · 모터",["P1","P2","P3","M1","M2"]],["전원 5 V · Pi · 서보",["P4","P5","P6","P6a"]],["신호 · Pi 헤더",["S1","E1","E2","S6","S6a","S7","D1"]],["센서",["L1","L2","V1"]]];
+ groups.forEach(function(g){
+  var rows=W.filter(function(w){return g[1].indexOf(w.id)>=0&&on(w);}); if(!rows.length)return;
+  var tr=document.createElement("tr");tr.className="grp";tr.innerHTML='<td colspan="5">'+g[0]+'</td>';tb.appendChild(tr);
+  rows.forEach(function(w){var tr=document.createElement("tr");
+   tr.innerHTML='<td class="m"><span class="chip" style="background:'+colorOf(w.cls)+'"></span>'+w.id.replace(/a$/,"")+'</td><td>'+w.from+'</td><td>'+w.to+'</td><td>'+w.how+'</td><td class="m">'+len(w.pts)+'</td>';tb.appendChild(tr);});
+ });
+}
+function drawPins(){
+ var svg=document.getElementById("pins");while(svg.firstChild)svg.removeChild(svg.firstChild);
+ var ink=css("--ink"),ink2=css("--ink2"),line=css("--line"),sunk=css("--sunk");
+ /* columns: pin col k=1..20 ; k=1 at right (rear). even row = edge (top in this drawing), odd row = inner */
+ var x0=70,dx=44;function cx(k){return x0+(20-k)*dx;}
+ svg.appendChild(el("rect",{x:x0-24,y:92,width:20*dx+4,height:64,rx:6,fill:sunk,stroke:line}));
+ svg.appendChild(el("text",{x:x0-30,y:290,fill:ink2,"font-size":11},"← 로봇 앞 (USB 쪽)"));
+ svg.appendChild(el("text",{x:x0+19*dx+20,y:290,fill:ink2,"font-size":11,"text-anchor":"end"},"로봇 뒤 (후크 쪽) →"));
+ svg.appendChild(el("text",{x:x0-30,y:112,fill:ink2,"font-size":10,"text-anchor":"end"},"가장자리"));
+ svg.appendChild(el("text",{x:x0-30,y:142,fill:ink2,"font-size":10,"text-anchor":"end"},"안쪽"));
+ for(var n=1;n<=40;n++){
+  var k=Math.ceil(n/2),even=n%2===0,x=cx(k),y=even?108:140;
+  var d=PINS[n],used=d&&(!d[3]||d[3].indexOf(mod)>=0);
+  var col=!used?line:(d[2]==="no"?css("--warn"):colorOf(d[2]));
+  svg.appendChild(el("circle",{cx:x,cy:y,r:10,fill:used?col:"none",stroke:col,"stroke-width":2}));
+  svg.appendChild(el("text",{x:x,y:y+3.5,fill:used&&d[2]!=="no"?css("--panel"):ink2,"font-size":9,"text-anchor":"middle","font-weight":600},n));
+  if(used){
+   var lvl=k%2, ty=even?(lvl?40:72):(lvl?250:212);
+   svg.appendChild(el("line",{x1:x,y1:even?98:150,x2:x,y2:even?ty+6:ty-24,stroke:col,"stroke-width":1}));
+   var t=el("text",{x:x,y:even?ty-12:ty-10,fill:ink,"font-size":9.5,"text-anchor":"middle"},d[0]);svg.appendChild(t);
+   var t2=el("text",{x:x,y:even?ty+1:ty+3,fill:ink2,"font-size":9,"text-anchor":"middle"},d[1]);svg.appendChild(t2);
+  }
+ }
+}
+var STEPS=[
+ ["작업대에서 전원 하네스 만들기","배터리를 연결하지 않은 상태에서 먼저 만든다.",["XT30 수 피그테일의 + 선에 인라인 미니 블레이드 퓨즈 홀더(7.5 A)를 넣는다.","퓨즈 뒤 + 와 − 를 각각 두 갈래로 납땜한다(Y). 한 갈래는 MDD3A VB(선 끝에 페룰), 다른 갈래는 UBEC 입력. 열수축으로 덮는다.","배터리 밸런스 단자에 3S 전압 경보기를 꽂을 자리를 비워 둔다."]],
+ ["UBEC 설정과 5 V 분기","",["UBEC 출력 점퍼를 <b>5 V</b>로 둔다.","출력 JR 플러그를 잘라 5 V 분기를 만든다: USB-C 수 피그테일(빨강 → VBUS, 검정 → GND) + 서보 V·G 선(머리 2쌍, 가슴·배 1쌍).","분기점의 서보 쪽 V·G 사이에 전해 커패시터 1000 µF 16 V를 극성 맞춰 납땜한다. 서보가 움직일 때 Pi 전압이 순간적으로 떨어지는 것을 막는다."]],
+ ["모터 케이블 가공","모터 쪽 L자 6핀 커넥터는 그대로 둔다. 상판을 들어낼 때 여기서 뽑는다.",["6핀 선의 역할은 <b>모터 기판에 인쇄된 표시</b>(모터 2선, VCC, GND, A, B)로 확인한다. 선 색으로 판단하지 않는다. 확인한 결과를 라벨에 적는다.","공식 패키지 사진의 6핀–낱선 케이블을 우선 사용한다(국내 묶음과 길이 확인). 낱선 끝에 모터 2선은 페룰, 엔코더 4선(VCC·GND·A·B)은 듀폰 암 단자를 압착한다. 이미 낱선이면 자를 필요 없다. 양끝 커넥터 케이블은 예비로 둔다.","왼쪽 모터는 “L”, 오른쪽은 “R” 라벨."]],
+ ["하판에 모터·게이트 서보를 달고 선을 앞으로 빼기","상판을 덮기 전에 한다.",["모터에 6핀 케이블을 꽂는다. L자 커넥터는 모터 뒤쪽 빈 공간(CAD 예약 공간 안) 어느 방향으로 빼도 된다. 케이블은 지붕 아래로 앞쪽까지 끌어와 <b>지붕 앞쪽 통과 구멍</b> 자리로 빼 둔다.","게이트 서보(머리·배)의 30 cm 연장선도 같은 길로 앞쪽 구멍까지.","배의 게이트 서보는 뒤쪽에 있으므로 지붕 아래를 따라 앞쪽 구멍까지 길게 끌어온다."]],
+ ["상판에 전장 고정","조립 순서대로 구조 서포터 볼트를 먼저 조인 뒤.",["Pi, MDD3A, UBEC(뒤 가운데), 배터리 트레이.","C1 USB 어댑터는 C1 오른쪽(−y) 예약 자리에 둔다.","상태 LED 모듈을 상판 앞 오른쪽 모서리(카메라 반대쪽)에 양면테이프나 M2 나사로 고정한다. 앞에서 보이는 자리다.","IMU(GY-521)를 지붕 윗면 예약 자리(머리·가슴: Pi 헤더 뒤쪽 끝 옆, 배: 카메라와 C1 사이)에 양면 폼테이프로 평평하게 붙인다. 보드의 <b>X 화살표가 로봇 앞(입구 쪽)</b>을 향하게, 핀 줄은 Pi 쪽으로.","카메라 FFC를 먼저 Pi CAMERA 포트에 꽂는다(래치 열고, 접점 방향 확인 후 닫기)."]],
+ ["상판을 하판 위에 올리기","선을 통과 구멍으로 올리면서 내린다.",["모터 L 선·게이트 서보 선은 왼쪽 앞 구멍, 모터 R 선은 오른쪽 앞 구멍으로 올린다.","하판 아래에서 M3 볼트 6개로 체결."]],
+ ["나사 단자 연결 — MDD3A","드라이버로 단단히. 선을 당겨 빠지지 않는지 확인.",["VB+ / VB− ← 퓨즈 뒤 배터리 분기 (P2). 극성 확인. 배터리 전압 11.1~12.6 V가 그대로 걸린다.","M1A / M1B ← 모터 L 2선 (M1). M2A / M2B ← 모터 R 2선 (M2).","전진 방향이 반대로 돌면 나중에 그 모터의 두 선만 바꾼다."]],
+ ["Pi 헤더에 듀폰 꽂기","아래 핀 지도를 보면서. 핀 1은 헤더 뒤쪽 끝 안쪽 줄.",["MDD3A 신호 5가닥 → 핀 11, 13, 20, 15, 16 (M1A, M1B, GND, M2A, M2B).","모터 L 엔코더 → 핀 1(VCC 3.3 V), 29(A), 31(B), 9(GND). 모터 R 엔코더 → 핀 17(VCC 3.3 V), 36(A), 37(B), 14(GND).","서보 S선 → 게이트 핀 32, 후크 핀 33 (해당 로봇만). 서보 V·G는 이미 UBEC 5 V 분기에 납땜돼 있다.","상태 LED → 핀 12(R), 18(G), 22(B), 25(GND). 저항 내장 모듈이 아니면 색마다 330 Ω 직렬.","IMU → 핀 3(SDA), 5(SCL), 6(GND), VCC는 핀 1을 L 엔코더 VCC와 1→2 분기 점퍼로 나눠 쓴다. AD0는 비워 둔다(주소 0x68).","<span class='no'>핀 2·4(5 V)는 비워 둔다.</span>"]],
+ ["USB와 전원 케이블","",["C1 출고 케이블 → 어댑터 → 동봉 USB 케이블 → Pi USB-A.","UBEC의 USB-C 피그테일 → Pi USB-C. 아직 배터리는 연결하지 않는다."]],
+ ["선 정리","",["태그 시선 통로(C1 왼쪽 옆 띠) 위로 선을 올리지 않는다.","좌우를 건너는 선은 C1 앞쪽(x 60 앞)으로, 지붕에 붙여서.","라이다 스캔 높이(104.8 mm)보다 높게 선을 세우지 않는다. 케이블 타이로 고정."]],
+ ["첫 전원 — 단계적으로","멀티미터 준비.",["Pi USB-C, 서보, MDD3A VB를 뽑은 채 배터리 연결 → UBEC 출력 5.0~5.2 V 확인.","배터리 분리 → MDD3A VB 연결 → 배터리 연결 → MDD3A 시험 버튼으로 두 모터가 도는지 확인(12 V 모터라 배터리 직결이 정격 범위).","배터리 분리 → Pi USB-C·서보 연결 → 배터리 연결 → 부팅. C1이 돌고 서보가 움직이는 동안 Pi USB-C 단자 전압 4.9 V 이상 확인."]]
+];
+function drawSteps(){var ol=document.getElementById("steps");ol.innerHTML="";STEPS.forEach(function(s){var li=document.createElement("li");li.innerHTML='<div><h3>'+s[0]+'</h3>'+(s[1]?'<p class="small">'+s[1]+'</p>':'')+'<ul>'+s[2].map(function(x){return"<li>"+x+"</li>";}).join("")+'</ul></div>';ol.appendChild(li);});}
+var BUY=["Hobbywing UBEC 5A ×3 (로봇당 1개)","XT30 수 피그테일 ×3","인라인 미니 블레이드 퓨즈 홀더 ×3 + 7.5 A 퓨즈 여분 포함 ×6","3S LiPo 전압 경보기(밸런스 단자 부저) ×3","USB-C 수 → 전선 전원 피그테일 ×3","전해 커패시터 1000 µF 16 V ×3 (서보 5 V 분기)","15핀 FFC 200 mm ×3","RGB LED 모듈 (공통 캐소드, 저항 내장) ×3","듀폰 암-암 점퍼 20 cm ×15 + 듀폰 암 하우징·압착핀 ×40, 압착기","20 AWG 실리콘선 빨강·검정 각 1 m, 열수축 튜브, 페룰(20·22 AWG)","서보 A076-B 키트 ×2 (서보 4개 · 연장선 동봉)","GY-521 (MPU-6050) IMU 모듈 ×3","듀폰 1→2 분기 점퍼 ×3 (핀 1의 3.3 V를 엔코더와 IMU가 공유)","양면 폼테이프 (IMU 고정)","(참고) 구동 모터 Waveshare DCGM-N20-12V-EN-200RPM ×6. 6핀 케이블 동봉 여부는 도착 후 확인, 없으면 같은 커넥터 규격 케이블 ×6"];
+var PRE=["UBEC 출력 점퍼가 5 V인지 눈으로 확인","배터리 없이 XT30의 +와 − 사이가 단락이 아닌지 저항 측정","퓨즈가 꽂혀 있는지","MDD3A VB 극성 (+ 빨강)","Pi 헤더 핀 2·4가 비어 있는지","엔코더 VCC선이 Pi 3.3 V 핀(1·17)에 있는지","IMU VCC가 3.3 V(핀 1 분기)에 있고 SDA·SCL이 핀 3·5에 있는지","서보 S선이 Pi 32/33에, V·G가 UBEC 5 V 분기에 있는지","LED가 공통 캐소드이고 GND가 핀 25에 있는지 (공통 애노드면 켜지지 않음)","커패시터 극성 (− 표시 띠가 GND 쪽)","배터리 밸런스 단자에 전압 경보기"];
+var DONT=["Pi 헤더 5 V 핀에 서보나 무엇이든 연결하지 않기","엔코더 VCC를 5 V에 연결하지 않기 (A·B 출력이 5 V가 되어 Pi GPIO 손상)","모터 전원 2선을 Pi나 UBEC 5 V에 연결하지 않기 (배터리 전압이 흐르는 선)","UBEC 출력을 5 V 외로 두지 않기 (Pi USB-C 직결)","C1 출고 케이블 자르지 않기","C1 왼쪽(+y, 태그 시선 통로)에 어댑터나 선을 두지 않기","배터리를 연결한 채로 선 작업하지 않기"];
+function lists(){[["buy",BUY],["precheck",PRE],["donts",DONT]].forEach(function(p){document.getElementById(p[0]).innerHTML=p[1].map(function(x){return"<li>"+x+"</li>";}).join("");});}
+function render(){drawMap();drawTable();drawPins();}
+document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){mod=b.dataset.mod;document.querySelectorAll(".tabs button").forEach(function(x){x.setAttribute("aria-pressed",String(x===b));});try{localStorage.setItem("mascot-wiring-mod",mod);}catch(e){}render();});});
+try{var m=localStorage.getItem("mascot-wiring-mod");if(m&&["head","chest","abd"].indexOf(m)>=0){mod=m;document.querySelectorAll(".tabs button").forEach(function(x){x.setAttribute("aria-pressed",String(x.dataset.mod===mod));});}}catch(e){}
+drawSteps();lists();render();
+if(window.matchMedia)window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change",render);
+})();
+</script>
+</body>
+</html>

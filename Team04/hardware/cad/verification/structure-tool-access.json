@@ -1,0 +1,224 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "physical_test": false,
+  "checks": 36,
+  "failures": 0,
+  "rows": [
+    {
+      "module": "HEAD",
+      "fastener": "HEAD_lower_M3x8_5_74",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "fastener": "HEAD_upper_M3x8_5_74",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "fastener": "HEAD_lower_M3x8_92_53",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "fastener": "HEAD_upper_M3x8_92_53",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "fastener": "HEAD_lower_M3x8_112_53",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "fastener": "HEAD_upper_M3x8_112_53",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "fastener": "HEAD_lower_M3x8_5_-74",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "fastener": "HEAD_upper_M3x8_5_-74",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "fastener": "HEAD_lower_M3x8_92_-53",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "fastener": "HEAD_upper_M3x8_92_-53",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "fastener": "HEAD_lower_M3x8_112_-53",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "HEAD",
+      "fastener": "HEAD_upper_M3x8_112_-53",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "fastener": "CHEST_lower_M3x8_5_74",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "fastener": "CHEST_upper_M3x8_5_74",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "fastener": "CHEST_lower_M3x8_92_53",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "fastener": "CHEST_upper_M3x8_92_53",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "fastener": "CHEST_lower_M3x8_112_53",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "fastener": "CHEST_upper_M3x8_112_53",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "fastener": "CHEST_lower_M3x8_5_-74",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "fastener": "CHEST_upper_M3x8_5_-74",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "fastener": "CHEST_lower_M3x8_92_-53",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "fastener": "CHEST_upper_M3x8_92_-53",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "fastener": "CHEST_lower_M3x8_112_-53",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "CHEST",
+      "fastener": "CHEST_upper_M3x8_112_-53",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_lower_M3x8_5_74",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_upper_M3x8_5_74",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_lower_M3x8_92_53",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_upper_M3x8_92_53",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_lower_M3x8_112_53",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_upper_M3x8_112_53",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_lower_M3x8_5_-74",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_upper_M3x8_5_-74",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_lower_M3x8_92_-53",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_upper_M3x8_92_-53",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_lower_M3x8_112_-53",
+      "operation": "underside bit, robot supported above bench, lower bolt removed",
+      "hits": []
+    },
+    {
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_upper_M3x8_112_-53",
+      "operation": "top bit before equipment installation, roof on bench",
+      "hits": []
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "physical_test": false,
+  "rows": [
+    {
+      "module": "HEAD",
+      "side": "L",
+      "wall_min_z_mm": 7.0,
+      "rail_min_z_mm": 0.5,
+      "base_z_mm": [
+        10.1,
+        14
+      ],
+      "wheel_axis_z_mm": 30
+    },
+    {
+      "module": "HEAD",
+      "side": "R",
+      "wall_min_z_mm": 7.0,
+      "rail_min_z_mm": 0.5,
+      "base_z_mm": [
+        10.1,
+        14
+      ],
+      "wheel_axis_z_mm": 30
+    },
+    {
+      "module": "CHEST",
+      "side": "L",
+      "wall_min_z_mm": 7.0,
+      "rail_min_z_mm": 0.5,
+      "base_z_mm": [
+        10.1,
+        14
+      ],
+      "wheel_axis_z_mm": 30
+    },
+    {
+      "module": "CHEST",
+      "side": "R",
+      "wall_min_z_mm": 7.0,
+      "rail_min_z_mm": 0.5,
+      "base_z_mm": [
+        10.1,
+        14
+      ],
+      "wheel_axis_z_mm": 30
+    },
+    {
+      "module": "ABDOMEN",
+      "side": "L",
+      "wall_min_z_mm": 7.0,
+      "rail_min_z_mm": 0.5,
+      "base_z_mm": [
+        10.1,
+        14
+      ],
+      "wheel_axis_z_mm": 30
+    },
+    {
+      "module": "ABDOMEN",
+      "side": "R",
+      "wall_min_z_mm": 7.0,
+      "rail_min_z_mm": 0.5,
+      "base_z_mm": [
+        10.1,
+        14
+      ],
+      "wheel_axis_z_mm": 30
+    }
+  ],
+  "wall_clearance_pass": true,
+  "base_elevation_changed": false,
+  "note": "R36F: passage walls, funnel and gate flaps end at z7; the rail minimum (z0.5) is the rocker skid tip (two per rail since R36G)."
+}

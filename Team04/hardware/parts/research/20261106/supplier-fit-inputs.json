@@ -1,0 +1,222 @@
+{
+  "review_date": "2026-11-06",
+  "scope": "Supplier nominal dimensions and public accessory evidence, not physical measurements. This file does not generate or release a new CAD revision.",
+  "manufacturing_release": false,
+  "motor": {
+    "sku": "Waveshare 26377 DCGM-N20-12V-EN-200RPM",
+    "evidence": "motor-evidence.md",
+    "source_drawing": "https://www.waveshare.net/photo/accessories/DCGM-N20-12V-EN-200RPM/DCGM-N20-12V-EN-200RPM-details-size.jpg",
+    "gearbox_width_mm": {
+      "nominal": 10,
+      "min": 9.9,
+      "max": 10.1
+    },
+    "gearbox_height_mm": {
+      "nominal": 12,
+      "min": 11.9,
+      "max": 12.1
+    },
+    "gearbox_length_mm": {
+      "nominal": 9,
+      "min": 8.9,
+      "max": 9.1
+    },
+    "shaft_diameter_mm": {
+      "nominal": 3,
+      "min": 2.97,
+      "max": 3
+    },
+    "shaft_Dflat_thickness_mm": {
+      "nominal": 2.5,
+      "min": 2.4,
+      "max": 2.5
+    },
+    "shaft_protrusion_mm": {
+      "nominal": 10,
+      "min": 9.8,
+      "max": 10.2
+    },
+    "gearbox_front_to_can_rear_mm": {
+      "nominal": 24,
+      "min": 23.7,
+      "max": 24.3,
+      "excludes": "encoder and plugged cable"
+    },
+    "bracket": {
+      "origin": "bundled_OEM_user_confirmed",
+      "hole_pitch_mm": null,
+      "hole_diameter_mm": null,
+      "foot_to_axle_mm": null,
+      "gearbox_front_to_hole_line_mm": null,
+      "ear_thickness_mm": null,
+      "bolt_spec": null,
+      "nut_spec": null
+    },
+    "supplier_STEP_solids": 0,
+    "supplier_STEP_use": "Surface reference: nominal shape distances and surface-contact analysis only; no motor solid-volume collision or physical release claim.",
+    "surface_audit": "motor-supplier-surface-audit.json"
+  },
+  "standoff": {
+    "sku": "FIT0064",
+    "evidence": "servo-standoff-evidence.md",
+    "end_types_supplier_photo": [
+      "male",
+      "female"
+    ],
+    "end_types_physical_confirmation": [
+      "male",
+      "female"
+    ],
+    "advertised_length_mm": 50,
+    "length_datum": null,
+    "hex_across_flats_mm": null,
+    "male_thread_length_mm": null,
+    "female_thread_usable_depth_mm": null,
+    "two_kit_catalog_contents": {
+      "standoff": 20,
+      "M3x5_screw": 20,
+      "M3_nut_unspecified_thickness": 20
+    },
+    "physical_confirmation_source": "User visual confirmation 2026-11-06; no numerical measurement",
+    "existing_stack_audit": "standoff-migration-audit.json",
+    "candidate_orientation": "male_end_up; proposal only, not adopted"
+  },
+  "servo": {
+    "sku": "A076-B",
+    "evidence": "servo-standoff-evidence.md",
+    "mount_hole_pitch_mm": 32,
+    "mount_hole_diameter_mm": 4.85,
+    "wheel_outer_diameter_mm": 24,
+    "wheel_hole_diameter_mm": 5,
+    "wheel_opposite_hole_pitch_mm": 16,
+    "wheel_thickness_mm": null,
+    "clamp_A_B_mounting_transforms": null
+  },
+  "MDD3A": {
+    "evidence": "electronics-evidence.md",
+    "PCB_size_from_STEP_mm": [
+      48.26,
+      41.656,
+      1.57
+    ],
+    "mount_hole_pitch_from_STEP_mm": [
+      43.18,
+      36.576
+    ],
+    "mount_hole_diameter_from_STEP_mm": 3,
+    "fasteners_in_public_packing_list": false
+  },
+  "B0176": {
+    "evidence": "electronics-evidence.md",
+    "PCB_size_conflict_mm": {
+      "seller": [
+        25,
+        24
+      ],
+      "manufacturer_manual": [
+        24,
+        24
+      ]
+    },
+    "resolved_PCB_size_mm": null,
+    "seller_package_photo_per_camera": {
+      "screw": 4,
+      "nut": 4
+    },
+    "bundled_fastener_spec": null
+  },
+  "Pololu1420": {
+    "evidence": "electronics-evidence.md",
+    "wheel_diameter_mm": 60,
+    "tire_width_mm": 8,
+    "total_hub_width_mm": 11
+  },
+  "KS0170": {
+    "evidence": "electronics-evidence.md",
+    "vendor": "Keyestudio",
+    "board_envelope_mm": null,
+    "header_observation": "8 pins parallel to board; differs from generic CAD assumption"
+  },
+  "ESK108M1CG16RR": {
+    "evidence": "electronics-evidence.md",
+    "manufacturer": "SAMXON",
+    "series": "SK",
+    "nominal_body_diameter_length_mm": [
+      10,
+      16
+    ],
+    "max_body_diameter_length_mm": [
+      10.5,
+      17.5
+    ],
+    "lead_pitch_mm": {
+      "nominal": 5,
+      "min": 4.5,
+      "max": 5.5
+    },
+    "insulated_installed_envelope_mm": null
+  },
+  "BX100": {
+    "evidence": "electronics-evidence.md",
+    "exact_seller_SKU": null,
+    "body_envelope_mm": null
+  },
+  "Raspberry_Pi": {
+    "reported_models": [
+      "4",
+      "5"
+    ],
+    "counts_by_model": {
+      "4": 1,
+      "5": 2
+    },
+    "module_assignments": null,
+    "evidence": "pi-mixed-evidence.md",
+    "drawing_scope": "Reference mechanical drawings, not a full component/tolerance model or physical qualification.",
+    "common_PCB_plan_mm": [
+      85,
+      56
+    ],
+    "common_mount_pattern_mm": [
+      58,
+      49
+    ],
+    "common_mount_hole_diameter_mm": 2.7,
+    "camera_port_pins": {
+      "Pi4B": 15,
+      "Pi5": 22
+    },
+    "B0176_on_Pi5_requires": "Camera Standard-Mini 15-to-22 pin cable, suitable pinout and routed length",
+    "purchased_20cm_ribbon_end_pin_counts_confirmed": null,
+    "cooler_or_case": "Heat sink/fan used; product models and case unknown",
+    "Pi5_port_keepouts_match_existing_Pi4_reserves": false,
+    "printed_parts_to_review": [
+      "HEAD_upper_base",
+      "CHEST_upper_base",
+      "ABDOMEN_upper_base"
+    ],
+    "count_status": "tentative_user_report",
+    "cooling_used": true
+  },
+  "RPLIDAR_C1": {
+    "model": "SLAMTEC RPLIDAR C1",
+    "quantity": 3,
+    "model_confirmation": "User confirmed all three 2026-11-06",
+    "physical_mount_qualified": false,
+    "evidence": "C1-mount-evidence.md",
+    "mount_pattern_mm": [
+      43,
+      43
+    ],
+    "mount_thread": "M2.5 x4",
+    "maximum_sensor_screw_insertion_mm": 4,
+    "max_insertion_is_hard_limit_not_plus_general_tolerance": true,
+    "drawing_general_tolerance_mm": 0.2,
+    "nominal_optical_height_reference_mm": 29.8,
+    "isolated_candidate": "../../../cad/prototypes/c1-screw-mount/README.md",
+    "candidate_plate_thickness_along_normal_mm": 3,
+    "candidate_screw_length_mm": 6,
+    "candidate_nominal_insertion_mm": 3,
+    "actual_screw_spec_and_length_bounds": null
+  }
+}

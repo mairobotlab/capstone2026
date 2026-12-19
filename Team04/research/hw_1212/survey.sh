@@ -1,0 +1,7 @@
+echo "host $(hostname) | $(tr -d '\0' < /proc/device-tree/model) | $(. /etc/os-release; echo $VERSION_ID) | ros $(ls /opt/ros 2>/dev/null | tr '\n' ' ')"
+echo "clock $(date '+%F %T %Z') | up $(uptime -p) | $(vcgencmd get_throttled) | arm $(( $(vcgencmd measure_clock arm | cut -d= -f2) / 1000000 )) MHz | temp $(vcgencmd measure_temp)"
+echo "env $(grep -E '^(ROBOT|MODE|MISSION_ON|LIDAR|LIDAR_PROXY|HOOK_POT|PERCEPTION|M2|SETS|IMU)' /etc/mascot/robot.env | tr '\n' ' ')"
+echo "service $(systemctl is-active mascot-robot.service) | chrony $(systemctl is-active chrony 2>/dev/null) $(chronyc tracking 2>/dev/null | grep -E 'Reference ID|System time' | tr -s ' ' | tr '\n' ' ')"
+echo "usb $(ls /dev/ttyUSB* 2>/dev/null | tr '\n' ' ') | i2c1 [$(timeout 6 i2cdetect -y 1 2>/dev/null | tail -n +2 | grep -oE ' [0-9a-f]{2}|UU' | tr -d '\n')]"
+echo "errors: $(journalctl -u mascot-robot.service -b --no-pager 2>/dev/null | grep -iE 'error|died|disabled|failed' | grep -v 'IMU read failed' | cut -c40-170 | sort | uniq -c | sort -rn | head -6 | tr '\n' ';')"
+echo "imu read failures (boot): $(journalctl -u mascot-robot.service -b --no-pager | grep -c 'IMU read failed') | gyro bias: $(journalctl -u mascot-robot.service -b --no-pager | grep 'gyro bias' | tail -1 | grep -oE 'rad/s.*')"

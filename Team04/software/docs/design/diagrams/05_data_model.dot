@@ -1,0 +1,51 @@
+digraph G {
+  graph [rankdir=LR, fontname="Noto Sans CJK KR", nodesep=0.35, ranksep=0.6, pad=0.25];
+  node  [fontname="Noto Sans CJK KR", fontsize=10, shape=plaintext];
+  edge  [fontname="Noto Sans CJK KR", fontsize=9, color="#777777", arrowsize=0.7];
+
+  world [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3" color="#c9a35e" bgcolor="#fff8ec">
+    <tr><td bgcolor="#f3dfb5"><b>월드 (world.json / yaml)</b></td></tr>
+    <tr><td align="left">arena: 크기 3–6 m</td></tr>
+    <tr><td align="left">robots: 출발 자세 · 바퀴/카메라/라이다 오차</td></tr>
+    <tr><td align="left">boxes[]: tier · x · y · heading · upright · mass</td></tr>
+    <tr><td align="left">tower: x · y</td></tr>
+    <tr><td align="left">obstacles[]: 의자 · 탁자 · 가방</td></tr>
+    <tr><td align="left">floor · sensors · stress(nominal/worst)</td></tr></table>>];
+
+  grid [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3" color="#7a9cc6" bgcolor="#f4f8fd">
+    <tr><td bgcolor="#d6e4f5"><b>점유 격자 (Grid)</b></td></tr>
+    <tr><td align="left">셀 2.5 cm · 반경 6.5 m</td></tr>
+    <tr><td align="left">log-odds · hits · seen · near</td></tr>
+    <tr><td align="left">things(): 계획이 피할 칸</td></tr>
+    <tr><td align="left">floor: 확인된 빈 바닥</td></tr></table>>];
+
+  kb [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3" color="#7a9cc6" bgcolor="#f4f8fd">
+    <tr><td bgcolor="#d6e4f5"><b>지식베이스 객체 (Knowledge)</b></td></tr>
+    <tr><td align="left">id · kind: unknown/unnamed/obstacle/box/tower</td></tr>
+    <tr><td align="left">tier · standing · xy · yaw(누운 축)</td></tr>
+    <tr><td align="left">looks · source(lidar/camera)</td></tr>
+    <tr><td align="left">state: aboard / laid · tipped</td></tr>
+    <tr><td align="left">fails · skip · no_way</td></tr></table>>];
+
+  result [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3" color="#86b37a" bgcolor="#f2f8ee">
+    <tr><td bgcolor="#d5ebcb"><b>시험 결과 (results.jsonl, 1줄 = 1 임무)</b></td></tr>
+    <tr><td align="left">seed · ok · end · time_s</td></tr>
+    <tr><td align="left">boxes · delivered · far · displaced</td></tr>
+    <tr><td align="left">dangers · touched · between · loc_err</td></tr>
+    <tr><td align="left">skills[] · docks[] · trace[]</td></tr>
+    <tr><td align="left">spent{move,scans,look,skill} · count</td></tr>
+    <tr><td align="left">kept: 노드 로그 · 종료 덤프(npz)</td></tr></table>>];
+
+  cal [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="3" color="#a07ac0" bgcolor="#f8f3fb">
+    <tr><td bgcolor="#e6d6f2"><b>로봇 보정 (calibration/&lt;robot&gt;.yaml)</b></td></tr>
+    <tr><td align="left">gyro_scale · wheel_radius_left/right</td></tr>
+    <tr><td align="left">imu_rest_deg · laser_yaw_deg</td></tr>
+    <tr><td align="left">mount_rpy_deg · camera_info_url</td></tr></table>>];
+
+  world -> grid [label="라이다 스캔"];
+  world -> kb   [label="카메라·라이다 인식"];
+  grid -> kb    [label="후보 물체", style=dashed];
+  kb -> result  [label="사건 기록 (상자 id)"];
+  world -> result [label="판정 (실제 위치)", style=dotted];
+  cal -> grid   [label="센서 보정", style=dashed];
+}

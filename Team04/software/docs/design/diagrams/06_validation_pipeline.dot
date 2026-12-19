@@ -1,0 +1,21 @@
+digraph G {
+  graph [rankdir=LR, fontname="Noto Sans CJK KR", nodesep=0.3, ranksep=0.45, pad=0.25];
+  node  [fontname="Noto Sans CJK KR", fontsize=10.5, shape=box, style="rounded,filled", fillcolor=white, color="#555555", margin="0.14,0.07"];
+  edge  [fontname="Noto Sans CJK KR", fontsize=9, color="#666666", arrowsize=0.7];
+
+  d2  [label="2D 세계\n같은 임무 코드 · 스킬 대역\nMuJoCo로 보정한 시계\n임무 1회 ~10 s · 30 월드", fillcolor="#eaf2fb", color="#7a9cc6"];
+  sk  [label="MuJoCo 스킬 시험\n도킹·주행·적재·하역\nnominal + worst 오차 프로파일", fillcolor="#fff4e0", color="#c9a35e"];
+  ms  [label="MuJoCo 임무 시험\nM1 30 월드 · M2 9 월드\n판정: 배달·위험·접촉·시간", fillcolor="#fff4e0", color="#c9a35e"];
+  real[label="실물 1대 (MASCOT 1대 = 로봇 3대)\n보정 → preflight → 단계별 시험\n(하드웨어 검증 전)", fillcolor="#f8f3fb", color="#a07ac0"];
+
+  subgraph cluster_learn {
+    label="학습 계층 — 설계 중"; style="rounded,dashed"; color="#888888"; fontcolor="#666666";
+    ev  [label="사건 단위 고속 시뮬레이터\n(스킬 성공률·시간은 MuJoCo 측정값)", style="rounded,dashed", color="#888888", fontcolor="#555555"];
+    tr  [label="의사결정 정책 학습 (개발 PC, 오프라인)\nMASCOT 1대 → 여러 대\n(여러 대는 시뮬레이션에서만)\n추론은 로봇 Pi에서", style="rounded,dashed", color="#888888", fontcolor="#555555"];
+    ev -> tr [color="#999999"];
+  }
+
+  d2 -> sk -> ms -> real;
+  ms -> ev [style=dashed, color="#999999", label=" 보정 자료"];
+  tr -> d2 [style=dashed, color="#999999", label=" 검증", constraint=false];
+}

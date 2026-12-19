@@ -1,0 +1,232 @@
+<div id="mascot-easy-assembly">
+  <div class="viz-controls">
+    <div class="viz-row" role="group" aria-label="로봇 선택">
+      <button class="btn" type="button" data-module="HEAD" aria-pressed="true">H · 머리</button>
+      <button class="btn" type="button" data-module="CHEST" aria-pressed="false">C · 가슴</button>
+      <button class="btn" type="button" data-module="ABDOMEN" aria-pressed="false">A · 배</button>
+    </div>
+    <label class="form-label">조립 단계
+      <select class="form-select" data-stage aria-label="조립 단계">
+        <option value="0">전체 조립</option>
+        <option value="1">1 · 하판과 너트 선삽입</option>
+        <option value="2">2 · 금속 기둥과 하부 너트</option>
+        <option value="3">3 · 모터와 출력 캡</option>
+        <option value="4">4 · 바퀴</option>
+        <option value="5">5 · 게이트와 서보</option>
+        <option value="6">6 · 상판과 도킹 후크</option>
+        <option value="7">7 · 전자부품과 카메라</option>
+        <option value="8">8 · 라이다와 받침판</option>
+      </select>
+    </label>
+  </div>
+  <div class="mea-stage" role="img" aria-label="실제 CAD 형상 기반 H C A 로봇 조립 분해도. 마우스로 회전하고 부품을 선택할 수 있습니다.">
+    <div class="mea-state text-small" data-state>CAD 형상 불러오는 중</div>
+  </div>
+  <div class="viz-controls">
+    <label class="form-label">분해 정도 <span class="tabular-nums" data-spread-value>35%</span>
+      <input class="form-range" data-spread type="range" min="0" max="100" value="35" aria-label="분해 정도">
+    </label>
+    <div class="viz-row" role="group" aria-label="관찰 방향">
+      <button class="btn" type="button" data-view="iso" aria-pressed="true">입체</button>
+      <button class="btn" type="button" data-view="top" aria-pressed="false">위</button>
+      <button class="btn" type="button" data-view="under" aria-pressed="false">아래</button>
+      <button class="btn" type="button" data-view="side" aria-pressed="false">옆</button>
+    </div>
+    <label class="form-check"><input class="form-check-input" type="checkbox" data-hardware checked><span class="form-check-label">볼트·너트 표시</span></label>
+  </div>
+  <div class="viz-row mea-legend text-small"><span><i data-swatch="print"></i>출력물</span><span><i data-swatch="buy"></i>구매 부품·참조 외형</span><span><i data-swatch="hardware"></i>체결 부품</span><span><i data-swatch="selected"></i>선택 단계</span></div>
+  <label class="form-label">부품 선택 <select class="form-select" data-part aria-label="고정 방식을 확인할 부품"><option value="">선택하지 않음</option></select></label>
+  <div class="mea-detail" data-detail aria-live="polite">부품을 선택하면 고정 방식이 표시됩니다.</div>
+  <div class="text-small" data-scope>조립성 개선 후보 · 표시용 단순화 형상 · 실물 조립·강도 미검증 · Pi 5 표시는 보드 배정이 아닙니다</div>
+</div>
+<style>
+#mascot-easy-assembly{color:var(--foreground);width:100%}
+#mascot-easy-assembly .mea-stage{width:100%;aspect-ratio:1.55;min-height:280px;max-height:520px;position:relative;touch-action:none}
+#mascot-easy-assembly canvas{display:block;width:100%;height:100%}
+#mascot-easy-assembly .mea-state{position:absolute;left:0;top:8px;pointer-events:none;color:var(--muted-foreground);max-width:calc(100% - 100px)}
+#mascot-easy-assembly .mea-legend{margin-top:10px;gap:16px}
+#mascot-easy-assembly .mea-legend i{display:inline-block;width:10px;height:10px;margin-right:5px}
+#mascot-easy-assembly [data-swatch="print"]{background:var(--viz-series-1)}
+#mascot-easy-assembly [data-swatch="buy"]{background:var(--viz-series-2)}
+#mascot-easy-assembly [data-swatch="hardware"]{background:var(--muted-foreground)}
+#mascot-easy-assembly [data-swatch="selected"]{background:var(--viz-series-3)}
+#mascot-easy-assembly .mea-detail{margin:12px 0 8px;min-height:3em}
+@media(max-width:480px){#mascot-easy-assembly .mea-stage{aspect-ratio:1;min-height:300px}}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+(async function(){
+  const root=document.getElementById('mascot-easy-assembly');
+  const $=s=>root.querySelector(s), $$=s=>[...root.querySelectorAll(s)];
+  const area=$('.mea-stage'), detail=$('[data-detail]'), state=$('[data-state]');
+  const payload='/*MESH_PAYLOAD*/';
+  try{
+    const bytes=Uint8Array.from(atob(payload),c=>c.charCodeAt(0));
+    const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+    const data=JSON.parse(await new Response(stream).text());
+    if(!window.THREE||!THREE.OrbitControls)throw new Error('3D library unavailable');
+    const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+    renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));area.appendChild(renderer.domElement);
+    const scene=new THREE.Scene(), camera=new THREE.PerspectiveCamera(33,1,1,3000);
+    camera.up.set(0,0,1);
+    const controls=new THREE.OrbitControls(camera,renderer.domElement);
+    controls.enableDamping=false;controls.minDistance=120;controls.maxDistance=1600;
+    const probe=document.createElement('span');probe.hidden=true;root.appendChild(probe);
+    const paint=document.createElement('canvas');paint.width=paint.height=1;const paintContext=paint.getContext('2d');
+    const color=v=>{probe.style.color='var('+v+')';paintContext.clearRect(0,0,1,1);paintContext.fillStyle=getComputedStyle(probe).color;paintContext.fillRect(0,0,1,1);const c=paintContext.getImageData(0,0,1,1).data;return new THREE.Color(c[0]/255,c[1]/255,c[2]/255);};
+    const ambient=new THREE.AmbientLight();scene.add(ambient);
+    const sun=new THREE.DirectionalLight();sun.position.set(-250,-300,450);scene.add(sun);
+    const fill=new THREE.DirectionalLight();fill.position.set(300,230,250);scene.add(fill);
+    let palette;
+    function recolor(){palette={print:color('--viz-series-1'),buy:color('--viz-series-2'),hardware:color('--muted-foreground'),selected:color('--viz-series-3')};
+      const fg=color('--foreground'),bg=color('--background');
+      const light=(fg.r+fg.g+fg.b>bg.r+bg.g+bg.b)?fg:bg;
+      ambient.color.copy(light);ambient.intensity=.65;
+      sun.color.copy(light);sun.intensity=.65;
+      fill.color.copy(light);fill.intensity=.3;}
+    recolor();
+    const decode=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer;
+    const geometries=data.geometries.map(g=>{
+      const v=new Int16Array(decode(g.v)), f=new Uint16Array(decode(g.f));
+      let geo=new THREE.BufferGeometry();
+      geo.setAttribute('position',new THREE.BufferAttribute(Float32Array.from(v,x=>x*data.scale_mm),3));
+      geo.setIndex(new THREE.BufferAttribute(f,1));geo=geo.toNonIndexed();geo.computeVertexNormals();
+      return geo;
+    });
+    let module='HEAD', step=0, spread=.35, hardware=true, selected=null, view='iso';
+    const built={};
+    const steps=['전체 조립','하판과 너트 선삽입','금속 기둥','모터와 출력 캡','바퀴','게이트와 서보','상판과 도킹 후크','전자부품과 카메라','라이다와 받침판'];
+    const hints=['부품을 선택하면 고정 방식이 표시됩니다.','모터 캡·기둥 너트를 먼저 넣고 삽입 도구를 뺍니다.','금속 기둥의 수나사를 아래로 향하게 체결합니다.','금속 모터 몸통을 출력 캡과 M3×30으로 고정합니다.','모터 축을 지지하고 바퀴를 조립합니다.','H/A 일체형 게이트 · A076-B 순정 클램프와 휠을 사용합니다.','상판 볼트를 먼저 체결한 뒤 전자부품을 올립니다.','카메라는 테이프 반영 · Pi·MDD3A 테이프는 선택 가능하며 그림은 기존 나사 배치입니다.','C1을 받침판에 먼저 체결 · 센서용 M2.5×6과 판용 M2.5×12를 구분합니다.'];
+    const methods={
+      motor:'새 출력 받침에 안착하고 출력 캡으로 금속 몸통을 고정 · 흰색 순정 브래킷은 사용하지 않음',
+      motor_cap:'M3×30 볼트와 M3 너트로 체결 · 기어·엔코더를 누르지 않음 · 실제 조임력 시험 필요',
+      lower_base:'모터 캡·기둥 너트를 먼저 삽입하고 삽입 도구를 뺀 다음 금속 기둥을 설치',
+      structure_lower_nut:'하판 아래에서 삽입 · 명목 AF5.5/두께2.4 mm · 실제 너트 포켓 맞춤 확인 필요',
+      wheel:'모터를 고정한 뒤 D축에 압입 · 빠짐과 차체 간섭 확인',
+      structure_standoff:'개선 후보: 수나사 아래 · 하판 아래에서 너트 삽입 · 모터·케이블 전에 체결',
+      upper_base:'기둥 6개 위에 올리고 위에서 볼트 체결 · 새 하판과 한 세트로 사용',
+      camera:'명목 1 mm EVA로 지지면에 부착 · 렌즈·리본 커넥터를 가리지 않음',
+      camera_tape:'명목 테이프 공간 · 압축 후 각도와 접착 유지력 미검증',
+      motor_driver:'테이프 고정 허용 · 기판 밑면 소자와 전원 단자를 누르지 않는 절연 지지면 필요',
+      pi_common_layout:'Pi 4/5 공통 위치 검토 · 테이프는 방열판·팬·커넥터를 가리지 않는 지지면에 적용',
+      lidar:'현재 후보는 센서–판을 M2.5×6으로 고정 · 테이프 변경 시 센서 자세를 다시 확인',
+      lidar_plate:'C1을 먼저 받침판에 고정한 뒤 상판에 장착',
+      dock_servo:'사용자 확인 A076-B · 클램프·휠의 실물 공차 및 구조용 체결품 확인 필요',
+      servo:'사용자 확인 A076-B · 클램프·휠의 실물 공차 및 구조용 체결품 확인 필요',
+      gate:'플랩·힌지 일체형 후보 · 두 게이트에서 나사8개와 얇은 너트8개 제거 · 출력 서포트 검증 필요',
+      hook:'도킹 후크 · 피벗과 서보 휠을 기계적으로 체결 · 실물 하중 시험 필요',
+      gate_mount_fastener:'A076 클램프용 M4×25와 M4 너트 · 주문/공식 동봉 근거 없음 · 실제 길이와 클램프 두께 확인 필요',
+      kit_fastener:'도킹 서보 A076 클램프용 M4×25와 M4 너트 · 보유 확인 필요',
+      gate_bearing_fastener:'게이트 베어링 가로 체결 · M3×20과 얇은 M3 너트 · 조임 후 회전 걸림 확인',
+      gate_wheel:'A076 순정 Ø24 휠 · 중심 순정 나사와 게이트 연결 M3 나사를 구분',
+      servo_wheel:'A076 순정 Ø24 휠 · 후크와 기계 체결 · 실제 휠 두께는 미측정',
+      gate_horn_fastener:'순정 중심 나사 또는 게이트 휠 연결 M3×12·얇은 너트 · 중심 나사를 다른 나사로 대체하지 않음',
+      horn_fastener:'도킹 순정 중심 나사 또는 M3×20·얇은 너트·와셔 · 실제 휠 두께와 나사 끝 간격 확인 필요',
+      hook_axle:'R2 후크 회전축 · 보유 M3×10 소켓머리 · 좌면 0.4 mm 오목 · 명목 너트 밖 0.5 mm / 중심 나사까지 0.6 mm · 실제 맞춤·강도 미검증',
+      hook_sleeve:'회전축 금속 슬리브 · 후보 외경5/내경3/길이5 mm · 보유 확인 필요',
+      hook_nut:'후크 회전축의 얇은 M3 너트 · 일반 M3 너트를 두께 확인 없이 대체하지 않음',
+      hook_washer:'회전축용 금속 와셔 · 후보 내경3.2/외경7/두께0.5 mm',
+      catch:'캐치 회전부 · M3×12·얇은 너트·금속 슬리브·와셔로 조립',
+      c1_sensor_fastener:'C1 센서용 M2.5×6 · 명목 진입3 mm · 판 체결용 M2.5×12와 구분',
+      lidar_mount_top:'C1 받침판–상판용 M2.5×12 · 센서 본체에는 사용하지 않음',
+      lidar_nut:'C1 받침판 아래 M2.5 너트 · 판을 올리기 전에 준비',
+      driver_fastener:'현재 참조는 MDD3A용 M2.5×12·너트 · 테이프 전환 시 받침과 절연 확인 필요',
+      pi_fastener:'현재 참조는 Pi용 M2.5×12·너트 · 테이프 전환 시 냉각기와 하부 소자 공간 확인 필요',
+      battery:'배터리와 출선부를 눌러 변형시키지 않도록 고정 · 케이블 여유 확보',
+      power_converter:'UBEC 미보유 · 표시된 형상은 확보 공간이며 실제 제품이 아님',
+      imu:'실제 구매 보드·헤더 외형 확인 필요 · 테이프 부착 시 방향 유지'
+    };
+    function build(mod){
+      if(built[mod])return built[mod];
+      const group=new THREE.Group();scene.add(group);
+      const meshes=data.modules[mod].map(p=>{
+        const mat=new THREE.MeshStandardMaterial({roughness:.8,metalness:0,side:THREE.DoubleSide,transparent:true});
+        const mesh=new THREE.Mesh(geometries[p.g],mat);mesh.userData=p;group.add(mesh);return mesh;
+      });return built[mod]={group,meshes};
+    }
+    function render(){renderer.render(scene,camera);}
+    function pose(){
+      Object.entries(built).forEach(([key,b])=>b.group.visible=key===module);
+      const b=build(module);b.group.visible=true;
+      if(selected&&!b.meshes.some(m=>m.userData.name===selected&&(!m.userData.hardware||hardware)&&(!step||m.userData.stage<=step)))selected=null;
+      b.meshes.forEach(m=>{
+        const p=m.userData, upcoming=step>0&&p.stage>step;
+        m.visible=(!p.hardware||hardware)&&!upcoming;
+        m.position.set(...p.offset.map((x,i)=>p.center[i]+x*spread));
+        const active=selected===p.name||(!selected&&step>0&&p.stage===step);
+        const base=p.hardware?'hardware':p.kind==='PRINT'?'print':'buy';
+        m.material.color.copy(active?palette.selected:palette[base]);
+        m.material.opacity=(step>0&&!active) ? .34 : 1;
+        m.material.depthWrite=m.material.opacity===1;
+      });
+      const picker=$('[data-part]');
+      picker.replaceChildren(new Option('선택하지 않음',''));
+      b.meshes.filter(m=>m.visible).forEach(m=>{const p=m.userData;picker.add(new Option(p.label+' · '+Math.round(p.center[0])+','+Math.round(p.center[1])+' mm',p.name));});
+      picker.value=selected||'';
+      state.textContent=module+' · '+steps[step];
+      $('[data-spread-value]').textContent=Math.round(spread*100)+'%';
+      if(!selected)detail.textContent=hints[step];
+      render();
+    }
+    function describeSelection(){
+      const p=build(module).meshes.find(m=>m.userData.name===selected)?.userData;
+      let method=p&&methods[p.role];
+      if(p?.role==='structure_upper_bolt')method=p.name.includes('_CSK_')?'배터리 아래 세 곳은 M3×8 접시머리 · 명목 나사 진입4.0 mm · 실제 머리 치수 확인 필요':'나머지 열다섯 곳은 M3×8 소켓머리 · 명목 나사 진입4.1 mm · 전자부품 전에 체결';
+      if(p?.role==='motor_cap_fastener')method=p.name.includes('_nut_')?'기둥 설치 전에 삽입 도구로 넣고 도구 제거 · 명목 AF5.5/두께2.4 mm':'M3×30 · 모터 금속 몸통을 누르는 출력 캡용 · 실제 조임과 미끄러짐 시험 필요';
+      if(p)detail.textContent=p.label+' — '+(method||(p.hardware?'볼트 길이·너트 종류·실재고는 체결표와 대조 필요':'현재 CAD의 고정 위치 · 실제 조립 적합성 미확정'));
+    }
+    function viewpoint(){
+      const box=new THREE.Box3();build(module).meshes.filter(m=>m.visible).forEach(m=>{m.updateMatrixWorld();box.union(new THREE.Box3().setFromObject(m));});
+      const target=box.getCenter(new THREE.Vector3()), size=box.getSize(new THREE.Vector3());
+      const radius=size.length()/2, angle=Math.min(camera.fov*Math.PI/360,Math.atan(Math.tan(camera.fov*Math.PI/360)*camera.aspect));
+      const distance=1.12*radius/Math.sin(angle);
+      const poses={iso:[-1,-1.3,.9],top:[0,.001,1],under:[0,-.001,-1],side:[0,-1,.05]};
+      camera.position.copy(target).add(new THREE.Vector3(...poses[view]).normalize().multiplyScalar(distance));
+      controls.target.copy(target);controls.update();render();
+    }
+    function resize(){const w=area.clientWidth,h=area.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();viewpoint();}
+    function save(){window.openai?.setWidgetState?.({modelContent:{module,stage:steps[step],selected_part:selected},privateContent:{spread,hardware,view}}).catch(()=>{});}
+    function restore(s){
+      if(!s)return;const a=s.modelContent||{},b=s.privateContent||{};
+      if(data.modules[a.module])module=a.module;
+      if(steps.includes(a.stage))step=steps.indexOf(a.stage);
+      if(module==='CHEST'&&step===5)step=0;
+      if(typeof b.spread==='number')spread=Math.max(0,Math.min(1,b.spread));
+      if(typeof b.hardware==='boolean')hardware=b.hardware;
+      if(['iso','top','under','side'].includes(b.view))view=b.view;
+      selected=data.modules[module].some(p=>p.name===a.selected_part)?a.selected_part:null;
+    }
+    restore(window.openai?.widgetState);
+    function sync(){
+      $$('[data-module]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.module===module)));
+      $$('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===view)));
+      $('[data-stage]').value=String(step);$('[data-spread]').value=String(Math.round(spread*100));$('[data-hardware]').checked=hardware;
+      $('[data-stage] option[value="5"]').disabled=module==='CHEST';
+    }
+    $$('[data-module]').forEach(b=>b.addEventListener('click',()=>{module=b.dataset.module;selected=null;if(module==='CHEST'&&step===5)step=0;sync();pose();viewpoint();save();}));
+    $('[data-stage]').addEventListener('change',e=>{step=+e.target.value;selected=null;pose();viewpoint();save();});
+    $('[data-spread]').addEventListener('input',e=>{spread=+e.target.value/100;pose();});
+    $('[data-spread]').addEventListener('change',()=>{viewpoint();save();});
+    $('[data-hardware]').addEventListener('change',e=>{hardware=e.target.checked;pose();save();});
+    $('[data-part]').addEventListener('change',e=>{selected=e.target.value||null;pose();describeSelection();save();});
+    $$('[data-view]').forEach(b=>b.addEventListener('click',()=>{view=b.dataset.view;sync();viewpoint();save();}));
+    controls.addEventListener('change',render);
+    const ray=new THREE.Raycaster(), pointer=new THREE.Vector2();let down=null;
+    renderer.domElement.addEventListener('pointerdown',e=>down=[e.clientX,e.clientY]);
+    renderer.domElement.addEventListener('pointerup',e=>{
+      if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>5)return;
+      const r=renderer.domElement.getBoundingClientRect();pointer.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);
+      ray.setFromCamera(pointer,camera);const hit=ray.intersectObjects(build(module).meshes.filter(m=>m.visible))[0];
+      selected=hit?hit.object.userData.name:null;pose();
+      describeSelection();
+      save();
+    });
+    new ResizeObserver(resize).observe(area);
+    new MutationObserver(()=>{recolor();pose();}).observe(document.documentElement,{attributes:true,attributeFilter:['class','style','data-theme']});
+    matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>{recolor();pose();});
+    window.addEventListener('openai:set_globals',e=>{restore(e.detail?.globals?.widgetState);sync();pose();describeSelection();viewpoint();});
+    sync();pose();describeSelection();resize();viewpoint();root.dataset.ready='true';
+  }catch(error){state.textContent='3D 표시를 불러오지 못했습니다.';detail.textContent=String(error.message||error);root.dataset.error=String(error);}
+})();
+</script>

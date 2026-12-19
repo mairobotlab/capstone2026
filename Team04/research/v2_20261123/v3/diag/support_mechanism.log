@@ -1,0 +1,3 @@
+L2 2 sets world 40 seed 1 radio 1: v2 test 4800 (time limit); with the limit ok True t 1446, limit acted 2 times
+L2 2 sets world 58 seed 0 radio 1: v2 test 4800 (time limit); with the limit ok True t 1539, limit acted 1 times
+L2 2 sets world 104 seed 0 radio 2: v2 test 4800 (time limit); with the limit ok True t 1544, limit acted 1 times

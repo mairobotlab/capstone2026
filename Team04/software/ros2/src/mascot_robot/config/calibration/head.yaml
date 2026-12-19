@@ -1,0 +1,12 @@
+# HEAD's own calibration, read by mascot_robot/launch/robot.launch.py and mascot_skills/launch/robot_mission.launch.py.
+# Nominal values until measured at bring-up (software/ros2/README.md, "Bring-up calibration"); keep one file per robot.
+gyro_scale: -0.0007              # measured 2026-12-13 (board tilt 2.1 deg)
+wheel_radius_left: 0.030         # m, as they roll on the floor: ... what:=wheels
+wheel_radius_right: 0.030
+imu_rest_deg: [-1.930, -0.928]   # measured 2026-12-13 on flat floor
+laser_yaw_deg: 90.0              # C1 triangle arrow faces East (right, -90 deg vs camera North); sllidar +180 + 90 = -90 (unused while HEAD uses head_scan_proxy)
+mount_rpy_deg: [0.0, 0.0, 0.0]   # the camera's mount against the CAD (roll, pitch, yaw): README, "Camera mount"
+camera_sensor_mode: '1296:972'   # OV5647 full-FOV 2x2 binned sensor mode
+camera_nominal_info: 'ov5647_nominal_1280x960.yaml'
+camera_focus: null              # B0176 VCM 0..1023, set at every start (robot.launch.py): ros2 run mascot_robot focus --auto --robot head
+camera_info_url: ''              # the camera's intrinsics (camera_calibration): file:///home/mascot/calibration/head_camera.yaml

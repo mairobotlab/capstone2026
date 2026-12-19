@@ -1,0 +1,14 @@
+{
+ "1,inf": "H1apart",
+ "2,1": "FIXsplit",
+ "2,2": "FIXsplit",
+ "2,3": "FIXsplit",
+ "2,inf": "FIXsplit",
+ "3,1": "FIXsplit",
+ "3,2": "FIXsplit",
+ "3,3": "FIXsplit",
+ "3,inf": "FIXsplit",
+ "1,1": "P0",
+ "1,2": "P0",
+ "1,3": "S1"
+}

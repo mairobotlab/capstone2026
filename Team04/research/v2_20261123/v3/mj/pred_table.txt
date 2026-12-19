@@ -1,0 +1,15 @@
+| MASCOT | 1 | B1 H1split - H1none | -21 | 1478 | none (|d| < 10 %) | 4 < 0, 2 > 0 of 6 |
+| MASCOT | 1 | B2 L - named | +62 | 1439 | none (|d| < 10 %) | 2 < 0, 4 > 0 of 6 |
+| MASCOT | 1 | B3 H1apart(named) - H1split | -59 | 1438 | none (|d| < 10 %) | 4 < 0, 2 > 0 of 6 |
+| MASCOT | 2 | B1 H1split - H1none | -131 | 1435 | none (|d| < 10 %) | 5 < 0, 1 > 0 of 6 |
+| MASCOT | 2 | B2 L - named | +82 | 1321 | none (|d| < 10 %) | 2 < 0, 3 > 0 of 6 |
+| MASCOT | 3 | B1 H1split - H1none | -15 | 1721 | none (|d| < 10 %) | 2 < 0, 4 > 0 of 6 |
+| MASCOT | 3 | B2 L - named | +52 | 1553 | none (|d| < 10 %) | 3 < 0, 3 > 0 of 6 |
+MASCOT failures in the predictions: none
+| s-bot | 1 | B1 H1split - H1none | -376 | 1896 | first arm faster | 5 < 0, 1 > 0 of 6 |
+| s-bot | 1 | B2 L - named | +115 | 1679 | none (|d| < 10 %) | 3 < 0, 3 > 0 of 6 |
+| s-bot | 1 | B3 H1apart(named) - H1split | -86 | 1665 | none (|d| < 10 %) | 4 < 0, 2 > 0 of 6 |
+| s-bot | 2 | B1 H1split - H1none | -551 | 2438 | first arm faster | 6 < 0, 0 > 0 of 6 |
+| s-bot | 2 | B2 L - named | +695 | 2111 | second arm faster | 1 < 0, 5 > 0 of 6 |
+| s-bot | 2 | B3 H1apart(named) - H1split | -400 | 1963 | first arm faster | 4 < 0, 2 > 0 of 6 |
+s-bot failures in the predictions: none

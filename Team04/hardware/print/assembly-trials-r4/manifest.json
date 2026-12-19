@@ -1,0 +1,602 @@
+{
+ "generator_sha256": "cb38fd767bdd5ef2f2b1988a3514ef1a58afb5d822348285eb356609407ca9df",
+ "r4_verification_sha256": "48bd4a8016adb22fa32933248b25542fc0ec57dc87c2b048913c3eee4318cedc",
+ "pieces": [
+  {
+   "piece": "01_motor_seat",
+   "from": "R4 HEAD_lower_L",
+   "crop_mm": [
+    55,
+    98,
+    40,
+    96.5,
+    7.9,
+    40
+   ],
+   "print_rotation": [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "test_only_material": false
+  },
+  {
+   "piece": "02-1_motor_cap_squeeze_0.2",
+   "dimples": 1,
+   "squeeze_mm": 0.2,
+   "layer_aligned_at_0p2": true
+  },
+  {
+   "piece": "02-2_motor_cap_squeeze_0.4",
+   "dimples": 2,
+   "squeeze_mm": 0.4,
+   "layer_aligned_at_0p2": true
+  },
+  {
+   "piece": "02-3_motor_cap_squeeze_0.6",
+   "dimples": 3,
+   "squeeze_mm": 0.6,
+   "layer_aligned_at_0p2": true
+  },
+  {
+   "piece": "03_wheel_press_gauge",
+   "thickness_mm": 2.0
+  },
+  {
+   "piece": "04_horn_washers_x10",
+   "od_id_t_mm": [
+    5.8,
+    3.4,
+    1.0
+   ],
+   "part_of_the_set": true
+  },
+  {
+   "piece": "13_axle_tubes_x6",
+   "od_mm": [
+    5.0,
+    5.0,
+    5.2,
+    5.2,
+    5.3,
+    5.3
+   ],
+   "id_l_mm": [
+    3.4,
+    5.8
+   ],
+   "grooves": "1 = OD 5.0, 2 = 5.2, 3 = 5.3"
+  },
+  {
+   "piece": "05_column_plate_seat",
+   "from": "R4 HEAD_lower_L",
+   "crop_mm": [
+    82,
+    102,
+    43,
+    63,
+    9.9,
+    16
+   ],
+   "print_rotation": [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "test_only_material": false
+  },
+  {
+   "piece": "06_column_roof_recess",
+   "from": "R4 HEAD_upper_base",
+   "crop_mm": [
+    84,
+    100,
+    45,
+    61,
+    63.9,
+    71
+   ],
+   "print_rotation": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "test_only_material": false
+  },
+  {
+   "piece": "07_column_roof_servo_side",
+   "from": "R4 HEAD_upper_base",
+   "crop_mm": [
+    104,
+    120,
+    -61,
+    -45,
+    63.9,
+    86
+   ],
+   "print_rotation": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "test_only_material": false
+  },
+  {
+   "piece": "08_column_roof_battery",
+   "from": "R4 HEAD_upper_base",
+   "crop_mm": [
+    0,
+    13,
+    -82,
+    -66,
+    63.9,
+    74.1
+   ],
+   "print_rotation": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "test_only_material": false
+  },
+  {
+   "piece": "14_nut_keepers_x5",
+   "ring_mm": [
+    24.0,
+    8.6,
+    2.0
+   ],
+   "hex_af_mm": 5.7,
+   "pin_mm": [
+    4.6,
+    2.0
+   ],
+   "part_of_the_set": true
+  },
+  {
+   "piece": "09_hook_servo_seats_and_ears",
+   "from": "R4 HEAD_upper_base",
+   "crop_mm": [
+    105.6,
+    148.0,
+    -65.2,
+    -22.5,
+    63.9,
+    93.0
+   ],
+   "print_rotation": [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "test_only_material": false
+  },
+  {
+   "piece": "10_gate_servo_seats",
+   "from": "R4 HEAD_lower_L",
+   "crop_mm": [
+    10.4,
+    51.9,
+    72.2,
+    82.2,
+    41.0,
+    51.6
+   ],
+   "print_rotation": [
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "test_only_material": true
+  },
+  {
+   "piece": "11_hook_HEAD",
+   "from": "R4 HEAD_direct_hook (full part)"
+  },
+  {
+   "piece": "12_tolerance_ladder",
+   "rows": {
+    "A": {
+     "what": "M3 bolt hole, vertical in print (caps, roof)",
+     "steps_mm": [
+      3.2,
+      3.3,
+      3.4,
+      3.5
+     ],
+     "cad_now_mm": 3.3
+    },
+    "B": {
+     "what": "M3 nut pocket AF, vertical (cap top recess, roof column recesses)",
+     "steps_mm": [
+      5.6,
+      5.7,
+      5.8,
+      5.9,
+      6.0
+     ],
+     "cad_now_mm": 5.8
+    },
+    "C": {
+     "what": "M2.5 bolt hole, vertical (roof: Pi, MDD3A, C1 plate)",
+     "steps_mm": [
+      2.6,
+      2.7,
+      2.8,
+      2.9,
+      3.0
+     ],
+     "cad_now_mm": 2.8
+    },
+    "D": {
+     "what": "M2.5 nut pocket AF, opening on the bed face like the roof underside, press fit",
+     "steps_mm": [
+      5.0,
+      5.1,
+      5.2,
+      5.3,
+      5.4
+     ],
+     "cad_now_mm": 5.2
+    },
+    "E": {
+     "what": "peg into the A076 wheel holes, vertical (hook spigots)",
+     "steps_mm": [
+      4.6,
+      4.7,
+      4.8,
+      4.9
+     ],
+     "cad_now_mm": 4.8
+    },
+    "P": {
+     "what": "LEGO peg hole, vertical (roof hook-servo seats), 8.2 deep",
+     "steps_mm": [
+      4.8,
+      4.9,
+      5.0,
+      5.1
+     ],
+     "cad_now_mm": 4.9
+    },
+    "F": {
+     "what": "M3 bolt hole, horizontal (lower plates print on their side)",
+     "steps_mm": [
+      3.2,
+      3.3,
+      3.4,
+      3.5
+     ],
+     "cad_now_mm": 3.3
+    },
+    "Q": {
+     "what": "LEGO peg hole, horizontal (gate-servo seats in the lower plates)",
+     "steps_mm": [
+      4.9,
+      5.0,
+      5.1,
+      5.2
+     ],
+     "cad_now_mm": 5.0
+    },
+    "H": {
+     "what": "M3 nut pocket AF, horizontal, corner up (hook-axle ear, gate hinge)",
+     "steps_mm": [
+      5.6,
+      5.7,
+      5.8,
+      5.9,
+      6.0
+     ],
+     "cad_now_mm": 5.8
+    },
+    "G": {
+     "what": "N20 can cradle: side play each side of the flats",
+     "steps_mm": [
+      0.1,
+      0.2,
+      0.3
+     ],
+     "cad_now_mm": 0.2
+    }
+   }
+  }
+ ],
+ "plate_xy_mm": {
+  "12_tolerance_ladder": [
+   10.0,
+   10.0
+  ],
+  "01_motor_seat": [
+   102.0,
+   10.0
+  ],
+  "09_hook_servo_seats_and_ears": [
+   142.0999984741211,
+   10.0
+  ],
+  "10_gate_servo_seats": [
+   192.5,
+   10.0
+  ],
+  "11_hook_HEAD": [
+   10.0,
+   98.0
+  ],
+  "14_nut_keepers_x5": [
+   39.3885440826416,
+   98.0
+  ],
+  "05_column_plate_seat": [
+   175.3835601983592,
+   98.0
+  ],
+  "06_column_roof_recess": [
+   187.48356010299176,
+   98.0
+  ],
+  "07_column_roof_servo_side": [
+   10.0,
+   143.99617051659152
+  ],
+  "08_column_roof_battery": [
+   34.0,
+   143.99617051659152
+  ],
+  "03_wheel_press_gauge": [
+   55.0,
+   143.99617051659152
+  ],
+  "02-1_motor_cap_squeeze_0.2": [
+   87.0,
+   143.99617051659152
+  ],
+  "02-2_motor_cap_squeeze_0.4": [
+   128.0,
+   143.99617051659152
+  ],
+  "02-3_motor_cap_squeeze_0.6": [
+   169.0,
+   143.99617051659152
+  ],
+  "04_horn_washers_x10": [
+   10.0,
+   167.99617051659152
+  ],
+  "13_axle_tubes_x6": [
+   95.80000305175781,
+   167.99617051659152
+  ]
+ },
+ "files": [
+  {
+   "file": "01_motor_seat.stl",
+   "sha256": "31028bfa3c88e35e9ceaa32ca019eebc4c552f979bd6fdda06d17a819c71d3ce",
+   "extents_mm": [
+    32.1,
+    43.0,
+    56.5
+   ]
+  },
+  {
+   "file": "02-1_motor_cap_squeeze_0.2.stl",
+   "sha256": "195dbe492ab9f3df729ad5f993b4fd3b04994c3c3ebeeaf07f9147428e4f2800",
+   "extents_mm": [
+    33.0,
+    10.5,
+    8.8
+   ]
+  },
+  {
+   "file": "02-2_motor_cap_squeeze_0.4.stl",
+   "sha256": "e9630a9c015eb4bc54ea958445457a27df1334efd4d78d74afff6d5b5b5abfbf",
+   "extents_mm": [
+    33.0,
+    10.5,
+    8.6
+   ]
+  },
+  {
+   "file": "02-3_motor_cap_squeeze_0.6.stl",
+   "sha256": "4d28c4b88520b02b9fb95168fb5e3d91753a446702c5875e9c5ee8297db2c8f4",
+   "extents_mm": [
+    33.0,
+    10.5,
+    8.4
+   ]
+  },
+  {
+   "file": "03_wheel_press_gauge.stl",
+   "sha256": "809c5ca81ef230eb041fc7f0a075f509a13bfa8beeedf10f5127e2ba180fac43",
+   "extents_mm": [
+    24.0,
+    12.0,
+    2.0
+   ]
+  },
+  {
+   "file": "04_horn_washers_x10.stl",
+   "sha256": "1257081aafbdcb0e61fa5be39aecdf0a334ba5236134a42dae5822adcf4cc795",
+   "extents_mm": [
+    77.8,
+    5.8,
+    1.0
+   ]
+  },
+  {
+   "file": "05_column_plate_seat.stl",
+   "sha256": "62f9bc676f015007c4a20ef81af8cd318829f4cc12b353ca6f7df34567a1a6fb",
+   "extents_mm": [
+    4.1,
+    20.0,
+    20.0
+   ]
+  },
+  {
+   "file": "06_column_roof_recess.stl",
+   "sha256": "98ae3e89cbbff102299c3a17038b689eb8d6fc2481b8410cfc3ceb88a2281099",
+   "extents_mm": [
+    16.0,
+    16.0,
+    4.0
+   ]
+  },
+  {
+   "file": "07_column_roof_servo_side.stl",
+   "sha256": "84b582aa0498b64bc33789dce706cd446d6d89b409c6aa84c1b1eac1aed0a9b5",
+   "extents_mm": [
+    16.0,
+    16.0,
+    15.52
+   ]
+  },
+  {
+   "file": "08_column_roof_battery.stl",
+   "sha256": "e3cb8d9d3a2b130394fe1d062265910cab3358adc074d9a12da5cd88b35f3572",
+   "extents_mm": [
+    13.0,
+    16.0,
+    10.1
+   ]
+  },
+  {
+   "file": "09_hook_servo_seats_and_ears.stl",
+   "sha256": "0f692d1cbbf690448c2164f5c047aa172b0cabd87041f1cdd8e2afb2f02f0f44",
+   "extents_mm": [
+    42.4,
+    42.7,
+    28.3
+   ]
+  },
+  {
+   "file": "10_gate_servo_seats.stl",
+   "sha256": "92d4a3624924c879f4ba2351105d114d0a94fb6e96cce099fb6f61cf7f61330e",
+   "extents_mm": [
+    10.6,
+    41.0,
+    9.0
+   ]
+  },
+  {
+   "file": "11_hook_HEAD.stl",
+   "sha256": "45456535e488a9106aa92d9323c67522fedb249330889353115d62842ed802fd",
+   "extents_mm": [
+    21.39,
+    38.0,
+    11.8
+   ]
+  },
+  {
+   "file": "12_tolerance_ladder.stl",
+   "sha256": "334d415c9a621735abbf87f907e2d2cd7713e035a667eac03d48bfecc0c7359e",
+   "extents_mm": [
+    84.0,
+    80.0,
+    24.0
+   ]
+  },
+  {
+   "file": "13_axle_tubes_x6.stl",
+   "sha256": "6e5ad77439fb6ab29157ccd9e4f4559ee714b45552024943e4443415982f6782",
+   "extents_mm": [
+    50.15,
+    5.3,
+    5.8
+   ]
+  },
+  {
+   "file": "14_nut_keepers_x5.stl",
+   "sha256": "54f8b688c373a78f686e34f8b2a9567e763bddd6ea990845980d1c4f4beceef7",
+   "extents_mm": [
+    128.0,
+    24.0,
+    4.0
+   ]
+  }
+ ],
+ "physical_fit_pass": false
+}

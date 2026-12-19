@@ -1,0 +1,1634 @@
+{
+  "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+  "checks": 170,
+  "failures": 0,
+  "rows": [
+    {
+      "operation": "vertical5mm_bit",
+      "module": "HEAD",
+      "fastener": "HEAD_driver_M2p5x12_56.712_-98.59",
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "HEAD",
+      "fastener": "HEAD_driver_M2p5x12_56.712_-55.41",
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "HEAD",
+      "fastener": "HEAD_driver_M2p5x12_93.288_-98.59",
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "HEAD",
+      "fastener": "HEAD_driver_M2p5x12_93.288_-55.41",
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "HEAD",
+      "fastener": "HEAD_Pi_top_M2p5x12_116.5_92.5",
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        16,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        12,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        8,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        4,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "HEAD",
+      "fastener": "HEAD_Pi_top_M2p5x12_116.5_43.5",
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        -9.5,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        -6,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        -3,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        0,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        0,
+        -1
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "HEAD",
+      "fastener": "HEAD_Pi_top_M2p5x12_58.5_92.5",
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        16,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        12,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        8,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        4,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "HEAD",
+      "fastener": "HEAD_Pi_top_M2p5x12_58.5_43.5",
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        -9.5,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        -6,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        -3,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        0,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        0,
+        -1
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "HEAD",
+      "nut": "HEAD_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "lidar_top_plate_top_bit",
+      "module": "HEAD",
+      "fastener": "HEAD_top_M2p5x12_117_-8",
+      "hits": []
+    },
+    {
+      "operation": "lidar_top_plate_top_bit",
+      "module": "HEAD",
+      "fastener": "HEAD_top_M2p5x12_117_8",
+      "hits": []
+    },
+    {
+      "operation": "lidar_top_plate_top_bit",
+      "module": "HEAD",
+      "fastener": "HEAD_top_M2p5x12_55_-8",
+      "hits": []
+    },
+    {
+      "operation": "lidar_top_plate_top_bit",
+      "module": "HEAD",
+      "fastener": "HEAD_top_M2p5x12_55_8",
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_screw_hex_key_outside",
+      "module": "HEAD",
+      "fastener": "HEAD_gate_joint_M3x8_csk_35.5_44",
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_35.5_44",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_35.5_44",
+      "offset": [
+        2,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_35.5_44",
+      "offset": [
+        5,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_35.5_44",
+      "offset": [
+        10,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_35.5_44",
+      "offset": [
+        20,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_35.5_44",
+      "offset": [
+        30,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_screw_hex_key_outside",
+      "module": "HEAD",
+      "fastener": "HEAD_gate_joint_M3x8_csk_35.5_52",
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_35.5_52",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_35.5_52",
+      "offset": [
+        2,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_35.5_52",
+      "offset": [
+        5,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_35.5_52",
+      "offset": [
+        10,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_35.5_52",
+      "offset": [
+        20,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_35.5_52",
+      "offset": [
+        30,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_screw_hex_key_outside",
+      "module": "HEAD",
+      "fastener": "HEAD_gate_joint_M3x8_csk_-35.5_44",
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_-35.5_44",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_-35.5_44",
+      "offset": [
+        2,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_-35.5_44",
+      "offset": [
+        5,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_-35.5_44",
+      "offset": [
+        10,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_-35.5_44",
+      "offset": [
+        20,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_-35.5_44",
+      "offset": [
+        30,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_screw_hex_key_outside",
+      "module": "HEAD",
+      "fastener": "HEAD_gate_joint_M3x8_csk_-35.5_52",
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_-35.5_52",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_-35.5_52",
+      "offset": [
+        2,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_-35.5_52",
+      "offset": [
+        5,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_-35.5_52",
+      "offset": [
+        10,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_-35.5_52",
+      "offset": [
+        20,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "HEAD",
+      "nut": "HEAD_gate_joint_nut_-35.5_52",
+      "offset": [
+        30,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "motor_cap_bit_after_Pi_or_battery_removed",
+      "module": "HEAD",
+      "xy": [
+        63,
+        -90.5
+      ],
+      "hits": []
+    },
+    {
+      "operation": "motor_cap_bit_after_Pi_or_battery_removed",
+      "module": "HEAD",
+      "xy": [
+        87,
+        -90.5
+      ],
+      "hits": []
+    },
+    {
+      "operation": "motor_cap_bit_after_Pi_or_battery_removed",
+      "module": "HEAD",
+      "xy": [
+        63,
+        90.5
+      ],
+      "hits": []
+    },
+    {
+      "operation": "motor_cap_bit_after_Pi_or_battery_removed",
+      "module": "HEAD",
+      "xy": [
+        87,
+        90.5
+      ],
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "CHEST",
+      "fastener": "CHEST_driver_M2p5x12_56.712_-98.59",
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "CHEST",
+      "fastener": "CHEST_driver_M2p5x12_56.712_-55.41",
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "CHEST",
+      "fastener": "CHEST_driver_M2p5x12_93.288_-98.59",
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "CHEST",
+      "fastener": "CHEST_driver_M2p5x12_93.288_-55.41",
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "CHEST",
+      "fastener": "CHEST_Pi_top_M2p5x12_116.5_92.5",
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        16,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        12,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        8,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        4,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "CHEST",
+      "fastener": "CHEST_Pi_top_M2p5x12_116.5_43.5",
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        -9.5,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        -6,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        -3,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        0,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        0,
+        -1
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "CHEST",
+      "fastener": "CHEST_Pi_top_M2p5x12_58.5_92.5",
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        16,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        12,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        8,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        4,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "CHEST",
+      "fastener": "CHEST_Pi_top_M2p5x12_58.5_43.5",
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        -9.5,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        -6,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        -3,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        0,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        0,
+        -1
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "CHEST",
+      "nut": "CHEST_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "lidar_top_plate_top_bit",
+      "module": "CHEST",
+      "fastener": "CHEST_top_M2p5x12_117_-8",
+      "hits": []
+    },
+    {
+      "operation": "lidar_top_plate_top_bit",
+      "module": "CHEST",
+      "fastener": "CHEST_top_M2p5x12_117_8",
+      "hits": []
+    },
+    {
+      "operation": "lidar_top_plate_top_bit",
+      "module": "CHEST",
+      "fastener": "CHEST_top_M2p5x12_55_-8",
+      "hits": []
+    },
+    {
+      "operation": "lidar_top_plate_top_bit",
+      "module": "CHEST",
+      "fastener": "CHEST_top_M2p5x12_55_8",
+      "hits": []
+    },
+    {
+      "operation": "motor_cap_bit_after_Pi_or_battery_removed",
+      "module": "CHEST",
+      "xy": [
+        213,
+        -90.5
+      ],
+      "hits": []
+    },
+    {
+      "operation": "motor_cap_bit_after_Pi_or_battery_removed",
+      "module": "CHEST",
+      "xy": [
+        237,
+        -90.5
+      ],
+      "hits": []
+    },
+    {
+      "operation": "motor_cap_bit_after_Pi_or_battery_removed",
+      "module": "CHEST",
+      "xy": [
+        213,
+        90.5
+      ],
+      "hits": []
+    },
+    {
+      "operation": "motor_cap_bit_after_Pi_or_battery_removed",
+      "module": "CHEST",
+      "xy": [
+        237,
+        90.5
+      ],
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_driver_M2p5x12_56.712_-98.59",
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_driver_M2p5x12_56.712_-55.41",
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_driver_M2p5x12_93.288_-98.59",
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_driver_M2p5x12_93.288_-55.41",
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_Pi_top_M2p5x12_116.5_92.5",
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        16,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        12,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        8,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        4,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_116.5_92.5",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_Pi_top_M2p5x12_116.5_43.5",
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        -9.5,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        -6,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        -3,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        0,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        0,
+        -1
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_116.5_43.5",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_Pi_top_M2p5x12_58.5_92.5",
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        16,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        12,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        8,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        4,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_58.5_92.5",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "vertical5mm_bit",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_Pi_top_M2p5x12_58.5_43.5",
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        -9.5,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        -6,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        -3,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        0,
+        -2.6
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        0,
+        -1
+      ],
+      "hits": []
+    },
+    {
+      "operation": "Pi_nut_side_then_lift",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_Pi_side_nut_58.5_43.5",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "lidar_top_plate_top_bit",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_top_M2p5x12_117_-8",
+      "hits": []
+    },
+    {
+      "operation": "lidar_top_plate_top_bit",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_top_M2p5x12_117_8",
+      "hits": []
+    },
+    {
+      "operation": "lidar_top_plate_top_bit",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_top_M2p5x12_55_-8",
+      "hits": []
+    },
+    {
+      "operation": "lidar_top_plate_top_bit",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_top_M2p5x12_55_8",
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_screw_hex_key_outside",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_gate_joint_M3x8_csk_35.5_44",
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_35.5_44",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_35.5_44",
+      "offset": [
+        -2,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_35.5_44",
+      "offset": [
+        -5,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_35.5_44",
+      "offset": [
+        -10,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_35.5_44",
+      "offset": [
+        -20,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_35.5_44",
+      "offset": [
+        -30,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_screw_hex_key_outside",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_gate_joint_M3x8_csk_35.5_52",
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_35.5_52",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_35.5_52",
+      "offset": [
+        -2,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_35.5_52",
+      "offset": [
+        -5,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_35.5_52",
+      "offset": [
+        -10,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_35.5_52",
+      "offset": [
+        -20,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_35.5_52",
+      "offset": [
+        -30,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_screw_hex_key_outside",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_gate_joint_M3x8_csk_-35.5_44",
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_-35.5_44",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_-35.5_44",
+      "offset": [
+        -2,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_-35.5_44",
+      "offset": [
+        -5,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_-35.5_44",
+      "offset": [
+        -10,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_-35.5_44",
+      "offset": [
+        -20,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_-35.5_44",
+      "offset": [
+        -30,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_screw_hex_key_outside",
+      "module": "ABDOMEN",
+      "fastener": "ABDOMEN_gate_joint_M3x8_csk_-35.5_52",
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_-35.5_52",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_-35.5_52",
+      "offset": [
+        -2,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_-35.5_52",
+      "offset": [
+        -5,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_-35.5_52",
+      "offset": [
+        -10,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_-35.5_52",
+      "offset": [
+        -20,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "gate_joint_nut_into_pocket_from_passage",
+      "module": "ABDOMEN",
+      "nut": "ABDOMEN_gate_joint_nut_-35.5_52",
+      "offset": [
+        -30,
+        0,
+        0
+      ],
+      "hits": []
+    },
+    {
+      "operation": "motor_cap_bit_after_Pi_or_battery_removed",
+      "module": "ABDOMEN",
+      "xy": [
+        363,
+        -90.5
+      ],
+      "hits": []
+    },
+    {
+      "operation": "motor_cap_bit_after_Pi_or_battery_removed",
+      "module": "ABDOMEN",
+      "xy": [
+        387,
+        -90.5
+      ],
+      "hits": []
+    },
+    {
+      "operation": "motor_cap_bit_after_Pi_or_battery_removed",
+      "module": "ABDOMEN",
+      "xy": [
+        363,
+        90.5
+      ],
+      "hits": []
+    },
+    {
+      "operation": "motor_cap_bit_after_Pi_or_battery_removed",
+      "module": "ABDOMEN",
+      "xy": [
+        387,
+        90.5
+      ],
+      "hits": []
+    }
+  ],
+  "scope": "Nominal straight bit/slot probes. Module detached. Does not qualify driver handle/hand ergonomics or supplier-unbound horn screws."
+}

@@ -1,0 +1,23 @@
+# Dock the follower behind the leader and latch the leader's hook. Checked by the follower's camera and the hook's
+# potentiometer together: the hook is opened fully and closed again while the follower pushes in, then the follower
+# pulls back hard; latched when the camera read it pushed fully in, the leader's tag did not draw away, and the hook's
+# angle is closed beyond doubt (the top of its interval within hook_closed_max_deg).
+string leader        # head | chest
+string follower      # chest | abdomen
+string[] leader_train    # robots docked to the leader: they hold still with it (e.g. [head] when chest leads)
+string[] follower_train  # robots docked behind the follower: they drive with it (e.g. [abdomen] when chest follows)
+---
+bool latched
+uint8 code                # SkillCode
+string outcome       # latched, or why not (no tag, gave up after N tries, ...)
+int32 attempts
+float32 pull_draw_away_mm
+float32 seat_gap_mm       # the gap the camera read while pushing in, the hook closed (a claw on the catch sleeve: 3-7 mm)
+float32 seat_offset_mm    # the leader across, the same frames
+float32 seat_yaw_deg      # the leader's yaw, the same frames
+float32 hook_deg          # the leader's hook after the pull test, from its potentiometer: the mean of 1 s (open +)
+float32 hook_deg_high     # the top of its 99.9 % interval, the calibration's bound added (latched: <= hook_closed_max_deg)
+---
+string phase         # approach | push | close | reseat | pull_test | back_off
+float32 gap_mm
+float32 offset_mm

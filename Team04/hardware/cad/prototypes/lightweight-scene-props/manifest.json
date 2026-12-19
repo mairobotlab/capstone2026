@@ -1,0 +1,958 @@
+{
+  "units": "mm",
+  "source_sha256": {
+    "hardware/cad/source/build_lightweight_scene_props.py": "34c9ca9175ff886f94afedf300083d51f16e91e59b28eeb8a95e1cd747655650",
+    "hardware/cad/source/cadlib.py": "c2f7ca3f78e049b4b476e7d1b9c07c217901a920d01ab5cb84fd0abb59c1f66f",
+    "software/simulation/source/mascot_sim.py": "7778d25a7a36b7a54070227e4973db59b50f6cc294d5f71362dc7aaa93739ab9",
+    "software/simulation/docs/Box-Spec-KO.md": "d0788deed2a72091e03c9e3da31871c579918fff23d96b22db8f2bba8a8de258"
+  },
+  "manufacturing_release": false,
+  "physical_fit_pass": false,
+  "print_support_qualification": false,
+  "props": [
+    {
+      "name": "cargo_tier1",
+      "tier": 1,
+      "outer_dimensions_mm": [
+        50,
+        50,
+        110.0
+      ],
+      "color": "red",
+      "assembled_step": "step/cargo_tier1_assembly.step",
+      "assembled_brep": "brep/cargo_tier1_assembled.brep",
+      "parts": [
+        {
+          "name": "male",
+          "stl": "stl/cargo_tier1_male_open_up.stl",
+          "brep": "brep/cargo_tier1_male.brep",
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            65.0
+          ],
+          "assembly_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "print_orientation": "Closed end on bed atZ0; open end up; no rotation required",
+          "cad_volume_mm3": 18461.4826666667,
+          "mesh_check": {
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_material_components": 1,
+            "triangles": 124,
+            "relative_volume_error": 2.712469948575857e-07,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              50.0,
+              50.0,
+              65.0
+            ],
+            "volume_mm3": 18461.487674288393
+          }
+        },
+        {
+          "name": "female",
+          "stl": "stl/cargo_tier1_female_open_up.stl",
+          "brep": "brep/cargo_tier1_female.brep",
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            55.0
+          ],
+          "assembly_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0,
+              50.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0,
+              110.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "print_orientation": "Closed end on bed atZ0; open end up; no rotation required",
+          "cad_volume_mm3": 15602.112000000045,
+          "mesh_check": {
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_material_components": 1,
+            "triangles": 28,
+            "relative_volume_error": 2.730307986441943e-07,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              50.0,
+              50.0,
+              55.0
+            ],
+            "volume_mm3": 15602.116259857145
+          }
+        }
+      ],
+      "joint_z_mm": [
+        55.0
+      ],
+      "wall_thickness_mm": 1.2,
+      "male_floor_thickness_mm": 1.2,
+      "female_floor_thickness_mm": 1.2,
+      "lap_length_mm": 10.0,
+      "lap_wall_thickness_mm": 1.2,
+      "guide_clearance_per_side_mm": 0.2,
+      "tape_gap_mm": 1.0,
+      "lap_tape_cut_sizes_mm": [
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ]
+      ],
+      "base_tape_recesses_bounds_mm": [],
+      "base_tape_cut_sizes_mm": [],
+      "assembled_material_solids": 1,
+      "assembled_boundary_shells": 2,
+      "cup_common_volume_mm3": 0.0,
+      "tape_pad_common_volumes_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closed_internal_cavity": true,
+      "cad_polymer_volume_mm3": 34063.59466666679,
+      "solid_cuboid_volume_mm3": 275000.0,
+      "polymer_fraction_of_solid_cuboid": 0.1238676169696974,
+      "measured_mass_g": null,
+      "density_based_mass_estimate_g": null,
+      "step_roundtrip_valid": true,
+      "manufacturing_release": false,
+      "physical_fit_pass": false
+    },
+    {
+      "name": "cargo_tier2",
+      "tier": 2,
+      "outer_dimensions_mm": [
+        50,
+        50,
+        215.0
+      ],
+      "color": "yellow",
+      "assembled_step": "step/cargo_tier2_assembly.step",
+      "assembled_brep": "brep/cargo_tier2_assembled.brep",
+      "parts": [
+        {
+          "name": "male",
+          "stl": "stl/cargo_tier2_male_open_up.stl",
+          "brep": "brep/cargo_tier2_male.brep",
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            117.5
+          ],
+          "assembly_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "print_orientation": "Closed end on bed atZ0; open end up; no rotation required",
+          "cad_volume_mm3": 30759.08266666669,
+          "mesh_check": {
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_material_components": 1,
+            "triangles": 124,
+            "relative_volume_error": 2.6934429449266026e-07,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              50.0,
+              50.0,
+              117.5
+            ],
+            "volume_mm3": 30759.09095145011
+          }
+        },
+        {
+          "name": "female",
+          "stl": "stl/cargo_tier2_female_open_up.stl",
+          "brep": "brep/cargo_tier2_female.brep",
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            107.5
+          ],
+          "assembly_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0,
+              50.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0,
+              215.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "print_orientation": "Closed end on bed atZ0; open end up; no rotation required",
+          "cad_volume_mm3": 27899.71200000008,
+          "mesh_check": {
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_material_components": 1,
+            "triangles": 28,
+            "relative_volume_error": 2.979009816974038e-07,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              50.0,
+              50.0,
+              107.5
+            ],
+            "volume_mm3": 27899.720311351673
+          }
+        }
+      ],
+      "joint_z_mm": [
+        107.5
+      ],
+      "wall_thickness_mm": 1.2,
+      "male_floor_thickness_mm": 1.2,
+      "female_floor_thickness_mm": 1.2,
+      "lap_length_mm": 10.0,
+      "lap_wall_thickness_mm": 1.2,
+      "guide_clearance_per_side_mm": 0.2,
+      "tape_gap_mm": 1.0,
+      "lap_tape_cut_sizes_mm": [
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ]
+      ],
+      "base_tape_recesses_bounds_mm": [],
+      "base_tape_cut_sizes_mm": [],
+      "assembled_material_solids": 1,
+      "assembled_boundary_shells": 2,
+      "cup_common_volume_mm3": 0.0,
+      "tape_pad_common_volumes_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closed_internal_cavity": true,
+      "cad_polymer_volume_mm3": 58658.79466666623,
+      "solid_cuboid_volume_mm3": 537500.0,
+      "polymer_fraction_of_solid_cuboid": 0.10913264124030927,
+      "measured_mass_g": null,
+      "density_based_mass_estimate_g": null,
+      "step_roundtrip_valid": true,
+      "manufacturing_release": false,
+      "physical_fit_pass": false
+    },
+    {
+      "name": "cargo_tier3",
+      "tier": 3,
+      "outer_dimensions_mm": [
+        50,
+        50,
+        320.0
+      ],
+      "color": "blue",
+      "assembled_step": "step/cargo_tier3_assembly.step",
+      "assembled_brep": "brep/cargo_tier3_assembled.brep",
+      "parts": [
+        {
+          "name": "bottom",
+          "stl": "stl/cargo_tier3_bottom_open_up.stl",
+          "brep": "brep/cargo_tier3_bottom.brep",
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            120.0
+          ],
+          "assembly_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "print_orientation": "Closed end on bed atZ0; open end up; no rotation required",
+          "cad_volume_mm3": 31344.682666666664,
+          "mesh_check": {
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_material_components": 1,
+            "triangles": 124,
+            "relative_volume_error": 2.704673017317115e-07,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              50.0,
+              50.0,
+              120.0
+            ],
+            "volume_mm3": 31344.69114437841
+          }
+        },
+        {
+          "name": "middle",
+          "stl": "stl/cargo_tier3_middle_open_up.stl",
+          "brep": "brep/cargo_tier3_middle.brep",
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            110.0
+          ],
+          "assembly_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              110.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "print_orientation": "Plain socket end on bed at Z0; collar up; open at both ends",
+          "cad_volume_mm3": 26283.3706666667,
+          "mesh_check": {
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_material_components": 1,
+            "triangles": 128,
+            "relative_volume_error": 2.926019024541415e-07,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              50.0,
+              50.0,
+              110.0
+            ],
+            "volume_mm3": 26283.37835723096
+          }
+        },
+        {
+          "name": "top",
+          "stl": "stl/cargo_tier3_top_open_up.stl",
+          "brep": "brep/cargo_tier3_top.brep",
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            110.0
+          ],
+          "assembly_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0,
+              50.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0,
+              320.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "print_orientation": "Closed end on bed atZ0; open end up; no rotation required",
+          "cad_volume_mm3": 28485.31200000004,
+          "mesh_check": {
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_material_components": 1,
+            "triangles": 28,
+            "relative_volume_error": 2.9854965043381114e-07,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              50.0,
+              50.0,
+              110.0
+            ],
+            "volume_mm3": 28485.320504279982
+          }
+        }
+      ],
+      "joint_z_mm": [
+        110.0,
+        210.0
+      ],
+      "wall_thickness_mm": 1.2,
+      "male_floor_thickness_mm": 1.2,
+      "female_floor_thickness_mm": 1.2,
+      "lap_length_mm": 10.0,
+      "lap_wall_thickness_mm": 1.2,
+      "guide_clearance_per_side_mm": 0.2,
+      "tape_gap_mm": 1.0,
+      "lap_tape_cut_sizes_mm": [
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ]
+      ],
+      "base_tape_recesses_bounds_mm": [],
+      "base_tape_cut_sizes_mm": [],
+      "assembled_material_solids": 1,
+      "assembled_boundary_shells": 2,
+      "cup_common_volume_mm3": 0.0,
+      "tape_pad_common_volumes_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closed_internal_cavity": true,
+      "cad_polymer_volume_mm3": 86113.36533333293,
+      "solid_cuboid_volume_mm3": 800000.0,
+      "polymer_fraction_of_solid_cuboid": 0.10764170666666616,
+      "measured_mass_g": null,
+      "density_based_mass_estimate_g": null,
+      "step_roundtrip_valid": true,
+      "manufacturing_release": false,
+      "physical_fit_pass": false
+    },
+    {
+      "name": "landmark",
+      "tier": null,
+      "outer_dimensions_mm": [
+        50,
+        50,
+        150.0
+      ],
+      "color": "green",
+      "assembled_step": "step/landmark_assembly.step",
+      "assembled_brep": "brep/landmark_assembled.brep",
+      "parts": [
+        {
+          "name": "male",
+          "stl": "stl/landmark_male_open_up.stl",
+          "brep": "brep/landmark_male.brep",
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            85.0
+          ],
+          "assembly_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "print_orientation": "Closed end on bed atZ0; open end up; no rotation required",
+          "cad_volume_mm3": 25289.194666666743,
+          "mesh_check": {
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_material_components": 1,
+            "triangles": 188,
+            "relative_volume_error": 2.2903653922967392e-07,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              50.0,
+              50.0,
+              85.0
+            ],
+            "volume_mm3": 25289.20045881637
+          }
+        },
+        {
+          "name": "female",
+          "stl": "stl/landmark_female_open_up.stl",
+          "brep": "brep/landmark_female.brep",
+          "print_dimensions_mm": [
+            50.0,
+            50.0,
+            75.0
+          ],
+          "assembly_transform": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              -1.0,
+              0.0,
+              50.0
+            ],
+            [
+              0.0,
+              0.0,
+              -1.0,
+              150.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "print_orientation": "Closed end on bed atZ0; open end up; no rotation required",
+          "cad_volume_mm3": 20286.91200000001,
+          "mesh_check": {
+            "watertight": true,
+            "consistent_winding": true,
+            "connected_material_components": 1,
+            "triangles": 28,
+            "relative_volume_error": 2.8606047209738923e-07,
+            "bounds_mm": [
+              0.0,
+              0.0,
+              0.0,
+              50.0,
+              50.0,
+              75.0
+            ],
+            "volume_mm3": 20286.917803283635
+          }
+        }
+      ],
+      "joint_z_mm": [
+        75.0
+      ],
+      "wall_thickness_mm": 1.2,
+      "male_floor_thickness_mm": 2.4,
+      "female_floor_thickness_mm": 1.2,
+      "lap_length_mm": 10.0,
+      "lap_wall_thickness_mm": 1.2,
+      "guide_clearance_per_side_mm": 0.2,
+      "tape_gap_mm": 1.0,
+      "lap_tape_cut_sizes_mm": [
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ],
+        [
+          20,
+          8,
+          1
+        ]
+      ],
+      "base_tape_recesses_bounds_mm": [
+        [
+          5.0,
+          5.0,
+          0.0,
+          17.0,
+          17.0,
+          1.0
+        ],
+        [
+          5.0,
+          33.0,
+          0.0,
+          17.0,
+          45.0,
+          1.0
+        ],
+        [
+          33.0,
+          5.0,
+          0.0,
+          45.0,
+          17.0,
+          1.0
+        ],
+        [
+          33.0,
+          33.0,
+          0.0,
+          45.0,
+          45.0,
+          1.0
+        ]
+      ],
+      "base_tape_cut_sizes_mm": [
+        [
+          12,
+          12,
+          1
+        ],
+        [
+          12,
+          12,
+          1
+        ],
+        [
+          12,
+          12,
+          1
+        ],
+        [
+          12,
+          12,
+          1
+        ]
+      ],
+      "assembled_material_solids": 1,
+      "assembled_boundary_shells": 2,
+      "cup_common_volume_mm3": 0.0,
+      "tape_pad_common_volumes_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closed_internal_cavity": true,
+      "cad_polymer_volume_mm3": 45576.10666666675,
+      "solid_cuboid_volume_mm3": 375000.0,
+      "polymer_fraction_of_solid_cuboid": 0.12153628444444466,
+      "measured_mass_g": null,
+      "density_based_mass_estimate_g": null,
+      "step_roundtrip_valid": true,
+      "manufacturing_release": false,
+      "physical_fit_pass": false
+    }
+  ],
+  "scope": "Lightweight empty scene props only; original robot CAD and print packages untouched. Actual material, tape retention, impact, mass and robot interaction unqualified.",
+  "files": [
+    {
+      "file": "README.md",
+      "sha256": "6bf1bdd42b1135bf41813fe4d58f11f5a505ede0347ecf9a1c49066a2330310b"
+    },
+    {
+      "file": "brep/cargo_tier1_assembled.brep",
+      "sha256": "7145e16bb9272c8cbb606270bdcde5a44fba0bb45082db660ac8f73b83d8f639"
+    },
+    {
+      "file": "brep/cargo_tier1_female.brep",
+      "sha256": "135a89a5acb16efbf7722d40ab93a0022ad9c10c8f76fa1e783a517dc1a04c02"
+    },
+    {
+      "file": "brep/cargo_tier1_male.brep",
+      "sha256": "68ca61238b41308ca945533bfccec1ec76f564496517f4b4b376ab5bc4cc8a7a"
+    },
+    {
+      "file": "brep/cargo_tier2_assembled.brep",
+      "sha256": "04970c20f5b7b030a3c5431c2c974f033cfd833b961aef1059b626ee9906f00f"
+    },
+    {
+      "file": "brep/cargo_tier2_female.brep",
+      "sha256": "fed062cac134b788eea548ba884c27199aa78e63e86e2d69a5e4f8035fa25b80"
+    },
+    {
+      "file": "brep/cargo_tier2_male.brep",
+      "sha256": "84d2b59c547c3f00589f0e7e454356544309405166b88e5d1f7471d617c52b59"
+    },
+    {
+      "file": "brep/cargo_tier3_assembled.brep",
+      "sha256": "87a20191e871bec549071a5e263ea47c306a58b80b742b57894c8c2ea846ff6d"
+    },
+    {
+      "file": "brep/cargo_tier3_bottom.brep",
+      "sha256": "8d75780d02e330f5fb12893d4bfdced1dcc14e104f071576dc107b3d7c65e072"
+    },
+    {
+      "file": "brep/cargo_tier3_middle.brep",
+      "sha256": "5b8b8c304598ebf2944d95e1563b8aef73b713b0a58c2d4485311481c49b9ce9"
+    },
+    {
+      "file": "brep/cargo_tier3_top.brep",
+      "sha256": "2bfed6663ada5286c9284f4894da4439d31e63a1935cc3c4cfcafacf8750fc54"
+    },
+    {
+      "file": "brep/landmark_assembled.brep",
+      "sha256": "8e717422729f446a15bd866033f316312f80121da25134bab1d2f34248b1b925"
+    },
+    {
+      "file": "brep/landmark_female.brep",
+      "sha256": "534b5c2226187fb0988693b4738d7380594a36fce9a073df9a2dbab601230996"
+    },
+    {
+      "file": "brep/landmark_male.brep",
+      "sha256": "75d7e5ae8ed5eecc178ba47d62c221cd7663bd3ddfeaa4a6be856ba335cbf124"
+    },
+    {
+      "file": "preview.png",
+      "sha256": "79ee33fadac8dde1e68ad3ac5011c09cae479ef93b38e99bdbb7452aba1ef4b7"
+    },
+    {
+      "file": "step/cargo_tier1_assembly.step",
+      "sha256": "1ab8d48f395e173105cce541e53cac1d9d798fb9b579f334688e9009d93da249"
+    },
+    {
+      "file": "step/cargo_tier2_assembly.step",
+      "sha256": "ada445d97980f582be633ee7b5a0887bb8dcb206887fa27b68491d81d84e2de5"
+    },
+    {
+      "file": "step/cargo_tier3_assembly.step",
+      "sha256": "b22d801af4e791f29ecfbe959f96c2d3cbcd570de1dcf930d7e1b8741cf195c1"
+    },
+    {
+      "file": "step/landmark_assembly.step",
+      "sha256": "99f566d4e0a82b371be35da7cb69036415270aa1d9a6fc7957a257a2c1b8cfc0"
+    },
+    {
+      "file": "stl/cargo_tier1_female_open_up.stl",
+      "sha256": "e03a3a66e66f26bd018b5cd38a9eb0dd74ddee4fa00cdb81be6ad072b6cd2817"
+    },
+    {
+      "file": "stl/cargo_tier1_male_open_up.stl",
+      "sha256": "b9f75c5705e483256b023b70e0e8877b30efdb226e5df951b75806f2d5292ba2"
+    },
+    {
+      "file": "stl/cargo_tier2_female_open_up.stl",
+      "sha256": "13cfcdf95f19adf804b8b77713486aca6a6bd27b80e5c8e8116264f2488505f3"
+    },
+    {
+      "file": "stl/cargo_tier2_male_open_up.stl",
+      "sha256": "ba865dd9613621f4a45c793c96ad0f0aacf8cb3ea1bfa3e738edfcfced9b0176"
+    },
+    {
+      "file": "stl/cargo_tier3_bottom_open_up.stl",
+      "sha256": "daf6594645aa601dcc8c37e0359e6a77c2fc4cc8c6644c49346825c324428054"
+    },
+    {
+      "file": "stl/cargo_tier3_middle_open_up.stl",
+      "sha256": "7a19d59be07ad1d724924165618c478e214b4d87e938bbefa38f04099da69762"
+    },
+    {
+      "file": "stl/cargo_tier3_top_open_up.stl",
+      "sha256": "b4d708bb0ba34d7e0ca9159ccae4f6abfcbc2039c1d02890235aed98df492fed"
+    },
+    {
+      "file": "stl/landmark_female_open_up.stl",
+      "sha256": "8a57c5833c4ff2954fa4ba3b4e1f53d52d87921ee05565050ddae1505d8cf044"
+    },
+    {
+      "file": "stl/landmark_male_open_up.stl",
+      "sha256": "1fda11efd3a798a05596bdcd7a2d25869baa8379e47d69314d29a2ddcc383c01"
+    }
+  ]
+}

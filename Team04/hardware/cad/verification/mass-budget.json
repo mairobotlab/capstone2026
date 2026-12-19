@@ -1,0 +1,4135 @@
+{
+ "source_step_sha256": "a981a0133f095adbbbda7b63b49c813b758cbc05c84323756cb8e1839a5234f7",
+ "pla_g_cm3": 1.24,
+ "effective_fill": 0.6,
+ "steel_g_cm3": 7.85,
+ "purchased_masses_g": {
+  "lidar": [
+   110,
+   "RPLIDAR C1 datasheet, approx"
+  ],
+  "pi4": [
+   46,
+   "Raspberry Pi 4B, typical"
+  ],
+  "motor_driver": [
+   20,
+   "Cytron MDD3A, typical"
+  ],
+  "battery": [
+   60,
+   "3S 650 mAh LiPo, typical"
+  ],
+  "power_converter": [
+   11,
+   "Hobbywing UBEC 5A, typical"
+  ],
+  "motor": [
+   18,
+   "Waveshare N20 encoder motor, listed"
+  ],
+  "wheel": [
+   20,
+   "60 mm wheel, assumed"
+  ],
+  "servo": [
+   14,
+   "A076-B kit servo, MG92B class"
+  ],
+  "dock_servo": [
+   14,
+   "A076-B kit servo, MG92B class"
+  ],
+  "camera": [
+   3,
+   "B0176 camera, listed 3 g"
+  ],
+  "servo_wheel": [
+   2,
+   "servo horn, plastic"
+  ],
+  "gate_wheel": [
+   2,
+   "servo horn, plastic"
+  ],
+  "pi4_connector": [
+   0,
+   "part of Pi mass"
+  ],
+  "gate_horn_fastener": [
+   0.5,
+   "horn screw"
+  ],
+  "horn_fastener": [
+   0.5,
+   "horn screw"
+  ],
+  "imu": [
+   3,
+   "GY-521 board with header, typical"
+  ]
+ },
+ "physical_test": false,
+ "modules": {
+  "HEAD": {
+   "total_mass_g": 710.9,
+   "cg_mm": [
+    72.9,
+    -2.9,
+    58.5
+   ],
+   "support_model": "2 wheels + 2 skids (tips 0.5 mm above wheel plane)",
+   "skid_tip_z_mm": 0.5,
+   "contact_normal_loads_g": {
+    "wheel_L": 327.0,
+    "wheel_R": 340.8,
+    "skid_front_L": 16.9,
+    "skid_front_R": 26.3,
+    "skid_rear_L": 0.0,
+    "skid_rear_R": 0.0
+   },
+   "wheel_share": 0.939,
+   "support_polygon_margins": [
+    {
+     "edge": [
+      [
+       75,
+       -102.5
+      ],
+      [
+       40,
+       -69.5
+      ]
+     ],
+     "cg_inside_margin_mm": 71.0
+    },
+    {
+     "edge": [
+      [
+       40,
+       -69.5
+      ],
+      [
+       40,
+       69.5
+      ]
+     ],
+     "cg_inside_margin_mm": 32.9
+    },
+    {
+     "edge": [
+      [
+       40,
+       69.5
+      ],
+      [
+       75,
+       102.5
+      ]
+     ],
+     "cg_inside_margin_mm": 75.2
+    },
+    {
+     "edge": [
+      [
+       75,
+       102.5
+      ],
+      [
+       110,
+       69.5
+      ]
+     ],
+     "cg_inside_margin_mm": 78.2
+    },
+    {
+     "edge": [
+      [
+       110,
+       69.5
+      ],
+      [
+       110,
+       -69.5
+      ]
+     ],
+     "cg_inside_margin_mm": 37.1
+    },
+    {
+     "edge": [
+      [
+       110,
+       -69.5
+      ],
+      [
+       75,
+       -102.5
+      ]
+     ],
+     "cg_inside_margin_mm": 73.9
+    }
+   ],
+   "forward_push_at_z60_before_pitch_N": 3.82,
+   "forward_push_at_z60_before_pitch_gf": 390.0,
+   "parts": [
+    {
+     "part": "HEAD_motor_cap_1",
+     "role": "motor_cap",
+     "mass_g": 1.42,
+     "centroid_mm": [
+      75.0,
+      91.2,
+      35.0
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "HEAD_N20_12V_EN_REF_1",
+     "role": "motor",
+     "mass_g": 18,
+     "centroid_mm": [
+      75.0,
+      77.3,
+      30.0
+     ],
+     "source": "Waveshare N20 encoder motor, listed"
+    },
+    {
+     "part": "HEAD_wheel_OEM_1",
+     "role": "wheel",
+     "mass_g": 20,
+     "centroid_mm": [
+      75.0,
+      103.9,
+      30.0
+     ],
+     "source": "60 mm wheel, assumed"
+    },
+    {
+     "part": "HEAD_motor_cap_-1",
+     "role": "motor_cap",
+     "mass_g": 1.42,
+     "centroid_mm": [
+      75.0,
+      -91.2,
+      35.0
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "HEAD_N20_12V_EN_REF_-1",
+     "role": "motor",
+     "mass_g": 18,
+     "centroid_mm": [
+      75.0,
+      -77.3,
+      30.0
+     ],
+     "source": "Waveshare N20 encoder motor, listed"
+    },
+    {
+     "part": "HEAD_wheel_OEM_-1",
+     "role": "wheel",
+     "mass_g": 20,
+     "centroid_mm": [
+      75.0,
+      -103.9,
+      30.0
+     ],
+     "source": "60 mm wheel, assumed"
+    },
+    {
+     "part": "HEAD_Pi4_PCB_REF",
+     "role": "pi4",
+     "mass_g": 46,
+     "centroid_mm": [
+      77.5,
+      68.0,
+      74.8
+     ],
+     "source": "Raspberry Pi 4B, typical"
+    },
+    {
+     "part": "HEAD_Pi4_USB_STACKS_REF",
+     "role": "pi4_connector",
+     "mass_g": 0,
+     "centroid_mm": [
+      43.0,
+      77.5,
+      83.6
+     ],
+     "source": "part of Pi mass"
+    },
+    {
+     "part": "HEAD_Pi4_ETHERNET_REF",
+     "role": "pi4_connector",
+     "mass_g": 0,
+     "centroid_mm": [
+      43.0,
+      49.5,
+      82.4
+     ],
+     "source": "part of Pi mass"
+    },
+    {
+     "part": "HEAD_Pi4_GPIO_REF",
+     "role": "pi4_connector",
+     "mass_g": 0,
+     "centroid_mm": [
+      87.0,
+      44.5,
+      79.8
+     ],
+     "source": "part of Pi mass"
+    },
+    {
+     "part": "HEAD_Pi4_POWER_HDMI_REF",
+     "role": "pi4_connector",
+     "mass_g": 0,
+     "centroid_mm": [
+      93.5,
+      93.0,
+      77.3
+     ],
+     "source": "part of Pi mass"
+    },
+    {
+     "part": "HEAD_C1_BODY_OEM",
+     "role": "lidar",
+     "mass_g": 110,
+     "centroid_mm": [
+      86.3,
+      -0.1,
+      89.0
+     ],
+     "source": "RPLIDAR C1 datasheet, approx"
+    },
+    {
+     "part": "HEAD_GATE_M5_A076B",
+     "role": "servo",
+     "mass_g": 14,
+     "centroid_mm": [
+      31.1,
+      75.5,
+      60.2
+     ],
+     "source": "A076-B kit servo, MG92B class"
+    },
+    {
+     "part": "HEAD_gate_OEM_centre_screw",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.5,
+     "centroid_mm": [
+      36.5,
+      53.0,
+      60.0
+     ],
+     "source": "horn screw"
+    },
+    {
+     "part": "HEAD_gate_OEM_wheel",
+     "role": "gate_wheel",
+     "mass_g": 2,
+     "centroid_mm": [
+      36.5,
+      56.0,
+      60.0
+     ],
+     "source": "servo horn, plastic"
+    },
+    {
+     "part": "HEAD_gate_horn_bolt_M3x12_-8",
+     "role": "gate_horn_fastener",
+     "mass_g": 1.26,
+     "centroid_mm": [
+      28.5,
+      52.5,
+      60.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_horn_thin_nut_-8",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      28.5,
+      59.9,
+      60.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_horn_bolt_M3x12_8",
+     "role": "gate_horn_fastener",
+     "mass_g": 1.26,
+     "centroid_mm": [
+      44.5,
+      52.5,
+      60.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_horn_thin_nut_8",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      44.5,
+      59.9,
+      60.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_bearing_bolt_M3x20_-43",
+     "role": "gate_bearing_fastener",
+     "mass_g": 1.71,
+     "centroid_mm": [
+      32.5,
+      -43.0,
+      65.7
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_bearing_thin_nut_-43",
+     "role": "gate_bearing_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      44.4,
+      -43.0,
+      65.7
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_bearing_bolt_M3x20_43",
+     "role": "gate_bearing_fastener",
+     "mass_g": 1.71,
+     "centroid_mm": [
+      32.5,
+      43.0,
+      65.7
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_bearing_thin_nut_43",
+     "role": "gate_bearing_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      44.4,
+      43.0,
+      65.7
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_mount_bolt_M4x25_-21.38",
+     "role": "gate_mount_fastener",
+     "mass_g": 3.67,
+     "centroid_mm": [
+      15.1,
+      77.2,
+      60.7
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_mount_nut_-21.38",
+     "role": "gate_mount_fastener",
+     "mass_g": 0.75,
+     "centroid_mm": [
+      15.1,
+      77.2,
+      47.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_mount_bolt_M4x25_10.62",
+     "role": "gate_mount_fastener",
+     "mass_g": 3.67,
+     "centroid_mm": [
+      47.1,
+      77.2,
+      60.7
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_mount_nut_10.62",
+     "role": "gate_mount_fastener",
+     "mass_g": 0.75,
+     "centroid_mm": [
+      47.1,
+      77.2,
+      47.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_MDD3A_OEM",
+     "role": "motor_driver",
+     "mass_g": 20,
+     "centroid_mm": [
+      34.5,
+      -44.7,
+      76.9
+     ],
+     "source": "Cytron MDD3A, typical"
+    },
+    {
+     "part": "HEAD_driver_M2p5x12_56.712_-98.59",
+     "role": "driver_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      16.2,
+      -60.6,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_driver_nut_56.712_-98.59",
+     "role": "driver_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      16.2,
+      -60.6,
+      69.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_driver_M2p5x12_56.712_-55.41",
+     "role": "driver_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      16.2,
+      -17.4,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_driver_nut_56.712_-55.41",
+     "role": "driver_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      16.2,
+      -17.4,
+      69.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_driver_M2p5x12_93.288_-98.59",
+     "role": "driver_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      52.8,
+      -60.6,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_driver_nut_93.288_-98.59",
+     "role": "driver_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      52.8,
+      -60.6,
+      69.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_driver_M2p5x12_93.288_-55.41",
+     "role": "driver_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      52.8,
+      -17.4,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_driver_nut_93.288_-55.41",
+     "role": "driver_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      52.8,
+      -17.4,
+      69.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_motor_cap_bolt_M3x30_-1_63",
+     "role": "motor_cap_fastener",
+     "mass_g": 2.18,
+     "centroid_mm": [
+      63.0,
+      -90.5,
+      27.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_motor_cap_nut_M3_-1_63",
+     "role": "motor_cap_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      63.0,
+      -90.5,
+      15.6
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_motor_cap_bolt_M3x30_-1_87",
+     "role": "motor_cap_fastener",
+     "mass_g": 2.18,
+     "centroid_mm": [
+      87.0,
+      -90.5,
+      27.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_motor_cap_nut_M3_-1_87",
+     "role": "motor_cap_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      87.0,
+      -90.5,
+      15.6
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_motor_cap_bolt_M3x30_1_63",
+     "role": "motor_cap_fastener",
+     "mass_g": 2.18,
+     "centroid_mm": [
+      63.0,
+      90.5,
+      27.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_motor_cap_nut_M3_1_63",
+     "role": "motor_cap_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      63.0,
+      90.5,
+      15.6
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_motor_cap_bolt_M3x30_1_87",
+     "role": "motor_cap_fastener",
+     "mass_g": 2.18,
+     "centroid_mm": [
+      87.0,
+      90.5,
+      27.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_motor_cap_nut_M3_1_87",
+     "role": "motor_cap_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      87.0,
+      90.5,
+      15.6
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_M5_A076B_bracket_servo",
+     "role": "dock_servo",
+     "mass_g": 14,
+     "centroid_mm": [
+      126.6,
+      -58.5,
+      88.2
+     ],
+     "source": "A076-B kit servo, MG92B class"
+    },
+    {
+     "part": "HEAD_M5_A076B_wheel",
+     "role": "servo_wheel",
+     "mass_g": 2,
+     "centroid_mm": [
+      132.0,
+      -39.0,
+      88.0
+     ],
+     "source": "servo horn, plastic"
+    },
+    {
+     "part": "HEAD_OEM_M2_centre_screw_envelope",
+     "role": "horn_fastener",
+     "mass_g": 0.5,
+     "centroid_mm": [
+      132.0,
+      -36.0,
+      88.0
+     ],
+     "source": "horn screw"
+    },
+    {
+     "part": "HEAD_hook_sleeve",
+     "role": "hook_sleeve",
+     "mass_g": 0.49,
+     "centroid_mm": [
+      132.0,
+      -28.0,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_hook_axle",
+     "role": "hook_axle",
+     "mass_g": 0.68,
+     "centroid_mm": [
+      132.0,
+      -27.2,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_hook_nut",
+     "role": "hook_nut",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      132.0,
+      -32.0,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_hook_washer_-31",
+     "role": "hook_washer",
+     "mass_g": 0.12,
+     "centroid_mm": [
+      132.0,
+      -30.8,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_hook_washer_-25.5",
+     "role": "hook_washer",
+     "mass_g": 0.12,
+     "centroid_mm": [
+      132.0,
+      -25.3,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_horn_front_washer_140",
+     "role": "horn_fastener",
+     "mass_g": 0.24,
+     "centroid_mm": [
+      140.0,
+      -25.2,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_horn_bolt_140",
+     "role": "horn_fastener",
+     "mass_g": 1.71,
+     "centroid_mm": [
+      140.0,
+      -30.7,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_horn_nut_140",
+     "role": "horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      140.0,
+      -42.9,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_horn_front_washer_132",
+     "role": "horn_fastener",
+     "mass_g": 0.24,
+     "centroid_mm": [
+      132.0,
+      -25.2,
+      96.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_horn_bolt_132",
+     "role": "horn_fastener",
+     "mass_g": 1.71,
+     "centroid_mm": [
+      132.0,
+      -30.7,
+      96.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_horn_nut_132",
+     "role": "horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      132.0,
+      -42.9,
+      96.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_kit_bolt_M4x25_98.62",
+     "role": "kit_fastener",
+     "mass_g": 3.25,
+     "centroid_mm": [
+      110.6,
+      -60.2,
+      87.3
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_kit_nut_M4_98.62",
+     "role": "kit_fastener",
+     "mass_g": 0.75,
+     "centroid_mm": [
+      110.6,
+      -60.2,
+      75.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_kit_bolt_M4x25_130.62",
+     "role": "kit_fastener",
+     "mass_g": 3.25,
+     "centroid_mm": [
+      142.6,
+      -60.2,
+      87.3
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_kit_nut_M4_130.62",
+     "role": "kit_fastener",
+     "mass_g": 0.75,
+     "centroid_mm": [
+      142.6,
+      -60.2,
+      75.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_B0176_M2x10_-10.5_-3",
+     "role": "camera_fastener",
+     "mass_g": 0.41,
+     "centroid_mm": [
+      21.0,
+      23.5,
+      80.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_B0176_M2nut_-10.5_-3",
+     "role": "camera_fastener",
+     "mass_g": 0.13,
+     "centroid_mm": [
+      24.4,
+      23.5,
+      81.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_B0176_M2x10_-10.5_9.5",
+     "role": "camera_fastener",
+     "mass_g": 0.41,
+     "centroid_mm": [
+      17.3,
+      23.5,
+      92.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_B0176_M2nut_-10.5_9.5",
+     "role": "camera_fastener",
+     "mass_g": 0.13,
+     "centroid_mm": [
+      20.8,
+      23.5,
+      93.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_B0176_M2x10_10.5_-3",
+     "role": "camera_fastener",
+     "mass_g": 0.41,
+     "centroid_mm": [
+      21.0,
+      44.5,
+      80.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_B0176_M2nut_10.5_-3",
+     "role": "camera_fastener",
+     "mass_g": 0.13,
+     "centroid_mm": [
+      24.4,
+      44.5,
+      81.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_B0176_M2x10_10.5_9.5",
+     "role": "camera_fastener",
+     "mass_g": 0.41,
+     "centroid_mm": [
+      17.3,
+      44.5,
+      92.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_B0176_M2nut_10.5_9.5",
+     "role": "camera_fastener",
+     "mass_g": 0.13,
+     "centroid_mm": [
+      20.8,
+      44.5,
+      93.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_B0176_PCB",
+     "role": "camera",
+     "mass_g": 3,
+     "centroid_mm": [
+      18.4,
+      34.0,
+      83.1
+     ],
+     "source": "B0176 camera, listed 3 g"
+    },
+    {
+     "part": "HEAD_B0176_lens_layout",
+     "role": "camera",
+     "mass_g": 3,
+     "centroid_mm": [
+      12.8,
+      34.0,
+      81.5
+     ],
+     "source": "B0176 camera, listed 3 g"
+    },
+    {
+     "part": "HEAD_B0176_FFC_layout",
+     "role": "camera",
+     "mass_g": 3,
+     "centroid_mm": [
+      24.2,
+      34.0,
+      74.5
+     ],
+     "source": "B0176 camera, listed 3 g"
+    },
+    {
+     "part": "HEAD_Pi_top_M2p5x12_116.5_92.5",
+     "role": "pi_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      116.5,
+      92.5,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_Pi_side_nut_116.5_92.5",
+     "role": "pi_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      116.5,
+      92.5,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_Pi_top_M2p5x12_116.5_43.5",
+     "role": "pi_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      116.5,
+      43.5,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_Pi_side_nut_116.5_43.5",
+     "role": "pi_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      116.5,
+      43.5,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_Pi_top_M2p5x12_58.5_92.5",
+     "role": "pi_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      58.5,
+      92.5,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_Pi_side_nut_58.5_92.5",
+     "role": "pi_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      58.5,
+      92.5,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_Pi_top_M2p5x12_58.5_43.5",
+     "role": "pi_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      58.5,
+      43.5,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_Pi_side_nut_58.5_43.5",
+     "role": "pi_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      58.5,
+      43.5,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_VEGA650_BODY",
+     "role": "battery",
+     "mass_g": 60,
+     "centroid_mm": [
+      35.0,
+      -84.5,
+      78.5
+     ],
+     "source": "3S 650 mAh LiPo, typical"
+    },
+    {
+     "part": "HEAD_UBEC5A_0",
+     "role": "power_converter",
+     "mass_g": 11,
+     "centroid_mm": [
+      134.5,
+      2.0,
+      75.0
+     ],
+     "source": "Hobbywing UBEC 5A, typical"
+    },
+    {
+     "part": "HEAD_direct_hook",
+     "role": "hook",
+     "mass_g": 1.04,
+     "centroid_mm": [
+      143.6,
+      -28.6,
+      90.7
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "HEAD_lidar_top_plate",
+     "role": "lidar_plate",
+     "mass_g": 4.29,
+     "centroid_mm": [
+      83.8,
+      3.7,
+      74.0
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "HEAD_lidar_nut_117_-8",
+     "role": "lidar_nut",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      117.0,
+      -8.0,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_lidar_nut_117_8",
+     "role": "lidar_nut",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      117.0,
+      8.0,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_lidar_nut_55_-8",
+     "role": "lidar_nut",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      55.0,
+      -8.0,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_lidar_nut_55_8",
+     "role": "lidar_nut",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      55.0,
+      8.0,
+      65.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_top_M2p5x12_117_-8",
+     "role": "lidar_mount_top",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      117.0,
+      -8.0,
+      72.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_top_M2p5x12_117_8",
+     "role": "lidar_mount_top",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      117.0,
+      8.0,
+      72.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_top_M2p5x12_55_-8",
+     "role": "lidar_mount_top",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      55.0,
+      -8.0,
+      72.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_top_M2p5x12_55_8",
+     "role": "lidar_mount_top",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      55.0,
+      8.0,
+      72.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_structure_FF_M3_L50_5_74",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      5.0,
+      74.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_lower_M3x8_5_74",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      5.0,
+      74.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_upper_M3x8_5_74",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      5.0,
+      74.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_structure_FF_M3_L50_92_53",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      92.0,
+      53.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_lower_M3x8_92_53",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      92.0,
+      53.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_upper_M3x8_92_53",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      92.0,
+      53.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_structure_FF_M3_L50_112_53",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      112.0,
+      53.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_lower_M3x8_112_53",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      112.0,
+      53.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_upper_M3x8_112_53",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      112.0,
+      53.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_lower_L",
+     "role": "lower_base",
+     "mass_g": 66.48,
+     "centroid_mm": [
+      76.0,
+      63.9,
+      23.7
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "HEAD_structure_FF_M3_L50_5_-74",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      5.0,
+      -74.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_lower_M3x8_5_-74",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      5.0,
+      -74.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_upper_M3x8_5_-74",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      5.0,
+      -74.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_structure_FF_M3_L50_92_-53",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      92.0,
+      -53.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_lower_M3x8_92_-53",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      92.0,
+      -53.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_upper_M3x8_92_-53",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      92.0,
+      -53.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_structure_FF_M3_L50_112_-53",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      112.0,
+      -53.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_lower_M3x8_112_-53",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      112.0,
+      -53.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_upper_M3x8_112_-53",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      112.0,
+      -53.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_lower_R",
+     "role": "lower_base",
+     "mass_g": 60.8,
+     "centroid_mm": [
+      75.4,
+      -62.8,
+      23.6
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "HEAD_upper_base",
+     "role": "upper_base",
+     "mass_g": 89.8,
+     "centroid_mm": [
+      82.1,
+      -9.2,
+      67.1
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "HEAD_IMU_GY521",
+     "role": "imu",
+     "mass_g": 3,
+     "centroid_mm": [
+      130.6,
+      52.2,
+      70.0
+     ],
+     "source": "GY-521 board with header, typical"
+    },
+    {
+     "part": "HEAD_gate_flap",
+     "role": "gate",
+     "mass_g": 4.63,
+     "centroid_mm": [
+      36.5,
+      0.0,
+      22.3
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "HEAD_gate_hinge",
+     "role": "gate",
+     "mass_g": 9.09,
+     "centroid_mm": [
+      39.2,
+      4.9,
+      54.0
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "HEAD_gate_joint_M3x8_csk_35.5_44",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.61,
+     "centroid_mm": [
+      38.0,
+      35.5,
+      44.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_joint_nut_35.5_44",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      41.4,
+      35.5,
+      44.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_joint_M3x8_csk_35.5_52",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.61,
+     "centroid_mm": [
+      38.0,
+      35.5,
+      52.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_joint_nut_35.5_52",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      41.4,
+      35.5,
+      52.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_joint_M3x8_csk_-35.5_44",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.61,
+     "centroid_mm": [
+      38.0,
+      -35.5,
+      44.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_joint_nut_-35.5_44",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      41.4,
+      -35.5,
+      44.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_joint_M3x8_csk_-35.5_52",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.61,
+     "centroid_mm": [
+      38.0,
+      -35.5,
+      52.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "HEAD_gate_joint_nut_-35.5_52",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      41.4,
+      -35.5,
+      52.0
+     ],
+     "source": "steel from CAD volume"
+    }
+   ]
+  },
+  "CHEST": {
+   "total_mass_g": 677.3,
+   "cg_mm": [
+    74.1,
+    -6.5,
+    58.7
+   ],
+   "support_model": "2 wheels + 1 skid (tips 0.5 mm above wheel plane)",
+   "skid_tip_z_mm": 0.5,
+   "contact_normal_loads_g": {
+    "wheel_L": 314.4,
+    "wheel_R": 346.3,
+    "skid_front_L": 0.0,
+    "skid_front_R": 16.6,
+    "skid_rear_L": 0.0,
+    "skid_rear_R": 0.0
+   },
+   "wheel_share": 0.975,
+   "support_polygon_margins": [
+    {
+     "edge": [
+      [
+       75,
+       -102.5
+      ],
+      [
+       40,
+       -69.5
+      ]
+     ],
+     "cg_inside_margin_mm": 69.2
+    },
+    {
+     "edge": [
+      [
+       40,
+       -69.5
+      ],
+      [
+       40,
+       69.5
+      ]
+     ],
+     "cg_inside_margin_mm": 34.1
+    },
+    {
+     "edge": [
+      [
+       40,
+       69.5
+      ],
+      [
+       75,
+       102.5
+      ]
+     ],
+     "cg_inside_margin_mm": 78.7
+    },
+    {
+     "edge": [
+      [
+       75,
+       102.5
+      ],
+      [
+       110,
+       69.5
+      ]
+     ],
+     "cg_inside_margin_mm": 79.9
+    },
+    {
+     "edge": [
+      [
+       110,
+       69.5
+      ],
+      [
+       110,
+       -69.5
+      ]
+     ],
+     "cg_inside_margin_mm": 35.9
+    },
+    {
+     "edge": [
+      [
+       110,
+       -69.5
+      ],
+      [
+       75,
+       -102.5
+      ]
+     ],
+     "cg_inside_margin_mm": 70.4
+    }
+   ],
+   "forward_push_at_z60_before_pitch_N": 3.78,
+   "forward_push_at_z60_before_pitch_gf": 385.0,
+   "parts": [
+    {
+     "part": "CHEST_motor_cap_1",
+     "role": "motor_cap",
+     "mass_g": 1.42,
+     "centroid_mm": [
+      75.0,
+      91.2,
+      35.0
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "CHEST_N20_12V_EN_REF_1",
+     "role": "motor",
+     "mass_g": 18,
+     "centroid_mm": [
+      75.0,
+      77.3,
+      30.0
+     ],
+     "source": "Waveshare N20 encoder motor, listed"
+    },
+    {
+     "part": "CHEST_wheel_OEM_1",
+     "role": "wheel",
+     "mass_g": 20,
+     "centroid_mm": [
+      75.0,
+      103.9,
+      30.0
+     ],
+     "source": "60 mm wheel, assumed"
+    },
+    {
+     "part": "CHEST_motor_cap_-1",
+     "role": "motor_cap",
+     "mass_g": 1.42,
+     "centroid_mm": [
+      75.0,
+      -91.2,
+      35.0
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "CHEST_N20_12V_EN_REF_-1",
+     "role": "motor",
+     "mass_g": 18,
+     "centroid_mm": [
+      75.0,
+      -77.3,
+      30.0
+     ],
+     "source": "Waveshare N20 encoder motor, listed"
+    },
+    {
+     "part": "CHEST_wheel_OEM_-1",
+     "role": "wheel",
+     "mass_g": 20,
+     "centroid_mm": [
+      75.0,
+      -103.9,
+      30.0
+     ],
+     "source": "60 mm wheel, assumed"
+    },
+    {
+     "part": "CHEST_Pi4_PCB_REF",
+     "role": "pi4",
+     "mass_g": 46,
+     "centroid_mm": [
+      77.5,
+      68.0,
+      74.8
+     ],
+     "source": "Raspberry Pi 4B, typical"
+    },
+    {
+     "part": "CHEST_Pi4_USB_STACKS_REF",
+     "role": "pi4_connector",
+     "mass_g": 0,
+     "centroid_mm": [
+      43.0,
+      77.5,
+      83.6
+     ],
+     "source": "part of Pi mass"
+    },
+    {
+     "part": "CHEST_Pi4_ETHERNET_REF",
+     "role": "pi4_connector",
+     "mass_g": 0,
+     "centroid_mm": [
+      43.0,
+      49.5,
+      82.4
+     ],
+     "source": "part of Pi mass"
+    },
+    {
+     "part": "CHEST_Pi4_GPIO_REF",
+     "role": "pi4_connector",
+     "mass_g": 0,
+     "centroid_mm": [
+      87.0,
+      44.5,
+      79.8
+     ],
+     "source": "part of Pi mass"
+    },
+    {
+     "part": "CHEST_Pi4_POWER_HDMI_REF",
+     "role": "pi4_connector",
+     "mass_g": 0,
+     "centroid_mm": [
+      93.5,
+      93.0,
+      77.3
+     ],
+     "source": "part of Pi mass"
+    },
+    {
+     "part": "CHEST_C1_BODY_OEM",
+     "role": "lidar",
+     "mass_g": 110,
+     "centroid_mm": [
+      86.3,
+      -0.1,
+      89.0
+     ],
+     "source": "RPLIDAR C1 datasheet, approx"
+    },
+    {
+     "part": "CHEST_MDD3A_OEM",
+     "role": "motor_driver",
+     "mass_g": 20,
+     "centroid_mm": [
+      34.5,
+      -44.7,
+      76.9
+     ],
+     "source": "Cytron MDD3A, typical"
+    },
+    {
+     "part": "CHEST_driver_M2p5x12_56.712_-98.59",
+     "role": "driver_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      16.2,
+      -60.6,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_driver_nut_56.712_-98.59",
+     "role": "driver_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      16.2,
+      -60.6,
+      69.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_driver_M2p5x12_56.712_-55.41",
+     "role": "driver_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      16.2,
+      -17.4,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_driver_nut_56.712_-55.41",
+     "role": "driver_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      16.2,
+      -17.4,
+      69.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_driver_M2p5x12_93.288_-98.59",
+     "role": "driver_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      52.8,
+      -60.6,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_driver_nut_93.288_-98.59",
+     "role": "driver_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      52.8,
+      -60.6,
+      69.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_driver_M2p5x12_93.288_-55.41",
+     "role": "driver_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      52.8,
+      -17.4,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_driver_nut_93.288_-55.41",
+     "role": "driver_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      52.8,
+      -17.4,
+      69.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_motor_cap_bolt_M3x30_-1_63",
+     "role": "motor_cap_fastener",
+     "mass_g": 2.18,
+     "centroid_mm": [
+      63.0,
+      -90.5,
+      27.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_motor_cap_nut_M3_-1_63",
+     "role": "motor_cap_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      63.0,
+      -90.5,
+      15.6
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_motor_cap_bolt_M3x30_-1_87",
+     "role": "motor_cap_fastener",
+     "mass_g": 2.18,
+     "centroid_mm": [
+      87.0,
+      -90.5,
+      27.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_motor_cap_nut_M3_-1_87",
+     "role": "motor_cap_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      87.0,
+      -90.5,
+      15.6
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_motor_cap_bolt_M3x30_1_63",
+     "role": "motor_cap_fastener",
+     "mass_g": 2.18,
+     "centroid_mm": [
+      63.0,
+      90.5,
+      27.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_motor_cap_nut_M3_1_63",
+     "role": "motor_cap_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      63.0,
+      90.5,
+      15.6
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_motor_cap_bolt_M3x30_1_87",
+     "role": "motor_cap_fastener",
+     "mass_g": 2.18,
+     "centroid_mm": [
+      87.0,
+      90.5,
+      27.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_motor_cap_nut_M3_1_87",
+     "role": "motor_cap_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      87.0,
+      90.5,
+      15.6
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_M5_A076B_bracket_servo",
+     "role": "dock_servo",
+     "mass_g": 14,
+     "centroid_mm": [
+      126.6,
+      -58.5,
+      88.2
+     ],
+     "source": "A076-B kit servo, MG92B class"
+    },
+    {
+     "part": "CHEST_M5_A076B_wheel",
+     "role": "servo_wheel",
+     "mass_g": 2,
+     "centroid_mm": [
+      132.0,
+      -39.0,
+      88.0
+     ],
+     "source": "servo horn, plastic"
+    },
+    {
+     "part": "CHEST_OEM_M2_centre_screw_envelope",
+     "role": "horn_fastener",
+     "mass_g": 0.5,
+     "centroid_mm": [
+      132.0,
+      -36.0,
+      88.0
+     ],
+     "source": "horn screw"
+    },
+    {
+     "part": "CHEST_hook_sleeve",
+     "role": "hook_sleeve",
+     "mass_g": 0.49,
+     "centroid_mm": [
+      132.0,
+      -28.0,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_hook_axle",
+     "role": "hook_axle",
+     "mass_g": 0.68,
+     "centroid_mm": [
+      132.0,
+      -27.2,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_hook_nut",
+     "role": "hook_nut",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      132.0,
+      -32.0,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_hook_washer_-31",
+     "role": "hook_washer",
+     "mass_g": 0.12,
+     "centroid_mm": [
+      132.0,
+      -30.8,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_hook_washer_-25.5",
+     "role": "hook_washer",
+     "mass_g": 0.12,
+     "centroid_mm": [
+      132.0,
+      -25.2,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_horn_front_washer_140",
+     "role": "horn_fastener",
+     "mass_g": 0.24,
+     "centroid_mm": [
+      140.0,
+      -25.2,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_horn_bolt_140",
+     "role": "horn_fastener",
+     "mass_g": 1.71,
+     "centroid_mm": [
+      140.0,
+      -30.7,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_horn_nut_140",
+     "role": "horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      140.0,
+      -42.9,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_horn_front_washer_132",
+     "role": "horn_fastener",
+     "mass_g": 0.24,
+     "centroid_mm": [
+      132.0,
+      -25.2,
+      96.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_horn_bolt_132",
+     "role": "horn_fastener",
+     "mass_g": 1.71,
+     "centroid_mm": [
+      132.0,
+      -30.7,
+      96.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_horn_nut_132",
+     "role": "horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      132.0,
+      -42.9,
+      96.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_kit_bolt_M4x25_98.62",
+     "role": "kit_fastener",
+     "mass_g": 3.25,
+     "centroid_mm": [
+      110.6,
+      -60.2,
+      87.3
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_kit_nut_M4_98.62",
+     "role": "kit_fastener",
+     "mass_g": 0.75,
+     "centroid_mm": [
+      110.6,
+      -60.2,
+      75.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_kit_bolt_M4x25_130.62",
+     "role": "kit_fastener",
+     "mass_g": 3.25,
+     "centroid_mm": [
+      142.6,
+      -60.2,
+      87.3
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_kit_nut_M4_130.62",
+     "role": "kit_fastener",
+     "mass_g": 0.75,
+     "centroid_mm": [
+      142.6,
+      -60.2,
+      75.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_catch_sleeve",
+     "role": "catch",
+     "mass_g": 0.49,
+     "centroid_mm": [
+      7.0,
+      -28.0,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_catch_washer_L",
+     "role": "catch",
+     "mass_g": 0.12,
+     "centroid_mm": [
+      7.0,
+      -30.7,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_catch_washer_R",
+     "role": "catch",
+     "mass_g": 0.12,
+     "centroid_mm": [
+      7.0,
+      -25.3,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_catch_nut_M3",
+     "role": "catch",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      7.0,
+      -33.9,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_catch_bolt_M3x12",
+     "role": "catch",
+     "mass_g": 1.18,
+     "centroid_mm": [
+      7.0,
+      -25.8,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_B0176_M2x10_-10.5_-3",
+     "role": "camera_fastener",
+     "mass_g": 0.41,
+     "centroid_mm": [
+      21.0,
+      23.5,
+      80.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_B0176_M2nut_-10.5_-3",
+     "role": "camera_fastener",
+     "mass_g": 0.13,
+     "centroid_mm": [
+      24.4,
+      23.5,
+      81.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_B0176_M2x10_-10.5_9.5",
+     "role": "camera_fastener",
+     "mass_g": 0.41,
+     "centroid_mm": [
+      17.3,
+      23.5,
+      92.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_B0176_M2nut_-10.5_9.5",
+     "role": "camera_fastener",
+     "mass_g": 0.13,
+     "centroid_mm": [
+      20.8,
+      23.5,
+      93.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_B0176_M2x10_10.5_-3",
+     "role": "camera_fastener",
+     "mass_g": 0.41,
+     "centroid_mm": [
+      21.0,
+      44.5,
+      80.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_B0176_M2nut_10.5_-3",
+     "role": "camera_fastener",
+     "mass_g": 0.13,
+     "centroid_mm": [
+      24.4,
+      44.5,
+      81.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_B0176_M2x10_10.5_9.5",
+     "role": "camera_fastener",
+     "mass_g": 0.41,
+     "centroid_mm": [
+      17.3,
+      44.5,
+      92.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_B0176_M2nut_10.5_9.5",
+     "role": "camera_fastener",
+     "mass_g": 0.13,
+     "centroid_mm": [
+      20.8,
+      44.5,
+      93.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_B0176_PCB",
+     "role": "camera",
+     "mass_g": 3,
+     "centroid_mm": [
+      18.4,
+      34.0,
+      83.1
+     ],
+     "source": "B0176 camera, listed 3 g"
+    },
+    {
+     "part": "CHEST_B0176_lens_layout",
+     "role": "camera",
+     "mass_g": 3,
+     "centroid_mm": [
+      12.8,
+      34.0,
+      81.5
+     ],
+     "source": "B0176 camera, listed 3 g"
+    },
+    {
+     "part": "CHEST_B0176_FFC_layout",
+     "role": "camera",
+     "mass_g": 3,
+     "centroid_mm": [
+      24.2,
+      34.0,
+      74.5
+     ],
+     "source": "B0176 camera, listed 3 g"
+    },
+    {
+     "part": "CHEST_Pi_top_M2p5x12_116.5_92.5",
+     "role": "pi_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      116.5,
+      92.5,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_Pi_side_nut_116.5_92.5",
+     "role": "pi_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      116.5,
+      92.5,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_Pi_top_M2p5x12_116.5_43.5",
+     "role": "pi_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      116.5,
+      43.5,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_Pi_side_nut_116.5_43.5",
+     "role": "pi_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      116.5,
+      43.5,
+      65.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_Pi_top_M2p5x12_58.5_92.5",
+     "role": "pi_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      58.5,
+      92.5,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_Pi_side_nut_58.5_92.5",
+     "role": "pi_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      58.5,
+      92.5,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_Pi_top_M2p5x12_58.5_43.5",
+     "role": "pi_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      58.5,
+      43.5,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_Pi_side_nut_58.5_43.5",
+     "role": "pi_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      58.5,
+      43.5,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_VEGA650_BODY",
+     "role": "battery",
+     "mass_g": 60,
+     "centroid_mm": [
+      35.0,
+      -84.5,
+      78.5
+     ],
+     "source": "3S 650 mAh LiPo, typical"
+    },
+    {
+     "part": "CHEST_UBEC5A_0",
+     "role": "power_converter",
+     "mass_g": 11,
+     "centroid_mm": [
+      134.5,
+      2.0,
+      75.0
+     ],
+     "source": "Hobbywing UBEC 5A, typical"
+    },
+    {
+     "part": "CHEST_direct_hook",
+     "role": "hook",
+     "mass_g": 1.04,
+     "centroid_mm": [
+      143.6,
+      -28.6,
+      90.7
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "CHEST_lidar_top_plate",
+     "role": "lidar_plate",
+     "mass_g": 4.29,
+     "centroid_mm": [
+      83.8,
+      3.7,
+      74.0
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "CHEST_lidar_nut_117_-8",
+     "role": "lidar_nut",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      117.0,
+      -8.0,
+      65.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_lidar_nut_117_8",
+     "role": "lidar_nut",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      117.0,
+      8.0,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_lidar_nut_55_-8",
+     "role": "lidar_nut",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      55.0,
+      -8.0,
+      65.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_lidar_nut_55_8",
+     "role": "lidar_nut",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      55.0,
+      8.0,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_top_M2p5x12_117_-8",
+     "role": "lidar_mount_top",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      117.0,
+      -8.0,
+      72.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_top_M2p5x12_117_8",
+     "role": "lidar_mount_top",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      117.0,
+      8.0,
+      72.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_top_M2p5x12_55_-8",
+     "role": "lidar_mount_top",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      55.0,
+      -8.0,
+      72.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_top_M2p5x12_55_8",
+     "role": "lidar_mount_top",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      55.0,
+      8.0,
+      72.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_structure_FF_M3_L50_5_74",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      5.0,
+      74.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_lower_M3x8_5_74",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      5.0,
+      74.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_upper_M3x8_5_74",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      5.0,
+      74.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_structure_FF_M3_L50_92_53",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      92.0,
+      53.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_lower_M3x8_92_53",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      92.0,
+      53.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_upper_M3x8_92_53",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      92.0,
+      53.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_structure_FF_M3_L50_112_53",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      112.0,
+      53.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_lower_M3x8_112_53",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      112.0,
+      53.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_upper_M3x8_112_53",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      112.0,
+      53.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_lower_L",
+     "role": "lower_base",
+     "mass_g": 68.73,
+     "centroid_mm": [
+      74.2,
+      61.3,
+      24.1
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "CHEST_structure_FF_M3_L50_5_-74",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      5.0,
+      -74.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_lower_M3x8_5_-74",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      5.0,
+      -74.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_upper_M3x8_5_-74",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      5.0,
+      -74.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_structure_FF_M3_L50_92_-53",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      92.0,
+      -53.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_lower_M3x8_92_-53",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      92.0,
+      -53.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_upper_M3x8_92_-53",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      92.0,
+      -53.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_structure_FF_M3_L50_112_-53",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      112.0,
+      -53.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_lower_M3x8_112_-53",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      112.0,
+      -53.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_upper_M3x8_112_-53",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      112.0,
+      -53.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "CHEST_lower_R",
+     "role": "lower_base",
+     "mass_g": 65.4,
+     "centroid_mm": [
+      72.2,
+      -61.1,
+      23.8
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "CHEST_upper_base",
+     "role": "upper_base",
+     "mass_g": 96.83,
+     "centroid_mm": [
+      75.3,
+      -8.4,
+      67.2
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "CHEST_IMU_GY521",
+     "role": "imu",
+     "mass_g": 3,
+     "centroid_mm": [
+      130.6,
+      52.2,
+      70.0
+     ],
+     "source": "GY-521 board with header, typical"
+    }
+   ]
+  },
+  "ABDOMEN": {
+   "total_mass_g": 682.1,
+   "cg_mm": [
+    74.0,
+    -1.0,
+    57.1
+   ],
+   "support_model": "2 wheels + 2 skids (tips 0.5 mm above wheel plane)",
+   "skid_tip_z_mm": 0.5,
+   "contact_normal_loads_g": {
+    "wheel_L": 328.8,
+    "wheel_R": 333.5,
+    "skid_front_L": 8.3,
+    "skid_front_R": 11.5,
+    "skid_rear_L": 0.0,
+    "skid_rear_R": 0.0
+   },
+   "wheel_share": 0.971,
+   "support_polygon_margins": [
+    {
+     "edge": [
+      [
+       75,
+       -102.5
+      ],
+      [
+       40,
+       -69.5
+      ]
+     ],
+     "cg_inside_margin_mm": 73.1
+    },
+    {
+     "edge": [
+      [
+       40,
+       -69.5
+      ],
+      [
+       40,
+       69.5
+      ]
+     ],
+     "cg_inside_margin_mm": 34.0
+    },
+    {
+     "edge": [
+      [
+       40,
+       69.5
+      ],
+      [
+       75,
+       102.5
+      ]
+     ],
+     "cg_inside_margin_mm": 74.6
+    },
+    {
+     "edge": [
+      [
+       75,
+       102.5
+      ],
+      [
+       110,
+       69.5
+      ]
+     ],
+     "cg_inside_margin_mm": 76.0
+    },
+    {
+     "edge": [
+      [
+       110,
+       69.5
+      ],
+      [
+       110,
+       -69.5
+      ]
+     ],
+     "cg_inside_margin_mm": 36.0
+    },
+    {
+     "edge": [
+      [
+       110,
+       -69.5
+      ],
+      [
+       75,
+       -102.5
+      ]
+     ],
+     "cg_inside_margin_mm": 74.5
+    }
+   ],
+   "forward_push_at_z60_before_pitch_N": 3.79,
+   "forward_push_at_z60_before_pitch_gf": 387.0,
+   "parts": [
+    {
+     "part": "ABDOMEN_motor_cap_1",
+     "role": "motor_cap",
+     "mass_g": 1.42,
+     "centroid_mm": [
+      75.0,
+      91.2,
+      35.0
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "ABDOMEN_N20_12V_EN_REF_1",
+     "role": "motor",
+     "mass_g": 18,
+     "centroid_mm": [
+      75.0,
+      77.3,
+      30.0
+     ],
+     "source": "Waveshare N20 encoder motor, listed"
+    },
+    {
+     "part": "ABDOMEN_wheel_OEM_1",
+     "role": "wheel",
+     "mass_g": 20,
+     "centroid_mm": [
+      75.0,
+      103.9,
+      30.0
+     ],
+     "source": "60 mm wheel, assumed"
+    },
+    {
+     "part": "ABDOMEN_motor_cap_-1",
+     "role": "motor_cap",
+     "mass_g": 1.42,
+     "centroid_mm": [
+      75.0,
+      -91.2,
+      35.0
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "ABDOMEN_N20_12V_EN_REF_-1",
+     "role": "motor",
+     "mass_g": 18,
+     "centroid_mm": [
+      75.0,
+      -77.3,
+      30.0
+     ],
+     "source": "Waveshare N20 encoder motor, listed"
+    },
+    {
+     "part": "ABDOMEN_wheel_OEM_-1",
+     "role": "wheel",
+     "mass_g": 20,
+     "centroid_mm": [
+      75.0,
+      -103.9,
+      30.0
+     ],
+     "source": "60 mm wheel, assumed"
+    },
+    {
+     "part": "ABDOMEN_Pi4_PCB_REF",
+     "role": "pi4",
+     "mass_g": 46,
+     "centroid_mm": [
+      77.5,
+      68.0,
+      74.8
+     ],
+     "source": "Raspberry Pi 4B, typical"
+    },
+    {
+     "part": "ABDOMEN_Pi4_USB_STACKS_REF",
+     "role": "pi4_connector",
+     "mass_g": 0,
+     "centroid_mm": [
+      43.0,
+      77.5,
+      83.6
+     ],
+     "source": "part of Pi mass"
+    },
+    {
+     "part": "ABDOMEN_Pi4_ETHERNET_REF",
+     "role": "pi4_connector",
+     "mass_g": 0,
+     "centroid_mm": [
+      43.0,
+      49.5,
+      82.4
+     ],
+     "source": "part of Pi mass"
+    },
+    {
+     "part": "ABDOMEN_Pi4_GPIO_REF",
+     "role": "pi4_connector",
+     "mass_g": 0,
+     "centroid_mm": [
+      87.0,
+      44.5,
+      79.8
+     ],
+     "source": "part of Pi mass"
+    },
+    {
+     "part": "ABDOMEN_Pi4_POWER_HDMI_REF",
+     "role": "pi4_connector",
+     "mass_g": 0,
+     "centroid_mm": [
+      93.5,
+      93.0,
+      77.3
+     ],
+     "source": "part of Pi mass"
+    },
+    {
+     "part": "ABDOMEN_C1_BODY_OEM",
+     "role": "lidar",
+     "mass_g": 110,
+     "centroid_mm": [
+      86.3,
+      -0.1,
+      89.0
+     ],
+     "source": "RPLIDAR C1 datasheet, approx"
+    },
+    {
+     "part": "ABDOMEN_GATE_M5_A076B",
+     "role": "servo",
+     "mass_g": 14,
+     "centroid_mm": [
+      129.6,
+      75.5,
+      60.2
+     ],
+     "source": "A076-B kit servo, MG92B class"
+    },
+    {
+     "part": "ABDOMEN_gate_OEM_centre_screw",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.5,
+     "centroid_mm": [
+      135.0,
+      53.0,
+      60.0
+     ],
+     "source": "horn screw"
+    },
+    {
+     "part": "ABDOMEN_gate_OEM_wheel",
+     "role": "gate_wheel",
+     "mass_g": 2,
+     "centroid_mm": [
+      135.0,
+      56.0,
+      60.0
+     ],
+     "source": "servo horn, plastic"
+    },
+    {
+     "part": "ABDOMEN_gate_horn_bolt_M3x12_-8",
+     "role": "gate_horn_fastener",
+     "mass_g": 1.26,
+     "centroid_mm": [
+      127.0,
+      52.5,
+      60.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_horn_thin_nut_-8",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      127.0,
+      59.9,
+      60.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_horn_bolt_M3x12_8",
+     "role": "gate_horn_fastener",
+     "mass_g": 1.26,
+     "centroid_mm": [
+      143.0,
+      52.5,
+      60.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_horn_thin_nut_8",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      143.0,
+      59.9,
+      60.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_bearing_bolt_M3x20_-43",
+     "role": "gate_bearing_fastener",
+     "mass_g": 1.71,
+     "centroid_mm": [
+      136.0,
+      -43.0,
+      65.7
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_bearing_thin_nut_-43",
+     "role": "gate_bearing_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      124.1,
+      -43.0,
+      65.7
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_bearing_bolt_M3x20_43",
+     "role": "gate_bearing_fastener",
+     "mass_g": 1.71,
+     "centroid_mm": [
+      136.0,
+      43.0,
+      65.7
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_bearing_thin_nut_43",
+     "role": "gate_bearing_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      124.1,
+      43.0,
+      65.7
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_mount_bolt_M4x25_-21.38",
+     "role": "gate_mount_fastener",
+     "mass_g": 3.67,
+     "centroid_mm": [
+      113.6,
+      77.2,
+      60.7
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_mount_nut_-21.38",
+     "role": "gate_mount_fastener",
+     "mass_g": 0.75,
+     "centroid_mm": [
+      113.6,
+      77.2,
+      47.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_mount_bolt_M4x25_10.62",
+     "role": "gate_mount_fastener",
+     "mass_g": 3.67,
+     "centroid_mm": [
+      145.6,
+      77.2,
+      60.7
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_mount_nut_10.62",
+     "role": "gate_mount_fastener",
+     "mass_g": 0.75,
+     "centroid_mm": [
+      145.6,
+      77.2,
+      47.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_MDD3A_OEM",
+     "role": "motor_driver",
+     "mass_g": 20,
+     "centroid_mm": [
+      34.5,
+      -44.7,
+      76.9
+     ],
+     "source": "Cytron MDD3A, typical"
+    },
+    {
+     "part": "ABDOMEN_driver_M2p5x12_56.712_-98.59",
+     "role": "driver_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      16.2,
+      -60.6,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_driver_nut_56.712_-98.59",
+     "role": "driver_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      16.2,
+      -60.6,
+      69.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_driver_M2p5x12_56.712_-55.41",
+     "role": "driver_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      16.2,
+      -17.4,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_driver_nut_56.712_-55.41",
+     "role": "driver_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      16.2,
+      -17.4,
+      69.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_driver_M2p5x12_93.288_-98.59",
+     "role": "driver_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      52.8,
+      -60.6,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_driver_nut_93.288_-98.59",
+     "role": "driver_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      52.8,
+      -60.6,
+      69.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_driver_M2p5x12_93.288_-55.41",
+     "role": "driver_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      52.8,
+      -17.4,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_driver_nut_93.288_-55.41",
+     "role": "driver_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      52.8,
+      -17.4,
+      69.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_motor_cap_bolt_M3x30_-1_63",
+     "role": "motor_cap_fastener",
+     "mass_g": 2.18,
+     "centroid_mm": [
+      63.0,
+      -90.5,
+      27.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_motor_cap_nut_M3_-1_63",
+     "role": "motor_cap_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      63.0,
+      -90.5,
+      15.6
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_motor_cap_bolt_M3x30_-1_87",
+     "role": "motor_cap_fastener",
+     "mass_g": 2.18,
+     "centroid_mm": [
+      87.0,
+      -90.5,
+      27.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_motor_cap_nut_M3_-1_87",
+     "role": "motor_cap_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      87.0,
+      -90.5,
+      15.6
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_motor_cap_bolt_M3x30_1_63",
+     "role": "motor_cap_fastener",
+     "mass_g": 2.18,
+     "centroid_mm": [
+      63.0,
+      90.5,
+      27.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_motor_cap_nut_M3_1_63",
+     "role": "motor_cap_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      63.0,
+      90.5,
+      15.6
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_motor_cap_bolt_M3x30_1_87",
+     "role": "motor_cap_fastener",
+     "mass_g": 2.18,
+     "centroid_mm": [
+      87.0,
+      90.5,
+      27.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_motor_cap_nut_M3_1_87",
+     "role": "motor_cap_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      87.0,
+      90.5,
+      15.6
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_catch_sleeve",
+     "role": "catch",
+     "mass_g": 0.49,
+     "centroid_mm": [
+      7.0,
+      -28.0,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_catch_washer_L",
+     "role": "catch",
+     "mass_g": 0.12,
+     "centroid_mm": [
+      7.0,
+      -30.8,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_catch_washer_R",
+     "role": "catch",
+     "mass_g": 0.12,
+     "centroid_mm": [
+      7.0,
+      -25.3,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_catch_nut_M3",
+     "role": "catch",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      7.0,
+      -33.9,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_catch_bolt_M3x12",
+     "role": "catch",
+     "mass_g": 1.18,
+     "centroid_mm": [
+      7.0,
+      -25.8,
+      88.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_B0176_M2x10_-10.5_-3",
+     "role": "camera_fastener",
+     "mass_g": 0.41,
+     "centroid_mm": [
+      21.0,
+      23.5,
+      80.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_B0176_M2nut_-10.5_-3",
+     "role": "camera_fastener",
+     "mass_g": 0.13,
+     "centroid_mm": [
+      24.4,
+      23.5,
+      81.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_B0176_M2x10_-10.5_9.5",
+     "role": "camera_fastener",
+     "mass_g": 0.41,
+     "centroid_mm": [
+      17.3,
+      23.5,
+      92.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_B0176_M2nut_-10.5_9.5",
+     "role": "camera_fastener",
+     "mass_g": 0.13,
+     "centroid_mm": [
+      20.8,
+      23.5,
+      93.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_B0176_M2x10_10.5_-3",
+     "role": "camera_fastener",
+     "mass_g": 0.41,
+     "centroid_mm": [
+      21.0,
+      44.5,
+      80.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_B0176_M2nut_10.5_-3",
+     "role": "camera_fastener",
+     "mass_g": 0.13,
+     "centroid_mm": [
+      24.4,
+      44.5,
+      81.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_B0176_M2x10_10.5_9.5",
+     "role": "camera_fastener",
+     "mass_g": 0.41,
+     "centroid_mm": [
+      17.3,
+      44.5,
+      92.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_B0176_M2nut_10.5_9.5",
+     "role": "camera_fastener",
+     "mass_g": 0.13,
+     "centroid_mm": [
+      20.8,
+      44.5,
+      93.8
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_B0176_PCB",
+     "role": "camera",
+     "mass_g": 3,
+     "centroid_mm": [
+      18.4,
+      34.0,
+      83.1
+     ],
+     "source": "B0176 camera, listed 3 g"
+    },
+    {
+     "part": "ABDOMEN_B0176_lens_layout",
+     "role": "camera",
+     "mass_g": 3,
+     "centroid_mm": [
+      12.8,
+      34.0,
+      81.5
+     ],
+     "source": "B0176 camera, listed 3 g"
+    },
+    {
+     "part": "ABDOMEN_B0176_FFC_layout",
+     "role": "camera",
+     "mass_g": 3,
+     "centroid_mm": [
+      24.2,
+      34.0,
+      74.5
+     ],
+     "source": "B0176 camera, listed 3 g"
+    },
+    {
+     "part": "ABDOMEN_Pi_top_M2p5x12_116.5_92.5",
+     "role": "pi_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      116.5,
+      92.5,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_Pi_side_nut_116.5_92.5",
+     "role": "pi_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      116.5,
+      92.5,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_Pi_top_M2p5x12_116.5_43.5",
+     "role": "pi_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      116.5,
+      43.5,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_Pi_side_nut_116.5_43.5",
+     "role": "pi_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      116.5,
+      43.5,
+      65.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_Pi_top_M2p5x12_58.5_92.5",
+     "role": "pi_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      58.5,
+      92.5,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_Pi_side_nut_58.5_92.5",
+     "role": "pi_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      58.5,
+      92.5,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_Pi_top_M2p5x12_58.5_43.5",
+     "role": "pi_fastener",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      58.5,
+      43.5,
+      72.5
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_Pi_side_nut_58.5_43.5",
+     "role": "pi_fastener",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      58.5,
+      43.5,
+      65.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_VEGA650_BODY",
+     "role": "battery",
+     "mass_g": 60,
+     "centroid_mm": [
+      35.0,
+      -84.5,
+      78.5
+     ],
+     "source": "3S 650 mAh LiPo, typical"
+    },
+    {
+     "part": "ABDOMEN_UBEC5A_0",
+     "role": "power_converter",
+     "mass_g": 11,
+     "centroid_mm": [
+      134.5,
+      2.0,
+      75.0
+     ],
+     "source": "Hobbywing UBEC 5A, typical"
+    },
+    {
+     "part": "ABDOMEN_lidar_top_plate",
+     "role": "lidar_plate",
+     "mass_g": 4.29,
+     "centroid_mm": [
+      83.8,
+      3.7,
+      74.0
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "ABDOMEN_lidar_nut_117_-8",
+     "role": "lidar_nut",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      117.0,
+      -8.0,
+      65.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_lidar_nut_117_8",
+     "role": "lidar_nut",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      117.0,
+      8.0,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_lidar_nut_55_-8",
+     "role": "lidar_nut",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      55.0,
+      -8.0,
+      65.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_lidar_nut_55_8",
+     "role": "lidar_nut",
+     "mass_g": 0.28,
+     "centroid_mm": [
+      55.0,
+      8.0,
+      65.1
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_top_M2p5x12_117_-8",
+     "role": "lidar_mount_top",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      117.0,
+      -8.0,
+      72.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_top_M2p5x12_117_8",
+     "role": "lidar_mount_top",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      117.0,
+      8.0,
+      72.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_top_M2p5x12_55_-8",
+     "role": "lidar_mount_top",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      55.0,
+      -8.0,
+      72.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_top_M2p5x12_55_8",
+     "role": "lidar_mount_top",
+     "mass_g": 0.77,
+     "centroid_mm": [
+      55.0,
+      8.0,
+      72.9
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_structure_FF_M3_L50_5_74",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      5.0,
+      74.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_lower_M3x8_5_74",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      5.0,
+      74.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_upper_M3x8_5_74",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      5.0,
+      74.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_structure_FF_M3_L50_92_53",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      92.0,
+      53.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_lower_M3x8_92_53",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      92.0,
+      53.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_upper_M3x8_92_53",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      92.0,
+      53.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_structure_FF_M3_L50_112_53",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      112.0,
+      53.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_lower_M3x8_112_53",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      112.0,
+      53.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_upper_M3x8_112_53",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      112.0,
+      53.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_lower_L",
+     "role": "lower_base",
+     "mass_g": 64.93,
+     "centroid_mm": [
+      69.5,
+      62.5,
+      23.6
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "ABDOMEN_structure_FF_M3_L50_5_-74",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      5.0,
+      -74.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_lower_M3x8_5_-74",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      5.0,
+      -74.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_upper_M3x8_5_-74",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      5.0,
+      -74.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_structure_FF_M3_L50_92_-53",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      92.0,
+      -53.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_lower_M3x8_92_-53",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      92.0,
+      -53.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_upper_M3x8_92_-53",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      92.0,
+      -53.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_structure_FF_M3_L50_112_-53",
+     "role": "structure_standoff",
+     "mass_g": 5.72,
+     "centroid_mm": [
+      112.0,
+      -53.0,
+      39.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_lower_M3x8_112_-53",
+     "role": "structure_lower_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      112.0,
+      -53.0,
+      11.2
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_upper_M3x8_112_-53",
+     "role": "structure_upper_bolt",
+     "mass_g": 0.96,
+     "centroid_mm": [
+      112.0,
+      -53.0,
+      65.4
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_lower_R",
+     "role": "lower_base",
+     "mass_g": 61.3,
+     "centroid_mm": [
+      67.1,
+      -61.2,
+      23.6
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "ABDOMEN_upper_base",
+     "role": "upper_base",
+     "mass_g": 87.75,
+     "centroid_mm": [
+      68.7,
+      -9.2,
+      66.9
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "ABDOMEN_IMU_GY521",
+     "role": "imu",
+     "mass_g": 3,
+     "centroid_mm": [
+      46.6,
+      24.2,
+      70.0
+     ],
+     "source": "GY-521 board with header, typical"
+    },
+    {
+     "part": "ABDOMEN_gate_flap",
+     "role": "gate",
+     "mass_g": 8.52,
+     "centroid_mm": [
+      135.0,
+      0.0,
+      31.3
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "ABDOMEN_gate_hinge",
+     "role": "gate",
+     "mass_g": 9.0,
+     "centroid_mm": [
+      132.3,
+      5.5,
+      54.1
+     ],
+     "source": "PLA x fill"
+    },
+    {
+     "part": "ABDOMEN_gate_joint_M3x8_csk_35.5_44",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.61,
+     "centroid_mm": [
+      133.5,
+      35.5,
+      44.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_joint_nut_35.5_44",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      130.1,
+      35.5,
+      44.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_joint_M3x8_csk_35.5_52",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.61,
+     "centroid_mm": [
+      133.5,
+      35.5,
+      52.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_joint_nut_35.5_52",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      130.1,
+      35.5,
+      52.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_joint_M3x8_csk_-35.5_44",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.61,
+     "centroid_mm": [
+      133.5,
+      -35.5,
+      44.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_joint_nut_-35.5_44",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      130.1,
+      -35.5,
+      44.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_joint_M3x8_csk_-35.5_52",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.61,
+     "centroid_mm": [
+      133.5,
+      -35.5,
+      52.0
+     ],
+     "source": "steel from CAD volume"
+    },
+    {
+     "part": "ABDOMEN_gate_joint_nut_-35.5_52",
+     "role": "gate_horn_fastener",
+     "mass_g": 0.27,
+     "centroid_mm": [
+      130.1,
+      -35.5,
+      52.0
+     ],
+     "source": "steel from CAD volume"
+    }
+   ]
+  }
+ }
+}

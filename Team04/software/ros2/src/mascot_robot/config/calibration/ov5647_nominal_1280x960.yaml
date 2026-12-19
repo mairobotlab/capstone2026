@@ -1,0 +1,23 @@
+# Nominal pinhole intrinsics for Arducam B0176 (OV5647, 54 deg HFOV, 2x2 binned 1296x972 -> 1280x960).
+# For Day-1 bench testing before checkerboard calibration only. Replace camera_info_url in
+# config/calibration/<robot>.yaml with your measured ost.yaml before docking or mission runs.
+image_width: 1280
+image_height: 960
+camera_name: ov5647_nominal
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [1256.0714, 0.0, 639.5, 0.0, 1256.0714, 479.5, 0.0, 0.0, 1.0]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [0.0, 0.0, 0.0, 0.0, 0.0]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [1256.0714, 0.0, 639.5, 0.0, 0.0, 1256.0714, 479.5, 0.0, 0.0, 0.0, 1.0, 0.0]
