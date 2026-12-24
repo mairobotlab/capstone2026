@@ -1,0 +1,298 @@
+# 물류센터 멀티로봇 WES 시뮬레이터
+
+캡스톤 디자인 팀 **404 Context Not Found**의 프로젝트입니다.
+
+연구 주제는 **물류센터의 재고·작업 상태 불일치 상황에서 멀티로봇 작업 검증 및 동적 재계획을 위한 WES 최적화**입니다. 이 폴더의 `webots/`는 그중 **시뮬레이션 환경, Mock WMS, WES 정책과 실험 도구**입니다. 실제 차량 데모는 [`../demonstration`](../demonstration/README.md)에 있습니다.
+
+> **읽는 순서:** 아래 [현재 WES 구성](#현재-wes-구성)이 최종 결과이고, 실제 차량에 넣을 내용은 [공급 정책 WES 정리](webots/docs/supply_handoff.md)에 있습니다. 1시간 처리량 실험은 [v4 규약](webots/docs/cem_v4_experiment_rulebook.md)과 [동결된 날짜 분할](webots/experiments/split_v4.json)을 따릅니다. 환경 구성의 상위 60개 SKU·90초 웨이브 설명과 [확인한 실행 결과](#확인한-실행-결과)는 초기 환경 기준 기록입니다.
+
+## 현재 WES 구성
+
+최종 조합은 **배정(헝가리안 또는 학습한 CEM 가중치) + 지나가며 읽기 + 동적 직접 출고 + 확인 생략**입니다. 모든 기능은 `scenario.json` 스위치이고 기본은 꺼짐이라, 다 끄면 팀 기본 WES와 결과가 같습니다.
+
+| 기능 | 스위치 | 하는 일 |
+| --- | --- | --- |
+| 배정 | `SUPPLY_POLICY=B`(헝가리안) / `A`(CEM, `ASSIGN_WEIGHTS=models/...`) | 로봇·작업 이동 비용 기반 일괄 배정 |
+| 지나가며 읽기 | `"passive_reads": true` | 주행 중 옆 선반 라벨을 읽어 WMS 기록을 바로잡음. 기록 오류 82~95% 감소 |
+| 동적 직접 출고 | `"dynamic_cross_dock": true` | 기다리는 주문이 있는 입고 상자를 선반에 넣지 않고 바로 출고 레인으로 |
+| 운반 중 전환 | `"dynamic_cross_dock_transit": true` | 선반으로 가던 로봇의 목적지를 출고 레인으로 바꿈. 직접 출고 이득의 대부분 |
+| 확인 생략 | `"look_skip": "confirmed_lane"` | 최근 확인된 칸에서는 도착 후 1초 정지 확인을 건너뜀 |
+
+예약 날짜 25일 기준, 팀 기본 WES 대비 처리량은 로봇 4/8/14/32대에서 헝가리안 +11.0/+10.8/+7.0/+1.0%(원래 물리), +12.3/+15.0/+11.7/+8.4%(완화 물리)이고 전 실험 오출고는 0입니다. 실행 환경 변수는 `WES_MODULE=wes_runner WES_SCHEDULER=sched_supply_webots VERIFY_POLICY=event`이며 scipy가 필요합니다. 자세한 수치와 통합 순서는 [공급 정책 WES 정리](webots/docs/supply_handoff.md)를 보세요.
+
+- 실제 주문 데이터로 입고·출고 작업을 만들고, 오적치(S1), Short Pick(S2), 낡은 작업 정보(S3)가 자연스럽게 생기게 합니다.
+- 통신 지연이나 손실은 넣지 않습니다. 로봇 메시지는 즉시 전달됩니다.
+
+## 환경 구성
+
+24×14m 창고입니다.
+
+```text
+ 서쪽(입고)                       가운데(보관)                      동쪽(출고)
+ 트럭 → 벨트 → 고정 스캐너 → 대기 칸   선반 4줄 × 2면 × 20칸 = 160칸    지역별 출고 레인 4개 + 트럭
+                 └ 판독 실패 → 예외 칸 (기본은 끔, TODO)
+```
+
+| 구역 | 내용 |
+| --- | --- |
+| 입고 | 트럭이 3초 간격으로 상자를 벨트에 내림 → 스캐너가 라벨 판독 → 벨트 옆 적재대의 대기 칸 6개 중, 앞쪽에 남은 가장 끝 빈칸으로 밀려남. 벨트는 한 방향이라 이미 지나친 빈칸에는 뒤에 오는 상자가 들어감. 앞쪽에 빈칸이 없으면 벨트 끝에서 줄을 서고, 벨트 입구까지 차면 트럭 하역이 멈춤 |
+| 예외 | 스캐너가 못 읽은 상자는 예외 칸 2개로 빠짐 → 로봇이 확인(VERIFY)한 뒤 적치(순찰 로봇이 없으면 운반 로봇). **기본은 판독 실패 0%라 쓰이지 않음(TODO)** |
+| 보관 | 한 칸에 상자 하나. 시작 시 96칸에 재고, 빠르게 팔리는 A등급은 출고 쪽에 가깝게 배치 |
+| 출고 | 지역(R1~R4)마다 레인 8칸. **레인에 6개가 모이거나 15분마다 오는 마감 시각이 되면** 트럭이 15초간 싣고 출발, 3분 뒤 복귀. 트럭이 없는 동안 레인이 차면 로봇은 대기 |
+
+| 로봇 | 기본 수 | 하는 일 |
+| --- | --- | --- |
+| 운반 (파랑) | 6 | PUTAWAY(대기 칸 → 선반), PICK(선반 → 출고 레인), RELOCATE. 집기 전에 라벨, 놓기 전에 빈칸을 카메라로 확인 |
+| 순찰 (주황) | **0** (기본은 안 씀) | VERIFY(지정 칸 확인). 기본은 지시가 있을 때만 움직임. `--patrol-sweep`이면 쉬는 동안 선반 면을 돌며 지나가는 칸마다 관측 결과를 보고 |
+
+로봇은 카메라(왼쪽, 62°)로 1.2m 안의 라벨만 읽고, 실제 상태는 모릅니다. 위치는 천장 카메라 측위를 가정해 슈퍼바이저가 알려줍니다.
+
+화면은 실제 물류센터처럼 꾸몄습니다. 콘크리트 바닥과 통로·주행로 표시, 도크 문이 있는 창고 벽과 천장등, 3단 파렛트 랙과 칸 위치 라벨, 골판지 상자(모델별 색 라벨), 롤러 컨베이어·스캐너 게이트·푸셔, 도크에 붙는 트럭, 출고 레인 표지판과 롤케이지가 있습니다. **로봇이 다루는 칸은 맨 아래 1단뿐이고, 위층 파렛트는 장식입니다.** 기록 없는 변화(S1 이동, S2 반출, S3 반품 적치)가 생기면 그 칸 앞에 작업자가 8초 동안 나타나는데, 보이기만 하고 로봇의 길을 막지는 않습니다.
+
+## S1~S3가 생기는 원인
+
+모두 `scenario.json`의 `faults`에서 조절합니다. 원인은 `truth.jsonl`에만 기록되고, WES에는 알리지 않습니다.
+
+**오류 원인은 사람만입니다.** 로봇은 실수하지 않고, 기록이 틀어지는 원인은 모두 작업자의 기록 없는 행동입니다. 로봇 놓기 오류와 입고 판독 실패는 코드에 남아 있지만 기본값이 0입니다.
+
+| 시나리오 | 원인 | 기본값 |
+| --- | --- | --- |
+| (끔) 로봇 놓기 오류 | 지시한 칸 대신 같은 면의 옆 빈칸에 놓임. 로봇은 모르고 지시한 칸으로 완료 보고 | **0** (`--place-error-p`로 켤 수 있음) |
+| S1 오적치 | 작업자가 기록 없이 상자를 근처(3칸 안) 빈칸으로 옮김 | 평균 시간당 8회 시도(근처에 빈칸이 없으면 건너뜀) |
+| S2 Short Pick | 작업자가 기록 없이 상자를 가져감. 오적치로 원래 칸이 빈 경우도 S2가 됨 | 평균 시간당 3회 |
+| S3 낡은 작업 정보 | 로봇이 선반으로 운반하는 동안 작업자가 반품 상자를 목적지에 둠. 오적치 상자가 예약된 칸을 차지해도 생김 | 적치 작업의 10% |
+| (끔) 입고 예외 | 스캐너 판독 실패 → 예외 칸 | **0** (TODO, `--scanner-fail-p`로 켤 수 있음) |
+
+S3 발생 여부(켜면 놓기 오류도)는 상자·작업 ID로 정해서, 같은 시드라면 정책이 달라도 같은 오류가 납니다. 작업자 사건은 시드로 고정된 시각에 생기지만, 그때 어떤 상자를 건드리는지는 창고 상태에 따라 달라집니다.
+
+## 데이터
+
+[Order Picking Dataset from a Warehouse of a Footwear Manufacturing Company](https://doi.org/10.17632/pf2w725pw3.1)(CC BY 4.0)를 전처리해서 씁니다. 원본은 `simulation/Order Picking Dataset .../`에, 전처리 결과는 `webots/data/`에 있습니다.
+
+| 항목 | 출처 | 처리 |
+| --- | --- | --- |
+| SKU | 실제 | 주문 수량 상위 60개(상품 14종 × 사이즈), 전체 주문 수량의 28.8% |
+| 출고 웨이브 | 실제 | 하루치 웨이브를 상위 SKU로 거르고, 한 줄 수량은 최대 6개로 제한. 시간은 에피소드에 맞게 압축하고, 웨이브는 90초 간격으로 순서대로 릴리스(주문 생성 전에는 릴리스하지 않음) |
+| 배송 지역 | 합성 | 고객 코드 해시로 R1~R4에 배정(데이터에 주소 없음) |
+| 초기 재고, 입고 트럭 | 합성 | 하루 수요의 절반을 초기 재고로 두고, 나머지와 안전재고 15%를 트럭(12상자)에 실어 수요보다 먼저 도착하게 배정 |
+
+기본 날짜는 2023-03-09(평상시, 웨이브 25개, 133개)이고, 2023-03-22(피크, 웨이브 203개)도 준비돼 있습니다. 피크는 `--order-sample`로 주문을 줄여 써야 합니다.
+
+## 폴더 구조
+
+`simulation/`에는 `webots/`와 원본 데이터셋 폴더(`Order Picking Dataset ...`)가 있습니다.
+
+```text
+webots/
+├── controllers/
+│   ├── agent/agent.py            로봇: 지시 실행, 카메라 확인, 이벤트 보고
+│   └── supervisor/supervisor.py  실제 상태, 벨트, 출고 트럭, 오류 주입, WES 연결, 로그
+├── lib/
+│   ├── nav.py                    점유 격자, A* 경로 계획
+│   ├── wes_standin.py            임시 WMS+WES (초기 환경용)
+│   ├── wes_runner.py             WES 본체: Mock WMS + 스케줄러 (WES_SCHEDULER로 선택)
+│   ├── wms.py, wms_queries.py    Mock WMS: 재고 기록, 작업, 결정 검사
+│   ├── sched_*.py                배정 정책 (standin, verify=팀 기본, hungarian, learned, ppo, supply ...)
+│   ├── supply_*.py, crossdock_transfer.py, pick_recovery.py, look_rule.py   직접 출고·복구·확인 생략
+│   ├── patrol.py, verify_deadline.py, record_quality.py   확인 작업과 기록 품질
+│   └── lite_sim.py               물리 없는 경량 시뮬레이터 (학습·탐색용, 같은 WES 인터페이스)
+├── data/                         전처리된 SKU, 주문, 위치
+├── protos/SimpleBot.proto        로봇 모델 (겉모습은 PiCar 형태, 충돌 범위는 원통)
+├── textures/
+│   ├── webots/                   콘크리트·골판지 등 사진 질감 (Webots 프로젝트, Apache 2.0)
+│   └── gen/                      칸 라벨·표지판·바코드 라벨 (gen_world.py가 생성)
+├── tools/
+│   ├── prep_dataset.py           데이터셋 → data/
+│   ├── gen_world.py              data/ → 월드와 scenario.json
+│   ├── world_visuals.py          창고 겉모습(랙, 컨베이어, 트럭, 작업자 등)
+│   ├── make_textures.py          글자가 들어간 질감 이미지 생성
+│   ├── webots_*.py, run_*.py     Webots 배치 실험 실행 (예: webots_supply.py, webots_v4.py)
+│   ├── train_*.py, select_*.py   배정 정책 학습(CEM, ES, PPO)과 선택
+│   ├── *_report.py, compare_*.py 결과 집계
+│   ├── demo_scenes.py, demo_video.py   발표용 장면·영상
+│   └── measure/                  Raspberry Pi 측정 스크립트와 기록
+├── experiments/                  실험 설계 JSON, 날짜 분할, 결과 요약
+├── models/                       학습한 배정 가중치 (assign_weights_*, cem_*, ppo_*)
+├── docs/                         설계·규약·결과 문서 (아래 문서 안내)
+├── remote/                       원격 Linux PC 배치 실행 스크립트 (자체 README)
+├── tests/                        Webots 없이 도는 단위 시험
+├── worlds/warehouse.wbt          생성된 월드
+└── scenario.json                 생성된 실험 설정
+```
+
+## 문서 안내
+
+| 문서 | 내용 |
+| --- | --- |
+| [spec.md](webots/docs/spec.md), [wms.md](webots/docs/wms.md) | 개발 규격, Mock WMS와 WES 연결 규격 |
+| [experiments.md](webots/docs/experiments.md) | 설정 파일·시드로 실험을 만드는 방법 |
+| [lite_sim.md](webots/docs/lite_sim.md) | 경량 시뮬레이터와 Webots의 차이 |
+| [cem_v4_experiment_rulebook.md](webots/docs/cem_v4_experiment_rulebook.md) | 1시간 처리량 실험 규약(v4) |
+| `probe*_design.md`, `assign_study_design.md`, `bound_study_design.md` | 방향 탐색·배정·상한 실험 설계 |
+| [rl_experiments_summary_20261130.md](webots/docs/rl_experiments_summary_20261130.md) | 배정 학습(CEM, ES, PPO) 실험 종합 |
+| [crossdock_design.md](webots/docs/crossdock_design.md), [pick_recovery_design.md](webots/docs/pick_recovery_design.md) | 직접 출고, 공유 관측 재계획 |
+| [supply_validation_results_v2.md](webots/docs/supply_validation_results_v2.md), [supply_optimization_worklog.md](webots/docs/supply_optimization_worklog.md) | 공급 정책 검증 결과, 작업 로그 |
+| [supply_handoff.md](webots/docs/supply_handoff.md) | **최종 WES를 실제 차량에 넣기 위한 정리** |
+
+## 실행
+
+명령은 `webots` 폴더에서, Windows PowerShell 기준입니다. Webots R2025a와 Python 3.11이 필요합니다.
+
+### 1. 데이터 전처리 (data/를 다시 만들 때만)
+
+원본 데이터셋 폴더가 `simulation/` 아래(`webots/`와 같은 위치)에 있어야 합니다. 데이터셋 분석은 [dataset.md](webots/docs/dataset.md)에 있습니다.
+
+```powershell
+python tools/prep_dataset.py --top-sku 60 --dates 2023-03-09,2023-03-22
+```
+
+### 2. 월드 생성
+
+```powershell
+python tools/gen_world.py --date 2023-03-09 --duration 3600 --patrols 0 --transports 8 --seed 42
+```
+
+| 인자 | 기본값 | 뜻 |
+| --- | --- | --- |
+| `--date` | 2023-03-09 | 사용할 날짜(`data/orders_<날짜>.json`) |
+| `--duration` | 3600 | 에피소드 길이(초) |
+| `--robot-speed` | 0.8 | 로봇 최고 속도(m/s). 상용 운반 로봇 수준에 맞춰 0.3에서 올림. 모터 한계로 최대 약 0.99 |
+| `--traffic-priority` | task | 로봇끼리 마주칠 때 누가 먼저 가는지. `task`: 짐 실은 로봇 → 작업 우선순위(PICK 먼저) → 마감 빠른 로봇 → 번호 순. `id`: 번호가 낮은 로봇 먼저(2026-11-16 전 방식) |
+| `--patrols`, `--transports` | **0, 8** | 순찰·운반 로봇 수(base 최대 3·8, large 최대 5·14) |
+| `--layout` | base | `base`: 24×14 m, 랙 4줄·160칸. `large`: 34×20 m, 랙 6줄·480칸(입고는 서쪽, 출고는 동쪽으로 5 m씩 이동) |
+| `--seed` | 42 | 난수 시드. 시나리오(초기 재고, 지역, 입고)와 작업자 오류를 함께 정함. 2026-11-16 전 기본값은 0 |
+| `--order-sample` | 1.0 | 남길 주문 비율(주문 단위) |
+| `--wave-interval` | 90 | 웨이브 릴리스 최소 간격(초) |
+| `--max-line-qty` | 6 | 주문 한 줄의 최대 수량 |
+| `--no-faults` | 꺼짐 | 오류 주입을 모두 끔(정상 물류 실험) |
+| `--plain` | 꺼짐 | 장식을 빼고 로봇·상자를 단순한 모양으로 그림. 동작과 결과는 같고 배치 실행이 약 3배 빠름 |
+| `--patrol-sweep` | 꺼짐 | 쉬는 순찰 로봇이 선반을 계속 순회(주기적 재고 조사 비교용) |
+
+나머지 인자는 `python tools/gen_world.py -h`로 볼 수 있습니다.
+
+### 3. 실행
+
+**화면으로 볼 때는 기본(꾸민) 월드, 배치 실험은 `--plain` 월드를 쓰세요.** 이 PC에서 렌더링 없이 돌렸을 때 기본 월드는 실시간의 약 2배속, `--plain`은 약 6배속이었습니다. 로봇 겉모습의 부품 수가 속도에 가장 큰 영향을 줍니다.
+
+화면으로 보려면 Webots에서 `worlds/warehouse.wbt`를 열면 됩니다. 배치 실험은 다음과 같습니다.
+
+```powershell
+$env:QUIT_AT_END = "1"
+& "<Webots 설치 경로>\msys64\mingw64\bin\webots.exe" --batch --mode=fast --minimize --no-rendering --stdout --stderr worlds/warehouse.wbt
+```
+
+| 환경 변수 | 뜻 |
+| --- | --- |
+| `QUIT_AT_END` | `1`이면 에피소드가 끝난 뒤 Webots 종료 |
+| `WES_MODULE` | 사용할 WES 모듈 이름(기본 `wes_standin`, `lib/`에서 찾음) |
+| `SNAPSHOT_AT` | 예: `60,1800`. 그 시각의 창고를 위에서(`view_<시각>.png`), 남서쪽에서 비스듬히(`persp_<시각>.png`) 찍어 저장. 렌더링이 필요해서 `--no-rendering` 없이 실행해야 하고, 렌더링을 켜면 실행이 느려짐 |
+| `SNAPSHOT_EYE` | 예: `-1,-6.3,0.6,-1,-4.5,0.15`. 원근 카메라를 앞 세 값 위치에 두고 뒤 세 값 지점을 보게 함 |
+
+### 4. 시험 (Webots 없이)
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
+### 5. 최종 WES로 실행
+
+`scenario.json`에 [현재 WES 구성](#현재-wes-구성)의 스위치를 켠 뒤 환경 변수를 주고 위 배치 명령을 실행합니다. 여러 날짜·로봇 수를 한 번에 돌릴 때는 `tools/webots_supply.py --design experiments/webots_supply_study.json`을 씁니다(사용법은 파일 머리 주석).
+
+```powershell
+$env:WES_MODULE = "wes_runner"; $env:WES_SCHEDULER = "sched_supply_webots"
+$env:SUPPLY_POLICY = "B"; $env:VERIFY_POLICY = "event"
+```
+
+## WES 연결 방법
+
+`lib/wes_standin.py`는 환경을 끝까지 돌리기 위한 **임시 모듈**입니다. 선입선출로 가장 가까운 로봇에 배정하고, 예외가 나면 바로 다른 칸으로 바꿉니다. Mock WMS와 Baseline/Proposed WES는 같은 형태의 클래스를 `lib/`에 만들고 `WES_MODULE`로 지정하면 됩니다.
+
+```python
+class WES:
+    name = "my_policy"
+    def __init__(self, scenario): ...            # scenario.json 내용
+    def on_event(self, event): ...               # 이벤트 한 건
+    def decide(self, t, robots): return [...]    # 매 스텝, Decision 목록
+    def record_snapshot(self): return {...}      # 선택: 선반 칸 → 기록상 SKU (불일치 측정용)
+```
+
+`robots`는 `{"id", "role", "pos", "task", "holding", "phase"}` 목록입니다. WES는 실제 상태를 읽을 수 없고 이벤트만 받습니다.
+
+### Decision
+
+```python
+{"robot_id": 3, "task_id": "T00012", "action": "EXECUTE", "task": {
+    "task_id": "T00012", "task_type": "PICK", "item_id": "8N10W9-10.5",
+    "source": "r1s05", "destination": "LR3-2", "order": "99515", ...}}
+{"robot_id": 3, "task_id": "T00012", "action": "REROUTE", "source": "r1s07", "destination": "LR3-2"}
+```
+
+| action | 로봇 동작 |
+| --- | --- |
+| `EXECUTE` | 작업 시작. `task_type`은 PUTAWAY, PICK, RELOCATE, VERIFY |
+| `REROUTE` | 출발지나 목적지를 바꿔 계속 |
+| `WAIT` | 그 자리에서 다음 지시를 기다림 |
+| `CANCEL`, `REASSIGN` | 작업 종료. 상자를 들고 있으면 거부하고 `TASK_FAILED` 보고 |
+
+### 이벤트
+
+모든 이벤트에 `event_id`, `t`, `type`이 붙고, 로봇 이벤트에는 `robot_id`, `task_id`, `slot`, `item_id`가 들어갑니다.
+
+| 이벤트 | 보내는 곳 | 뜻 |
+| --- | --- | --- |
+| `ORDER_RELEASED` | 환경 | 웨이브 릴리스(주문 줄 목록) |
+| `TRUCK_ARRIVED`, `TRUCK_DEPARTED` | 환경 | 입고 트럭 도착(ASN 포함)·출발 |
+| `INBOUND_STAGED` | 환경 | 상자가 대기 칸에 정지(스캐너가 읽은 SKU, 못 읽었으면 null) |
+| `INBOUND_READ_FAIL` | 환경 | 판독 실패 상자가 예외 칸으로 감 |
+| `OUTBOUND_DEPARTED`, `OUTBOUND_TRUCK_ARRIVED` | 환경 | 지역 트럭 출발(실린 상자)·복귀 |
+| `TASK_COMPLETED` | 로봇 | 작업 완료(로봇이 믿는 칸 기준) |
+| `TASK_FAILED` | 로봇 | 집기 실패, 바쁨 등 |
+| `SHORT_PICK` | 로봇 | 출발지 칸이 비어 있음 |
+| `ITEM_MISMATCH` | 로봇 | 출발지에 다른 SKU가 있음(`observed`) |
+| `DESTINATION_OCCUPIED` | 로봇 | 목적지가 차 있음(`observed`). 놓기가 거부되면 `UNKNOWN`, 닿지 못하면 `UNREACHABLE` |
+| `OBSERVATION_RESULT` | 로봇 | 칸 관측 결과(`observed`: SKU, `EMPTY`, `UNREADABLE`) |
+
+## 결과 파일
+
+`webots/logs/<날짜>_<WES>_seed<시드>_<faults|nofaults>[_sweep]_<batch|gui>/`에 저장되며 Git에는 올리지 않습니다.
+
+| 파일 | 내용 |
+| --- | --- |
+| `events.jsonl` | WES가 받은 모든 이벤트와 내린 모든 Decision |
+| `truth.jsonl` | 실제로 주입된 오류(S1~S3 원인, 스캐너 실패). 진단용으로 거부된 집기·놓기(`ACT_REJECTED`), 실제 상태 일관성 오류(`INVARIANT_VIOLATION`), 60초 넘게 제자리인 로봇(`ROBOT_STUCK`)도 기록 |
+| `poses.csv` | 2초마다 로봇 위치, 작업, 단계, 들고 있는 SKU |
+| `timeseries.csv` | 10초마다 선반 재고, 벨트·대기 칸·예외 칸, 출고 레인, 릴리스·출하 수량, 바쁜 로봇 수, 기록 불일치 칸 수 |
+| `summary.json` | 주문 완료 수, 평균 주문 처리 시간, 출하·오출하, 트럭 수, 이벤트·오류·진단 횟수, 로봇별 이동 거리와 가동률 |
+| `view_<시각>.png`, `persp_<시각>.png` | `SNAPSHOT_AT`을 줬을 때만 |
+
+## 확인한 실행 결과
+
+2023-03-09, 1시간, 순찰 2대·운반 6대(순찰 로봇을 빼기 전 설정), 시드 0, 임시 WES 기준입니다. 이 PC(Ryzen 5 5600)에서 배치 실행은 한 번에 약 8분(약 7배속) 걸렸습니다.
+
+| 항목 | 오류 주입 켬(기본) | `--no-faults` |
+| --- | --- | --- |
+| 출고 수량 / 출하 수량 | 133 / 125 | 133 / 127 |
+| 완료 주문 / 릴리스 주문 | 15 / 19 | 16 / 19 |
+| 평균 주문 처리 시간 | 690초 | 691초 |
+| 피킹 / 적치 / 확인 작업 완료 | 133 / 108 / 5 | 133 / 108 / 0 |
+| 주입된 원인: S1 / S2 / S3 / 스캐너 실패 | 8 / 7 / 14 / 5 | 0 |
+| `SHORT_PICK` / `DESTINATION_OCCUPIED` | 5 / 19 | 0 / 0 |
+| 기록 불일치 칸(끝) | 11 | 0 |
+| 오출하, 진단 기록(정체·거부·불일치) | 0, 거부 1(거리 부족, 재시도로 해결) | 0, 0 |
+| 운반 로봇 가동률 | 88~91% | 87~90% |
+
+`오류 주입 켬` 열은 로봇끼리 나란히 가거나 스쳐 지나갈 때의 회피를 추가한 뒤의 결과이고, `--no-faults` 열은 그 전 버전 결과입니다. 회피를 추가한 뒤 2초 간격 위치 기록에서 로봇 중심 거리가 0.22 m(맞닿음) 미만인 경우는 20번에서 0번이 됐습니다.
+
+로그로 따로 확인한 내용입니다.
+
+- **작업 종료:** 끝나지 않은 작업이 없고, 가장 오래 걸린 작업은 161초입니다. 20초 넘게 멈춘 경우는 대기 칸과 출고 레인 앞에서 서로 비켜 주며 기다린 것이었습니다.
+- **S3 재현성:** 상자·작업 ID 해시로 정한 S3가 그대로 주입됐습니다. 1건은 목적지에 이미 오적치(S1) 상자가 있어서 주입 없이 S3가 됐습니다.
+- **오적치에서 S2로:** 오적치와 반출이 생긴 칸에서 이후 `SHORT_PICK`이 났습니다.
+- **입고 병목:** 운반 로봇이 바빠서 적치가 입고를 따라가지 못합니다. 트럭 도착부터 대기 칸까지 중앙값 418초가 걸렸고, 벨트에는 평균 8개가 줄을 섭니다. 로봇을 늘리거나 입고량을 줄이면 달라집니다.
+- **순찰 순회:** 이전 버전 코드로 순회를 켜고 돌렸을 때는 순찰 로봇이 피킹 전에 기록을 대부분 고쳐서 `SHORT_PICK`이 1건, 끝의 기록 불일치가 0칸이었습니다. 어느 칸을 언제 확인할지는 WES가 정할 문제라서 기본값은 끔입니다.
+- **`ITEM_MISMATCH`:** 출발지에 다른 상자가 있는 경우는 나오지 않았습니다. 작업자가 빈칸으로만 상자를 옮기기 때문입니다.
+- **화면:** 위에서 찍은 스냅샷으로 배치와 상자 위치는 확인했지만, GUI 창으로 직접 조작해 보지는 않았습니다.
+
+## 이전 버전
+
+로봇 간 통신량을 다루던 이전 시뮬레이터(통신 정책 비교)는 커밋 `b95d68e`에 있습니다.

@@ -1,0 +1,9952 @@
+{
+ "date": "2023-05-04",
+ "source": "real (Customer_Order.csv), all SKUs",
+ "synthetic_fields": [
+  "region"
+ ],
+ "regions": [
+  "R1",
+  "R2",
+  "R3",
+  "R4"
+ ],
+ "waves_total": 118,
+ "units_kept": 2698,
+ "units_dropped": 0,
+ "waves": [
+  {
+   "wave": "37378",
+   "release_s": 26220,
+   "lines": [
+    {
+     "order": "105258",
+     "customer": "C0000996",
+     "region": "R4",
+     "sku": "SSQFQA-5.5",
+     "qty": 1
+    },
+    {
+     "order": "105257",
+     "customer": "C0000996",
+     "region": "R4",
+     "sku": "05W6TK-8",
+     "qty": 4
+    },
+    {
+     "order": "105256",
+     "customer": "C0000916",
+     "region": "R4",
+     "sku": "HXQR4L-9",
+     "qty": 1
+    },
+    {
+     "order": "105255",
+     "customer": "C0000912",
+     "region": "R3",
+     "sku": "HXQR4L-9",
+     "qty": 2
+    },
+    {
+     "order": "105254",
+     "customer": "C0000819",
+     "region": "R2",
+     "sku": "37VA62-9",
+     "qty": 1
+    },
+    {
+     "order": "105253",
+     "customer": "C0000819",
+     "region": "R2",
+     "sku": "2Z7ZEP-7",
+     "qty": 1
+    },
+    {
+     "order": "105252",
+     "customer": "C0000819",
+     "region": "R2",
+     "sku": "37VA62-8",
+     "qty": 1
+    },
+    {
+     "order": "105251",
+     "customer": "C0000819",
+     "region": "R2",
+     "sku": "DGAONE-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105250",
+     "customer": "C0000818",
+     "region": "R4",
+     "sku": "B24J86-9",
+     "qty": 2
+    },
+    {
+     "order": "105249",
+     "customer": "C0000762",
+     "region": "R4",
+     "sku": "WRRW1W-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105248",
+     "customer": "C0000758",
+     "region": "R3",
+     "sku": "AX7BJ8-6.5",
+     "qty": 1
+    },
+    {
+     "order": "105248",
+     "customer": "C0000758",
+     "region": "R3",
+     "sku": "Z8KPP8-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105247",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "JEGRCL-10",
+     "qty": 1
+    },
+    {
+     "order": "105246",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "XUZJ74-10",
+     "qty": 1
+    },
+    {
+     "order": "105245",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "W25EZN-11",
+     "qty": 1
+    },
+    {
+     "order": "105244",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "RAUDQ6-5",
+     "qty": 1
+    },
+    {
+     "order": "105243",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "G8ASPE-5",
+     "qty": 1
+    },
+    {
+     "order": "105242",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "B24J86-9",
+     "qty": 1
+    },
+    {
+     "order": "105241",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "B24J86-9",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37379",
+   "release_s": 26220,
+   "lines": [
+    {
+     "order": "105259",
+     "customer": "C0000996",
+     "region": "R4",
+     "sku": "8N10W9-10",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37380",
+   "release_s": 26280,
+   "lines": [
+    {
+     "order": "105266",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "NISP6K-7",
+     "qty": 1
+    },
+    {
+     "order": "105265",
+     "customer": "C0000008",
+     "region": "R3",
+     "sku": "6M2FJM-11",
+     "qty": 3
+    },
+    {
+     "order": "105264",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "32ZKOX-10",
+     "qty": 6
+    },
+    {
+     "order": "105263",
+     "customer": "C0000002",
+     "region": "R1",
+     "sku": "IA7X1P-10",
+     "qty": 1
+    },
+    {
+     "order": "105263",
+     "customer": "C0000002",
+     "region": "R1",
+     "sku": "J2URNJ-12",
+     "qty": 1
+    },
+    {
+     "order": "105262",
+     "customer": "C0000002",
+     "region": "R1",
+     "sku": "Z8KPP8-9.5",
+     "qty": 4
+    },
+    {
+     "order": "105261",
+     "customer": "C0000002",
+     "region": "R1",
+     "sku": "02MRUH-11",
+     "qty": 1
+    },
+    {
+     "order": "105260",
+     "customer": "C0000002",
+     "region": "R1",
+     "sku": "32ZKOX-12",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37381",
+   "release_s": 26280,
+   "lines": [
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-9",
+     "qty": 2
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-8",
+     "qty": 3
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-7",
+     "qty": 2
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-6",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-5",
+     "qty": 2
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "ZRCYSH-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "ZRCYSH-8",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "ZRCYSH-7",
+     "qty": 3
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "ZRCYSH-6",
+     "qty": 2
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "ZRCYSH-5",
+     "qty": 2
+    },
+    {
+     "order": "105268",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "M67GNC-7",
+     "qty": 2
+    },
+    {
+     "order": "105267",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "70EPUK-9",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37382",
+   "release_s": 26280,
+   "lines": [
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-10",
+     "qty": 2
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-9.5",
+     "qty": 6
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-9",
+     "qty": 6
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "56TC1Z-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "56TC1Z-9",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "CD1NU9-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "CD1NU9-9",
+     "qty": 2
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "ZRCYSH-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "ZRCYSH-9",
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "wave": "37383",
+   "release_s": 26280,
+   "lines": [
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-11",
+     "qty": 2
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-10.5",
+     "qty": 8
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-10",
+     "qty": 6
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "56TC1Z-10",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "CD1NU9-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "CD1NU9-10",
+     "qty": 2
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "ZRCYSH-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "ZRCYSH-10",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37384",
+   "release_s": 26280,
+   "lines": [
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-12",
+     "qty": 3
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-11",
+     "qty": 5
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "56TC1Z-12",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "CD1NU9-11",
+     "qty": 3
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "ZRCYSH-12",
+     "qty": 6
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "ZRCYSH-11",
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "wave": "37385",
+   "release_s": 26280,
+   "lines": [
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "SMMRK3-10",
+     "qty": 3
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "SMMRK3-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "SMMRK3-8",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-15",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-14",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-13",
+     "qty": 2
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "8N10W9-12",
+     "qty": 10
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "56TC1Z-13",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "CD1NU9-15",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "ZRCYSH-14",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "ZRCYSH-13",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37386",
+   "release_s": 26280,
+   "lines": [
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "SMMRK3-12",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "SMMRK3-11",
+     "qty": 1
+    },
+    {
+     "order": "105269",
+     "customer": "C0000014",
+     "region": "R1",
+     "sku": "SMMRK3-10.5",
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "wave": "37387",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105270",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-12",
+     "qty": 19
+    },
+    {
+     "order": "105270",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-8",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37388",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105271",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-9.5",
+     "qty": 6
+    },
+    {
+     "order": "105271",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-9",
+     "qty": 18
+    }
+   ]
+  },
+  {
+   "wave": "37389",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105271",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-10",
+     "qty": 7
+    },
+    {
+     "order": "105271",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-9.5",
+     "qty": 17
+    }
+   ]
+  },
+  {
+   "wave": "37390",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105271",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-10.5",
+     "qty": 4
+    },
+    {
+     "order": "105271",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-10",
+     "qty": 20
+    }
+   ]
+  },
+  {
+   "wave": "37391",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105272",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-12",
+     "qty": 2
+    },
+    {
+     "order": "105271",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-10.5",
+     "qty": 13
+    }
+   ]
+  },
+  {
+   "wave": "37392",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105273",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-10",
+     "qty": 24
+    }
+   ]
+  },
+  {
+   "wave": "37393",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105273",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-10.5",
+     "qty": 17
+    },
+    {
+     "order": "105273",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-10",
+     "qty": 7
+    }
+   ]
+  },
+  {
+   "wave": "37394",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105275",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-12",
+     "qty": 4
+    },
+    {
+     "order": "105274",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-10.5",
+     "qty": 5
+    },
+    {
+     "order": "105274",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-10",
+     "qty": 12
+    },
+    {
+     "order": "105273",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-10.5",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37395",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105276",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-11",
+     "qty": 8
+    },
+    {
+     "order": "105276",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-9",
+     "qty": 16
+    }
+   ]
+  },
+  {
+   "wave": "37396",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105279",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-12",
+     "qty": 3
+    },
+    {
+     "order": "105278",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "AHR20O-10.5",
+     "qty": 3
+    },
+    {
+     "order": "105277",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-10",
+     "qty": 6
+    },
+    {
+     "order": "105276",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-11",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37397",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105280",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-10",
+     "qty": 24
+    }
+   ]
+  },
+  {
+   "wave": "37398",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105284",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-9.5",
+     "qty": 6
+    },
+    {
+     "order": "105283",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "EYEOXS-6",
+     "qty": 1
+    },
+    {
+     "order": "105282",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-10",
+     "qty": 11
+    },
+    {
+     "order": "105281",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-9",
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "wave": "37399",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105293",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "D8AMD3-6.5",
+     "qty": 1
+    },
+    {
+     "order": "105292",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "HCMI82-5",
+     "qty": 12
+    },
+    {
+     "order": "105292",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "BLJLMQ-5",
+     "qty": 1
+    },
+    {
+     "order": "105292",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "HOUGRO-7",
+     "qty": 1
+    },
+    {
+     "order": "105291",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "UU4A1K-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105291",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "VWXLZJ-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105290",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-9",
+     "qty": 6
+    },
+    {
+     "order": "105289",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "JUUL5B-11.5",
+     "qty": 1
+    },
+    {
+     "order": "105289",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "UU4A1K-4",
+     "qty": 1
+    },
+    {
+     "order": "105289",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "AX7BJ8-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105289",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "J2URNJ-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105289",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "J2URNJ-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105288",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "APQKWK-11",
+     "qty": 1
+    },
+    {
+     "order": "105288",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "F29V5I-8",
+     "qty": 1
+    },
+    {
+     "order": "105287",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "YKQY4X-5",
+     "qty": 2
+    },
+    {
+     "order": "105286",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "D8AMD3-6.5",
+     "qty": 1
+    },
+    {
+     "order": "105285",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "YKQY4X-13",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37400",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105294",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105294",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-9",
+     "qty": 18
+    },
+    {
+     "order": "105294",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "70EPUK-9",
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "wave": "37401",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105296",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-9",
+     "qty": 12
+    },
+    {
+     "order": "105295",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "VWXLZJ-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105294",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-9.5",
+     "qty": 11
+    }
+   ]
+  },
+  {
+   "wave": "37402",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105297",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "PP9DNA-9",
+     "qty": 8
+    },
+    {
+     "order": "105296",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-10",
+     "qty": 12
+    },
+    {
+     "order": "105296",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "32ZKOX-9.5",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "wave": "37403",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105300",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "HCMI82-9",
+     "qty": 24
+    },
+    {
+     "order": "105300",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "8D9SAW-8",
+     "qty": 3
+    },
+    {
+     "order": "105299",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "SMMRK3-8",
+     "qty": 2
+    },
+    {
+     "order": "105299",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "TBCCF7-7",
+     "qty": 1
+    },
+    {
+     "order": "105299",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "ZRCYSH-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105299",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "IA7X1P-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105299",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "8D9SAW-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105299",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "69L9MX-8",
+     "qty": 1
+    },
+    {
+     "order": "105299",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "YKQY4X-5.5",
+     "qty": 1
+    },
+    {
+     "order": "105299",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "05W6TK-4",
+     "qty": 1
+    },
+    {
+     "order": "105299",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "HOUGRO-13",
+     "qty": 1
+    },
+    {
+     "order": "105298",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "HOUGRO-11",
+     "qty": 1
+    },
+    {
+     "order": "105297",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "PP9DNA-12",
+     "qty": 3
+    },
+    {
+     "order": "105297",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "PP9DNA-10.5",
+     "qty": 3
+    },
+    {
+     "order": "105297",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "PP9DNA-10",
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "wave": "37404",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "QVFB0Q-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "W25EZN-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "W25EZN-9",
+     "qty": 1
+    },
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "8D9SAW-11",
+     "qty": 2
+    },
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "8D9SAW-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "8D9SAW-10",
+     "qty": 2
+    },
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "8D9SAW-9.5",
+     "qty": 3
+    },
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "8D9SAW-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "V6K6JX-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105301",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "7BU1V7-11",
+     "qty": 1
+    },
+    {
+     "order": "105301",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "D05ZS7-5",
+     "qty": 6
+    },
+    {
+     "order": "105300",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "SMMRK3-12",
+     "qty": 1
+    },
+    {
+     "order": "105300",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "AX7BJ8-12",
+     "qty": 1
+    },
+    {
+     "order": "105300",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "AX7BJ8-10.5",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37405",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105303",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "D05ZS7-7.5",
+     "qty": 18
+    },
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "XUZJ74-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "W25EZN-11",
+     "qty": 1
+    },
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "8D9SAW-12",
+     "qty": 1
+    },
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "8D9SAW-11",
+     "qty": 1
+    },
+    {
+     "order": "105302",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "1D2ILZ-11.5",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37406",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105311",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-7",
+     "qty": 1
+    },
+    {
+     "order": "105311",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "DGAONE-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105310",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-9",
+     "qty": 2
+    },
+    {
+     "order": "105309",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-13",
+     "qty": 1
+    },
+    {
+     "order": "105309",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105308",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105307",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105307",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105306",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105306",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105305",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105304",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-11.5",
+     "qty": 2
+    },
+    {
+     "order": "105304",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-9.5",
+     "qty": 3
+    },
+    {
+     "order": "105303",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "HOUGRO-8.5",
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "wave": "37407",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105313",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105313",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "WRRW1W-11",
+     "qty": 3
+    },
+    {
+     "order": "105313",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "WRRW1W-10",
+     "qty": 4
+    },
+    {
+     "order": "105313",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "JEGRCL-12",
+     "qty": 1
+    },
+    {
+     "order": "105312",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "SMMRK3-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105312",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "RAUDQ6-8",
+     "qty": 1
+    },
+    {
+     "order": "105312",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "T3NVTG-10",
+     "qty": 1
+    },
+    {
+     "order": "105312",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "W25EZN-7",
+     "qty": 1
+    },
+    {
+     "order": "105312",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "0LNUOV-8",
+     "qty": 1
+    },
+    {
+     "order": "105311",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "SMMRK3-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105311",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "RAUDQ6-13",
+     "qty": 1
+    },
+    {
+     "order": "105311",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "IA7X1P-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105311",
+     "customer": "C0000016",
+     "region": "R1",
+     "sku": "DGAONE-10",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37408",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "8N10W9-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "8N10W9-9",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "U95NWB-9",
+     "qty": 2
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "KTDZY0-6.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "KTDZY0-6",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "Q164T6-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "Q164T6-9",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "V7JUQL-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "DGAONE-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "DGAONE-9",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "DGAONE-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "Z8KPP8-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "6M2FJM-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105317",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "F29V5I-13",
+     "qty": 2
+    },
+    {
+     "order": "105316",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "05W6TK-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105315",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "M67GNC-7",
+     "qty": 1
+    },
+    {
+     "order": "105314",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZX6MUV-11",
+     "qty": 2
+    },
+    {
+     "order": "105314",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZX6MUV-9",
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "wave": "37409",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105320",
+     "customer": "C0000072",
+     "region": "R4",
+     "sku": "8D9SAW-10",
+     "qty": 1
+    },
+    {
+     "order": "105320",
+     "customer": "C0000072",
+     "region": "R4",
+     "sku": "DGAONE-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105319",
+     "customer": "C0000053",
+     "region": "R4",
+     "sku": "DNLEH7-11.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "XUZJ74-11",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "XUZJ74-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "SMMRK3-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "8N10W9-12",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "8N10W9-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "U95NWB-11",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "U95NWB-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "U95NWB-10",
+     "qty": 2
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "W25EZN-11",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "5P2MVG-10",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "SSQFQA-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "SSQFQA-10",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "AKP0A7-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "AKP0A7-10",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "8D9SAW-11",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "DGAONE-10",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "WGHG3L-12",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "I1KDJ0-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105318",
+     "customer": "C0000049",
+     "region": "R1",
+     "sku": "O9YFO8-12",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37410",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "8N10W9-12",
+     "qty": 2
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "8N10W9-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "V7JUQL-10.5",
+     "qty": 4
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "V7JUQL-10",
+     "qty": 4
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "WRRW1W-12",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "WRRW1W-11",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "WRRW1W-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "WRRW1W-10",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "WRRW1W-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "WRRW1W-9",
+     "qty": 2
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "WRRW1W-8",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "WRRW1W-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "TNAHD4-11",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "TNAHD4-9",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "TNAHD4-8",
+     "qty": 1
+    },
+    {
+     "order": "105320",
+     "customer": "C0000072",
+     "region": "R4",
+     "sku": "56TC1Z-11",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37411",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105325",
+     "customer": "C0000116",
+     "region": "R4",
+     "sku": "7BU1V7-12",
+     "qty": 1
+    },
+    {
+     "order": "105325",
+     "customer": "C0000116",
+     "region": "R4",
+     "sku": "SMMRK3-12",
+     "qty": 1
+    },
+    {
+     "order": "105325",
+     "customer": "C0000116",
+     "region": "R4",
+     "sku": "8D9SAW-11",
+     "qty": 1
+    },
+    {
+     "order": "105325",
+     "customer": "C0000116",
+     "region": "R4",
+     "sku": "8D9SAW-9.5",
+     "qty": 3
+    },
+    {
+     "order": "105325",
+     "customer": "C0000116",
+     "region": "R4",
+     "sku": "8D9SAW-9",
+     "qty": 2
+    },
+    {
+     "order": "105325",
+     "customer": "C0000116",
+     "region": "R4",
+     "sku": "S90CD9-10",
+     "qty": 1
+    },
+    {
+     "order": "105325",
+     "customer": "C0000116",
+     "region": "R4",
+     "sku": "S90CD9-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105325",
+     "customer": "C0000116",
+     "region": "R4",
+     "sku": "S90CD9-9",
+     "qty": 1
+    },
+    {
+     "order": "105325",
+     "customer": "C0000116",
+     "region": "R4",
+     "sku": "S90CD9-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105325",
+     "customer": "C0000116",
+     "region": "R4",
+     "sku": "S90CD9-8",
+     "qty": 1
+    },
+    {
+     "order": "105325",
+     "customer": "C0000116",
+     "region": "R4",
+     "sku": "S90CD9-7",
+     "qty": 1
+    },
+    {
+     "order": "105324",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "Z8KPP8-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105323",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "F29V5I-8",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "SMMRK3-11",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "SMMRK3-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "SMMRK3-10",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "SMMRK3-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105322",
+     "customer": "C0000107",
+     "region": "R1",
+     "sku": "SMMRK3-7",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37412",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105330",
+     "customer": "C0000283",
+     "region": "R1",
+     "sku": "122OKQ-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105329",
+     "customer": "C0000255",
+     "region": "R1",
+     "sku": "SMMRK3-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105329",
+     "customer": "C0000255",
+     "region": "R1",
+     "sku": "SMMRK3-8",
+     "qty": 1
+    },
+    {
+     "order": "105329",
+     "customer": "C0000255",
+     "region": "R1",
+     "sku": "8D9SAW-7",
+     "qty": 1
+    },
+    {
+     "order": "105329",
+     "customer": "C0000255",
+     "region": "R1",
+     "sku": "DGAONE-9",
+     "qty": 1
+    },
+    {
+     "order": "105329",
+     "customer": "C0000255",
+     "region": "R1",
+     "sku": "WRRW1W-10",
+     "qty": 1
+    },
+    {
+     "order": "105329",
+     "customer": "C0000255",
+     "region": "R1",
+     "sku": "WRRW1W-8",
+     "qty": 3
+    },
+    {
+     "order": "105328",
+     "customer": "C0000246",
+     "region": "R4",
+     "sku": "SMMRK3-12",
+     "qty": 2
+    },
+    {
+     "order": "105328",
+     "customer": "C0000246",
+     "region": "R4",
+     "sku": "SMMRK3-11",
+     "qty": 2
+    },
+    {
+     "order": "105328",
+     "customer": "C0000246",
+     "region": "R4",
+     "sku": "SMMRK3-10",
+     "qty": 1
+    },
+    {
+     "order": "105328",
+     "customer": "C0000246",
+     "region": "R4",
+     "sku": "8N10W9-12",
+     "qty": 2
+    },
+    {
+     "order": "105328",
+     "customer": "C0000246",
+     "region": "R4",
+     "sku": "8N10W9-11",
+     "qty": 1
+    },
+    {
+     "order": "105328",
+     "customer": "C0000246",
+     "region": "R4",
+     "sku": "8N10W9-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105328",
+     "customer": "C0000246",
+     "region": "R4",
+     "sku": "8N10W9-10",
+     "qty": 1
+    },
+    {
+     "order": "105328",
+     "customer": "C0000246",
+     "region": "R4",
+     "sku": "37VA62-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105328",
+     "customer": "C0000246",
+     "region": "R4",
+     "sku": "800OVF-7",
+     "qty": 1
+    },
+    {
+     "order": "105327",
+     "customer": "C0000215",
+     "region": "R1",
+     "sku": "UCRNWD-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105327",
+     "customer": "C0000215",
+     "region": "R1",
+     "sku": "05W6TK-8",
+     "qty": 1
+    },
+    {
+     "order": "105326",
+     "customer": "C0000215",
+     "region": "R1",
+     "sku": "UCRNWD-13",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37413",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105337",
+     "customer": "C0000298",
+     "region": "R2",
+     "sku": "F29V5I-8",
+     "qty": 1
+    },
+    {
+     "order": "105336",
+     "customer": "C0000298",
+     "region": "R2",
+     "sku": "F29V5I-13",
+     "qty": 1
+    },
+    {
+     "order": "105335",
+     "customer": "C0000296",
+     "region": "R3",
+     "sku": "XUZJ74-12",
+     "qty": 1
+    },
+    {
+     "order": "105335",
+     "customer": "C0000296",
+     "region": "R3",
+     "sku": "XUZJ74-8",
+     "qty": 2
+    },
+    {
+     "order": "105335",
+     "customer": "C0000296",
+     "region": "R3",
+     "sku": "SMMRK3-8",
+     "qty": 2
+    },
+    {
+     "order": "105335",
+     "customer": "C0000296",
+     "region": "R3",
+     "sku": "SMMRK3-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105335",
+     "customer": "C0000296",
+     "region": "R3",
+     "sku": "SMMRK3-7",
+     "qty": 1
+    },
+    {
+     "order": "105335",
+     "customer": "C0000296",
+     "region": "R3",
+     "sku": "DGAONE-12",
+     "qty": 1
+    },
+    {
+     "order": "105335",
+     "customer": "C0000296",
+     "region": "R3",
+     "sku": "DGAONE-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105335",
+     "customer": "C0000296",
+     "region": "R3",
+     "sku": "6M2FJM-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105335",
+     "customer": "C0000296",
+     "region": "R3",
+     "sku": "6M2FJM-9",
+     "qty": 2
+    },
+    {
+     "order": "105335",
+     "customer": "C0000296",
+     "region": "R3",
+     "sku": "6M2FJM-8",
+     "qty": 1
+    },
+    {
+     "order": "105334",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "F29V5I-8",
+     "qty": 1
+    },
+    {
+     "order": "105333",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "70EPUK-9",
+     "qty": 1
+    },
+    {
+     "order": "105332",
+     "customer": "C0000293",
+     "region": "R2",
+     "sku": "WH1BJI-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105332",
+     "customer": "C0000293",
+     "region": "R2",
+     "sku": "WH1BJI-10",
+     "qty": 1
+    },
+    {
+     "order": "105332",
+     "customer": "C0000293",
+     "region": "R2",
+     "sku": "WH1BJI-9",
+     "qty": 2
+    },
+    {
+     "order": "105332",
+     "customer": "C0000293",
+     "region": "R2",
+     "sku": "V7JUQL-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105331",
+     "customer": "C0000289",
+     "region": "R3",
+     "sku": "DNLEH7-10",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37414",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105343",
+     "customer": "C0000440",
+     "region": "R1",
+     "sku": "37VA62-12",
+     "qty": 1
+    },
+    {
+     "order": "105343",
+     "customer": "C0000440",
+     "region": "R1",
+     "sku": "37VA62-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105343",
+     "customer": "C0000440",
+     "region": "R1",
+     "sku": "37VA62-10",
+     "qty": 1
+    },
+    {
+     "order": "105343",
+     "customer": "C0000440",
+     "region": "R1",
+     "sku": "37VA62-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105343",
+     "customer": "C0000440",
+     "region": "R1",
+     "sku": "37VA62-9",
+     "qty": 1
+    },
+    {
+     "order": "105343",
+     "customer": "C0000440",
+     "region": "R1",
+     "sku": "37VA62-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105342",
+     "customer": "C0000340",
+     "region": "R2",
+     "sku": "8N10W9-12",
+     "qty": 1
+    },
+    {
+     "order": "105342",
+     "customer": "C0000340",
+     "region": "R2",
+     "sku": "8N10W9-11",
+     "qty": 1
+    },
+    {
+     "order": "105342",
+     "customer": "C0000340",
+     "region": "R2",
+     "sku": "8N10W9-10",
+     "qty": 1
+    },
+    {
+     "order": "105342",
+     "customer": "C0000340",
+     "region": "R2",
+     "sku": "DGAONE-12",
+     "qty": 1
+    },
+    {
+     "order": "105342",
+     "customer": "C0000340",
+     "region": "R2",
+     "sku": "DGAONE-10",
+     "qty": 1
+    },
+    {
+     "order": "105342",
+     "customer": "C0000340",
+     "region": "R2",
+     "sku": "6M2FJM-11",
+     "qty": 1
+    },
+    {
+     "order": "105342",
+     "customer": "C0000340",
+     "region": "R2",
+     "sku": "6M2FJM-9",
+     "qty": 1
+    },
+    {
+     "order": "105342",
+     "customer": "C0000340",
+     "region": "R2",
+     "sku": "JEGRCL-11",
+     "qty": 1
+    },
+    {
+     "order": "105342",
+     "customer": "C0000340",
+     "region": "R2",
+     "sku": "JEGRCL-10",
+     "qty": 1
+    },
+    {
+     "order": "105342",
+     "customer": "C0000340",
+     "region": "R2",
+     "sku": "JEGRCL-9",
+     "qty": 1
+    },
+    {
+     "order": "105341",
+     "customer": "C0000339",
+     "region": "R3",
+     "sku": "05W6TK-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105340",
+     "customer": "C0000326",
+     "region": "R3",
+     "sku": "IYXV3Z-9",
+     "qty": 1
+    },
+    {
+     "order": "105339",
+     "customer": "C0000320",
+     "region": "R4",
+     "sku": "ZX6MUV-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105338",
+     "customer": "C0000299",
+     "region": "R4",
+     "sku": "NM6C73-7",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37415",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105344",
+     "customer": "C0000454",
+     "region": "R1",
+     "sku": "I2B1FH-9",
+     "qty": 24
+    }
+   ]
+  },
+  {
+   "wave": "37416",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105344",
+     "customer": "C0000454",
+     "region": "R1",
+     "sku": "I2B1FH-9",
+     "qty": 24
+    }
+   ]
+  },
+  {
+   "wave": "37417",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "8N10W9-10",
+     "qty": 2
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "8N10W9-9",
+     "qty": 2
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "IA7X1P-9",
+     "qty": 2
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "ZGYCSW-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "800OVF-9",
+     "qty": 1
+    },
+    {
+     "order": "105346",
+     "customer": "C0000459",
+     "region": "R2",
+     "sku": "DF3KQM-9",
+     "qty": 3
+    },
+    {
+     "order": "105345",
+     "customer": "C0000454",
+     "region": "R1",
+     "sku": "I2B1FH-7",
+     "qty": 11
+    },
+    {
+     "order": "105344",
+     "customer": "C0000454",
+     "region": "R1",
+     "sku": "I2B1FH-9",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37418",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105352",
+     "customer": "C0000639",
+     "region": "R2",
+     "sku": "QM2UH1-7",
+     "qty": 2
+    },
+    {
+     "order": "105352",
+     "customer": "C0000639",
+     "region": "R2",
+     "sku": "WRRW1W-8",
+     "qty": 6
+    },
+    {
+     "order": "105351",
+     "customer": "C0000639",
+     "region": "R2",
+     "sku": "TAHFOD-10",
+     "qty": 1
+    },
+    {
+     "order": "105350",
+     "customer": "C0000639",
+     "region": "R2",
+     "sku": "NISP6K-7",
+     "qty": 1
+    },
+    {
+     "order": "105349",
+     "customer": "C0000632",
+     "region": "R2",
+     "sku": "NISP6K-12",
+     "qty": 1
+    },
+    {
+     "order": "105348",
+     "customer": "C0000625",
+     "region": "R4",
+     "sku": "70EPUK-9",
+     "qty": 1
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "7BU1V7-11",
+     "qty": 1
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "XUZJ74-11",
+     "qty": 1
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "8N10W9-12",
+     "qty": 2
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "8N10W9-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "8N10W9-10",
+     "qty": 1
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "NJVZEL-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "NJVZEL-10",
+     "qty": 1
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "IA7X1P-11",
+     "qty": 1
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "IA7X1P-10",
+     "qty": 1
+    },
+    {
+     "order": "105347",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "800OVF-12",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37419",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105356",
+     "customer": "C0000692",
+     "region": "R4",
+     "sku": "AKP0A7-10",
+     "qty": 1
+    },
+    {
+     "order": "105356",
+     "customer": "C0000692",
+     "region": "R4",
+     "sku": "AKP0A7-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105355",
+     "customer": "C0000664",
+     "region": "R2",
+     "sku": "NISP6K-8",
+     "qty": 1
+    },
+    {
+     "order": "105354",
+     "customer": "C0000646",
+     "region": "R4",
+     "sku": "NISP6K-7",
+     "qty": 1
+    },
+    {
+     "order": "105353",
+     "customer": "C0000640",
+     "region": "R3",
+     "sku": "6M2FJM-11",
+     "qty": 2
+    },
+    {
+     "order": "105352",
+     "customer": "C0000639",
+     "region": "R2",
+     "sku": "RAUDQ6-13",
+     "qty": 1
+    },
+    {
+     "order": "105352",
+     "customer": "C0000639",
+     "region": "R2",
+     "sku": "UHYJ3A-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105352",
+     "customer": "C0000639",
+     "region": "R2",
+     "sku": "69L9MX-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105352",
+     "customer": "C0000639",
+     "region": "R2",
+     "sku": "QM2UH1-9",
+     "qty": 4
+    },
+    {
+     "order": "105352",
+     "customer": "C0000639",
+     "region": "R2",
+     "sku": "WRRW1W-10",
+     "qty": 4
+    },
+    {
+     "order": "105352",
+     "customer": "C0000639",
+     "region": "R2",
+     "sku": "WRRW1W-9",
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "wave": "37420",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105359",
+     "customer": "C0000721",
+     "region": "R2",
+     "sku": "WH1BJI-9.5",
+     "qty": 4
+    },
+    {
+     "order": "105359",
+     "customer": "C0000721",
+     "region": "R2",
+     "sku": "LXJQVG-9",
+     "qty": 3
+    },
+    {
+     "order": "105359",
+     "customer": "C0000721",
+     "region": "R2",
+     "sku": "WGHG3L-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105358",
+     "customer": "C0000700",
+     "region": "R2",
+     "sku": "NISP6K-13",
+     "qty": 1
+    },
+    {
+     "order": "105358",
+     "customer": "C0000700",
+     "region": "R2",
+     "sku": "NISP6K-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105358",
+     "customer": "C0000700",
+     "region": "R2",
+     "sku": "NISP6K-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105358",
+     "customer": "C0000700",
+     "region": "R2",
+     "sku": "NISP6K-8",
+     "qty": 1
+    },
+    {
+     "order": "105357",
+     "customer": "C0000697",
+     "region": "R1",
+     "sku": "8N10W9-12",
+     "qty": 1
+    },
+    {
+     "order": "105357",
+     "customer": "C0000697",
+     "region": "R1",
+     "sku": "8N10W9-11",
+     "qty": 1
+    },
+    {
+     "order": "105357",
+     "customer": "C0000697",
+     "region": "R1",
+     "sku": "8N10W9-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105357",
+     "customer": "C0000697",
+     "region": "R1",
+     "sku": "8N10W9-9",
+     "qty": 1
+    },
+    {
+     "order": "105357",
+     "customer": "C0000697",
+     "region": "R1",
+     "sku": "RAUDQ6-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105357",
+     "customer": "C0000697",
+     "region": "R1",
+     "sku": "8D9SAW-12",
+     "qty": 1
+    },
+    {
+     "order": "105357",
+     "customer": "C0000697",
+     "region": "R1",
+     "sku": "8D9SAW-10",
+     "qty": 1
+    },
+    {
+     "order": "105357",
+     "customer": "C0000697",
+     "region": "R1",
+     "sku": "RUUOCB-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105356",
+     "customer": "C0000692",
+     "region": "R4",
+     "sku": "SWN7AU-12",
+     "qty": 1
+    },
+    {
+     "order": "105356",
+     "customer": "C0000692",
+     "region": "R4",
+     "sku": "AKP0A7-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105356",
+     "customer": "C0000692",
+     "region": "R4",
+     "sku": "AKP0A7-10",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37421",
+   "release_s": 26340,
+   "lines": [
+    {
+     "order": "105360",
+     "customer": "C0000725",
+     "region": "R1",
+     "sku": "NISP6K-8",
+     "qty": 1
+    },
+    {
+     "order": "105360",
+     "customer": "C0000725",
+     "region": "R1",
+     "sku": "NISP6K-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105360",
+     "customer": "C0000725",
+     "region": "R1",
+     "sku": "NISP6K-7",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37422",
+   "release_s": 39600,
+   "lines": [
+    {
+     "order": "105378",
+     "customer": "C0000936",
+     "region": "R2",
+     "sku": "37VA62-11",
+     "qty": 2
+    },
+    {
+     "order": "105377",
+     "customer": "C0000916",
+     "region": "R4",
+     "sku": "HXQR4L-9",
+     "qty": 1
+    },
+    {
+     "order": "105376",
+     "customer": "C0000912",
+     "region": "R3",
+     "sku": "HXQR4L-9",
+     "qty": 2
+    },
+    {
+     "order": "105375",
+     "customer": "C0000819",
+     "region": "R2",
+     "sku": "5P2MVG-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105374",
+     "customer": "C0000819",
+     "region": "R2",
+     "sku": "RUUOCB-8",
+     "qty": 1
+    },
+    {
+     "order": "105373",
+     "customer": "C0000819",
+     "region": "R2",
+     "sku": "O7AXAK-12",
+     "qty": 1
+    },
+    {
+     "order": "105372",
+     "customer": "C0000819",
+     "region": "R2",
+     "sku": "800OVF-9",
+     "qty": 1
+    },
+    {
+     "order": "105371",
+     "customer": "C0000819",
+     "region": "R2",
+     "sku": "W25EZN-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105370",
+     "customer": "C0000818",
+     "region": "R4",
+     "sku": "B24J86-9",
+     "qty": 2
+    },
+    {
+     "order": "105369",
+     "customer": "C0000750",
+     "region": "R1",
+     "sku": "2T1DJM-12",
+     "qty": 1
+    },
+    {
+     "order": "105368",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "IA7X1P-10",
+     "qty": 1
+    },
+    {
+     "order": "105367",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "AKP0A7-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105366",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "V7JUQL-10",
+     "qty": 1
+    },
+    {
+     "order": "105365",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "8D9SAW-11",
+     "qty": 1
+    },
+    {
+     "order": "105364",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "ZRCYSH-7",
+     "qty": 1
+    },
+    {
+     "order": "105363",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "8N10W9-10",
+     "qty": 1
+    },
+    {
+     "order": "105362",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "B24J86-9",
+     "qty": 1
+    },
+    {
+     "order": "105361",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "B24J86-9",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37423",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8N10W9-8",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8N10W9-7.5",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2T1DJM-8",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "W25EZN-8",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "W25EZN-7.5",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "AKP0A7-8",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "V7JUQL-7.5",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "V7JUQL-7",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "LXJQVG-8",
+     "qty": 1
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "WRRW1W-7.5",
+     "qty": 2
+    },
+    {
+     "order": "105381",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "NISP6K-7",
+     "qty": 1
+    },
+    {
+     "order": "105380",
+     "customer": "C0000009",
+     "region": "R1",
+     "sku": "ZRCYSH-9",
+     "qty": 1
+    },
+    {
+     "order": "105379",
+     "customer": "C0000009",
+     "region": "R1",
+     "sku": "ZRCYSH-12",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37424",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8D9SAW-8",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "V7JUQL-8.5",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "V7JUQL-8",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "LXJQVG-8",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "WRRW1W-8",
+     "qty": 6
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "O9YFO8-8",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "wave": "37425",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "W25EZN-8.5",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "AKP0A7-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8D9SAW-8.5",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "LXJQVG-8.5",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "6M2FJM-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "WRRW1W-8.5",
+     "qty": 6
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "O9YFO8-8.5",
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "wave": "37426",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8N10W9-9",
+     "qty": 7
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8N10W9-8.5",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "TBCCF7-9",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "J3FI7N-9",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2T1DJM-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "KTDZY0-9",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "KTDZY0-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "Z8KPP8-8.5",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37427",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2T1DJM-9",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "W25EZN-9",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "AKP0A7-9",
+     "qty": 5
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8D9SAW-9",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "0LNUOV-9",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "LXJQVG-9",
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "wave": "37428",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8D9SAW-9",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "6M2FJM-9",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "I1KDJ0-9",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "WRRW1W-9",
+     "qty": 9
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "O9YFO8-9",
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "wave": "37429",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "V7JUQL-9.5",
+     "qty": 8
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "V7JUQL-9",
+     "qty": 9
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "6M2FJM-9.5",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "I1KDJ0-9.5",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "I1KDJ0-9",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37430",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8D9SAW-9.5",
+     "qty": 5
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "0LNUOV-9.5",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "LXJQVG-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "6M2FJM-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "WRRW1W-9.5",
+     "qty": 8
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "O9YFO8-9.5",
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "wave": "37431",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "J3FI7N-9.5",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2T1DJM-9.5",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "W25EZN-9.5",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "KTDZY0-9.5",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "AKP0A7-9.5",
+     "qty": 5
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "LXJQVG-9.5",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "wave": "37432",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8N10W9-10",
+     "qty": 9
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8N10W9-9.5",
+     "qty": 9
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "TBCCF7-10",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "TBCCF7-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "KTDZY0-10",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37433",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "J3FI7N-10",
+     "qty": 5
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2T1DJM-10",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "W25EZN-10",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "KTDZY0-10",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "AKP0A7-10",
+     "qty": 6
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "LXJQVG-10",
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "wave": "37434",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8D9SAW-10",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "0LNUOV-10",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "LXJQVG-10",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "6M2FJM-10",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "WRRW1W-10",
+     "qty": 8
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "O9YFO8-10",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "wave": "37435",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "V7JUQL-10.5",
+     "qty": 5
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "V7JUQL-10",
+     "qty": 8
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "6M2FJM-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "6M2FJM-10",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "I1KDJ0-10.5",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "I1KDJ0-10",
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "wave": "37436",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "AKP0A7-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8D9SAW-10.5",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "0LNUOV-10.5",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "LXJQVG-10.5",
+     "qty": 5
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "6M2FJM-10.5",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "WRRW1W-10.5",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "O9YFO8-10.5",
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "wave": "37437",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8N10W9-10.5",
+     "qty": 8
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "TBCCF7-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "J3FI7N-10.5",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2T1DJM-10.5",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "W25EZN-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "KTDZY0-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "AKP0A7-10.5",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "wave": "37438",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8N10W9-11",
+     "qty": 8
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "TBCCF7-11",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "TBCCF7-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "J3FI7N-11",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2T1DJM-11",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "KTDZY0-11",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "Z8KPP8-10.5",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37439",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "W25EZN-11",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "AKP0A7-11",
+     "qty": 6
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8D9SAW-11",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "0LNUOV-11",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "WRRW1W-11",
+     "qty": 6
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "O9YFO8-11",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37440",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8D9SAW-12",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "0LNUOV-12",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "V7JUQL-12",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "V7JUQL-11",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "LXJQVG-12",
+     "qty": 1
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "I1KDJ0-12",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "I1KDJ0-11",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "WRRW1W-12",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "O9YFO8-11",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37441",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8N10W9-12",
+     "qty": 6
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "J3FI7N-12",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2T1DJM-12",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "W25EZN-12",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "KTDZY0-12",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "AKP0A7-12",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "LXJQVG-12",
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "wave": "37442",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "XUZJ74-9",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "XUZJ74-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "XUZJ74-8",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "SMMRK3-9",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "SMMRK3-8.5",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "SMMRK3-8",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "TBCCF7-12",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2T1DJM-13",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "AKP0A7-13",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "Z8KPP8-12",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37443",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "7BU1V7-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "7BU1V7-10",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "7BU1V7-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "7BU1V7-9",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "XUZJ74-10",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "XUZJ74-9.5",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "SMMRK3-10",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "SMMRK3-9.5",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "wave": "37444",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "7BU1V7-12",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "7BU1V7-11",
+     "qty": 2
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "7BU1V7-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "XUZJ74-12",
+     "qty": 3
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "XUZJ74-11",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "XUZJ74-10.5",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "SMMRK3-12",
+     "qty": 1
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "SMMRK3-11",
+     "qty": 4
+    },
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "SMMRK3-10.5",
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "wave": "37445",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105382",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "SMMRK3-12",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37446",
+   "release_s": 39660,
+   "lines": [
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "DGAONE-13",
+     "qty": 1
+    },
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "DGAONE-12",
+     "qty": 1
+    },
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "DGAONE-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "DGAONE-10",
+     "qty": 1
+    },
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "DGAONE-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "DGAONE-9",
+     "qty": 1
+    },
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "DGAONE-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "DGAONE-8",
+     "qty": 1
+    },
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "DGAONE-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "DGAONE-7",
+     "qty": 1
+    },
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "DGAONE-6.5",
+     "qty": 1
+    },
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "DGAONE-6",
+     "qty": 1
+    },
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "DGAONE-5",
+     "qty": 1
+    },
+    {
+     "order": "105384",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "G8ASPE-6",
+     "qty": 1
+    },
+    {
+     "order": "105383",
+     "customer": "C0000015",
+     "region": "R3",
+     "sku": "A7MDBC-9.5",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37447",
+   "release_s": 39720,
+   "lines": [
+    {
+     "order": "105392",
+     "customer": "C0000367",
+     "region": "R1",
+     "sku": "8N10W9-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105392",
+     "customer": "C0000367",
+     "region": "R1",
+     "sku": "ZRCYSH-8",
+     "qty": 1
+    },
+    {
+     "order": "105391",
+     "customer": "C0000339",
+     "region": "R3",
+     "sku": "05W6TK-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105390",
+     "customer": "C0000326",
+     "region": "R3",
+     "sku": "IYXV3Z-9",
+     "qty": 1
+    },
+    {
+     "order": "105389",
+     "customer": "C0000299",
+     "region": "R4",
+     "sku": "NM6C73-7",
+     "qty": 1
+    },
+    {
+     "order": "105388",
+     "customer": "C0000291",
+     "region": "R2",
+     "sku": "KTDZY0-13",
+     "qty": 1
+    },
+    {
+     "order": "105388",
+     "customer": "C0000291",
+     "region": "R2",
+     "sku": "KTDZY0-12",
+     "qty": 1
+    },
+    {
+     "order": "105388",
+     "customer": "C0000291",
+     "region": "R2",
+     "sku": "KTDZY0-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105388",
+     "customer": "C0000291",
+     "region": "R2",
+     "sku": "KTDZY0-10",
+     "qty": 2
+    },
+    {
+     "order": "105388",
+     "customer": "C0000291",
+     "region": "R2",
+     "sku": "KTDZY0-8",
+     "qty": 1
+    },
+    {
+     "order": "105388",
+     "customer": "C0000291",
+     "region": "R2",
+     "sku": "KTDZY0-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105388",
+     "customer": "C0000291",
+     "region": "R2",
+     "sku": "0LNUOV-12",
+     "qty": 1
+    },
+    {
+     "order": "105388",
+     "customer": "C0000291",
+     "region": "R2",
+     "sku": "0LNUOV-10",
+     "qty": 1
+    },
+    {
+     "order": "105388",
+     "customer": "C0000291",
+     "region": "R2",
+     "sku": "0LNUOV-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105388",
+     "customer": "C0000291",
+     "region": "R2",
+     "sku": "WRRW1W-12",
+     "qty": 1
+    },
+    {
+     "order": "105387",
+     "customer": "C0000197",
+     "region": "R2",
+     "sku": "32ZKOX-11",
+     "qty": 4
+    },
+    {
+     "order": "105386",
+     "customer": "C0000197",
+     "region": "R2",
+     "sku": "32ZKOX-11",
+     "qty": 3
+    },
+    {
+     "order": "105385",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "05W6TK-9.5",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37448",
+   "release_s": 39720,
+   "lines": [
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "U95NWB-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "CD1NU9-8",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "1ENECA-8",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "1ENECA-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "8D9SAW-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "V7JUQL-9",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "6WT73N-9",
+     "qty": 2
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "6WT73N-8",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "I1KDJ0-9",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "I1KDJ0-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "WRRW1W-8",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "WRRW1W-5.5",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "WRRW1W-5",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "X31OGS-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105394",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "Z8KPP8-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105393",
+     "customer": "C0000459",
+     "region": "R2",
+     "sku": "DF3KQM-9",
+     "qty": 3
+    },
+    {
+     "order": "105392",
+     "customer": "C0000367",
+     "region": "R1",
+     "sku": "8N10W9-14",
+     "qty": 1
+    },
+    {
+     "order": "105392",
+     "customer": "C0000367",
+     "region": "R1",
+     "sku": "ZRCYSH-9",
+     "qty": 1
+    },
+    {
+     "order": "105392",
+     "customer": "C0000367",
+     "region": "R1",
+     "sku": "V7JUQL-10",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37449",
+   "release_s": 39720,
+   "lines": [
+    {
+     "order": "105397",
+     "customer": "C0000609",
+     "region": "R3",
+     "sku": "8N10W9-10",
+     "qty": 1
+    },
+    {
+     "order": "105397",
+     "customer": "C0000609",
+     "region": "R3",
+     "sku": "8N10W9-9",
+     "qty": 1
+    },
+    {
+     "order": "105397",
+     "customer": "C0000609",
+     "region": "R3",
+     "sku": "V7JUQL-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105396",
+     "customer": "C0000545",
+     "region": "R1",
+     "sku": "AKP0A7-12",
+     "qty": 1
+    },
+    {
+     "order": "105396",
+     "customer": "C0000545",
+     "region": "R1",
+     "sku": "AKP0A7-11",
+     "qty": 2
+    },
+    {
+     "order": "105396",
+     "customer": "C0000545",
+     "region": "R1",
+     "sku": "AKP0A7-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105396",
+     "customer": "C0000545",
+     "region": "R1",
+     "sku": "AKP0A7-10",
+     "qty": 1
+    },
+    {
+     "order": "105396",
+     "customer": "C0000545",
+     "region": "R1",
+     "sku": "AKP0A7-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "7BU1V7-12",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "U95NWB-11",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "CD1NU9-12",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "CD1NU9-11",
+     "qty": 2
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "1ENECA-10",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "8D9SAW-10",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "6WT73N-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "I1KDJ0-11",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "AB9XBU-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "M67GNC-10",
+     "qty": 1
+    },
+    {
+     "order": "105395",
+     "customer": "C0000521",
+     "region": "R4",
+     "sku": "X31OGS-11",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37450",
+   "release_s": 39720,
+   "lines": [
+    {
+     "order": "105405",
+     "customer": "C0000725",
+     "region": "R1",
+     "sku": "NISP6K-8",
+     "qty": 1
+    },
+    {
+     "order": "105405",
+     "customer": "C0000725",
+     "region": "R1",
+     "sku": "NISP6K-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105405",
+     "customer": "C0000725",
+     "region": "R1",
+     "sku": "NISP6K-7",
+     "qty": 1
+    },
+    {
+     "order": "105404",
+     "customer": "C0000711",
+     "region": "R3",
+     "sku": "8N10W9-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105404",
+     "customer": "C0000711",
+     "region": "R3",
+     "sku": "8N10W9-10",
+     "qty": 1
+    },
+    {
+     "order": "105404",
+     "customer": "C0000711",
+     "region": "R3",
+     "sku": "8N10W9-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105404",
+     "customer": "C0000711",
+     "region": "R3",
+     "sku": "KTDZY0-10",
+     "qty": 1
+    },
+    {
+     "order": "105404",
+     "customer": "C0000711",
+     "region": "R3",
+     "sku": "HLOISD-9",
+     "qty": 1
+    },
+    {
+     "order": "105403",
+     "customer": "C0000700",
+     "region": "R2",
+     "sku": "NISP6K-13",
+     "qty": 1
+    },
+    {
+     "order": "105403",
+     "customer": "C0000700",
+     "region": "R2",
+     "sku": "NISP6K-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105403",
+     "customer": "C0000700",
+     "region": "R2",
+     "sku": "NISP6K-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105403",
+     "customer": "C0000700",
+     "region": "R2",
+     "sku": "NISP6K-8",
+     "qty": 1
+    },
+    {
+     "order": "105402",
+     "customer": "C0000674",
+     "region": "R1",
+     "sku": "37VA62-11",
+     "qty": 1
+    },
+    {
+     "order": "105401",
+     "customer": "C0000664",
+     "region": "R2",
+     "sku": "NISP6K-8",
+     "qty": 1
+    },
+    {
+     "order": "105400",
+     "customer": "C0000646",
+     "region": "R4",
+     "sku": "NISP6K-7",
+     "qty": 1
+    },
+    {
+     "order": "105399",
+     "customer": "C0000639",
+     "region": "R2",
+     "sku": "NISP6K-7",
+     "qty": 1
+    },
+    {
+     "order": "105398",
+     "customer": "C0000632",
+     "region": "R2",
+     "sku": "NISP6K-12",
+     "qty": 1
+    },
+    {
+     "order": "105397",
+     "customer": "C0000609",
+     "region": "R3",
+     "sku": "8N10W9-13",
+     "qty": 1
+    },
+    {
+     "order": "105397",
+     "customer": "C0000609",
+     "region": "R3",
+     "sku": "V7JUQL-10.5",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37451",
+   "release_s": 55620,
+   "lines": [
+    {
+     "order": "105413",
+     "customer": "C0000959",
+     "region": "R3",
+     "sku": "37VA62-11",
+     "qty": 1
+    },
+    {
+     "order": "105412",
+     "customer": "C0000922",
+     "region": "R2",
+     "sku": "8N10W9-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105411",
+     "customer": "C0000916",
+     "region": "R4",
+     "sku": "HXQR4L-9",
+     "qty": 1
+    },
+    {
+     "order": "105410",
+     "customer": "C0000912",
+     "region": "R3",
+     "sku": "HXQR4L-9",
+     "qty": 2
+    },
+    {
+     "order": "105409",
+     "customer": "C0000819",
+     "region": "R2",
+     "sku": "AX7BJ8-10",
+     "qty": 1
+    },
+    {
+     "order": "105408",
+     "customer": "C0000818",
+     "region": "R4",
+     "sku": "B24J86-9",
+     "qty": 2
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "WH1BJI-12",
+     "qty": 2
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "WH1BJI-11",
+     "qty": 2
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "WH1BJI-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "WH1BJI-10",
+     "qty": 2
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "WH1BJI-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "WH1BJI-9",
+     "qty": 1
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "WH1BJI-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "WH1BJI-7",
+     "qty": 1
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "5MNTT7-13",
+     "qty": 1
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "5MNTT7-10",
+     "qty": 2
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "5MNTT7-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "5MNTT7-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "5MNTT7-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105407",
+     "customer": "C0000813",
+     "region": "R4",
+     "sku": "5MNTT7-7",
+     "qty": 1
+    },
+    {
+     "order": "105406",
+     "customer": "C0000747",
+     "region": "R3",
+     "sku": "B24J86-9",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37452",
+   "release_s": 55620,
+   "lines": [
+    {
+     "order": "105418",
+     "customer": "C0000998",
+     "region": "R1",
+     "sku": "KTDZY0-6.5",
+     "qty": 1
+    },
+    {
+     "order": "105417",
+     "customer": "C0000996",
+     "region": "R4",
+     "sku": "XUZJ74-12",
+     "qty": 1
+    },
+    {
+     "order": "105416",
+     "customer": "C0000983",
+     "region": "R2",
+     "sku": "37VA62-11",
+     "qty": 1
+    },
+    {
+     "order": "105415",
+     "customer": "C0000980",
+     "region": "R4",
+     "sku": "37VA62-11",
+     "qty": 1
+    },
+    {
+     "order": "105414",
+     "customer": "C0000962",
+     "region": "R2",
+     "sku": "37VA62-11",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37453",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-7",
+     "qty": 5
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-6",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "KTDZY0-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "AKP0A7-7",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "V7JUQL-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "V7JUQL-7",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "LXJQVG-7",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "G8ASPE-7",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "I1KDJ0-7",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-7",
+     "qty": 3
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-6.5",
+     "qty": 3
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "2LPO6D-7",
+     "qty": 1
+    },
+    {
+     "order": "105419",
+     "customer": "C0000002",
+     "region": "R1",
+     "sku": "ZGYCSW-10",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37454",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-8",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-7.5",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "J3FI7N-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "LXJQVG-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "G8ASPE-8",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "G8ASPE-7.5",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "I1KDJ0-8",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-8",
+     "qty": 9
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-7.5",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "wave": "37455",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-8.5",
+     "qty": 3
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-8",
+     "qty": 3
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "2T1DJM-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "2T1DJM-8",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "KTDZY0-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "KTDZY0-8",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "AKP0A7-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "AKP0A7-8",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "V7JUQL-8.5",
+     "qty": 4
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "V7JUQL-8",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "LXJQVG-8.5",
+     "qty": 3
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "LXJQVG-8",
+     "qty": 3
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "I1KDJ0-8.5",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37456",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "TBCCF7-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "J3FI7N-9",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "J3FI7N-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "G8ASPE-9",
+     "qty": 4
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "G8ASPE-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-9",
+     "qty": 8
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-8.5",
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "wave": "37457",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-9",
+     "qty": 10
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "2T1DJM-9",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "U95NWB-9",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "KTDZY0-9",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "V7JUQL-9",
+     "qty": 3
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "LXJQVG-9",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "I1KDJ0-9",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "JEGRCL-9",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37458",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-9.5",
+     "qty": 7
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "2T1DJM-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "56TC1Z-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "U95NWB-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "KTDZY0-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "AKP0A7-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "AKP0A7-9",
+     "qty": 4
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "V7JUQL-9.5",
+     "qty": 3
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "LXJQVG-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "I1KDJ0-9.5",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37459",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "TBCCF7-10",
+     "qty": 3
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "TBCCF7-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "J3FI7N-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "CD1NU9-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "G8ASPE-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-10",
+     "qty": 5
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-9.5",
+     "qty": 10
+    }
+   ]
+  },
+  {
+   "wave": "37460",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-10",
+     "qty": 7
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "2T1DJM-10",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "56TC1Z-10",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "U95NWB-10",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "KTDZY0-10",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "AKP0A7-10",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "V7JUQL-10",
+     "qty": 3
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "I1KDJ0-10",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-10",
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "wave": "37461",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-10.5",
+     "qty": 5
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "2T1DJM-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "56TC1Z-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "U95NWB-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "KTDZY0-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "AKP0A7-10.5",
+     "qty": 3
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "V7JUQL-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "LXJQVG-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "I1KDJ0-10.5",
+     "qty": 4
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-10.5",
+     "qty": 4
+    }
+   ]
+  },
+  {
+   "wave": "37462",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-11",
+     "qty": 6
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "TBCCF7-11",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "TBCCF7-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "J3FI7N-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "2T1DJM-11",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "CD1NU9-11",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "G8ASPE-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-11",
+     "qty": 5
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-10.5",
+     "qty": 6
+    }
+   ]
+  },
+  {
+   "wave": "37463",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-12",
+     "qty": 6
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "2T1DJM-12",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "56TC1Z-11",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "U95NWB-11",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "KTDZY0-12",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "KTDZY0-11",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "AKP0A7-12",
+     "qty": 3
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "AKP0A7-11",
+     "qty": 3
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "G8ASPE-12",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-12",
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "wave": "37464",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "SMMRK3-10",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "SMMRK3-9.5",
+     "qty": 4
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "SMMRK3-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "SMMRK3-6",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "8N10W9-13",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "TBCCF7-12",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "J3FI7N-13",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "J3FI7N-12",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "2T1DJM-13",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "56TC1Z-13",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "KTDZY0-13",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "AKP0A7-13",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "G8ASPE-13",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "G8ASPE-12",
+     "qty": 2
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "WRRW1W-13",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37465",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105422",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8E9F1P-9",
+     "qty": 7
+    },
+    {
+     "order": "105422",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8E9F1P-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105421",
+     "customer": "C0000010",
+     "region": "R2",
+     "sku": "ZGYCSW-10",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "XUZJ74-12",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "SMMRK3-12",
+     "qty": 1
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "SMMRK3-11",
+     "qty": 5
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "SMMRK3-10.5",
+     "qty": 5
+    },
+    {
+     "order": "105420",
+     "customer": "C0000003",
+     "region": "R3",
+     "sku": "SMMRK3-10",
+     "qty": 3
+    }
+   ]
+  },
+  {
+   "wave": "37466",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105424",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "KTDZY0-8",
+     "qty": 1
+    },
+    {
+     "order": "105424",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "WRRW1W-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8E9F1P-10",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2OAVPY-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2OAVPY-9",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2OAVPY-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "TBCCF7-10",
+     "qty": 2
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "J3FI7N-11",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "5HQR89-13",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "5HQR89-10",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "KTDZY0-8",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "LXJQVG-6",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "ZGYCSW-10",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "G8ASPE-9",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "6M2FJM-8",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "WRRW1W-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105423",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "O9YFO8-14",
+     "qty": 1
+    },
+    {
+     "order": "105422",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8E9F1P-12",
+     "qty": 1
+    },
+    {
+     "order": "105422",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8E9F1P-10",
+     "qty": 5
+    }
+   ]
+  },
+  {
+   "wave": "37467",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8N10W9-13",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8N10W9-7",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "J3FI7N-11",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2T1DJM-7",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "KTDZY0-8",
+     "qty": 2
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8D9SAW-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "0LNUOV-7",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "LXJQVG-5",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "ZGYCSW-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "Z8KPP8-8",
+     "qty": 2
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "G8ASPE-9",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "G8ASPE-8",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "I1KDJ0-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "WRRW1W-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "O9YFO8-6.5",
+     "qty": 1
+    },
+    {
+     "order": "105427",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "ZGYCSW-10",
+     "qty": 1
+    },
+    {
+     "order": "105426",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "ZGYCSW-9",
+     "qty": 1
+    },
+    {
+     "order": "105425",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "NISP6K-7",
+     "qty": 1
+    },
+    {
+     "order": "105424",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8E9F1P-12",
+     "qty": 1
+    },
+    {
+     "order": "105424",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "5HQR89-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105424",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "Z8KPP8-8",
+     "qty": 1
+    },
+    {
+     "order": "105424",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "G8ASPE-12",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37468",
+   "release_s": 55680,
+   "lines": [
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8E9F1P-11",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8E9F1P-8",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "2OAVPY-11",
+     "qty": 1
+    },
+    {
+     "order": "105428",
+     "customer": "C0000011",
+     "region": "R4",
+     "sku": "8N10W9-13",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37469",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-7",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-7",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-6",
+     "qty": 1
+    },
+    {
+     "order": "105432",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-13",
+     "qty": 1
+    },
+    {
+     "order": "105432",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-12",
+     "qty": 1
+    },
+    {
+     "order": "105432",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105432",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-10",
+     "qty": 1
+    },
+    {
+     "order": "105432",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105432",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-9",
+     "qty": 3
+    },
+    {
+     "order": "105432",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-8",
+     "qty": 2
+    },
+    {
+     "order": "105432",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-6.5",
+     "qty": 1
+    },
+    {
+     "order": "105432",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-6",
+     "qty": 1
+    },
+    {
+     "order": "105432",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-5.5",
+     "qty": 1
+    },
+    {
+     "order": "105432",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-4",
+     "qty": 1
+    },
+    {
+     "order": "105431",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "SMMRK3-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105431",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WGHG3L-9",
+     "qty": 1
+    },
+    {
+     "order": "105430",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "O7TSVL-6.5",
+     "qty": 1
+    },
+    {
+     "order": "105429",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WGHG3L-11",
+     "qty": 1
+    },
+    {
+     "order": "105429",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WGHG3L-9",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37470",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-10.5",
+     "qty": 3
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-10",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-9",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-8",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-9",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-8",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "I1KDJ0-10",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "I1KDJ0-7",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-10",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-9.5",
+     "qty": 3
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-9",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-8",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "4SD17H-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "4SD17H-9",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37471",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105434",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-11",
+     "qty": 2
+    },
+    {
+     "order": "105434",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105434",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-10",
+     "qty": 2
+    },
+    {
+     "order": "105434",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105434",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-9",
+     "qty": 2
+    },
+    {
+     "order": "105434",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105434",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-8",
+     "qty": 2
+    },
+    {
+     "order": "105434",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-7.5",
+     "qty": 2
+    },
+    {
+     "order": "105434",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-7",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-12",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-13",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-12",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-11",
+     "qty": 1
+    },
+    {
+     "order": "105433",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-10.5",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37472",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105436",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105436",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-9",
+     "qty": 2
+    },
+    {
+     "order": "105435",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105435",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-8",
+     "qty": 1
+    },
+    {
+     "order": "105435",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WGHG3L-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105435",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WGHG3L-9",
+     "qty": 2
+    },
+    {
+     "order": "105435",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "I1KDJ0-11",
+     "qty": 1
+    },
+    {
+     "order": "105435",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "I1KDJ0-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105435",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-12",
+     "qty": 1
+    },
+    {
+     "order": "105435",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-10.5",
+     "qty": 3
+    },
+    {
+     "order": "105435",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105435",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-9",
+     "qty": 2
+    },
+    {
+     "order": "105435",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105434",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-14",
+     "qty": 1
+    },
+    {
+     "order": "105434",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-13",
+     "qty": 1
+    },
+    {
+     "order": "105434",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-12",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37473",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105439",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "56TC1Z-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105439",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "56TC1Z-8",
+     "qty": 1
+    },
+    {
+     "order": "105439",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105438",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-10",
+     "qty": 1
+    },
+    {
+     "order": "105438",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "5HQR89-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105437",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-13",
+     "qty": 1
+    },
+    {
+     "order": "105437",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105437",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-13",
+     "qty": 1
+    },
+    {
+     "order": "105437",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-11",
+     "qty": 2
+    },
+    {
+     "order": "105437",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "I1KDJ0-10",
+     "qty": 1
+    },
+    {
+     "order": "105437",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "I1KDJ0-8",
+     "qty": 1
+    },
+    {
+     "order": "105437",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-13",
+     "qty": 1
+    },
+    {
+     "order": "105437",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-12",
+     "qty": 1
+    },
+    {
+     "order": "105437",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105437",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-8",
+     "qty": 1
+    },
+    {
+     "order": "105436",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-12",
+     "qty": 1
+    },
+    {
+     "order": "105436",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-11",
+     "qty": 1
+    },
+    {
+     "order": "105436",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105436",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-10",
+     "qty": 1
+    },
+    {
+     "order": "105436",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105436",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-9",
+     "qty": 1
+    },
+    {
+     "order": "105436",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-9.5",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37474",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105443",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-12",
+     "qty": 1
+    },
+    {
+     "order": "105443",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-11",
+     "qty": 2
+    },
+    {
+     "order": "105443",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105443",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105443",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-11",
+     "qty": 1
+    },
+    {
+     "order": "105443",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-9",
+     "qty": 1
+    },
+    {
+     "order": "105443",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-11",
+     "qty": 1
+    },
+    {
+     "order": "105443",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105443",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-8",
+     "qty": 1
+    },
+    {
+     "order": "105442",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "05W6TK-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105441",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "56TC1Z-11",
+     "qty": 1
+    },
+    {
+     "order": "105441",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "56TC1Z-7",
+     "qty": 1
+    },
+    {
+     "order": "105441",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-13",
+     "qty": 1
+    },
+    {
+     "order": "105441",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-12",
+     "qty": 1
+    },
+    {
+     "order": "105441",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-11",
+     "qty": 1
+    },
+    {
+     "order": "105441",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105440",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "56TC1Z-11",
+     "qty": 1
+    },
+    {
+     "order": "105440",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "56TC1Z-6",
+     "qty": 1
+    },
+    {
+     "order": "105440",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-6",
+     "qty": 1
+    },
+    {
+     "order": "105439",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-13",
+     "qty": 1
+    },
+    {
+     "order": "105439",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "56TC1Z-13",
+     "qty": 1
+    },
+    {
+     "order": "105439",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "5HQR89-14",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37475",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105448",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105448",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-10",
+     "qty": 1
+    },
+    {
+     "order": "105448",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "6M2FJM-9",
+     "qty": 1
+    },
+    {
+     "order": "105448",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "6M2FJM-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105448",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "6M2FJM-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105448",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "I1KDJ0-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105448",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-11.5",
+     "qty": 1
+    },
+    {
+     "order": "105448",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-11",
+     "qty": 1
+    },
+    {
+     "order": "105448",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-10",
+     "qty": 1
+    },
+    {
+     "order": "105448",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-9",
+     "qty": 1
+    },
+    {
+     "order": "105448",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105447",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105447",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-12",
+     "qty": 1
+    },
+    {
+     "order": "105447",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-10",
+     "qty": 1
+    },
+    {
+     "order": "105447",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105446",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105446",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-10",
+     "qty": 1
+    },
+    {
+     "order": "105446",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105445",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WGHG3L-11",
+     "qty": 1
+    },
+    {
+     "order": "105445",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WGHG3L-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105445",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WGHG3L-8",
+     "qty": 1
+    },
+    {
+     "order": "105444",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-13",
+     "qty": 1
+    },
+    {
+     "order": "105444",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-6",
+     "qty": 1
+    },
+    {
+     "order": "105443",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-12",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37476",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105451",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-11",
+     "qty": 1
+    },
+    {
+     "order": "105451",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105451",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-10",
+     "qty": 2
+    },
+    {
+     "order": "105451",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "TBCCF7-11",
+     "qty": 1
+    },
+    {
+     "order": "105451",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "TBCCF7-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105451",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-12",
+     "qty": 1
+    },
+    {
+     "order": "105451",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-10",
+     "qty": 1
+    },
+    {
+     "order": "105451",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105451",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-10",
+     "qty": 1
+    },
+    {
+     "order": "105451",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "5HQR89-11",
+     "qty": 1
+    },
+    {
+     "order": "105450",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-11",
+     "qty": 1
+    },
+    {
+     "order": "105450",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105449",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-12",
+     "qty": 1
+    },
+    {
+     "order": "105449",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-10",
+     "qty": 1
+    },
+    {
+     "order": "105449",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-14",
+     "qty": 1
+    },
+    {
+     "order": "105449",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-12",
+     "qty": 1
+    },
+    {
+     "order": "105449",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-10",
+     "qty": 1
+    },
+    {
+     "order": "105449",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-12",
+     "qty": 1
+    },
+    {
+     "order": "105449",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-10",
+     "qty": 1
+    },
+    {
+     "order": "105449",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "5HQR89-11",
+     "qty": 1
+    },
+    {
+     "order": "105449",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "5HQR89-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105449",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "5HQR89-7",
+     "qty": 1
+    },
+    {
+     "order": "105448",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-12",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37477",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105455",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-11",
+     "qty": 3
+    },
+    {
+     "order": "105455",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105455",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105455",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-8",
+     "qty": 1
+    },
+    {
+     "order": "105455",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-6",
+     "qty": 1
+    },
+    {
+     "order": "105454",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "XUZJ74-10",
+     "qty": 1
+    },
+    {
+     "order": "105454",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "56TC1Z-11",
+     "qty": 1
+    },
+    {
+     "order": "105454",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-13",
+     "qty": 1
+    },
+    {
+     "order": "105454",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-9",
+     "qty": 1
+    },
+    {
+     "order": "105454",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "O7AXAK-6.5",
+     "qty": 1
+    },
+    {
+     "order": "105453",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-12",
+     "qty": 1
+    },
+    {
+     "order": "105453",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-11",
+     "qty": 1
+    },
+    {
+     "order": "105453",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105453",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-9",
+     "qty": 1
+    },
+    {
+     "order": "105453",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "J3FI7N-13",
+     "qty": 1
+    },
+    {
+     "order": "105453",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "J3FI7N-10",
+     "qty": 1
+    },
+    {
+     "order": "105453",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105453",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-9",
+     "qty": 1
+    },
+    {
+     "order": "105452",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-13",
+     "qty": 1
+    },
+    {
+     "order": "105452",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-11",
+     "qty": 1
+    },
+    {
+     "order": "105451",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-12",
+     "qty": 1
+    },
+    {
+     "order": "105451",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-13",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37478",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105458",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-9",
+     "qty": 1
+    },
+    {
+     "order": "105458",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-8",
+     "qty": 1
+    },
+    {
+     "order": "105458",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-7",
+     "qty": 1
+    },
+    {
+     "order": "105458",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "HA0BOB-9",
+     "qty": 1
+    },
+    {
+     "order": "105458",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "37VA62-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105458",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "37VA62-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105457",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-11",
+     "qty": 1
+    },
+    {
+     "order": "105457",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "56TC1Z-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105457",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "5HQR89-11",
+     "qty": 1
+    },
+    {
+     "order": "105456",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-13",
+     "qty": 1
+    },
+    {
+     "order": "105456",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-12",
+     "qty": 2
+    },
+    {
+     "order": "105456",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-11",
+     "qty": 2
+    },
+    {
+     "order": "105456",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105456",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-10",
+     "qty": 1
+    },
+    {
+     "order": "105456",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105456",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-9",
+     "qty": 1
+    },
+    {
+     "order": "105456",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105456",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-8",
+     "qty": 1
+    },
+    {
+     "order": "105455",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-14",
+     "qty": 1
+    },
+    {
+     "order": "105455",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-12",
+     "qty": 1
+    },
+    {
+     "order": "105455",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-13",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37479",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-10",
+     "qty": 2
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-9",
+     "qty": 2
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-8.5",
+     "qty": 2
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-8",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "5HQR89-10",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "37VA62-10",
+     "qty": 2
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "37VA62-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "37VA62-9",
+     "qty": 2
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-7",
+     "qty": 1
+    },
+    {
+     "order": "105459",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "8N10W9-12",
+     "qty": 1
+    },
+    {
+     "order": "105459",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105459",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "DGAONE-10",
+     "qty": 2
+    },
+    {
+     "order": "105458",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "37VA62-10",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37480",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "TBCCF7-5",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "F29V5I-7",
+     "qty": 1
+    },
+    {
+     "order": "105461",
+     "customer": "C0000072",
+     "region": "R4",
+     "sku": "WH1BJI-10",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "7BU1V7-11",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "7BU1V7-10",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "XUZJ74-12",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "XUZJ74-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "SMMRK3-12",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "SMMRK3-11",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "SMMRK3-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "SMMRK3-10",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "SMMRK3-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "SMMRK3-7",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "2T1DJM-11",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-12",
+     "qty": 2
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-11",
+     "qty": 2
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "ZRCYSH-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "5HQR89-13",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "5HQR89-11",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "37VA62-12",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "37VA62-11",
+     "qty": 1
+    },
+    {
+     "order": "105460",
+     "customer": "C0000017",
+     "region": "R3",
+     "sku": "WRRW1W-11",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37481",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "RAUDQ6-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "RAUDQ6-9",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "TBCCF7-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "KTDZY0-7",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "1ENECA-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "1ENECA-8",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "1ENECA-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "1ENECA-7",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "AKP0A7-9",
+     "qty": 3
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "AKP0A7-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "AKP0A7-8",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "AKP0A7-7.5",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "LXJQVG-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "LXJQVG-9",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "F29V5I-8",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "F29V5I-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "X31OGS-9",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "X31OGS-8",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "I1X92B-8",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37482",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "TBCCF7-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "J3FI7N-10",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "KTDZY0-10",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "1ENECA-10",
+     "qty": 9
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "1ENECA-9.5",
+     "qty": 3
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "AKP0A7-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "S90CD9-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "WGHG3L-10",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "I1KDJ0-10",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "I1KDJ0-9.5",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37483",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "9KHDG3-10",
+     "qty": 4
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "RAUDQ6-10.5",
+     "qty": 5
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "RAUDQ6-10",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "TBCCF7-10",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "J3FI7N-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "J3FI7N-10",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "AKP0A7-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "AKP0A7-10",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "ZGYCSW-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "WGHG3L-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "I1KDJ0-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "WRRW1W-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "F29V5I-10.5",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37484",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105463",
+     "customer": "C0000112",
+     "region": "R3",
+     "sku": "W25EZN-7",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "9KHDG3-11.5",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "9KHDG3-11",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "RAUDQ6-11",
+     "qty": 3
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "TBCCF7-12",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "1ENECA-12",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "1ENECA-11",
+     "qty": 4
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "AKP0A7-12",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "AKP0A7-11",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "DGAONE-15",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "Z8KPP8-12",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "WGHG3L-11",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "I1KDJ0-13",
+     "qty": 1
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "I1KDJ0-12",
+     "qty": 2
+    },
+    {
+     "order": "105462",
+     "customer": "C0000111",
+     "region": "R1",
+     "sku": "X31OGS-10.5",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37485",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "G8ASPE-5",
+     "qty": 1
+    },
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "JEGRCL-7",
+     "qty": 2
+    },
+    {
+     "order": "105468",
+     "customer": "C0000289",
+     "region": "R3",
+     "sku": "ZGYCSW-10",
+     "qty": 1
+    },
+    {
+     "order": "105467",
+     "customer": "C0000282",
+     "region": "R3",
+     "sku": "EUMBM7-10",
+     "qty": 1
+    },
+    {
+     "order": "105466",
+     "customer": "C0000243",
+     "region": "R1",
+     "sku": "7BU1V7-9",
+     "qty": 1
+    },
+    {
+     "order": "105466",
+     "customer": "C0000243",
+     "region": "R1",
+     "sku": "7BU1V7-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105466",
+     "customer": "C0000243",
+     "region": "R1",
+     "sku": "8N10W9-9",
+     "qty": 1
+    },
+    {
+     "order": "105466",
+     "customer": "C0000243",
+     "region": "R1",
+     "sku": "U8203G-13",
+     "qty": 1
+    },
+    {
+     "order": "105466",
+     "customer": "C0000243",
+     "region": "R1",
+     "sku": "U8203G-12",
+     "qty": 1
+    },
+    {
+     "order": "105466",
+     "customer": "C0000243",
+     "region": "R1",
+     "sku": "U8203G-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105466",
+     "customer": "C0000243",
+     "region": "R1",
+     "sku": "U8203G-10",
+     "qty": 1
+    },
+    {
+     "order": "105466",
+     "customer": "C0000243",
+     "region": "R1",
+     "sku": "U8203G-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105466",
+     "customer": "C0000243",
+     "region": "R1",
+     "sku": "DNLEH7-11",
+     "qty": 1
+    },
+    {
+     "order": "105466",
+     "customer": "C0000243",
+     "region": "R1",
+     "sku": "DNLEH7-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105466",
+     "customer": "C0000243",
+     "region": "R1",
+     "sku": "DNLEH7-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105466",
+     "customer": "C0000243",
+     "region": "R1",
+     "sku": "AX7BJ8-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105465",
+     "customer": "C0000189",
+     "region": "R4",
+     "sku": "SMMRK3-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105465",
+     "customer": "C0000189",
+     "region": "R4",
+     "sku": "0LNUOV-13",
+     "qty": 1
+    },
+    {
+     "order": "105465",
+     "customer": "C0000189",
+     "region": "R4",
+     "sku": "6M2FJM-8",
+     "qty": 1
+    },
+    {
+     "order": "105464",
+     "customer": "C0000182",
+     "region": "R4",
+     "sku": "ZGYCSW-9",
+     "qty": 2
+    },
+    {
+     "order": "105463",
+     "customer": "C0000112",
+     "region": "R3",
+     "sku": "SWN7AU-7",
+     "qty": 1
+    },
+    {
+     "order": "105463",
+     "customer": "C0000112",
+     "region": "R3",
+     "sku": "JEGRCL-8",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37486",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "32ZKOX-11",
+     "qty": 1
+    },
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "I1KDJ0-10",
+     "qty": 2
+    },
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "JEGRCL-12",
+     "qty": 2
+    },
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "JEGRCL-11",
+     "qty": 2
+    },
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "JEGRCL-10.5",
+     "qty": 3
+    },
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "JEGRCL-9.5",
+     "qty": 3
+    },
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "JEGRCL-9",
+     "qty": 4
+    },
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "JEGRCL-8",
+     "qty": 2
+    },
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "JEGRCL-7.5",
+     "qty": 2
+    },
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "D05ZS7-11",
+     "qty": 1
+    },
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "D05ZS7-10",
+     "qty": 2
+    }
+   ]
+  },
+  {
+   "wave": "37487",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "8N10W9-8",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "W25EZN-7",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "LXJQVG-8",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "LXJQVG-7",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "Z8KPP8-8",
+     "qty": 1
+    },
+    {
+     "order": "105474",
+     "customer": "C0000300",
+     "region": "R2",
+     "sku": "7BU1V7-12",
+     "qty": 1
+    },
+    {
+     "order": "105474",
+     "customer": "C0000300",
+     "region": "R2",
+     "sku": "7BU1V7-11",
+     "qty": 1
+    },
+    {
+     "order": "105474",
+     "customer": "C0000300",
+     "region": "R2",
+     "sku": "7BU1V7-10",
+     "qty": 1
+    },
+    {
+     "order": "105474",
+     "customer": "C0000300",
+     "region": "R2",
+     "sku": "7BU1V7-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105474",
+     "customer": "C0000300",
+     "region": "R2",
+     "sku": "7BU1V7-9",
+     "qty": 1
+    },
+    {
+     "order": "105474",
+     "customer": "C0000300",
+     "region": "R2",
+     "sku": "KTDZY0-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105474",
+     "customer": "C0000300",
+     "region": "R2",
+     "sku": "KTDZY0-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105474",
+     "customer": "C0000300",
+     "region": "R2",
+     "sku": "AKP0A7-12",
+     "qty": 1
+    },
+    {
+     "order": "105474",
+     "customer": "C0000300",
+     "region": "R2",
+     "sku": "WRRW1W-12",
+     "qty": 1
+    },
+    {
+     "order": "105474",
+     "customer": "C0000300",
+     "region": "R2",
+     "sku": "WRRW1W-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105474",
+     "customer": "C0000300",
+     "region": "R2",
+     "sku": "WRRW1W-7",
+     "qty": 1
+    },
+    {
+     "order": "105474",
+     "customer": "C0000300",
+     "region": "R2",
+     "sku": "WRRW1W-6.5",
+     "qty": 1
+    },
+    {
+     "order": "105473",
+     "customer": "C0000300",
+     "region": "R2",
+     "sku": "AHR20O-11",
+     "qty": 1
+    },
+    {
+     "order": "105472",
+     "customer": "C0000299",
+     "region": "R4",
+     "sku": "NM6C73-7",
+     "qty": 1
+    },
+    {
+     "order": "105471",
+     "customer": "C0000298",
+     "region": "R2",
+     "sku": "ZGYCSW-10",
+     "qty": 1
+    },
+    {
+     "order": "105470",
+     "customer": "C0000296",
+     "region": "R3",
+     "sku": "8D9SAW-14",
+     "qty": 1
+    },
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "JEGRCL-13",
+     "qty": 2
+    },
+    {
+     "order": "105469",
+     "customer": "C0000295",
+     "region": "R1",
+     "sku": "JEGRCL-12",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37488",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "J3FI7N-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "J3FI7N-9",
+     "qty": 1
+    },
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "J3FI7N-8",
+     "qty": 1
+    },
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "AKP0A7-10",
+     "qty": 1
+    },
+    {
+     "order": "105476",
+     "customer": "C0000326",
+     "region": "R3",
+     "sku": "IYXV3Z-9",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "SMMRK3-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "8N10W9-13",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "8N10W9-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "TBCCF7-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "TBCCF7-9",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "Q164T6-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "DGAONE-12",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "DGAONE-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "LXJQVG-9",
+     "qty": 2
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "LXJQVG-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "Z8KPP8-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "WGHG3L-12",
+     "qty": 4
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "WRRW1W-12",
+     "qty": 1
+    },
+    {
+     "order": "105475",
+     "customer": "C0000325",
+     "region": "R1",
+     "sku": "AB9XBU-10",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37489",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105481",
+     "customer": "C0000389",
+     "region": "R2",
+     "sku": "VHQ356-11",
+     "qty": 12
+    },
+    {
+     "order": "105481",
+     "customer": "C0000389",
+     "region": "R2",
+     "sku": "8N10W9-8",
+     "qty": 2
+    },
+    {
+     "order": "105481",
+     "customer": "C0000389",
+     "region": "R2",
+     "sku": "8N10W9-7",
+     "qty": 3
+    },
+    {
+     "order": "105481",
+     "customer": "C0000389",
+     "region": "R2",
+     "sku": "CD1NU9-6",
+     "qty": 1
+    },
+    {
+     "order": "105481",
+     "customer": "C0000389",
+     "region": "R2",
+     "sku": "W25EZN-8",
+     "qty": 1
+    },
+    {
+     "order": "105480",
+     "customer": "C0000370",
+     "region": "R3",
+     "sku": "8N10W9-9",
+     "qty": 1
+    },
+    {
+     "order": "105479",
+     "customer": "C0000353",
+     "region": "R3",
+     "sku": "37VA62-11",
+     "qty": 1
+    },
+    {
+     "order": "105478",
+     "customer": "C0000339",
+     "region": "R3",
+     "sku": "05W6TK-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "J3FI7N-13",
+     "qty": 1
+    },
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "J3FI7N-12",
+     "qty": 2
+    },
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "J3FI7N-11",
+     "qty": 1
+    },
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "J3FI7N-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "2T1DJM-11",
+     "qty": 1
+    },
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "2T1DJM-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "AKP0A7-13",
+     "qty": 1
+    },
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "AKP0A7-10.5",
+     "qty": 3
+    },
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "AKP0A7-10",
+     "qty": 2
+    },
+    {
+     "order": "105477",
+     "customer": "C0000338",
+     "region": "R1",
+     "sku": "AX7BJ8-11",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37490",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "D05ZS7-7",
+     "qty": 1
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "O9YFO8-5.5",
+     "qty": 1
+    },
+    {
+     "order": "105485",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "UU4A1K-9",
+     "qty": 2
+    },
+    {
+     "order": "105484",
+     "customer": "C0000505",
+     "region": "R1",
+     "sku": "ZGYCSW-9",
+     "qty": 1
+    },
+    {
+     "order": "105483",
+     "customer": "C0000459",
+     "region": "R2",
+     "sku": "DF3KQM-9",
+     "qty": 3
+    },
+    {
+     "order": "105482",
+     "customer": "C0000412",
+     "region": "R2",
+     "sku": "CD1NU9-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105482",
+     "customer": "C0000412",
+     "region": "R2",
+     "sku": "CD1NU9-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105482",
+     "customer": "C0000412",
+     "region": "R2",
+     "sku": "CD1NU9-8",
+     "qty": 1
+    },
+    {
+     "order": "105482",
+     "customer": "C0000412",
+     "region": "R2",
+     "sku": "SSQFQA-11",
+     "qty": 2
+    },
+    {
+     "order": "105482",
+     "customer": "C0000412",
+     "region": "R2",
+     "sku": "Z8KPP8-8",
+     "qty": 1
+    },
+    {
+     "order": "105481",
+     "customer": "C0000389",
+     "region": "R2",
+     "sku": "8N10W9-12",
+     "qty": 2
+    },
+    {
+     "order": "105481",
+     "customer": "C0000389",
+     "region": "R2",
+     "sku": "8N10W9-11",
+     "qty": 2
+    },
+    {
+     "order": "105481",
+     "customer": "C0000389",
+     "region": "R2",
+     "sku": "8N10W9-10",
+     "qty": 2
+    },
+    {
+     "order": "105481",
+     "customer": "C0000389",
+     "region": "R2",
+     "sku": "8N10W9-9",
+     "qty": 1
+    },
+    {
+     "order": "105481",
+     "customer": "C0000389",
+     "region": "R2",
+     "sku": "W25EZN-11",
+     "qty": 1
+    },
+    {
+     "order": "105481",
+     "customer": "C0000389",
+     "region": "R2",
+     "sku": "I1KDJ0-12",
+     "qty": 1
+    },
+    {
+     "order": "105481",
+     "customer": "C0000389",
+     "region": "R2",
+     "sku": "I1KDJ0-10",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37491",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "CD1NU9-10",
+     "qty": 6
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "CD1NU9-9.5",
+     "qty": 3
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "CD1NU9-9",
+     "qty": 2
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "CD1NU9-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "CD1NU9-8",
+     "qty": 1
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "8D9SAW-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "8D9SAW-9",
+     "qty": 2
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "D05ZS7-10",
+     "qty": 4
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "D05ZS7-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "D05ZS7-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "D05ZS7-7",
+     "qty": 1
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "O9YFO8-8.5",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37492",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "TBCCF7-11",
+     "qty": 1
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "TBCCF7-10",
+     "qty": 3
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "CD1NU9-12",
+     "qty": 4
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "CD1NU9-11",
+     "qty": 4
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "CD1NU9-10.5",
+     "qty": 3
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "8D9SAW-13",
+     "qty": 1
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "8D9SAW-11",
+     "qty": 3
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "8D9SAW-10.5",
+     "qty": 3
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "D05ZS7-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "O9YFO8-10",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37493",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105490",
+     "customer": "C0000566",
+     "region": "R1",
+     "sku": "SMMRK3-11",
+     "qty": 1
+    },
+    {
+     "order": "105490",
+     "customer": "C0000566",
+     "region": "R1",
+     "sku": "SMMRK3-10",
+     "qty": 1
+    },
+    {
+     "order": "105490",
+     "customer": "C0000566",
+     "region": "R1",
+     "sku": "8N10W9-15",
+     "qty": 1
+    },
+    {
+     "order": "105490",
+     "customer": "C0000566",
+     "region": "R1",
+     "sku": "8N10W9-9.5",
+     "qty": 2
+    },
+    {
+     "order": "105490",
+     "customer": "C0000566",
+     "region": "R1",
+     "sku": "8N10W9-9",
+     "qty": 2
+    },
+    {
+     "order": "105490",
+     "customer": "C0000566",
+     "region": "R1",
+     "sku": "8N10W9-8",
+     "qty": 3
+    },
+    {
+     "order": "105490",
+     "customer": "C0000566",
+     "region": "R1",
+     "sku": "I1KDJ0-8",
+     "qty": 1
+    },
+    {
+     "order": "105490",
+     "customer": "C0000566",
+     "region": "R1",
+     "sku": "TNAHD4-11",
+     "qty": 2
+    },
+    {
+     "order": "105490",
+     "customer": "C0000566",
+     "region": "R1",
+     "sku": "TNAHD4-10.5",
+     "qty": 2
+    },
+    {
+     "order": "105490",
+     "customer": "C0000566",
+     "region": "R1",
+     "sku": "TNAHD4-10",
+     "qty": 3
+    },
+    {
+     "order": "105489",
+     "customer": "C0000553",
+     "region": "R1",
+     "sku": "ZGYCSW-9",
+     "qty": 2
+    },
+    {
+     "order": "105488",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "37VA62-11",
+     "qty": 2
+    },
+    {
+     "order": "105487",
+     "customer": "C0000517",
+     "region": "R2",
+     "sku": "ZGYCSW-10",
+     "qty": 1
+    },
+    {
+     "order": "105486",
+     "customer": "C0000516",
+     "region": "R4",
+     "sku": "8D9SAW-13",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37494",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105492",
+     "customer": "C0000625",
+     "region": "R4",
+     "sku": "TOENMT-11",
+     "qty": 5
+    },
+    {
+     "order": "105492",
+     "customer": "C0000625",
+     "region": "R4",
+     "sku": "TOENMT-10.5",
+     "qty": 3
+    },
+    {
+     "order": "105492",
+     "customer": "C0000625",
+     "region": "R4",
+     "sku": "TOENMT-10",
+     "qty": 5
+    },
+    {
+     "order": "105492",
+     "customer": "C0000625",
+     "region": "R4",
+     "sku": "TOENMT-9",
+     "qty": 3
+    },
+    {
+     "order": "105491",
+     "customer": "C0000578",
+     "region": "R3",
+     "sku": "XUZJ74-9",
+     "qty": 1
+    },
+    {
+     "order": "105491",
+     "customer": "C0000578",
+     "region": "R3",
+     "sku": "SMMRK3-12",
+     "qty": 1
+    },
+    {
+     "order": "105491",
+     "customer": "C0000578",
+     "region": "R3",
+     "sku": "SMMRK3-11",
+     "qty": 1
+    },
+    {
+     "order": "105491",
+     "customer": "C0000578",
+     "region": "R3",
+     "sku": "SMMRK3-10.5",
+     "qty": 1
+    },
+    {
+     "order": "105491",
+     "customer": "C0000578",
+     "region": "R3",
+     "sku": "SMMRK3-5",
+     "qty": 1
+    },
+    {
+     "order": "105490",
+     "customer": "C0000566",
+     "region": "R1",
+     "sku": "SMMRK3-12",
+     "qty": 2
+    },
+    {
+     "order": "105490",
+     "customer": "C0000566",
+     "region": "R1",
+     "sku": "SMMRK3-11",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "wave": "37495",
+   "release_s": 55860,
+   "lines": [
+    {
+     "order": "105498",
+     "customer": "C0000725",
+     "region": "R1",
+     "sku": "NISP6K-8",
+     "qty": 1
+    },
+    {
+     "order": "105498",
+     "customer": "C0000725",
+     "region": "R1",
+     "sku": "NISP6K-7.5",
+     "qty": 1
+    },
+    {
+     "order": "105498",
+     "customer": "C0000725",
+     "region": "R1",
+     "sku": "NISP6K-7",
+     "qty": 1
+    },
+    {
+     "order": "105497",
+     "customer": "C0000700",
+     "region": "R2",
+     "sku": "NISP6K-13",
+     "qty": 1
+    },
+    {
+     "order": "105497",
+     "customer": "C0000700",
+     "region": "R2",
+     "sku": "NISP6K-9.5",
+     "qty": 1
+    },
+    {
+     "order": "105497",
+     "customer": "C0000700",
+     "region": "R2",
+     "sku": "NISP6K-8.5",
+     "qty": 1
+    },
+    {
+     "order": "105497",
+     "customer": "C0000700",
+     "region": "R2",
+     "sku": "NISP6K-8",
+     "qty": 1
+    },
+    {
+     "order": "105496",
+     "customer": "C0000664",
+     "region": "R2",
+     "sku": "NISP6K-8",
+     "qty": 1
+    },
+    {
+     "order": "105495",
+     "customer": "C0000646",
+     "region": "R4",
+     "sku": "NISP6K-7",
+     "qty": 1
+    },
+    {
+     "order": "105494",
+     "customer": "C0000639",
+     "region": "R2",
+     "sku": "NISP6K-7",
+     "qty": 1
+    },
+    {
+     "order": "105493",
+     "customer": "C0000632",
+     "region": "R2",
+     "sku": "NISP6K-12",
+     "qty": 1
+    },
+    {
+     "order": "105492",
+     "customer": "C0000625",
+     "region": "R4",
+     "sku": "TOENMT-6",
+     "qty": 1
+    },
+    {
+     "order": "105492",
+     "customer": "C0000625",
+     "region": "R4",
+     "sku": "TOENMT-5",
+     "qty": 1
+    },
+    {
+     "order": "105492",
+     "customer": "C0000625",
+     "region": "R4",
+     "sku": "TOENMT-11",
+     "qty": 4
+    }
+   ]
+  }
+ ]
+}
