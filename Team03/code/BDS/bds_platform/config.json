@@ -1,0 +1,10 @@
+{
+  "bds_code": "../BDS_Lab_CInput_20261206",
+  "bds_work": "../BDS_Lab_CInput_20261206/work",
+  "default_model": "C3_key10_motion_sequence_v11",
+  "host": "0.0.0.0",
+  "port": 8000,
+  "ball_refinement": {
+    "enabled": true
+  }
+}

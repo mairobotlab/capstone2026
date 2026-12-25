@@ -1,0 +1,25 @@
+{
+  "metrics": {
+    "train_runtime": 1731.6743,
+    "train_samples_per_second": 0.152,
+    "train_steps_per_second": 0.038,
+    "total_flos": 4.49277200387185e+16,
+    "train_loss": 0.2484145613641224,
+    "epoch": 3.0
+  },
+  "optimizer_steps": 66,
+  "trainable_weights_changed": true,
+  "adapter_sha_before": "f44a911246ee3d5bbc2a6bdd9c670a7da4b718dd1806225a9806051b66c0441f",
+  "adapter_sha_after": "b128c33e985ab1b2e68508f7e84dcea32e7239e20d24537c98a30153c323c74e",
+  "best_checkpoint": "/content/BDS_FreshLoRA_Colab_20261203/work/runs/fresh_lora_001/training/checkpoints/checkpoint-44",
+  "best_val_loss": 0.07584851235151291,
+  "train_count": 88,
+  "selection_validation_count": 11,
+  "epochs_requested": 3,
+  "learning_rate": 5e-05,
+  "studio_loss_weight": 0.35,
+  "human_loss_weight": 1.0,
+  "binary_supervision_only": true,
+  "selected_by": "human_MLB_validation_loss",
+  "adapter_path": "/content/BDS_FreshLoRA_Colab_20261203/work/runs/fresh_lora_001/training/adapter"
+}

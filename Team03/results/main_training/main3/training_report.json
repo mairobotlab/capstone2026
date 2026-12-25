@@ -1,0 +1,27 @@
+{
+  "metrics": {
+    "train_runtime": 1673.9299,
+    "train_samples_per_second": 0.301,
+    "train_steps_per_second": 0.075,
+    "total_flos": 1.429006127249998e+17,
+    "train_loss": 0.15331999765568605,
+    "epoch": 3.0
+  },
+  "optimizer_steps": 126,
+  "trainable_weights_changed": true,
+  "adapter_sha_before": "f44a911246ee3d5bbc2a6bdd9c670a7da4b718dd1806225a9806051b66c0441f",
+  "adapter_sha_after": "c2485ee8c9acc6922cb044be9b48628aefca6dfaa7cdb9653799e56ddbe04660",
+  "best_checkpoint": "/home/gpu/shared_dir/bds/BDS_Lab_CInput_20261206/work/runs/main3_c_lossfix_001/training/checkpoints/checkpoint-126",
+  "best_val_loss": 0.04273293912410736,
+  "train_count": 168,
+  "selection_validation_count": 11,
+  "epochs_requested": 3,
+  "learning_rate": 5e-05,
+  "studio_loss_weight": 0.35,
+  "human_loss_weight": 1.0,
+  "user_declared_normal_loss_weight": 1.0,
+  "binary_supervision_only": true,
+  "selected_by": "human_MLB_validation_loss",
+  "adapter_path": "/home/gpu/shared_dir/bds/BDS_Lab_CInput_20261206/work/runs/main3_c_lossfix_001/training/adapter",
+  "loss_implementation": "answer_positions_causal_ce_v1"
+}

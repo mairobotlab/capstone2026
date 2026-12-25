@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BDS 보크 판정</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<section id="hero">
+  <canvas id="stars"></canvas>
+  <svg class="orbits" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g class="orbit o1"><ellipse cx="420" cy="520" rx="520" ry="190"/><ellipse cx="420" cy="520" rx="540" ry="200"/><ellipse cx="420" cy="520" rx="560" ry="212"/></g>
+    <g class="orbit o2"><ellipse cx="1160" cy="430" rx="430" ry="330"/><ellipse cx="1160" cy="430" rx="452" ry="346"/></g>
+  </svg>
+  <canvas id="ball"></canvas>
+  <div class="hero-top">
+    <div class="meta">BALK DETECTION SYSTEM<br>CAPSTONE DESIGN · TEAM 3</div>
+    <div class="meta right">RULE 6.02(a)(1) · 6.02(a)(13)<br>2026</div>
+  </div>
+  <div class="hero-main">
+    <h1 class="hero-title">BDS</h1>
+    <p class="hero-sub">투수 영상으로 보는 보크 판정</p>
+    <div class="hero-buttons">
+      <button id="heroCam" class="pill light">영상 촬영 <span>●</span></button>
+      <button id="heroUp" class="pill line">영상 올리기 <span>→</span></button>
+    </div>
+  </div>
+  <div class="hero-bottom meta">QWEN3-VL · RTMPOSE · BASEBALLCV</div>
+</section>
+
+<div id="app" class="hidden">
+<header>
+  <div class="brand" id="toHero">BDS <span>보크 판정</span></div>
+  <div id="modelState" class="model-state"></div>
+</header>
+
+<main>
+  <aside id="inputPanel">
+    <section>
+      <h2>영상</h2>
+      <div class="source-tabs">
+        <button class="tab on" data-src="file">파일</button>
+        <button class="tab" data-src="camera">카메라 녹화</button>
+      </div>
+      <label id="drop" class="drop">
+        <input id="fileInput" type="file" accept="video/*" hidden>
+        <span id="dropText">영상 파일을 끌어 놓거나 눌러서 선택</span>
+      </label>
+      <div id="cameraBox" class="hidden">
+        <video id="cameraView" autoplay muted playsinline></video>
+        <div class="row">
+          <button id="camStart" class="ghost">카메라 켜기</button>
+          <button id="recBtn" class="ghost" disabled>녹화 시작</button>
+        </div>
+      </div>
+      <video id="srcVideo" class="hidden" controls muted playsinline></video>
+      <div id="srcInfo" class="muted small"></div>
+    </section>
+
+    <section>
+      <h2>분석 구간 <span class="muted small">선택</span></h2>
+      <div class="row range">
+        <label>시작 <input id="tStart" type="number" step="0.1" min="0" placeholder="처음"></label>
+        <button class="mini" data-set="tStart">현재 위치</button>
+      </div>
+      <div class="row range">
+        <label>끝 <input id="tEnd" type="number" step="0.1" min="0" placeholder="끝"></label>
+        <button class="mini" data-set="tEnd">현재 위치</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>촬영 방식</h2>
+      <div class="seg" data-name="source">
+        <button data-v="broadcast" class="on">중계 화면</button><button data-v="self">직접 촬영</button>
+      </div>
+      <div class="muted small">직접 촬영: 화면에서 가장 크게 보이는 사람을 투수로 사용</div>
+    </section>
+
+    <section>
+      <h2>가정</h2>
+      <div class="opt-label">주자</div>
+      <div class="seg" data-name="runners">
+        <button data-v="yes" class="on">있음</button><button data-v="no">없음</button>
+      </div>
+      <div class="opt-label">투구 자세</div>
+      <div class="seg" data-name="posture">
+        <button data-v="unknown" class="on">모름</button><button data-v="set">세트</button><button data-v="windup">와인드업</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>모델</h2>
+      <select id="modelSelect"></select>
+      <div id="modelNote" class="muted small"></div>
+      <label class="check"><input id="voiceOn" type="checkbox" checked> 음성 알림</label>
+    </section>
+
+    <button id="runBtn" class="primary" disabled>판정 시작</button>
+
+    <section class="history">
+      <h2>기록</h2>
+      <ul id="history"></ul>
+    </section>
+  </aside>
+
+  <section id="work">
+    <ol id="steps">
+      <li data-s="prepare"><i></i><b>영상 확인</b></li>
+      <li data-s="observe"><i></i><b>투수·관절 추정</b></li>
+      <li data-s="measure"><i></i><b>동작 측정</b></li>
+      <li data-s="select"><i></i><b>근거 장면</b></li>
+      <li data-s="judge"><i></i><b>판정</b></li>
+    </ol>
+
+    <div id="stage">
+      <div id="idle" class="idle">
+        <svg viewBox="0 0 200 120" class="idle-art" aria-hidden="true">
+          <path d="M10 100 Q100 20 190 100" class="arc"/>
+          <circle cx="100" cy="60" r="6" class="ball"/>
+        </svg>
+        <p>영상을 올리고 판정 시작을 누르세요</p>
+      </div>
+
+      <div id="vPrepare" class="view hidden">
+        <div class="scan-wrap"><video id="prepVideo" muted playsinline loop></video><div class="scanline"></div></div>
+        <div class="bar"><div id="upBar"></div></div>
+        <div id="prepText" class="caption"></div>
+      </div>
+
+      <div id="vObserve" class="view hidden">
+        <div class="live-wrap"><img id="liveImg" alt=""><div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div></div>
+        <div class="bar"><div id="obsBar"></div></div>
+        <div id="obsText" class="caption"></div>
+      </div>
+
+      <div id="vMeasure" class="view hidden">
+        <canvas id="chart" width="1100" height="380"></canvas>
+        <div id="thumbStrip" class="thumb-strip"></div>
+      </div>
+
+      <div id="vJudge" class="view hidden">
+        <div class="gauge-title">보크 확률</div>
+        <div class="gauge"><div id="gaugeFill"></div><div id="tickS" class="tick"><span>의심</span></div><div id="tickB" class="tick"><span>보크</span></div></div>
+        <div id="gaugeText" class="gauge-text"></div>
+      </div>
+    </div>
+
+    <div id="result" class="hidden">
+      <div class="verdict-row">
+        <div id="verdict" class="verdict"></div>
+        <div class="verdict-meta">
+          <div id="pText"></div>
+          <button id="playVoice" class="ghost hidden">음성 다시 듣기</button>
+        </div>
+      </div>
+      <div class="cols">
+        <div>
+          <h3>조항 후보 <span class="muted small">측정값 기준</span></h3>
+          <ul id="clauses" class="list"></ul>
+          <h3>측정 내용</h3>
+          <ul id="facts" class="list"></ul>
+          <h3>공 · 글러브 · 투수판</h3>
+          <ul id="detections" class="list"></ul>
+        </div>
+        <div>
+          <h3>참고</h3>
+          <ul id="notes" class="list muted"></ul>
+          <div id="consistency" class="small"></div>
+        </div>
+      </div>
+      <div id="evBox" class="hidden">
+        <h3>근거 영상 <span class="muted small">관절 · 공 · 글러브 · 투수판</span></h3>
+        <video id="evVideo" controls muted playsinline class="ev-video"></video>
+      </div>
+      <h3>근거 사진 <span class="muted small">모델 입력 13장</span></h3>
+      <div id="gallery" class="gallery"></div>
+    </div>
+    <div id="errorBox" class="error hidden"></div>
+  </section>
+</main>
+</div>
+
+<div id="lightbox" class="lightbox hidden"><img id="lbImg" alt=""><div id="lbCap"></div></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

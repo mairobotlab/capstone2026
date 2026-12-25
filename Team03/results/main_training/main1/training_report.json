@@ -1,0 +1,24 @@
+{
+  "metrics": {
+    "train_runtime": 482.6543,
+    "train_samples_per_second": 0.491,
+    "train_steps_per_second": 0.124,
+    "total_flos": 4.030736606079926e+16,
+    "train_loss": 0.24023561604941884,
+    "epoch": 3.0
+  },
+  "optimizer_steps": 60,
+  "trainable_weights_changed": true,
+  "adapter_sha_before": "f44a911246ee3d5bbc2a6bdd9c670a7da4b718dd1806225a9806051b66c0441f",
+  "adapter_sha_after": "514759359ec78007d3498623e2906db61bfa98fc6261fe1b6480a4f15ee58d47",
+  "best_checkpoint": "/home/gpu/shared_dir/bds/BDS_Lab4090/runs/lab_001/training/checkpoints/checkpoint-60",
+  "best_val_loss": 0.07462608814239502,
+  "train_count": 79,
+  "selection_validation_count": 11,
+  "epochs_requested": 3,
+  "studio_loss_weight": 0.35,
+  "human_loss_weight": 1.0,
+  "binary_supervision_only": true,
+  "selected_by": "human_MLB_validation_loss",
+  "adapter_path": "/home/gpu/shared_dir/bds/BDS_Lab4090/runs/lab_001/training/adapter"
+}

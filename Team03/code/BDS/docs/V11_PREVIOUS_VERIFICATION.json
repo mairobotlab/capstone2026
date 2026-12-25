@@ -1,0 +1,42 @@
+{
+  "python_tests": {
+    "run": 140,
+    "passed": 139,
+    "skipped": 1,
+    "skip": "optional external photo fixture"
+  },
+  "javascript": {
+    "result_ui": 12,
+    "reuse_ui": 3,
+    "syntax": true
+  },
+  "installer": [
+    {
+      "base": "bds_platform9",
+      "check_only_no_writes": true,
+      "apply": true,
+      "backups_verified": true,
+      "css_html_models_jobs_preserved": true,
+      "reapply_noop": true,
+      "unknown_source_rejected_before_writes": true,
+      "missing_adapter_rejected_before_writes": true,
+      "javascript_checks": true
+    },
+    {
+      "base": "bds_platform10",
+      "check_only_no_writes": true,
+      "apply": true,
+      "backups_verified": true,
+      "css_html_models_jobs_preserved": true,
+      "reapply_noop": true,
+      "unknown_source_rejected_before_writes": true,
+      "missing_adapter_rejected_before_writes": true,
+      "javascript_checks": true
+    }
+  ],
+  "real_frame_decode_and_packet_generation": true,
+  "all_images_passed_through_mock_processor": true,
+  "actual_qwen_gpu_inference": false,
+  "accuracy_evaluation": false,
+  "retrained": false
+}

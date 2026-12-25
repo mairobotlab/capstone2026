@@ -1,0 +1,8 @@
+{
+  "name": "시험용 (모델 없음)",
+  "kind": "mock",
+  "phase": "B",
+  "measurements": {"min_low_seconds": 0.2},
+  "thresholds": {"balk": 0.85, "suspect": 0.5},
+  "note": "화면·흐름 점검용. 측정값으로 만든 임의 확률이며 판정이 아님."
+}

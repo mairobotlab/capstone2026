@@ -1,0 +1,17 @@
+{
+  "issue": "ORT CUDA13 shared library not found; broad installer could select incompatible major ABI",
+  "changed": [
+    "install_support.sh",
+    "repair_ort_cuda.sh",
+    "ort_runtime.py",
+    "실행순서.txt"
+  ],
+  "syntax_python": true,
+  "syntax_bash": true,
+  "torch_cuda_version_selection_checked": true,
+  "CV_feature_training_code_unchanged": true,
+  "completed_cache_compatible": true,
+  "local_GPU_check_executed": false,
+  "lab_confirmation": "RTMPose CUDA actual session and synthetic forward required by repair script",
+  "reference": "https://onnxruntime.ai/docs/execution-providers/CUDA-ExecutionProvider.html"
+}

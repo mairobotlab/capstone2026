@@ -1,0 +1,264 @@
+{
+  "platform_source": "bds_platform11",
+  "core_source": "BDS_Lab_CInput_20261206",
+  "adapter_source": "C3_key10_motion_v7/adapter (user-provided C3_key10)",
+  "portable_changes": [
+    "pipeline: resolve code/work relative to its own folder",
+    "relative config paths; self-contained inference metadata",
+    "portable environment/start/install/check scripts",
+    "only v11, v10 comparison and explicit mock profiles shown",
+    "test_key10 uses included v10 manifest instead of unavailable historical profile"
+  ],
+  "platform_files": [
+    {
+      "path": "bds_platform/b01_rules.py",
+      "source": "bds_platform11/b01_rules.py",
+      "sha256": "f51942e329095ec94852b9d734c7f6287481c43175e9a8ffa04e4d63f1b61243"
+    },
+    {
+      "path": "bds_platform/b07_rules.py",
+      "source": "bds_platform11/b07_rules.py",
+      "sha256": "377cf380d6e114b1a0404a2b584296b1f8553fe531b39784c3c23ba83e83d530"
+    },
+    {
+      "path": "bds_platform/ball_evidence.py",
+      "source": "bds_platform11/ball_evidence.py",
+      "sha256": "5349bb5000ed21e7c0173c5c58da49a9e0a88e431b48b50356d905f272af982e"
+    },
+    {
+      "path": "bds_platform/ball_roi.py",
+      "source": "bds_platform11/ball_roi.py",
+      "sha256": "2e7c42b83ab4951ed9c3550f90f7c8a76126215a10a41e2ea45e5f9919ea61bd"
+    },
+    {
+      "path": "bds_platform/build_packet_job.py",
+      "source": "bds_platform11/build_packet_job.py",
+      "sha256": "134f74770ddd48e66fdd12130725d4192f4fc910f2af098d9f6f03797705f927"
+    },
+    {
+      "path": "bds_platform/cache_reuse.py",
+      "source": "bds_platform11/cache_reuse.py",
+      "sha256": "fb351c5a85b69a94cd979fb81d8d83a1a24d7e57a4669738f75ce633cd3c17a6"
+    },
+    {
+      "path": "bds_platform/calibrate.py",
+      "source": "bds_platform11/calibrate.py",
+      "sha256": "b097db0a6c7b6408bbaf0898bec09255db6c29338024f57c87ef90377569bede"
+    },
+    {
+      "path": "bds_platform/config.json",
+      "source": "bds_platform11/config.json",
+      "sha256": "f296d7e5e38d5d3fe8f3b24030b8287479ddb73d5020cb318e9ee933b4e6fdcf"
+    },
+    {
+      "path": "bds_platform/detect_rules.py",
+      "source": "bds_platform11/detect_rules.py",
+      "sha256": "3c77093c593f5caa1bee4f3779618b27571766d35e3250eb90a48a1a6de8425f"
+    },
+    {
+      "path": "bds_platform/explain.py",
+      "source": "bds_platform11/explain.py",
+      "sha256": "b81185c785526a359f80f236a812b0c26e567ee2d1c79a5534ee7ef3716fe823"
+    },
+    {
+      "path": "bds_platform/glove_join.py",
+      "source": "bds_platform11/glove_join.py",
+      "sha256": "20db6d096d96135af5e6b625a1419613e3fb8f5424bce57b28a9d66bc72a24f5"
+    },
+    {
+      "path": "bds_platform/input_views.py",
+      "source": "bds_platform11/input_views.py",
+      "sha256": "4426c86165c28810b0c56ad6e1ef5df519d6665d5185f9708d064789b1a5f020"
+    },
+    {
+      "path": "bds_platform/judge.py",
+      "source": "bds_platform11/judge.py",
+      "sha256": "bba974203de49f32cbb2b559f363e0d5923f4dd05a9afe6ef05075f320a4fc30"
+    },
+    {
+      "path": "bds_platform/make_voice.py",
+      "source": "bds_platform11/make_voice.py",
+      "sha256": "d20f50a4f76c4065cc963e3b185ab16826c4638b82d3d9c38f76ed99ab276580"
+    },
+    {
+      "path": "bds_platform/models/C3_key10_b01_evidence_v10/model.json",
+      "source": "bds_platform11/models/C3_key10_b01_evidence_v10/model.json",
+      "sha256": "8e8e6a4c9b971642ae3531bcdff0841aee189639346fdeea8fb2be42a1f43cda"
+    },
+    {
+      "path": "bds_platform/models/C3_key10_motion_sequence_v11/model.json",
+      "source": "bds_platform11/models/C3_key10_motion_sequence_v11/model.json",
+      "sha256": "766c4042cafbcfde01fee8ab607414a62f17561bf8bac46ebb4ad02867006810"
+    },
+    {
+      "path": "bds_platform/models/demo_mock/model.json",
+      "source": "bds_platform11/models/demo_mock/model.json",
+      "sha256": "cb0bc054806f0ddce7ae9143273a55a4f595513a3b76b1c831aa6cee7174f35a"
+    },
+    {
+      "path": "bds_platform/no_ball_b01.py",
+      "source": "bds_platform11/no_ball_b01.py",
+      "sha256": "832a5a938f99149d1e740224b2a1e70f5756afed4259e4f0611dcae07aadd66f"
+    },
+    {
+      "path": "bds_platform/object_cv_worker.py",
+      "source": "bds_platform11/object_cv_worker.py",
+      "sha256": "40de91fbf8f6bd6e4ace30e96398a74ea49f6eb86444ef4003edb667c46fe00c"
+    },
+    {
+      "path": "bds_platform/pipeline.py",
+      "source": "bds_platform11/pipeline.py",
+      "sha256": "d77711ee45de671dbd503fcb8a093eedc07fc0dbcb6bcac3b01b47603a20e233"
+    },
+    {
+      "path": "bds_platform/qwen_b01.py",
+      "source": "bds_platform11/qwen_b01.py",
+      "sha256": "f9c01706322b86c55c6edeecd5b12a7325e0c1673ce9cffe100ddd12c17bdb20"
+    },
+    {
+      "path": "bds_platform/qwen_motion.py",
+      "source": "bds_platform11/qwen_motion.py",
+      "sha256": "fe815f81ab3dc8cdf594fc7d4c4f908d7636581fcf7089f35250e6a1c3da2e77"
+    },
+    {
+      "path": "bds_platform/qwen_objects.py",
+      "source": "bds_platform11/qwen_objects.py",
+      "sha256": "cd3b9b97f19d526782a454290d9e0a38e91a6eaf13913746f5d81ce06c0e9693"
+    },
+    {
+      "path": "bds_platform/reanalyze_cached.py",
+      "source": "bds_platform11/reanalyze_cached.py",
+      "sha256": "ab8fe4688c86a1acac5987a664ba024d21eac8521a8bd08a47902fd9aff00b26"
+    },
+    {
+      "path": "bds_platform/recheck_hands.py",
+      "source": "bds_platform11/recheck_hands.py",
+      "sha256": "a56244dcba36d900f42dba08a3c56aca2eecb956bf108ffe75ee6119272edb6d"
+    },
+    {
+      "path": "bds_platform/recheck_motion.py",
+      "source": "bds_platform11/recheck_motion.py",
+      "sha256": "1fbea94d8720e5870ca7e4ab022a389c56e8771767434099e333461e3796f152"
+    },
+    {
+      "path": "bds_platform/self_cv_worker.py",
+      "source": "bds_platform11/self_cv_worker.py",
+      "sha256": "525cfb4b399c15bda2ecf225e123f3e53fbbe02f799ffbb7f877c9291d65a1d5"
+    },
+    {
+      "path": "bds_platform/server.py",
+      "source": "bds_platform11/server.py",
+      "sha256": "1c132ced9c317714ba5b5a208e46c9889fb4532702301d5e91f70f338e304d40"
+    },
+    {
+      "path": "bds_platform/start_server.sh",
+      "source": "bds_platform11/start_server.sh",
+      "sha256": "082c4c24ce62221d0a495d16f0bb3aae68d32cf1439198bca0a038a6f697a60d"
+    },
+    {
+      "path": "bds_platform/static/app.js",
+      "source": "bds_platform11/static/app.js",
+      "sha256": "8bef91a15c78d34c7011f1ecd3b249b52600adeb97380a18c97e8e6fb8721e98"
+    },
+    {
+      "path": "bds_platform/static/audio/balk.wav",
+      "source": "bds_platform11/static/audio/balk.wav",
+      "sha256": "5d44f3d7c6f4f9f2b42f0367eb5026f61c1add840ff60f9fafb7c27a8bfd197c"
+    },
+    {
+      "path": "bds_platform/static/audio/suspect.wav",
+      "source": "bds_platform11/static/audio/suspect.wav",
+      "sha256": "a9ac099704f875249449ad2b0c343d4f4bdd9934a7e02a4fbddc04e813766405"
+    },
+    {
+      "path": "bds_platform/static/index.html",
+      "source": "bds_platform11/static/index.html",
+      "sha256": "e3c238bfc18391f8a6c81965d89059bfbf362d9bb7064f1d937c5fff02032ac7"
+    },
+    {
+      "path": "bds_platform/static/style.css",
+      "source": "bds_platform11/static/style.css",
+      "sha256": "94b6efc76dd7bcecdc7edb09fb4ae6f7c24be89267b062e93e715c7915ccffc6"
+    },
+    {
+      "path": "bds_platform/temporal_evidence.py",
+      "source": "bds_platform11/temporal_evidence.py",
+      "sha256": "c4b56639c3a4847660b2a01be36986ff5eade59ef5999bf7e43992565b22d58e"
+    },
+    {
+      "path": "bds_platform/tests/test_abort_start.py",
+      "source": "bds_platform11/tests/test_abort_start.py",
+      "sha256": "dbe132df12f9116f4254b4b3109b641501b2404d0047267cd952768247b88d0f"
+    },
+    {
+      "path": "bds_platform/tests/test_b07_rules.py",
+      "source": "bds_platform11/tests/test_b07_rules.py",
+      "sha256": "afccdb83594679d127b5ac80531e0796ecad08fba0496860d3547b4d88d69f8c"
+    },
+    {
+      "path": "bds_platform/tests/test_b07_ui.cjs",
+      "source": "bds_platform11/tests/test_b07_ui.cjs",
+      "sha256": "6c732dc2f609050fc1da456fce675165f7249f2912e299ec6f8723ce28759843"
+    },
+    {
+      "path": "bds_platform/tests/test_ball_observations.py",
+      "source": "bds_platform11/tests/test_ball_observations.py",
+      "sha256": "fe8ddbbf6d3aef3e3d99afd5ff7b77b1790a9aaa6c79cebfa74d724d5d464d54"
+    },
+    {
+      "path": "bds_platform/tests/test_cache_reuse.py",
+      "source": "bds_platform11/tests/test_cache_reuse.py",
+      "sha256": "4cf1f233efceba667b0b52bf5728d46215672237e42c86578597f3ff80ed9c91"
+    },
+    {
+      "path": "bds_platform/tests/test_detection_strict.py",
+      "source": "bds_platform11/tests/test_detection_strict.py",
+      "sha256": "4ca2f1154c5aef62fe2acfcbfc7a9e4a06c56e233916dde5889d4d5019e48dc3"
+    },
+    {
+      "path": "bds_platform/tests/test_glove_join.py",
+      "source": "bds_platform11/tests/test_glove_join.py",
+      "sha256": "9e0c660740e37ebd63bcb84cb6200c7c32e8dbba00c764612a135288bc68cfe9"
+    },
+    {
+      "path": "bds_platform/tests/test_key10.py",
+      "source": "bds_platform11/tests/test_key10.py",
+      "sha256": "e4a55a54e0b55c3963cd12248df979b35915daaf22b26078ab88a40d3354ff30"
+    },
+    {
+      "path": "bds_platform/tests/test_motion_sequence.py",
+      "source": "bds_platform11/tests/test_motion_sequence.py",
+      "sha256": "7c0c732cebb1b0d26583d7cb12199f53caafceade43a82d5a971d0f29b8a276f"
+    },
+    {
+      "path": "bds_platform/tests/test_no_ball_policy.py",
+      "source": "bds_platform11/tests/test_no_ball_policy.py",
+      "sha256": "8d379d7b4552aa37a746937218b1b91ea9f444b081d1764df957d17dc9e41086"
+    },
+    {
+      "path": "bds_platform/tests/test_qwen_b01.py",
+      "source": "bds_platform11/tests/test_qwen_b01.py",
+      "sha256": "3242dced5bc48197209ec6c618a15187923b0cae061be7e21d2d7770801ab181"
+    },
+    {
+      "path": "bds_platform/tests/test_qwen_objects.py",
+      "source": "bds_platform11/tests/test_qwen_objects.py",
+      "sha256": "bfa04cfe693bc79dbaa3d8109c57c8ab0476be79da7c2089a4fee2f6525fc06e"
+    },
+    {
+      "path": "bds_platform/tests/test_sequence_ui.cjs",
+      "source": "bds_platform11/tests/test_sequence_ui.cjs",
+      "sha256": "7beda602da9bec11addf8022011617b0ffd4fc7671ad94b61006d55679808393"
+    },
+    {
+      "path": "bds_platform/tests/test_white_plate.py",
+      "source": "bds_platform11/tests/test_white_plate.py",
+      "sha256": "c73cd4c70db2e1cd4a35ca9d6107b9fbfc1d160fed19f245c24950eb93718d4f"
+    },
+    {
+      "path": "bds_platform/white_plate.py",
+      "source": "bds_platform11/white_plate.py",
+      "sha256": "2b129539e9a5c167d87b05fc72862d6f69345e2a47e33a69c93783bbf39f64a5"
+    }
+  ]
+}

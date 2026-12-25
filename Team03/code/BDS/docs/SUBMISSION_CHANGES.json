@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-18",
+  "base": "BDS_team_share_20261215",
+  "changes": [
+    "settings.max_tokens: 14000 -> 16000",
+    "check_install.py: submitted token configuration assertion",
+    "submission documents and reproducible source inventory"
+  ],
+  "unchanged": [
+    "C3_key10 adapter weights",
+    "v11 decision algorithms",
+    "0.2-second measurement threshold"
+  ],
+  "gpu_validation_performed": false
+}

@@ -1,0 +1,22 @@
+{
+  "fix": "Separate CUDA12.8 CV environment for original PyTorch CUDA11.8 Qwen environment",
+  "pinned_CV": {
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "onnxruntime-gpu": "1.22.0",
+    "rtmlib": "0.0.16"
+  },
+  "python_parse": true,
+  "bash_syntax": true,
+  "linux_python312_dependency_resolution": true,
+  "interpreter_selection_and_sanitized_subprocess_test": true,
+  "original_env_snapshot_compare_test": true,
+  "frozen_detector_pose_feature_training_code_unchanged": true,
+  "local_GPU_inference_executed": false,
+  "lab_verification": "Actual detector and Halpe26 CUDA forward; main environment package snapshot unchanged",
+  "cache_note": "Existing completed observations and C-packet feature hashes retained; run protocol records changed prepare.py",
+  "references": [
+    "https://pytorch.org/get-started/previous-versions/",
+    "https://onnxruntime.ai/docs/execution-providers/CUDA-ExecutionProvider.html"
+  ]
+}

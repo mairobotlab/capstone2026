@@ -1,0 +1,52 @@
+{
+  "base_bundle_sha256": "7064c2fc0228265a06949ac2fe68ace591407ce0e5d3d7fb4c9f699bdb78382b",
+  "delta_sha256": "3f1364570a790db8ef85a6cc6b86e3bfc246351b465ae03869f85f8a28a50a1b",
+  "merged_checksums_sha256": "4784a356ee58db4c7967385f2dac62ae97d104b860caf295b0086250483e3b2b",
+  "initialization": "fresh_lora_on_pretrained_qwen",
+  "previous_lab_adapter_used": false,
+  "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+  "model_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "lora_rank": 8,
+  "epochs": 3,
+  "learning_rate": 5e-05,
+  "settings": {
+    "max_pixels": 65536,
+    "max_images": 11,
+    "max_tokens": 10000,
+    "use_4bit": true,
+    "epochs": 3,
+    "mode": "full"
+  },
+  "validation_ids": [
+    "mlb_001",
+    "mlb_002",
+    "mlb_005",
+    "mlb_022",
+    "mlb_026",
+    "mlb2_661097_45_1",
+    "mlbn_777565_6_2",
+    "mlbn_778406_14_5",
+    "mlbn_777557_33_8",
+    "mlbn_777558_29_6",
+    "mlbn_776394_38_3",
+    "studio_036",
+    "studio_037",
+    "studio_038",
+    "studio_039",
+    "studio_040",
+    "studio_041",
+    "studio_042",
+    "studio_043",
+    "studio_044",
+    "studio_045"
+  ],
+  "selection_validation": "11 human MLB validation rows, reused; not an independent test",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "accelerate": "1.11.0",
+    "bitsandbytes": "0.48.2"
+  },
+  "code_sha256": "0d03c9212457895cce7812d7413bf7480c808ea36e9b20ff8a53a8e25ff65a33"
+}

@@ -1,0 +1,23 @@
+{
+  "real_model_class": "Qwen3VLForConditionalGeneration",
+  "test_size": "tiny random CPU model; not pretrained 8B",
+  "lora": true,
+  "gradient_checkpointing": true,
+  "image_count": 13,
+  "full_loss": 5.592990398406982,
+  "selected_loss": 5.592989921569824,
+  "full_logits_shape": [
+    1,
+    91,
+    256
+  ],
+  "selected_logits_shape": [
+    1,
+    8,
+    256
+  ],
+  "lora_gradient_tensors": 16,
+  "max_gradient_absolute_error": 0.0,
+  "loss_and_gradient_equivalence_passed": true,
+  "GPU_memory_benchmark_performed": false
+}

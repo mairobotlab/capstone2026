@@ -1,0 +1,38 @@
+{
+  "name": "시간순 동작 추가 · B01·B13",
+  "kind": "qwen",
+  "adapter": "../C3_key10_motion_v7/adapter",
+  "instruction": "full",
+  "rule_text": "old_0.2",
+  "phase": "B_bridge",
+  "measurements": {
+    "min_low_seconds": 0.2,
+    "lookback": 3,
+    "low_motion_per_second": 0.03,
+    "residual_limit": 0.002,
+    "hands_gap": 0.045
+  },
+  "views": [
+    "pitcher_crop",
+    "feet_crop",
+    "motion_graph",
+    "motion_sequence"
+  ],
+  "prompt_replace": [
+    [
+      "시간 순서의 투수 장면, 발 확대, 측정값, 움직임 그래프 1장, 연속 16프레임 타일 1장과 규칙을 함께 참고하세요. ",
+      "시간 순서의 투수 장면, 발 확대, 측정값, 움직임 그래프 1장과 규칙을 함께 참고하세요. "
+    ],
+    [
+      "타일은 왼쪽에서 오른쪽, 위에서 아래 순서의 실제 연속 프레임입니다. ",
+      ""
+    ]
+  ],
+  "thresholds": {
+    "balk": 0.85,
+    "suspect": 0.5
+  },
+  "note": "기존 C3 어댑터. 주요10/발1/그래프1 + 같은 장면 손 모음 이후 시간순 사진 최대24. 전체 B01/B13 판단 후 조항 분류, 점수 최댓값 결합 안 함. B07 독립 규칙 유지. 추가 학습 및 실제 정확도 검증 전.",
+  "motion_sequence": true,
+  "sequence_image_budget": 24
+}

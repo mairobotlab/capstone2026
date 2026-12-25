@@ -1,0 +1,25 @@
+{
+  "train_count": 168,
+  "val_count": 41,
+  "new_normal_count": 100,
+  "train_domains": {
+    "MLB_HUMAN_BALK": 38,
+    "MLB_NORMAL_CANDIDATE": 15,
+    "AIHUB_STAGED": 35,
+    "MLB_USER_NORMAL": 80
+  },
+  "train_labels": {
+    "BALK": 49,
+    "NOT_BALK": 119
+  },
+  "original_validation21_preserved": true,
+  "new_normal_train": 80,
+  "new_normal_validation": 20,
+  "validation_label_caveat": "Additional 20 normals are user-declared, not individually reviewed; report separately",
+  "reserved_test_used": false,
+  "new_normal_individual_review": false,
+  "label_authorization": "User requested all additional 100 videos to be labelled normal and used for training on 2026-12-06",
+  "archive": "D:\\보크데이터\\MLB\\공유용\\본학습3_C입력_20261206\\BDS_MainTrain3_inputs_209.zip",
+  "bytes": 2282975182,
+  "sha256": "944520d4344f0441bb5d4296c04c8ab9a98fb3499e15b76ddfa2602cb488e64a"
+}

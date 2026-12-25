@@ -1,0 +1,7 @@
+﻿phase,domain,n,tp,tn,fp,fn,invalid_positive,invalid_negative,accuracy,precision,recall,specificity,normal_false_positive_rate,balanced_accuracy,invalid_rate
+baseline,all,21,0,13,0,8,0,0,0.6190476190476191,,0.0,1.0,0.0,0.5,0.0
+baseline,MLB_human,11,0,5,0,6,0,0,0.45454545454545453,,0.0,1.0,0.0,0.5,0.0
+baseline,studio_source_labels,10,0,8,0,2,0,0,0.8,,0.0,1.0,0.0,0.5,0.0
+finetuned,all,21,5,10,3,3,0,0,0.7142857142857143,0.625,0.625,0.7692307692307693,0.23076923076923078,0.6971153846153846,0.0
+finetuned,MLB_human,11,3,4,1,3,0,0,0.6363636363636364,0.75,0.5,0.8,0.2,0.65,0.0
+finetuned,studio_source_labels,10,2,6,2,0,0,0,0.8,0.5,1.0,0.75,0.25,0.875,0.0

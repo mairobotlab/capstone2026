@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-15",
+  "python": {
+    "tests": 140,
+    "passed": 139,
+    "skipped": 1,
+    "skip_reason": "optional external photo fixture",
+    "ast_parsed": 54
+  },
+  "javascript": {
+    "result_ui_tests": 12,
+    "reuse_ui_tests": 3,
+    "syntax_checked": true
+  },
+  "portable_paths": true,
+  "http_routes": {
+    "/": 7462,
+    "/static/app.js": 29360,
+    "/static/style.css": 11447,
+    "/api/models": 3231,
+    "/api/jobs": 12,
+    "/api/voice/balk": 41766,
+    "/api/voice/suspect": 61868
+  },
+  "three_model_profiles_ready": true,
+  "adapter": {
+    "tensors": 288,
+    "parameters": 7667712,
+    "sha256": "fb1a830d67f4e876002dda23e07f0e3052b5e0cd59531ecfceb2b4673669cb99",
+    "safetensors_bounds_valid": true
+  },
+  "shell_files_lf_checked": true,
+  "shell_bash_parser_not_run": "Windows Git Bash sandbox denied process initialization",
+  "ubuntu_clean_install_run": false,
+  "gpu_qwen_run": false,
+  "accuracy_evaluation": false
+}

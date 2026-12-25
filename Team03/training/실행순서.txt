@@ -1,0 +1,168 @@
+BDS 본학습 3 — C 입력 + 추가 정상 100개 / 실습실 Ubuntu RTX 4090
+2026-12-06
+
+확정 구성
+  학습 168개 = 기존 본학습2 88개 + 추가 정상 80개
+  검증 41개 = 기존 검증 21개 + 추가 정상 20개
+  기존 별도 보류/test_reserved 12개는 사용하지 않음.
+  새 정상 100개는 사용자 요청에 따라 모두 NOT_BALK로 지정.
+  human_confirmed는 false로 보존하고 label_source=user_declared_normal_20261206으로 구분.
+  추가 검증20개는 결과를 보기 전에 연도/주자/삼진·타구아웃별로 고정 분리.
+
+준비 파일은 두 개만 필요
+  1) BDS_Lab_CInput_20261206.zip (실행 코드)
+  2) BDS_MainTrain3_inputs_209.zip (원본 + 확정된 이번 실험 라벨/분할, 약 2.28GB)
+두 파일을 실습실 /home/gpu/shared_dir/bds 에 다운로드.
+기존 bds_lab_inputs.zip, 이전 LoRA adapter, 첨부 제로샷 결과 ZIP을 추가로 넣을 필요 없음.
+기존 입력 ZIP에는 선택된 이미지밖에 없어서 연속 타일/전체 그래프를 만들 수 없으므로,
+이번 입력 ZIP에는 필요한 209개 표본의 원본 영상/스튜디오 JPG가 포함되어 있음.
+
+1. 코드 압축 풀기
+터미널:
+  cd /home/gpu/shared_dir/bds
+  python3 -m zipfile -e BDS_Lab_CInput_20261206.zip .
+  cd BDS_Lab_CInput_20261206
+  source env_lab.sh
+  nvidia-smi
+
+기존 BDS_Lab4090/.venv 를 재사용. sudo 불필요.
+CC는 기존 BDS_Lab4090/tools/bds-cc 컴파일러 래퍼가 있으면 우선 사용.
+래퍼가 없으면 gcc/cc 사용. GPU를 쓰는 다른 실험이 있으면 먼저 그 실험이 끝난 뒤 진행.
+이번 작업이 다른 프로세스를 자동 종료하지는 않음.
+
+2. 필요한 패키지 확인/설치 (처음 한 번)
+  bash install_support.sh
+
+기존 CUDA torch/torchvision 버전은 constraints로 유지.
+Qwen: transformers4.57.1 / peft0.17.1 / accelerate1.11.0 / bitsandbytes0.48.2
+CV: 기존 BaseballCV 모델 파일 + RTMPose Halpe26 / rtmlib / ONNX Runtime GPU.
+ONNX Runtime은 torch.version.cuda 및 cuDNN에 맞는 고정 버전을 선택.
+CUDA11.8 학습 환경이라면 별도 .venv_cv_cu128을 uv로 생성해 CV에만 사용.
+별도 CV 환경: torch2.7.1+cu128 / torchvision0.22.1+cu128 / ORT1.22.0 / RTMPose Halpe26.
+Qwen 학습은 기존 BDS_Lab4090/.venv에서 계속 실행; 기존 torch 및 CUDA 패키지는 수정하지 않음.
+CUDA12.8 이상은 ORT1.22.0, CUDA12.0~12.7은 ORT1.20.1, CUDA13은 ORT1.27.0 사용.
+설치 마지막에 목록 확인뿐 아니라 RTMPose 세션 생성 + 합성 이미지 추론까지 검사.
+기존 설치에서 libcublasLt.so.13 오류가 난 경우 수정 패키지를 덮어 푼 뒤:
+  bash repair_ort_cuda.sh
+  source env_lab.sh
+복구가 성공하면 4번 observe --smoke부터 재실행. 데이터 ZIP 해제는 다시 할 필요 없음.
+복구 기록: work/runtime_repair/before.json, ort_cuda_check.json.
+CUDA11.8 오류의 새 복구 명령: bash setup_cv_env.sh
+추가 라이브러리를 받으므로 처음 설치에는 시간이 걸릴 수 있음. sudo/시스템 CUDA 설치는 불필요.
+별도 환경 복구 기록: work/runtime_repair/main_before_cv_setup.json, cv_env_verified.json.
+완료 후 prepare.py가 CV 환경을 자동으로 선택함. 매번 가상환경을 수동 전환할 필요 없음.
+
+3. 데이터 압축 해제·해시·분할 검사
+  "$BDS_PYTHON" prepare.py init --data-zip ../BDS_MainTrain3_inputs_209.zip --work work
+
+학습168, 검증41이 출력되어야 함. 이 과정은 GPU를 사용하지 않음.
+원본 영상/프레임을 줄이지 않으며, 경기·소스 해시·사건 ID 중복도 검사.
+실행 중 끊겼으면 같은 명령을 다시 실행하면 됨.
+
+4. 먼저 표본 3개로 관측과 C 입력 생성
+  "$BDS_PYTHON" prepare.py observe --work work --smoke --reuse-root ../BDS_Incremental_20261202/work --reuse-root ../BDS_Experiments_v1/work
+
+선택: 스튜디오1 + 기존 MLB 보크1 + 새 정상1. 성능평가용 표본은 아님.
+기존 observations.jsonl과 완료 영수증이 있고 원본/엔진/모델 해시가 맞으면 재사용.
+폴더가 없거나 완전한 관절 캐시가 없으면 해당 표본만 다시 관측.
+과거 관측이 다른 폴더에 있으면 --reuse-root /실제/캐시경로 를 추가 가능.
+선택된 이미지11장만 있는 이전 학습 패키지는 전체 관절 캐시로 간주하지 않음.
+
+입력 확인: 파일 관리자에서 아래 HTML 열기
+  /home/gpu/shared_dir/bds/BDS_Lab_CInput_20261206/work/packets/index.html
+
+표본마다 다음 13장이 있어야 함:
+  시간순 주요 투수 프레임10 + 발 확대1 + 움직임 그래프1 + 연속16프레임 타일1.
+타일은 실제 원본의 인접한 프레임16개. 기존10장을 반복하거나 균등 추출한 타일이 아님.
+카메라/추적 ID/프레임 연속성이 끊긴 구간을 한 타일로 연결하지 않음.
+
+5. Qwen 3개 입력·역전파 점검
+  "$BDS_PYTHON" run.py --work work --stage smoke --run-name smoke_c
+
+기본모델 예측과 가장 긴 입력의 LoRA gradient 검사. optimizer 학습은 아직 안 함.
+work/runs/smoke_c/input_lengths_and_images.json 에 실제 처리 이미지13장과 토큰 수 저장.
+work/runs/smoke_c/gradient_check.json 이 생성되고 '기울기 검사 통과'가 출력되어야 함.
+이 단계의 소수 표본 정답률을 검증 성능으로 보고하지 말 것.
+
+cross_entropy에서 OOM이 발생한 이전 코드의 수정:
+  입력13장과 모든 텍스트/시각 문맥은 그대로 사용.
+  정답 JSON을 예측하는 위치에 대해서만 LM head 점수와 causal cross entropy를 계산.
+  기존 -100 마스킹 손실과 같은 목표이며, 입력 구간을 잘라내는 수정이 아님.
+  gradient_check.json에 logit_positions, peak_allocated_GiB, peak_reserved_GiB를 추가 기록.
+  기존 실패 결과를 보존하기 위해 수정 후에는 새 실험 이름 사용:
+    "$BDS_PYTHON" run.py --work work --stage smoke --run-name smoke_c_lossfix
+  통과 후 전체 관측을 완료하고:
+    "$BDS_PYTHON" run.py --work work --stage train --run-name main3_c_lossfix_001 --resume-auto
+  이번 수정에서는 설치와 CV 관측을 다시 할 필요 없음. 기존 미완료 관측만 전체 준비 단계에서 계속 처리.
+
+6. 전체 209개 준비 (완료된 표본3개는 재사용)
+  "$BDS_PYTHON" prepare.py observe --work work --reuse-root ../BDS_Incremental_20261202/work --reuse-root ../BDS_Experiments_v1/work
+
+전체 관절 캐시가 없다면 이 단계가 가장 오래 걸림. 진행 번호/CV 프레임 수 출력.
+BaseballCV·RTMPose는 별도 프로세스에서 끝난 뒤 GPU 메모리를 반환.
+중단됐으면 같은 명령 재실행: 완료된 관측/입력은 검증 후 재사용.
+실패 항목은 work/cv_report/cv_report.json 확인. 실패 표본을 몰래 제외하거나 정상으로 대체하지 않음.
+
+7. 입력 최종 검사 후 실제 학습
+  "$BDS_PYTHON" run.py --work work --stage check
+  "$BDS_PYTHON" run.py --work work --stage train --run-name main3_c_001 --resume-auto
+
+흐름:
+  같은 C 입력의 기본 Qwen을 검증41개로 평가
+  -> 새로운 rank8 LoRA 부착 및 gradient 검사
+  -> 학습168개 / 3epochs / batch1 / gradient accumulation4 / LR5e-5
+  -> 검증41개 재평가
+  -> 저장 어댑터 재로딩 확인
+  -> 결과 ZIP 생성
+
+기본 Qwen3-VL-8B-Instruct에서 새 LoRA를 학습. 이전 어댑터를 이어 학습하는 설정은 아님.
+4-bit NF4, 언어모델 attention q/k/v/o projection에만 LoRA 적용.
+BaseballCV와 RTMPose 가중치는 고정. 비전 인코더도 추가 학습하지 않음.
+정답은 {"balk":true/false} 하나. 해설/영상 제목/주석의 정답/조항 라벨은 입력에 넣지 않음.
+정상100개의 주자 기록만 선택적으로 넣어 출처가 정답 힌트가 되지 않게 했음.
+기존과 동일하게 관측의 runner_presence는 unknown을 유지; 이 실험은 영상 동작의 이진 분류 연구임.
+
+입력 해상도는 4090용으로 명시적으로 고정:
+  투수/발 각 65,536 pixels 이내, 그래프 262,144 이내, 타일 589,824 이내.
+  그래프와 타일에는 일반 프레임보다 큰 예산을 배정.
+  이미지13장/토큰14,000 상한을 넘으면 중단하고 알림. 몰래 프레임/타일을 버리지 않음.
+  실제 VRAM 사용량은 실습실 smoke 단계에서 확인. 여기서는 실습실 GPU 학습을 실행하지 않았음.
+
+8. 끊겼을 때 / 결과 확인
+실습실 터미널 새로 열었으면 cd 후 source env_lab.sh 재실행.
+학습은 위 7번의 --resume-auto 명령을 그대로 다시 실행.
+동일 실험의 완료 체크포인트를 검증한 뒤 재개. 불완전한 저장본은 보존해서 구분.
+epochs, learning-rate, 입력 코드를 바꿀 때는 새 --run-name 사용.
+학습 완료 출력 후 프롬프트가 돌아오면 종료된 것. 계속 기다릴 필요 없음.
+
+결과:
+  work/runs/main3_c_001_results.zip
+  work/runs/main3_c_001/comparison.csv
+  work/runs/main3_c_001/before/metrics.json
+  work/runs/main3_c_001/after/metrics.json
+  work/runs/main3_c_001/after/predictions.jsonl
+  work/runs/main3_c_001/training/adapter/
+
+결과 ZIP을 보내면 학습 전후 오검출/재현율과 사례를 비교할 수 있음.
+
+검증 점수 해석
+  all: 검증41개 전체
+  legacy_validation21: 기존21개. 과거 결과와 같은 표본에서 비교 가능.
+  MLB_human: 기존 사람이 확인한 MLB11개.
+  studio_source_labels: 스튜디오10개.
+  new_normal20_user_declared: 이번 추가 정상20개, 개별 검토 없는 가정 라벨 기준.
+best checkpoint 선택은 기존 사람이 확인한 MLB11개의 validation loss만 사용.
+추가 정상20개는 optimizer 학습과 checkpoint 선택에 사용하지 않고 전후 평가에만 사용.
+기존21개는 반복 사용한 검증셋이며 새로운 독립 test 성능이라고 표현하지 않음.
+그래프+타일 효과와 정상데이터 추가 효과가 동시에 바뀌므로, 향상 원인을 한 요소로 단정하지 않음.
+
+참고 노트북과의 관계
+첨부 C 조건: 45개 중36개 정답(80%), B는35개(77.8%). 한 건 차이.
+이번에는 같은 입력 종류(C)를 학습/평가 모두에 적용하되, 기존 보완된 손모음·몸통 위치·자세 후보 분석과 장면 선택 v3.2 사용.
+움직임 그래프의 수치는 현재 엔진의 몸통/팔/다리 이동량이며 노트북의 그래프 숫자와 완전히 같은 재현은 아님.
+그래프/타일을 보고 Qwen이 판단하며, 규칙 엔진의 보크 판정 결론을 정답 힌트로 넘기지 않음.
+0.1초는 실험용 저동작 검출 기준. 야구 규칙의 최소 정지 시간이라는 뜻이 아님.
+
+공식 구현 문서:
+https://huggingface.co/docs/transformers/v4.57.1/model_doc/qwen3_vl
+https://huggingface.co/docs/peft/developer_guides/quantization

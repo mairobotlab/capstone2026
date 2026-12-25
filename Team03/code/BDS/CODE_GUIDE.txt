@@ -1,0 +1,90 @@
+제출본 안내 (2026-12-18)
+이 폴더에서 bash install_ubuntu.sh → bash start_server.sh 순서로 실행합니다.
+최대 입력 토큰은 16,000이며, 아래 2026-12-15 공유본 설명을 계승했습니다.
+압축 해제 경로는 상위 제출 패키지의 설치 및 사용 매뉴얼을 우선합니다.
+
+BDS 코드 안내
+=============
+
+실행 흐름
+---------
+static/app.js → server.py → pipeline.Runner
+→ 영상 준비 → self_cv_worker.py 또는 object_cv_worker.py
+→ cv/cv_engine.py (검출·추적·RTMPose)
+→ observations.jsonl
+→ build_packet_job.py / c_features.py / measurements.py / phase_core.py
+→ temporal_evidence.py (시간순 추가 사진)
+→ judge.py / qwen_train.py (Qwen+LoRA)
+→ qwen_motion.py / b07_rules.py → explain.py → 웹 결과
+
+주요 파일
+---------
+bds_platform/server.py: HTTP API, 업로드, 상태/파일/모델 목록, 캐시 재분석 요청.
+bds_platform/pipeline.py: 작업 큐, CV 하위 프로세스, 관측→입력→판정 전체 연결.
+bds_platform/static/: index.html, style.css, app.js, 보크/의심 알림 음성.
+bds_platform/self_cv_worker.py: 직접 촬영 영상에서 일반 사람 검출·추적을 투수 선택에 사용.
+bds_platform/object_cv_worker.py: 방송 영상 CV와 손 주변 공 관측 확장 실행.
+bds_platform/ball_roi.py: 손 주변 영역의 공 검출 보완.
+bds_platform/ball_evidence.py: 공 관측의 시간적 증거와 누락 한계.
+bds_platform/white_plate.py: 발밑 흰 판 후보 관측.
+bds_platform/glove_join.py: 손목/글러브의 손 모음 증거와 가림 처리.
+bds_platform/detect_rules.py: 측정 기반 동작 검출 연결.
+bds_platform/b01_rules.py: 기존 동작 중단 보조 관측/규칙. v11의 최종 B01 강제 판정기로 쓰지 않음.
+bds_platform/b07_rules.py: 독립 B07 검사와 최종 판정 결합, 주자 조건.
+bds_platform/no_ball_b01.py: 과거 정책 보관 코드. 현행 pipeline에서 미검출 강제 정책은 비활성화.
+bds_platform/qwen_objects.py: 공·판·손 등 측정 증거를 Qwen 입력에 구성.
+bds_platform/temporal_evidence.py: 기존 관절에서 구간 찾기, 고정 크롭 사진 최대24, 간격/누락 기록.
+bds_platform/input_views.py: 모델별 이미지 종류/개수 검증, 타일 미사용, 추가 이미지 전달.
+bds_platform/qwen_b01.py: v10의 B01 분류 질의와 공 미검출 오탐 방지.
+bds_platform/qwen_motion.py: v11 B01/B13 전체·개별 질의 지침과 등급/조항 결합.
+bds_platform/judge.py: 기본 모델+어댑터 로딩, true/false 다음 토큰 점수, 입력 감사 기록.
+bds_platform/explain.py: 모델 점수·측정값으로 화면 설명 조립. 자유 생성된 긴 이유를 그대로 사용하지 않음.
+bds_platform/cache_reuse.py: 영상/관절 무결성 검사와 새 작업 복사, CV 재실행 방지.
+bds_platform/reanalyze_cached.py: 실행 중인 서버에 캐시 재분석 요청.
+bds_platform/models/*/model.json: 모델별 입력, 임계값, 정지 후보 기준, 어댑터 경로.
+
+공통 코드(BDS_Lab_CInput_20261206)
+---------------------------------
+cv/cv_engine.py: BaseballCV PHC v3, glove_tracking v4, ByteTrack, RTMPose Halpe26.
+cv/cv_worker.py: 모든 프레임 관측과 캐시 생성, 프레임 읽기/크롭 함수.
+measurements.py: 손 간격, 관절 이동, 저동작 구간 등의 수치 계산.
+phase_core.py: 손 모음, 자세 및 동작 단계 후보 구성.
+stage_selector.py: 주요 장면 선택.
+c_features.py: 기본 사진·그래프·측정 패킷 생성. 플랫폼에서 모델별 view 구성으로 확장.
+qwen_train.py: 고정 Qwen 모델 로딩, 이미지/텍스트 처리, LoRA 함수. 플랫폼은 주로 로딩/입력 함수를 사용.
+cv_environment.py: 별도 CV Python 선택, 라이브러리 경로, 실제 CUDA 관측 검사.
+work/data/metadata/config.json: 공유본 추론용 설정. 학습 split/정답은 들어 있지 않음.
+
+모델
+----
+기본: Qwen/Qwen3-VL-8B-Instruct
+고정 revision: 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+추가 가중치: C3_key10 LoRA, rank8/alpha16 (원본 adapter_config.json 그대로 포함).
+현재 v11은 입력/프롬프트 수정본으로 새 어댑터 학습을 하지 않았음.
+어댑터는 두 실제 모델 설정에서 같은 폴더를 참조하므로 중복 복사하지 않음.
+검출기 다운로드: cv/cv_engine.py ASSETS.
+RTMPose 모델 다운로드: rtmlib의 BodyWithFeet balanced 설정.
+직접 촬영 사람 검출: yolo11m.pt.
+
+배포용 경로 변경
+----------------
+원본 v11 pipeline의 bds_code/bds_work를 플랫폼 폴더 기준으로 해석하도록 2줄 수정.
+하드코딩 /home/gpu를 제거하고 공유 폴더의 .venv 또는 BDS_PYTHON 사용.
+추론 설정을 함께 포함해 기존 학습 데이터 ZIP이 없어도 서버 import가 가능하도록 구성.
+오래된 미설치 어댑터 프로필은 화면 목록에서 제외. 비교용 v10은 유지.
+테스트의 과거 C3 모델 파일 참조를 포함된 v10 모델 파일로 변경(타일 제거 검사 내용은 동일).
+관절 측정/프레임 선택/Qwen 점수 및 B07 판정 알고리즘은 원본 v11과 동일.
+
+검사
+----
+python3 verify_package.py: 최초 전달 파일의 SHA256 검증. 설정을 직접 바꾸면 변경으로 표시되는 것이 정상.
+.venv/bin/python run_checks.py: 합성 관절/영상으로 CPU 회귀 검사. Qwen 가중치를 내려받거나 추론하지 않음.
+.venv/bin/python check_install.py --cv-forward: GPU 모델을 실제 불러 관측 실행. 최초 가중치 다운로드 가능.
+
+확인하지 않은 한계
+------------------
+추가 프레임은 최대24개 표본이며 모든 순간의 움직임을 이미지로 보장하지 않음.
+손 모음/관절 검출이 틀린 기존 캐시는 재사용해도 자동 교정되지 않음.
+2D 발-판 관계와 인코딩 시간/슬로모션에는 한계가 있음.
+보크 점수는 true/false 토큰의 상대 점수이며 검증된 실제 발생 확률이라고 보장하지 않음.
+현행 모델의 정확도는 별도 데이터 평가가 필요함.

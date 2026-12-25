@@ -1,0 +1,44 @@
+{
+  "purpose": "inference_only; training split and labels are not included",
+  "measurements": {
+    "lookback": 3,
+    "joint_conf": 0.6,
+    "residual_limit": 0.002,
+    "low_motion_per_second": 0.03,
+    "min_low_seconds": 0.2,
+    "low_motion_per_source_frame": 0.003,
+    "min_low_frames": 3,
+    "hands_gap": 0.045,
+    "knee_rise": 0.05,
+    "wrist_speed_per_second": 2.5,
+    "ball_search_seconds": 0.3,
+    "contact_margin": 0.01,
+    "separate_margin": 0.04,
+    "anchor_count": 10,
+    "max_gap_seconds": 0.15
+  },
+  "cv_config": {
+    "pitcher_imgsz": 960,
+    "object_imgsz": 1280,
+    "detection_conf": 0.15,
+    "pitcher_selection_conf": 0.45,
+    "object_conf": 0.25,
+    "keypoint_conf": 0.35,
+    "ambiguity_margin": 0.15,
+    "max_lost_frames": 12,
+    "pose_kind": "halpe26",
+    "custom_pose_onnx": "",
+    "custom_pose_meta": "",
+    "device": 0,
+    "scene_change_threshold": 0.35,
+    "min_rubber_width_px": 16.0,
+    "min_rubber_height_px": 3.0,
+    "min_rubber_conf": 0.4
+  },
+  "settings": {
+    "max_pixels": 589824,
+    "max_images": 36,
+    "max_tokens": 16000,
+    "use_4bit": true
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "mlb_001",
+  "image_count": 13,
+  "views": [
+    "pitcher_crop",
+    "pitcher_crop",
+    "pitcher_crop",
+    "pitcher_crop",
+    "pitcher_crop",
+    "pitcher_crop",
+    "pitcher_crop",
+    "pitcher_crop",
+    "pitcher_crop",
+    "pitcher_crop",
+    "feet_crop",
+    "motion_graph",
+    "consecutive_tile"
+  ],
+  "resized_sizes": [
+    [
+      192,
+      320
+    ],
+    [
+      192,
+      288
+    ],
+    [
+      192,
+      288
+    ],
+    [
+      192,
+      288
+    ],
+    [
+      192,
+      288
+    ],
+    [
+      192,
+      288
+    ],
+    [
+      192,
+      288
+    ],
+    [
+      224,
+      256
+    ],
+    [
+      192,
+      288
+    ],
+    [
+      192,
+      288
+    ],
+    [
+      320,
+      192
+    ],
+    [
+      864,
+      288
+    ],
+    [
+      672,
+      864
+    ]
+  ],
+  "image_grid_thw": [
+    [
+      1,
+      20,
+      12
+    ],
+    [
+      1,
+      18,
+      12
+    ],
+    [
+      1,
+      18,
+      12
+    ],
+    [
+      1,
+      18,
+      12
+    ],
+    [
+      1,
+      18,
+      12
+    ],
+    [
+      1,
+      18,
+      12
+    ],
+    [
+      1,
+      18,
+      12
+    ],
+    [
+      1,
+      16,
+      14
+    ],
+    [
+      1,
+      18,
+      12
+    ],
+    [
+      1,
+      18,
+      12
+    ],
+    [
+      1,
+      12,
+      20
+    ],
+    [
+      1,
+      18,
+      54
+    ],
+    [
+      1,
+      54,
+      42
+    ]
+  ],
+  "input_tokens": 5469,
+  "processor_revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "supervised_tokens": 8,
+  "supervised_text": "{\"balk\":true}<|im_end|>\n",
+  "prompt_and_visual_tokens_masked": true,
+  "model_weights_loaded": false,
+  "pixel_values_shape": [
+    5672,
+    1536
+  ],
+  "test": "real processor; actual MLB001 images; CPU only"
+}

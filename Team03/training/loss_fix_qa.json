@@ -1,0 +1,40 @@
+{
+  "change": "Compute LM-head logits only at supervised causal target positions; retain full multimodal transformer input",
+  "training_objective": "Same masked mean causal cross entropy; same sample weighting",
+  "affected": [
+    "gradient_check",
+    "training compute_loss",
+    "validation compute_loss"
+  ],
+  "inputs_unchanged": true,
+  "images_per_sample": 13,
+  "frames_and_graph_and_tile_unchanged": true,
+  "CPU_tests_passed": 2,
+  "real_tiny_Qwen_PEFT_equivalence": {
+    "real_model_class": "Qwen3VLForConditionalGeneration",
+    "test_size": "tiny random CPU model; not pretrained 8B",
+    "lora": true,
+    "gradient_checkpointing": true,
+    "image_count": 13,
+    "full_loss": 5.592990398406982,
+    "selected_loss": 5.592989921569824,
+    "full_logits_shape": [
+      1,
+      91,
+      256
+    ],
+    "selected_logits_shape": [
+      1,
+      8,
+      256
+    ],
+    "lora_gradient_tensors": 16,
+    "max_gradient_absolute_error": 0.0,
+    "loss_and_gradient_equivalence_passed": true,
+    "GPU_memory_benchmark_performed": false
+  },
+  "tested_transformers": "4.57.1",
+  "tested_peft": "0.17.1",
+  "actual_8B_GPU_training_tested_here": false,
+  "resume_note": "Use new run name after code change; existing observations and packets remain reusable"
+}
